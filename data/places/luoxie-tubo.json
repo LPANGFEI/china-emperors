@@ -1,0 +1,30 @@
+{
+  "id": "luoxie-tubo",
+  "name": "逻些",
+  "aliases": ["吐蕃都城"],
+  "modern_name": "西藏自治区拉萨市",
+  "modern_coords": {
+    "lat": 29.65,
+    "lng": 91.14
+  },
+  "coords": {
+    "lat": 29.65,
+    "lng": 91.14
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "吐蕃",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷一百九十六上·吐蕃传上",
+      "quote": "贞观十五年，太宗以文成公主妻之，令礼部尚书、江夏郡王道宗主婚，持节送公主于吐蕃。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B7196%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "文成公主入吐蕃，至逻些；今拉萨。"
+}

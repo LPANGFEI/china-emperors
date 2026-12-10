@@ -1,0 +1,57 @@
+{
+  "id": "hanwu-confucianism",
+  "regime_id": "western-han",
+  "title": "罢黜百家，表章六经",
+  "type": "reform",
+  "date": {
+    "year_ce": -140,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "jianyuan",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "建元元年（公元前 140 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-han"],
+  "parties": {
+    "primary_party": "han-wu-di",
+    "participants": []
+  },
+  "summary": "董仲舒对策，请以六艺、孔子之术为宗，罢黜不在其科者。",
+  "claims": [
+    {
+      "claim_text": "董仲舒对策，请以六艺、孔子之术为宗，罢黜不在其科者。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷五十六·董仲舒传",
+          "quote": "臣愚以为诸不在六艺之科孔子之术者，皆绝其道，勿使并进。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7056",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷五十六·董仲舒传",
+      "quote": "臣愚以为诸不在六艺之科孔子之术者，皆绝其道，勿使并进。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7056",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["此为对策主张，实际政策推行有过程。"]
+}

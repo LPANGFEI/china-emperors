@@ -1,0 +1,30 @@
+{
+  "id": "luoyang-wu-zhou",
+  "name": "洛阳",
+  "aliases": ["神都"],
+  "modern_name": "河南省洛阳市",
+  "modern_coords": {
+    "lat": 34.62,
+    "lng": 112.45
+  },
+  "coords": {
+    "lat": 34.62,
+    "lng": 112.45
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "武周",
+  "regime_ids": ["wu-zhou", "tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷六·则天皇后本纪",
+      "quote": "九月九日壬午，革唐命，改国号为周。改元为天授，大赦天下，赐酺七日。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "武周神都洛阳。"
+}

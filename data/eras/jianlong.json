@@ -1,0 +1,19 @@
+{
+  "id": "jianlong",
+  "name": "建隆",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-taizu"],
+  "start": {
+    "year_ce": 960,
+    "month": null,
+    "day": null,
+    "display": "建隆元年（公元 960 年）"
+  },
+  "end": {
+    "year_ce": 963,
+    "month": null,
+    "day": null,
+    "display": "建隆末年（公元 963 年）"
+  },
+  "note": "年号起讫按通行纪年；具体改元月日待补。"
+}

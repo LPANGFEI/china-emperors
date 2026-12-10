@@ -1,0 +1,30 @@
+{
+  "id": "bianjing-song",
+  "name": "东京",
+  "aliases": ["汴京", "开封府"],
+  "modern_name": "河南省开封市",
+  "modern_coords": {
+    "lat": 34.8,
+    "lng": 114.31
+  },
+  "coords": {
+    "lat": 34.8,
+    "lng": 114.31
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "北宋",
+  "regime_ids": ["northern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷一·太祖本纪一",
+      "quote": "建隆元年春正月乙巳，大赦，改元，定有天下之号曰宋。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "北宋都城东京开封府。"
+}

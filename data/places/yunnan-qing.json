@@ -1,0 +1,31 @@
+{
+  "id": "yunnan-qing",
+  "name": "云南",
+  "aliases": ["云南省城"],
+  "modern_name": "云南省昆明市",
+  "modern_coords": {
+    "lat": 25.04,
+    "lng": 102.71
+  },
+  "coords": {
+    "lat": 25.04,
+    "lng": 102.71
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "清",
+  "regime_ids": ["qing"],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷六·圣祖本纪一",
+      "quote": "吴三桂反，杀云南巡抚朱国治，贵州提督李本深、巡抚曹申吉俱降贼，总督甘文焜死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "吴三桂起兵之地。"
+}

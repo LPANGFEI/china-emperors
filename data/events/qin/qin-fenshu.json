@@ -1,0 +1,57 @@
+{
+  "id": "qin-fenshu",
+  "regime_id": "qin",
+  "title": "焚书",
+  "type": "other",
+  "date": {
+    "year_ce": -213,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "始皇三十四年（公元前 213 年）"
+  },
+  "end_date": null,
+  "location_ids": ["xianyang-qin"],
+  "parties": {
+    "primary_party": "qin-shi-huang",
+    "participants": []
+  },
+  "summary": "李斯奏请焚毁非博士官所藏诗、书、百家语，制曰可。",
+  "claims": [
+    {
+      "claim_text": "李斯奏请焚毁非博士官所藏诗、书、百家语，制曰可。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "非博士官所职，天下敢有藏诗、书、百家语者，悉诣守、尉杂烧之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷六·秦始皇本纪",
+      "quote": "非博士官所职，天下敢有藏诗、书、百家语者，悉诣守、尉杂烧之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["“坑儒”另见三十五年，本条目只记焚书。"]
+}

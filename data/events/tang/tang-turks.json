@@ -1,0 +1,57 @@
+{
+  "id": "tang-turks",
+  "regime_id": "tang",
+  "title": "灭东突厥",
+  "type": "battle",
+  "date": {
+    "year_ce": 630,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "zhenguan",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "贞观四年（公元 630 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yinshan-tang"],
+  "parties": {
+    "primary_party": "tang-taizong",
+    "participants": []
+  },
+  "summary": "李靖大破突厥，张宝相生擒颉利可汗，献俘京师。",
+  "claims": [
+    {
+      "claim_text": "李靖大破突厥，张宝相生擒颉利可汗，献俘京师。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷三·太宗本纪下",
+          "quote": "四年春正月乙亥，定襄道行军总管李靖大破突厥……三月庚辰，大同道行军副总管张宝相生擒颉利可汗，献于京师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷三·太宗本纪下",
+      "quote": "四年春正月乙亥，定襄道行军总管李靖大破突厥……三月庚辰，大同道行军副总管张宝相生擒颉利可汗，献于京师。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "qin-xufu",
+  "regime_id": "qin",
+  "title": "遣徐福入海求仙",
+  "type": "other",
+  "date": {
+    "year_ce": -219,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "始皇二十八年（公元前 219 年）"
+  },
+  "end_date": null,
+  "location_ids": ["langya-qin"],
+  "parties": {
+    "primary_party": "qin-shi-huang",
+    "participants": []
+  },
+  "summary": "齐人徐巿等上书言海中三神山，始皇遣其发童男女数千人入海求仙人。",
+  "claims": [
+    {
+      "claim_text": "齐人徐巿等上书言海中三神山，始皇遣其发童男女数千人入海求仙人。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "齐人徐巿等上书，言海中有三神山，名曰蓬莱、方丈、瀛洲，仙人居之。请得斋戒，与童男女求之。于是遣徐巿发童男女数千人，入海求仙人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷六·秦始皇本纪",
+      "quote": "齐人徐巿等上书，言海中有三神山，名曰蓬莱、方丈、瀛洲，仙人居之。请得斋戒，与童男女求之。于是遣徐巿发童男女数千人，入海求仙人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

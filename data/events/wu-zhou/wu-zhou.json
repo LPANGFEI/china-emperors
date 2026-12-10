@@ -1,0 +1,57 @@
+{
+  "id": "wu-zhou",
+  "regime_id": "wu-zhou",
+  "title": "革唐命，改国号为周",
+  "type": "other",
+  "date": {
+    "year_ce": 690,
+    "month": 9,
+    "day": 9,
+    "precision": "day",
+    "month_unknown": false,
+    "era_id": "tianshou",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "天授元年九月九日（公元 690 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-wu-zhou"],
+  "parties": {
+    "primary_party": "wu-zetian",
+    "participants": []
+  },
+  "summary": "武则天革唐命，改国号为周，改元天授，加尊号圣神皇帝。",
+  "claims": [
+    {
+      "claim_text": "武则天革唐命，改国号为周，改元天授，加尊号圣神皇帝。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷六·则天皇后本纪",
+          "quote": "九月九日壬午，革唐命，改国号为周。改元为天授，大赦天下，赐酺七日。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷六·则天皇后本纪",
+      "quote": "九月九日壬午，革唐命，改国号为周。改元为天授，大赦天下，赐酺七日。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

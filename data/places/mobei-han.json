@@ -1,0 +1,30 @@
+{
+  "id": "mobei-han",
+  "name": "漠北",
+  "aliases": ["幕北"],
+  "modern_name": "蒙古国南部至内蒙古北部草原",
+  "modern_coords": {
+    "lat": 47.0,
+    "lng": 105.0
+  },
+  "coords": {
+    "lat": 47.0,
+    "lng": 105.0
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "西汉",
+  "regime_ids": ["western-han"],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷六·武帝纪",
+      "quote": "大将军卫青将四将军出定襄，将军去病出代，各将五万骑。……青至幕北围单于，斩首万九千级，至阗颜山乃还。去病与左贤王战，斩获首虏七万馀级，封狼居胥山乃还。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "漠北之战的大致方向，非精确战场。"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "song-jiangnan",
+  "regime_id": "northern-song",
+  "title": "灭南唐",
+  "type": "battle",
+  "date": {
+    "year_ce": 975,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "kaibao",
+    "era_year": 8,
+    "ganzhi": null,
+    "display": "开宝八年（公元 975 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jinling-song"],
+  "parties": {
+    "primary_party": "song-taizu",
+    "participants": []
+  },
+  "summary": "曹彬克升州，俘南唐国主李煜，江南平。",
+  "claims": [
+    {
+      "claim_text": "曹彬克升州，俘南唐国主李煜，江南平。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三·太祖本纪三",
+          "quote": "乙未，曹彬克升州，俘其国主煜，江南平，凡得州十九、军三、县一百八十、户六十五万五千六十。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三·太祖本纪三",
+      "quote": "乙未，曹彬克升州，俘其国主煜，江南平，凡得州十九、军三、县一百八十、户六十五万五千六十。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

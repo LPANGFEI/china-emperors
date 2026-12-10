@@ -1,0 +1,30 @@
+{
+  "id": "liupanshan-mongol",
+  "name": "六盘山",
+  "aliases": ["萨里川"],
+  "modern_name": "宁夏回族自治区固原市六盘山",
+  "modern_coords": {
+    "lat": 35.55,
+    "lng": 106.2
+  },
+  "coords": {
+    "lat": 35.55,
+    "lng": 106.2
+  },
+  "precision": "approx",
+  "kind": "death",
+  "period": "蒙古",
+  "regime_ids": ["mongol-empire"],
+  "sources": [
+    {
+      "work": "元史",
+      "chapter": "卷一·太祖本纪",
+      "quote": "二十二年丁亥春，帝留兵攻夏王城，自率师渡河攻积石州。……秋七月壬午，不豫。己丑，崩于萨里川哈老徒之行宫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "成吉思汗避暑六盘山后崩于萨里川行宫。"
+}

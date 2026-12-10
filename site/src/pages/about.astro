@@ -1,0 +1,116 @@
+---
+import Base from "../layouts/Base.astro";
+import db from "../data/db.json";
+import { withBase } from "../lib/data.js";
+
+const portraits = db.people.filter((person) => person.image);
+const noPortrait = db.people.filter((person) => !person.image);
+---
+
+<Base title="方法与许可" description="数据模型、史料引用、审校状态、图片与地图许可，以及项目免责声明。" current="about">
+  <div class="page-head">
+    <p class="kicker">About · 方法与边界</p>
+    <h1>方法与许可</h1>
+    <p class="lede">这是一个可核验的开放数据项目，不是一部权威通史，也不替读者下历史结论。</p>
+  </div>
+
+  <div class="prose">
+    <h2>数据怎么组织</h2>
+    <p>
+      每位帝王是一个 JSON
+      条目，包含生平概要、事件、关系、画像、地点与审校字段。事件单独成条，按主要人物归档；地点按时代与政权分条；图片元数据独立记录。所有跨文件引用都经过校验脚本检查。
+    </p>
+    <ul>
+      <li><strong>人物</strong>：称号、生卒、在位、庙号谥号、年号、陵墓、关系、史评。</li>
+      <li><strong>事件</strong>：日期（农历原文 + 公元近似）、类型、地点、参与方、summary、claims、sources。</li>
+      <li><strong>地点</strong>：古名、今地、坐标、精度（确址 / 大致定位 / 无法定位）、候选遗址。</li>
+      <li><strong>图片</strong>：来源、许可、署名、收藏、可靠度、文件哈希。</li>
+    </ul>
+
+    <h2>史料引用</h2>
+    <p>
+      每条事实必须带 <code>sources[]</code
+      >：书名、卷篇、逐字引文、原文链接、底本。引文可用“……”省略，但省略之外必须逐字一致；找不到原文的内容只能放进延伸阅读，不能写成事实。
+    </p>
+    <p>
+      v0.1 的 {db.events.length} 条事件均附逐字引文，全部来自《史记》《汉书》《旧唐书》《宋史》《元史》《明史》《清史稿》等正史，底本为维基文库简体标点本。录入后已用脚本与线上文本逐字比对；<strong
+        >这不等于人工复核</strong
+      >，因此当前条目的 <code>review_status</code> 均为 <code>pending</code>。
+    </p>
+
+    <h2>审校状态与置信度</h2>
+    <table>
+      <thead><tr><th>字段</th><th>含义</th></tr></thead>
+      <tbody>
+        <tr
+          ><td><code>review_status: verified</code></td><td
+            >至少一人回查原文并逐字核对，填写 verified_by / verified_date。</td
+          ></tr
+        >
+        <tr><td><code>review_status: pending</code></td><td>已录入，尚未人工回查。v0.1 全部条目处于此状态。</td></tr>
+        <tr><td><code>review_status: disputed</code></td><td>存在未解决的争议，相关说法并列呈现。</td></tr>
+        <tr><td><code>confidence: high</code></td><td>同时代或近同时代一手史料直接记载，且无矛盾。</td></tr>
+        <tr><td><code>confidence: medium</code></td><td>仅后世正史记载，或记载有小出入。</td></tr>
+        <tr><td><code>confidence: low</code></td><td>孤证、野史、后世追述或传说。</td></tr>
+      </tbody>
+    </table>
+    <p>
+      分歧不会被删除：互斥说法并列在 <code>claims[]</code>，标 <code>disputed: true</code
+      >，按史料年代排序，编者不判对错。
+    </p>
+
+    <h2>画像与图片</h2>
+    <p>
+      只接受公有领域、CC0、CC BY、CC BY-SA 等可开放使用的图片；不收“仅限非商业 / 教育用途”或需单独授权的图；不使用 AI
+      生成图。没有可靠画像的人物明确标注“无可靠同时代画像”，不拿后世想象图充数。
+    </p>
+    <ul>
+      {
+        portraits.map((person) => (
+          <li>
+            {person.name}：{person.image.title}，{person.image.credit}（{person.image.license}）
+          </li>
+        ))
+      }
+      <li>无可靠画像：{noPortrait.map((person) => person.name).join("、")}。</li>
+    </ul>
+    <p>
+      完整署名与许可见
+      <a href="https://github.com/lpangfei/china-emperors/blob/main/ATTRIBUTION.md">ATTRIBUTION.md</a
+      >。每张图的许可也写在
+      <code>data/images/*.json</code> 中，不因仓库整体许可而“升级”。
+    </p>
+
+    <h2>地图与疆域纪律</h2>
+    <p>
+      底图只画自然地理（海岸线、陆地），不画现代国界、省界或城市边界；不使用任何第三方瓦片服务。点位是历史地名的现代参照，精度分三档，争议遗址在数据中并列候选。v0.1
+      不做疆域多边形，按决策从 v0.2 起试点。
+    </p>
+    <p>底图数据：Natural Earth（公有领域）。</p>
+
+    <h2>免责声明</h2>
+    <ul>
+      <li>本项目不是学术权威著作，只是古籍记载的索引与整理。</li>
+      <li>一切以所引古籍原文为准；学术引用请直接引原书。</li>
+      <li>数据含已知错误与未解争议，<code>review_status</code> 如实反映审校进度。</li>
+      <li>图片与底图版权见 <code>ATTRIBUTION.md</code>，各图许可独立。</li>
+    </ul>
+
+    <h2>AI 辅助声明</h2>
+    <p>
+      结构化录入、格式整理与自动化比对可能借助工具完成；工具不生成史实，不替代人工核对原文。所有引文均可在所附链接回查，发现错误请用「勘误」Issue
+      模板指出：错在哪、出处、建议改法。
+    </p>
+
+    <h2>许可与参与</h2>
+    <p>
+      数据与文档采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>，代码采用
+      MIT。勘误、新增条目与代码改进都欢迎，规则见
+      <a href="https://github.com/lpangfei/china-emperors/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>。
+    </p>
+    <p>
+      <a href={withBase("/")}>← 返回总览</a> ·
+      <a href="https://github.com/lpangfei/china-emperors">GitHub 仓库</a>
+    </p>
+  </div>
+</Base>

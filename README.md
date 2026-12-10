@@ -1,5 +1,7 @@
 # 中国历代帝王志 · china-emperors
 
+> **免责声明**：本项目不是学术权威著作，只是古籍记载的索引与整理，存在已知错误与未解争议。一切以所引古籍原文为准；学术引用请直接引原书。图片与底图版权见 [ATTRIBUTION.md](ATTRIBUTION.md)。
+
 > 中国古代历代帝王的生平、事迹、画像、时间轴与地图。**每条事实都标注史料出处。**
 
 ## 这是什么
@@ -13,53 +15,88 @@
 
 ## 当前状态
 
-**v0.0 骨架**：43 项设计决策已定稿，见 [`docs/DECISIONS.md`](docs/DECISIONS.md)。数据与站点尚未开始。
+**v0.1 管线可跑**：7 个 Schema（含 citation、era）与 taxonomy、校验脚本与 CI、10 位帝王完整数据、静态站点（总览时间轴 / 个人页 / 地图点位 / 检索）、部署工作流。
 
-| 版本 | 内容 |
-|------|------|
-| v0.1 | 5 个 Schema + 校验脚本 + CI + 10 位帝王完整数据 + 时间轴 / 个人页 / 地图点位 / 检索 + 部署 |
-| v0.2 | 26 人 + 疆域示意层（秦 / 西汉 / 唐）+ 世系树 + 弹注 |
-| v0.3 | 100 人 + 跨政权事件 + "天下大事"轨 |
+| 版本             | 内容                                                                                    |
+| ---------------- | --------------------------------------------------------------------------------------- |
+| **v0.1（当前）** | Schema + 校验 + CI + 10 位帝王完整数据 + 时间轴 / 个人页 / 地图点位 / 检索 + Pages 部署 |
+| v0.2             | 26 人 + 疆域示意层（秦 / 西汉 / 唐）+ 世系树 + 弹注                                     |
+| v0.3             | 100 人 + 跨政权事件 + "天下大事"轨                                                      |
 
-## 范围
+### v0.1 数据
 
-- 架构覆盖全部政权（含十六国、五代十国、辽金西夏、吐蕃、南诏、大理等）
-- 时间到 1912 年清帝退位；传说时代（三皇五帝等）单列为"非信史"
-- 草原汗国（匈奴、突厥、蒙古）与西域诸国预留接口
+| 帝王     | id              | 在位          | 事件 | 画像                   |
+| -------- | --------------- | ------------- | ---- | ---------------------- |
+| 黄帝     | `huang-di`      | 传说时代      | 6    | 无可靠同时代画像       |
+| 秦始皇   | `qin-shi-huang` | 前 221–前 210 | 6    | 无可靠同时代画像       |
+| 汉武帝   | `han-wu-di`     | 前 141–前 87  | 7    | 无可靠同时代画像       |
+| 唐太宗   | `tang-taizong`  | 626–649       | 6    | 无可靠同时代画像       |
+| 武则天   | `wu-zetian`     | 690–705       | 6    | 无可靠同时代画像       |
+| 宋太祖   | `song-taizu`    | 960–976       | 6    | 无可靠同时代画像       |
+| 成吉思汗 | `genghis-khan`  | 1206–1227     | 6    | 无可靠同时代画像       |
+| 朱元璋   | `zhu-yuanzhang` | 1368–1398     | 6    | 明太祖坐像（公有领域） |
+| 康熙     | `kangxi`        | 1661–1722     | 6    | 康熙朝服像（公有领域） |
+| 乾隆     | `qianlong`      | 1735–1796     | 7    | 乾隆朝服像（公有领域） |
+
+合计 62 条事件，全部带逐字引文；53 处地点；3 张公有领域画像。所有条目的 `review_status` 目前为 `pending`：引文已与维基文库简体标点本自动逐字比对，但尚未人工回查，**不冒充已复核**。
+
+## 快速开始
+
+需要 Node.js ≥ 22.12。
+
+```bash
+npm ci                 # 安装根目录与 site/ 依赖
+npm run validate       # JSON Schema + 跨文件引用 + 图片哈希 + v0.1 覆盖度
+npm run format:check   # prettier
+npm run dev            # 本地开发，默认 base /china-emperors
+SITE_BASE=/ npm run dev   # 本地根路径 http://localhost:4321/
+npm run build          # validate + 生成 db.json + Astro 构建
+```
+
+站点为 Astro 静态输出，零前端框架；检索页使用 MiniSearch + `Intl.Segmenter` 在浏览器内建索引。地图使用 Leaflet 只渲染 GeoJSON，不加载任何第三方瓦片。
 
 ## 目录结构
 
 ```
 data/
-  regimes/{id}.json               政权元数据、帝王顺序、疆域引用
+  regimes/{id}.json               政权元数据、帝王顺序
   people/{id}.json                生平、关系、事件引用、图片引用
   events/{regime-id}/{event-id}.json  事件（含 claims、sources）
+  eras/{id}.json                  年号
   places/{id}.json                地名（按时代/政权分条）
-  images/{id}.json                图片元数据
-  schema/*.schema.json            JSON Schema
+  images/{id}.json                图片元数据（含文件哈希）
+  schema/*.schema.json            JSON Schema（draft 2020-12）
   taxonomy/*.json                 枚举
-scripts/                          校验、索引生成、链接检查
+scripts/                          校验、站点数据、外链检查
 site/                             Astro 前端
 public/images/                    画像（Git LFS）
+public/geo/                        Natural Earth 陆地底图（公有领域）
 docs/                             设计决策、数据规范
 ```
 
-## 三条硬规矩
+## 数据纪律
 
-1. **无出处不立传** —— 每条事实必须有可点击的原文引用
-2. **有分歧就并列** —— "存疑"是正常状态，不是缺陷
-3. **不做现代定性** —— 不贴标签、不评分、不做政治断言
+1. **无出处不立传** —— 每条事实必须有可点击的原文引用；找不到原文只能进 `further_reading`。
+2. **有分歧就并列** —— `claims[]` + `disputed`，编者不下结论。
+3. **不做现代定性** —— 不贴标签、不评分、不做政治断言；禁用清单只约束编者自述，不约束引用原文。
+4. **图片与地图** —— 只收 PD / CC0 / CC BY / CC BY-SA；不用 AI 生成图；底图只画自然地理，不画现代国界，不使用第三方瓦片。
+
+## 图片存储与 LFS
+
+`public/images/` 使用 Git LFS。克隆会消耗 LFS 带宽（GitHub Free 账号每月 1GB），超限时 `git lfs pull` 可能失败；可改用 GitHub 生成的源码压缩包或直接浏览 Pages 站点。展示图统一为 WebP、长边 ≤1600px、质量 80，原始图不入库，仅记录图源 URL。
 
 ## 参与
 
-见 [CONTRIBUTING.md](CONTRIBUTING.md)。勘误、新增条目、代码改进都欢迎。
+见 [CONTRIBUTING.md](CONTRIBUTING.md)。勘误、新增条目、代码改进都欢迎。数据 PR 必须通过 `npm run validate` 与 `npm run format:check`。
 
-## 免责声明
+## 部署
 
-本项目不是学术权威著作，只是古籍记载的索引与整理，存在已知错误与未解争议（`review_status` 字段如实反映）。一切以所引古籍原文为准；学术引用请直接引原书。结构化录入与校对可能借助工具完成，但工具不生成史实。
+`.github/workflows/pages.yml` 在 `main` 分支推送时构建并部署到 GitHub Pages 项目页 `/china-emperors`。仓库 Settings → Pages 的 Source 需选择 **GitHub Actions**。`.github/workflows/ci.yml` 在 PR 上运行校验、构建与外链告警（外链 job 为 `continue-on-error`）。
 
 ## 许可
 
 - 数据与文档：[CC BY-SA 4.0](LICENSE-DATA)
 - 代码：[MIT](LICENSE)
 - 第三方素材署名：[ATTRIBUTION.md](ATTRIBUTION.md)
+
+结构化录入、格式整理与自动化比对可能借助工具完成；工具不生成史实。所有引文均可在所附链接回查。

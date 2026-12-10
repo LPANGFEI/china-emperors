@@ -1,0 +1,250 @@
+{
+  "id": "qianlong",
+  "name": "乾隆帝",
+  "name_en": "Qianlong Emperor",
+  "sort_name": "乾隆",
+  "aliases": ["弘历", "清高宗", "乾隆皇帝"],
+  "names": {
+    "family": "爱新觉罗",
+    "given": "弘历",
+    "style": null
+  },
+  "temple_name": "高宗",
+  "posthumous_name": {
+    "full": "法天隆运至诚先觉体元立极敷文奋武钦明孝慈神圣纯皇帝",
+    "short": "纯皇帝"
+  },
+  "regnal_names": ["乾隆"],
+  "honorific": null,
+  "tomb_name": "裕陵",
+  "taboo": ["弘历"],
+  "title_type": "emperor",
+  "regime_id": "qing",
+  "roles": [
+    {
+      "regime_id": "qing",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1735,
+      "end": 1796,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["qianlong"],
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十·高宗本纪一",
+          "quote": "己亥，上即位于太和殿，以明年为乾隆元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B710",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1711,
+      "month": 8,
+      "day": 13,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "康熙五十年八月十三日（公元 1711 年）",
+      "note": "农历日期，公历换算为 1711 年 9 月 25 日。"
+    },
+    "place_id": "beijing-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷十·高宗本纪一",
+        "quote": "高宗法天隆运至诚先觉体元立极敷文奋武钦明孝慈神圣纯皇帝，讳弘历，世宗第四子，母孝圣宪皇后，康熙五十年八月十三日生于雍亲王府邸。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B710",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1799,
+      "month": 1,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "嘉庆四年正月（公元 1799 年）"
+    },
+    "place_id": "beijing-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷十五·高宗本纪六",
+        "quote": "三年冬，上不豫。四年正月壬戌崩，寿八十有九。……九月庚午，葬裕陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B715",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yuling-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷十五·高宗本纪六",
+        "quote": "三年冬，上不豫。四年正月壬戌崩，寿八十有九。……九月庚午，葬裕陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B715",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "雍正帝第四子，母钮祜禄氏",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十·高宗本纪一",
+          "quote": "高宗法天隆运至诚先觉体元立极敷文奋武钦明孝慈神圣纯皇帝，讳弘历，世宗第四子，母孝圣宪皇后，康熙五十年八月十三日生于雍亲王府邸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B710",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "在位",
+      "value": "雍正十三年至嘉庆元年（公元 1735—1796 年），后为太上皇帝",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十·高宗本纪一",
+          "quote": "己亥，上即位于太和殿，以明年为乾隆元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B710",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷十五·高宗本纪六",
+          "quote": "嘉庆元年正月戊申朔，举行授受大典，立皇太子为皇帝。尊上为太上皇帝，军国重务仍奏闻，秉训裁决，大事降旨敕。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B715",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "陵墓",
+      "value": "裕陵",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十五·高宗本纪六",
+          "quote": "三年冬，上不豫。四年正月壬戌崩，寿八十有九。……九月庚午，葬裕陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B715",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "qianlong-accession",
+    "qianlong-zhungeer",
+    "qianlong-huibu",
+    "qianlong-siku",
+    "qianlong-macartney",
+    "qianlong-abdication",
+    "qianlong-death"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "雍正帝",
+      "note": "《清史稿》称高宗为世宗第四子。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十·高宗本纪一",
+          "quote": "高宗法天隆运至诚先觉体元立极敷文奋武钦明孝慈神圣纯皇帝，讳弘历，世宗第四子，母孝圣宪皇后，康熙五十年八月十三日生于雍亲王府邸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B710",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "嘉庆帝",
+      "note": "乾隆六十年宣示立皇十五子嘉亲王为皇太子。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十五·高宗本纪六",
+          "quote": "嘉庆元年正月戊申朔，举行授受大典，立皇太子为皇帝。尊上为太上皇帝，军国重务仍奏闻，秉训裁决，大事降旨敕。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B715",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["qianlong-portrait"],
+  "image_status": "available",
+  "image_note": "乾隆帝朝服像，郎世宁绘。",
+  "evaluations": [
+    {
+      "evaluator": "《清史稿》论曰",
+      "type": "contemporary",
+      "quote": "高宗运际郅隆，励精图治，开疆拓宇，四征不庭，揆文奋武，于斯为盛。",
+      "source": {
+        "work": "清史稿",
+        "chapter": "卷十五·高宗本纪六·论曰",
+        "quote": "高宗运际郅隆，励精图治，开疆拓宇，四征不庭，揆文奋武，于斯为盛。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B715",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [
+    {
+      "author": "高王凌",
+      "title": "乾隆十三年",
+      "publisher": "经济科学出版社",
+      "year": 2012,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "以乾隆十三年为切口讨论清中期政治与财政。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿》本纪为直接记载，纪年清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《清史稿》为未定稿，细节需与《清实录》互证。"]
+}

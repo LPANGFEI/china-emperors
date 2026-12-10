@@ -1,0 +1,26 @@
+{
+  "id": "qing",
+  "name": "清",
+  "full_name": "清朝",
+  "sort": 9,
+  "start_year": 1636,
+  "end_year": 1912,
+  "status": "active",
+  "render": true,
+  "color": "#2f4f6f",
+  "capital_ids": ["beijing-qing"],
+  "person_ids": ["kangxi", "qianlong"],
+  "description": "满洲建立的王朝，都北京；康熙、乾隆两朝为本站首批收录。",
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷六·圣祖本纪一",
+      "quote": "圣祖合天弘运文武睿哲恭俭宽裕孝敬诚信功德大成仁皇帝，讳玄烨，世祖第三子也。……顺治十一年三月戊申诞上于景仁宫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

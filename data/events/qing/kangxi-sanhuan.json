@@ -1,0 +1,59 @@
+{
+  "id": "kangxi-sanhuan",
+  "regime_id": "qing",
+  "title": "三藩之乱",
+  "type": "battle",
+  "date": {
+    "year_ce": 1673,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "kangxi",
+    "era_year": 12,
+    "ganzhi": null,
+    "display": "康熙十二年（公元 1673 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yunnan-qing"],
+  "parties": {
+    "primary_party": "kangxi",
+    "participants": []
+  },
+  "summary": "吴三桂杀云南巡抚朱国治起兵，贵州提督、巡抚降附，三藩之乱起。",
+  "claims": [
+    {
+      "claim_text": "吴三桂杀云南巡抚朱国治起兵，贵州提督、巡抚降附，三藩之乱起。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷六·圣祖本纪一",
+          "quote": "吴三桂反，杀云南巡抚朱国治，贵州提督李本深、巡抚曹申吉俱降贼，总督甘文焜死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷六·圣祖本纪一",
+      "quote": "吴三桂反，杀云南巡抚朱国治，贵州提督李本深、巡抚曹申吉俱降贼，总督甘文焜死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

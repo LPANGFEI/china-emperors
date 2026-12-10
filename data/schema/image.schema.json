@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://china-emperors.dev/schema/image.schema.json",
+  "title": "Image",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "person_id",
+    "title",
+    "kind",
+    "reliability",
+    "source_url",
+    "license",
+    "license_url",
+    "credit",
+    "date",
+    "collection",
+    "note",
+    "file"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "person_id": { "type": "string" },
+    "title": { "type": "string", "minLength": 1 },
+    "kind": { "enum": ["portrait", "object", "diagram"] },
+    "reliability": {
+      "enum": ["contemporary", "near_contemporary", "later_copy", "imagined", "unknown"]
+    },
+    "source_url": { "type": "string", "format": "uri" },
+    "license": { "type": "string", "minLength": 1 },
+    "license_url": { "type": "string" },
+    "credit": { "type": "string", "minLength": 1 },
+    "date": { "type": "string", "minLength": 1 },
+    "collection": { "type": "string", "minLength": 1 },
+    "note": { "type": "string" },
+    "file": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "width", "height", "bytes", "sha256", "format"],
+      "properties": {
+        "path": { "type": "string", "pattern": "^/images/[a-z0-9-]+\\.webp$" },
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 },
+        "bytes": { "type": "integer", "minimum": 1 },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "format": { "const": "webp" }
+      }
+    }
+  }
+}

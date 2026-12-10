@@ -1,0 +1,19 @@
+{
+  "id": "qianlong",
+  "name": "乾隆",
+  "regime_id": "qing",
+  "ruler_ids": ["qianlong"],
+  "start": {
+    "year_ce": 1736,
+    "month": null,
+    "day": null,
+    "display": "乾隆元年（公元 1736 年）"
+  },
+  "end": {
+    "year_ce": 1795,
+    "month": null,
+    "day": null,
+    "display": "乾隆末年（公元 1795 年）"
+  },
+  "note": "年号起讫按通行纪年；具体改元月日待补。"
+}

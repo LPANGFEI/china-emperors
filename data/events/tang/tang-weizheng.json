@@ -1,0 +1,57 @@
+{
+  "id": "tang-weizheng",
+  "regime_id": "tang",
+  "title": "魏徵卒，太宗称“三镜”",
+  "type": "other",
+  "date": {
+    "year_ce": 643,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "zhenguan",
+    "era_year": 17,
+    "ganzhi": null,
+    "display": "贞观十七年（公元 643 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-taizong",
+    "participants": []
+  },
+  "summary": "魏徵卒，太宗临朝称以铜、古、人为三镜，今亡一镜。",
+  "claims": [
+    {
+      "claim_text": "魏徵卒，太宗临朝称以铜、古、人为三镜，今亡一镜。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七十一·魏徵传",
+          "quote": "夫以铜为镜，可以正衣冠；以古为镜，可以知兴替；以人为镜，可以明得失。朕常保此三镜，以防己过。今魏徵殂逝，遂亡一镜矣！",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B771",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷七十一·魏徵传",
+      "quote": "夫以铜为镜，可以正衣冠；以古为镜，可以知兴替；以人为镜，可以明得失。朕常保此三镜，以防己过。今魏徵殂逝，遂亡一镜矣！",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B771",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

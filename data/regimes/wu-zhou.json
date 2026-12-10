@@ -1,0 +1,25 @@
+{
+  "id": "wu-zhou",
+  "name": "武周",
+  "full_name": "武周",
+  "sort": 4,
+  "start_year": 690,
+  "end_year": 705,
+  "status": "active",
+  "render": true,
+  "color": "#7a4a6b",
+  "capital_ids": ["luoyang-wu-zhou"],
+  "person_ids": ["wu-zetian"],
+  "description": "武则天革唐命所建政权，都神都洛阳，前后十五年。",
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷六·则天皇后本纪",
+      "quote": "九月九日壬午，革唐命，改国号为周。改元为天授，大赦天下，赐酺七日。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["传统纪年多并入唐代；本站按政权分列，便于呈现其独立年号。"]
+}

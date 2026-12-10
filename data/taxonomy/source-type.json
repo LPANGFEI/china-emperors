@@ -1,0 +1,16 @@
+{
+  "description": "史源层级，前 9 层为可信来源（决策第 13 条）",
+  "values": [
+    { "id": "official_history", "label": "正史", "trusted": true },
+    { "id": "chronicle", "label": "编年/纪事本末", "trusted": true },
+    { "id": "court_record", "label": "实录/起居注/诏令/玉牒", "trusted": true },
+    { "id": "pre_qin_text", "label": "先秦典籍", "trusted": true },
+    { "id": "archaeology", "label": "出土文献与考古", "trusted": true },
+    { "id": "archive", "label": "档案", "trusted": true },
+    { "id": "gazetteer", "label": "地方志", "trusted": true },
+    { "id": "literary_collection", "label": "文集/碑传/行状", "trusted": true },
+    { "id": "institutional", "label": "政书", "trusted": true },
+    { "id": "misc", "label": "笔记野史", "trusted": false },
+    { "id": "external", "label": "域外记载", "trusted": false }
+  ]
+}

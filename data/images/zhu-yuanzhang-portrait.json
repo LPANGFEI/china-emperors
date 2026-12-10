@@ -1,0 +1,22 @@
+{
+  "id": "zhu-yuanzhang-portrait",
+  "person_id": "zhu-yuanzhang",
+  "title": "明太祖坐像",
+  "kind": "portrait",
+  "reliability": "near_contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:A_Seated_Portrait_of_Ming_Emperor_Taizu.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "明代佚名绘，国立故宫博物院藏",
+  "date": "明代",
+  "collection": "国立故宫博物院（台北）",
+  "note": "明太祖坐像。明代宫廷绘画，具体绘制年代与是否写生有讨论；朱元璋另有面貌迥异的民间形象，真伪与用途仍有争议。",
+  "file": {
+    "path": "/images/zhu-yuanzhang.webp",
+    "width": 982,
+    "height": 1600,
+    "bytes": 169722,
+    "sha256": "122cd63c4283860833774b25a3836aab729eb74220dd0c0bf0c18d533dacaaf1",
+    "format": "webp"
+  }
+}

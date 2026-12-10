@@ -1,0 +1,239 @@
+{
+  "id": "wu-zetian",
+  "name": "武则天",
+  "name_en": "Wu Zetian",
+  "sort_name": "武则天",
+  "aliases": ["武曌", "则天大圣皇帝", "则天皇后"],
+  "names": {
+    "family": "武",
+    "given": "曌",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "则天大圣皇帝",
+    "short": "武则天"
+  },
+  "regnal_names": ["天授", "神龙"],
+  "honorific": "圣神皇帝",
+  "tomb_name": "乾陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "wu-zhou",
+  "roles": [
+    {
+      "regime_id": "wu-zhou",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 690,
+      "end": 705,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["tianshou", "shenlong"],
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷六·则天皇后本纪",
+          "quote": "九月九日壬午，革唐命，改国号为周。改元为天授，大赦天下，赐酺七日。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 624,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 624 年（据入宫年十四、崩年八十三推算）",
+      "note": "正史未载生年，据两条年龄记载推算。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷六·则天皇后本纪",
+        "quote": "初，则天年十四时，太宗闻其美容止，召入宫，立为才人。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      },
+      {
+        "work": "旧唐书",
+        "chapter": "卷六·则天皇后本纪",
+        "quote": "是日，崩于上阳宫之仙居殿，年八十三……二年五月庚申，祔葬于乾陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 705,
+      "month": 11,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": "shenlong",
+      "era_year": 1,
+      "ganzhi": null,
+      "display": "神龙元年十一月（公元 705 年）"
+    },
+    "place_id": "shangyanggong-wu-zhou",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷六·则天皇后本纪",
+        "quote": "是日，崩于上阳宫之仙居殿，年八十三……二年五月庚申，祔葬于乾陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "qianling-wu-zhou",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷六·则天皇后本纪",
+        "quote": "是日，崩于上阳宫之仙居殿，年八十三……二年五月庚申，祔葬于乾陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "本名",
+      "value": "武氏，讳曌，并州文水人",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷六·则天皇后本纪",
+          "quote": "则天皇后武氏，讳曌，并州文水人也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "入宫",
+      "value": "贞观年间以才人入侍太宗，后为高宗皇后",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷六·则天皇后本纪",
+          "quote": "初，则天年十四时，太宗闻其美容止，召入宫，立为才人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷六·则天皇后本纪",
+          "quote": "永徽六年，废王皇后而立武宸妃为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "称帝",
+      "value": "天授元年革唐命，改国号为周，称圣神皇帝",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷六·则天皇后本纪",
+          "quote": "九月九日壬午，革唐命，改国号为周。改元为天授，大赦天下，赐酺七日。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "葬地",
+      "value": "乾陵（与唐高宗合葬）",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷六·则天皇后本纪",
+          "quote": "是日，崩于上阳宫之仙居殿，年八十三……二年五月庚申，祔葬于乾陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["wu-entry", "wu-empress", "wu-two-saints", "wu-zhou", "wu-shenlong", "wu-death"],
+  "relations": [
+    {
+      "type": "spouse",
+      "person_id": null,
+      "person_name": "唐高宗",
+      "note": "武则天为高宗皇后，高宗崩后临朝称制。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷六·则天皇后本纪",
+          "quote": "永徽六年，废王皇后而立武宸妃为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "唐中宗",
+      "note": "中宗为武后所生，光宅元年被废为庐陵王。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷六·则天皇后本纪",
+          "quote": "帝自显庆已后，多苦风疾，百司表奏，皆委天后详决。自此内辅国政数十年，威势与帝无异，当时称为“二圣”。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；存世武则天像多为后世想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [
+    {
+      "author": "雷家骥",
+      "title": "武则天传",
+      "publisher": "人民出版社",
+      "year": 2001,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "武则天政治生涯与武周政权的专题传记。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书·则天皇后本纪》为直接记载；生年为推算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["生年、入宫年份均为据年龄推算，已标注。"]
+}

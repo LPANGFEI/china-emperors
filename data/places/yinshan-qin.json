@@ -1,0 +1,30 @@
+{
+  "id": "yinshan-qin",
+  "name": "阴山",
+  "aliases": ["河南地"],
+  "modern_name": "内蒙古自治区阴山山脉",
+  "modern_coords": {
+    "lat": 41.2,
+    "lng": 111.5
+  },
+  "coords": {
+    "lat": 41.2,
+    "lng": 111.5
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "秦",
+  "regime_ids": ["qin"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷八十八·蒙恬列传",
+      "quote": "秦已并天下，乃使蒙恬将三十万众北逐戎狄，收河南。筑长城，因地形，用制险塞，起临洮，至辽东，延袤万馀里。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7088",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "蒙恬北逐匈奴、筑长城所经营地区。"
+}

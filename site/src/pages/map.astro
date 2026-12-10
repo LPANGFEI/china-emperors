@@ -1,0 +1,175 @@
+---
+import Base from "../layouts/Base.astro";
+import db from "../data/db.json";
+import { withBase } from "../lib/data.js";
+import { PLACE_KINDS, PRECISION } from "../lib/labels.js";
+import "leaflet/dist/leaflet.css";
+
+const colors = {
+  capital: "#a33a2b",
+  birth: "#4f6f5d",
+  death: "#5b5348",
+  tomb: "#7a5c3e",
+  fief: "#7d6b91",
+  event: "#3f6d8e",
+};
+const places = db.places.filter((place) => place.coords);
+const withCoords = places.length;
+---
+
+<Base
+  title="地图"
+  description="中国历代帝王相关地点分布：都城、出生地、卒地、陵墓与事件地点。底图只画自然地理，不画现代国界。"
+  current="map"
+>
+  <div class="page-head">
+    <p class="kicker">Map · 点位示意</p>
+    <h1>帝王与事件地点</h1>
+    <p class="lede">
+      {withCoords} 处地点，按都城、出生地、卒地、陵墓、封地与事件地点分类。底图仅使用 Natural Earth 自然地理数据，不画现代国界；点位精度分“确址
+      / 大致定位 / 无法定位”，争议地点在数据中并列候选。
+    </p>
+  </div>
+
+  <div class="map-controls" aria-label="图层筛选">
+    {
+      Object.entries(PLACE_KINDS).map(([kind, label]) => (
+        <label>
+          <input type="checkbox" data-kind={kind} checked />
+          <span class="dot" style={`background:${colors[kind]}`} />
+          {label}
+        </label>
+      ))
+    }
+    <span class="note" style="margin-left:auto">底图：Natural Earth（公有领域）</span>
+  </div>
+
+  <div class="map-wrap">
+    <div id="map" data-base={withBase("/")} role="application" aria-label="地点分布地图"></div>
+  </div>
+
+  <p class="map-note">
+    地图为静态矢量渲染，不加载第三方瓦片；现代海岸线与地形仅作定位参照。古代海岸线、湖泊与河道与今天不同，点位不代表精确疆界。若浏览器禁用
+    JavaScript，可在下方列表查看同样的地点数据。
+  </p>
+
+  <details class="subsection">
+    <summary style="cursor:pointer;font-family:var(--serif);font-size:20px">地点列表（{places.length}）</summary>
+    <div style="overflow-x:auto;margin-top:16px">
+      <table class="prose" style="max-width:none">
+        <thead>
+          <tr><th>地名</th><th>类别</th><th>今地</th><th>精度</th><th>时代</th><th>坐标</th></tr>
+        </thead>
+        <tbody>
+          {
+            places.map((place) => (
+              <tr>
+                <td>{place.name}</td>
+                <td>{PLACE_KINDS[place.kind] ?? place.kind}</td>
+                <td>{place.modern_name}</td>
+                <td>{PRECISION[place.precision] ?? place.precision}</td>
+                <td>{place.period}</td>
+                <td>
+                  {place.coords.lat.toFixed(2)}, {place.coords.lng.toFixed(2)}
+                </td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <script type="application/json" id="places-data" set:html={JSON.stringify(places)} />
+
+  <script>
+    import L from "leaflet";
+
+    const mapEl = document.getElementById("map");
+    const dataEl = document.getElementById("places-data");
+    if (mapEl && dataEl) {
+      const places = JSON.parse(dataEl.textContent);
+      const base = mapEl.dataset.base || "/";
+      const colors = {
+        capital: "#a33a2b",
+        birth: "#4f6f5d",
+        death: "#5b5348",
+        tomb: "#7a5c3e",
+        fief: "#7d6b91",
+        event: "#3f6d8e",
+      };
+      const labels = {
+        capital: "都城",
+        birth: "出生地",
+        death: "卒地",
+        tomb: "陵墓",
+        fief: "封地",
+        event: "事件地点",
+      };
+      const precision = { exact: "确址", approx: "大致定位", unknown: "无法定位" };
+      const escapeHtml = (value) =>
+        String(value).replace(
+          /[&<>"']/g,
+          (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]
+        );
+
+      const map = L.map(mapEl, {
+        minZoom: 2,
+        maxZoom: 7,
+        zoomControl: true,
+        attributionControl: false,
+        worldCopyJump: true,
+      }).setView([35, 106], 3);
+
+      const landStyle = { color: "#b9ac97", weight: 0.7, fillColor: "#e5ddcd", fillOpacity: 1 };
+      fetch(`${base}geo/ne_110m_land.geojson`)
+        .then((response) => {
+          if (!response.ok) throw new Error(`GeoJSON ${response.status}`);
+          return response.json();
+        })
+        .then((geo) => L.geoJSON(geo, { style: landStyle, interactive: false }).addTo(map))
+        .catch((error) => {
+          console.warn("底图加载失败：", error);
+        });
+
+      const layers = {};
+      for (const kind of Object.keys(labels)) {
+        layers[kind] = L.layerGroup().addTo(map);
+      }
+
+      for (const place of places) {
+        if (!place.coords) continue;
+        const layer = layers[place.kind];
+        if (!layer) continue;
+        const marker = L.circleMarker([place.coords.lat, place.coords.lng], {
+          radius: place.precision === "exact" ? 6 : 5,
+          color: colors[place.kind] || "#5b5348",
+          weight: 1,
+          fillColor: colors[place.kind] || "#5b5348",
+          fillOpacity: place.precision === "unknown" ? 0.35 : 0.8,
+        });
+        const coordsText = `${place.coords.lat.toFixed(2)}, ${place.coords.lng.toFixed(2)}`;
+        marker.bindPopup(
+          `<strong>${escapeHtml(place.name)}</strong><br>` +
+            `${escapeHtml(labels[place.kind] || place.kind)} · ${escapeHtml(place.period)}<br>` +
+            `今地：${escapeHtml(place.modern_name || "—")}<br>` +
+            `精度：${escapeHtml(precision[place.precision] || place.precision)} · ${coordsText}` +
+            (place.note ? `<br><span style="color:#8a8175">${escapeHtml(place.note)}</span>` : "")
+        );
+        marker.bindTooltip(`${place.name}（${labels[place.kind] || place.kind}）`, { direction: "top" });
+        marker.addTo(layer);
+      }
+
+      for (const input of document.querySelectorAll("[data-kind]")) {
+        input.addEventListener("change", () => {
+          const layer = layers[input.dataset.kind];
+          if (!layer) return;
+          if (input.checked) map.addLayer(layer);
+          else map.removeLayer(layer);
+        });
+      }
+
+      window.setTimeout(() => map.invalidateSize(), 120);
+    }
+  </script>
+</Base>

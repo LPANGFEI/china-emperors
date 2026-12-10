@@ -1,0 +1,19 @@
+{
+  "id": "shenlong",
+  "name": "神龙",
+  "regime_id": "wu-zhou",
+  "ruler_ids": ["wu-zetian"],
+  "start": {
+    "year_ce": 705,
+    "month": null,
+    "day": null,
+    "display": "神龙元年（公元 705 年）"
+  },
+  "end": {
+    "year_ce": 705,
+    "month": null,
+    "day": null,
+    "display": "神龙末年（公元 705 年）"
+  },
+  "note": "武则天退位后，唐中宗沿用神龙年号至 707 年，本条只记武周时期。"
+}

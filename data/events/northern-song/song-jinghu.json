@@ -1,0 +1,57 @@
+{
+  "id": "song-jinghu",
+  "regime_id": "northern-song",
+  "title": "平定荆湖",
+  "type": "battle",
+  "date": {
+    "year_ce": 963,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "qiande",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "乾德元年（公元 963 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiangling-song", "langzhou-song"],
+  "parties": {
+    "primary_party": "song-taizu",
+    "participants": []
+  },
+  "summary": "荆南高继冲纳土，慕容延钊破三江口、下岳州、克朗州，湖南平。",
+  "claims": [
+    {
+      "claim_text": "荆南高继冲纳土，慕容延钊破三江口、下岳州、克朗州，湖南平。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷一·太祖本纪一",
+          "quote": "壬申，高继冲籍其钱帛刍粟来上。……戊寅，慕容延钊破三江口，下岳州，克复朗州，湖南平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷一·太祖本纪一",
+      "quote": "壬申，高继冲籍其钱帛刍粟来上。……戊寅，慕容延钊破三江口，下岳州，克复朗州，湖南平。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

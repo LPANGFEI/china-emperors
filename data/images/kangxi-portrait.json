@@ -1,0 +1,22 @@
+{
+  "id": "kangxi-portrait",
+  "person_id": "kangxi",
+  "title": "清圣祖康熙皇帝朝服像",
+  "kind": "portrait",
+  "reliability": "contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_the_Kangxi_Emperor_in_Court_Dress.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "清代宫廷画师（佚名），Royal Academy of Arts 展览图像",
+  "date": "康熙晚期",
+  "collection": "Royal Academy of Arts（2005 年展览）",
+  "note": "朝服像，清代宫廷绘画；原件收藏信息以馆方记录为准。",
+  "file": {
+    "path": "/images/kangxi.webp",
+    "width": 1011,
+    "height": 1600,
+    "bytes": 452546,
+    "sha256": "64a5a2f4e9169f3d6b50a32f41c830f1551402bf228d43b4ba3f83b8352231b7",
+    "format": "webp"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "qianlong-zhungeer",
+  "regime_id": "qing",
+  "title": "进兵伊犁，平准噶尔",
+  "type": "battle",
+  "date": {
+    "year_ce": 1755,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "qianlong",
+    "era_year": 20,
+    "ganzhi": null,
+    "display": "乾隆二十年（公元 1755 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yili-qing"],
+  "parties": {
+    "primary_party": "qianlong",
+    "participants": []
+  },
+  "summary": "因准噶尔内乱，乾隆帝谕两路进兵，取伊犁。",
+  "claims": [
+    {
+      "claim_text": "因准噶尔内乱，乾隆帝谕两路进兵，取伊犁。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十一·高宗本纪二",
+          "quote": "五月辛巳，命清保为黑龙江将军。以准噶尔内乱，谕两路进兵取伊犁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B711",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷十一·高宗本纪二",
+      "quote": "五月辛巳，命清保为黑龙江将军。以准噶尔内乱，谕两路进兵取伊犁。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B711",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

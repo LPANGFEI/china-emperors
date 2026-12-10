@@ -1,0 +1,59 @@
+{
+  "id": "kangxi-death",
+  "regime_id": "qing",
+  "title": "崩于畅春园",
+  "type": "other",
+  "date": {
+    "year_ce": 1722,
+    "month": 11,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "kangxi",
+    "era_year": 61,
+    "ganzhi": null,
+    "display": "康熙六十一年十一月（公元 1722 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changchunyuan-qing"],
+  "parties": {
+    "primary_party": "kangxi",
+    "participants": []
+  },
+  "summary": "康熙帝崩于畅春园，年六十九，葬景陵。",
+  "claims": [
+    {
+      "claim_text": "康熙帝崩于畅春园，年六十九，葬景陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷八·圣祖本纪三",
+          "quote": "十一月戊子，上不豫，还驻畅春园。……甲午，上大渐，日加戌，上崩，年六十九。……九月丁丑，葬景陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B78",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷八·圣祖本纪三",
+      "quote": "十一月戊子，上不豫，还驻畅春园。……甲午，上大渐，日加戌，上崩，年六十九。……九月丁丑，葬景陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B78",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

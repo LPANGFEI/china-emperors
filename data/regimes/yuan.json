@@ -1,0 +1,25 @@
+{
+  "id": "yuan",
+  "name": "元",
+  "full_name": "元朝",
+  "sort": 6,
+  "start_year": 1271,
+  "end_year": 1368,
+  "status": "active",
+  "render": true,
+  "color": "#4a5d7e",
+  "capital_ids": [],
+  "person_ids": ["genghis-khan"],
+  "description": "忽必烈定国号为元；成吉思汗为其追尊的太祖。",
+  "sources": [
+    {
+      "work": "元史",
+      "chapter": "卷一·太祖本纪",
+      "quote": "太祖法天启运圣武皇帝，讳铁木真，姓奇渥温氏，蒙古部人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["成吉思汗在世时称蒙古大汗，元太祖为追尊。"]
+}

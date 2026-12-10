@@ -1,0 +1,30 @@
+{
+  "id": "xiaoling-ming",
+  "name": "孝陵",
+  "aliases": [],
+  "modern_name": "江苏省南京市紫金山",
+  "modern_coords": {
+    "lat": 32.06,
+    "lng": 118.85
+  },
+  "coords": {
+    "lat": 32.06,
+    "lng": 118.85
+  },
+  "precision": "exact",
+  "kind": "tomb",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷三·太祖本纪三",
+      "quote": "闰月癸未，帝疾大渐。乙酉，崩于西宫，年七十有一。……辛卯，葬孝陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "明太祖孝陵。"
+}

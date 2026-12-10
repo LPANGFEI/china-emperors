@@ -1,0 +1,31 @@
+{
+  "id": "yuanmingyuan-qing",
+  "name": "圆明园",
+  "aliases": [],
+  "modern_name": "北京市海淀区",
+  "modern_coords": {
+    "lat": 40.0,
+    "lng": 116.3
+  },
+  "coords": {
+    "lat": 40.0,
+    "lng": 116.3
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "清",
+  "regime_ids": ["qing"],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷十五·高宗本纪六",
+      "quote": "上御万树园大幄，英吉利国正使马戛尔尼、副使斯当东等入觐。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B715",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "马戛尔尼使团贡件安设处。"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ming-youth",
+  "regime_id": "ming",
+  "title": "入皇觉寺为僧",
+  "type": "other",
+  "date": {
+    "year_ce": 1344,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "至正四年（公元 1344 年）"
+  },
+  "end_date": null,
+  "location_ids": ["huangjuesi-ming"],
+  "parties": {
+    "primary_party": "zhu-yuanzhang",
+    "participants": []
+  },
+  "summary": "至正四年旱蝗大疫，朱元璋父母兄相继去世，孤无所依，入皇觉寺为僧。",
+  "claims": [
+    {
+      "claim_text": "至正四年旱蝗大疫，朱元璋父母兄相继去世，孤无所依，入皇觉寺为僧。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷一·太祖本纪一",
+          "quote": "至正四年，旱蝗，大饥疫。太祖时年十七，父母兄相继殁，贫不克葬。……太祖孤无所依，乃入皇觉寺为僧。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷一·太祖本纪一",
+      "quote": "至正四年，旱蝗，大饥疫。太祖时年十七，父母兄相继殁，贫不克葬。……太祖孤无所依，乃入皇觉寺为僧。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

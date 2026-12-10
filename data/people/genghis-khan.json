@@ -1,0 +1,243 @@
+{
+  "id": "genghis-khan",
+  "name": "成吉思汗",
+  "name_en": "Genghis Khan",
+  "sort_name": "成吉思汗",
+  "aliases": ["铁木真", "元太祖", "成吉思皇帝"],
+  "names": {
+    "family": "孛儿只斤",
+    "given": "铁木真",
+    "style": null
+  },
+  "temple_name": "太祖",
+  "posthumous_name": {
+    "full": "法天启运圣武皇帝",
+    "short": "圣武皇帝"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": "起辇谷",
+  "taboo": [],
+  "title_type": "khan",
+  "regime_id": "yuan",
+  "roles": [
+    {
+      "regime_id": "mongol-empire",
+      "title_type": "khan",
+      "title": "成吉思汗",
+      "start": 1206,
+      "end": 1227,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷一·太祖本纪",
+          "quote": "元年丙寅，帝大会诸王群臣，建九游白旗，即皇帝位于斡难河之源。诸王群臣共上尊号曰成吉思皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "regime_id": "yuan",
+      "title_type": "emperor",
+      "title": "元太祖（追尊）",
+      "start": 1206,
+      "end": 1227,
+      "posthumous": true,
+      "reigned": false,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷一·太祖本纪",
+          "quote": "二十二年丁亥春，帝留兵攻夏王城，自率师渡河攻积石州。……秋七月壬午，不豫。己丑，崩于萨里川哈老徒之行宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1162,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "传统纪年 1162 年（《元史》未载生年）",
+      "note": "生年无确载，1162 为通行传统纪年。"
+    },
+    "place_id": "onon-mongol",
+    "sources": [
+      {
+        "work": "元史",
+        "chapter": "卷一·太祖本纪",
+        "quote": "初，烈祖征塔塔儿部，获其部长铁木真。宣懿太后月伦适生帝，手握凝血如赤石。烈祖异之，因以所获铁木真名之，志武功也。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1227,
+      "month": 7,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "太祖二十二年七月（公元 1227 年）"
+    },
+    "place_id": "liupanshan-mongol",
+    "sources": [
+      {
+        "work": "元史",
+        "chapter": "卷一·太祖本纪",
+        "quote": "二十二年丁亥春，帝留兵攻夏王城，自率师渡河攻积石州。……秋七月壬午，不豫。己丑，崩于萨里川哈老徒之行宫。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "qiniangu-mongol",
+    "sources": [
+      {
+        "work": "元史",
+        "chapter": "卷一·太祖本纪",
+        "quote": "言讫而崩，寿六十六。葬起辇谷。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "蒙古部人，姓奇渥温氏，名铁木真",
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷一·太祖本纪",
+          "quote": "太祖法天启运圣武皇帝，讳铁木真，姓奇渥温氏，蒙古部人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "称汗",
+      "value": "太祖元年（公元 1206 年）即位于斡难河源",
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷一·太祖本纪",
+          "quote": "元年丙寅，帝大会诸王群臣，建九游白旗，即皇帝位于斡难河之源。诸王群臣共上尊号曰成吉思皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "元朝追尊",
+      "value": "至元三年追谥圣武皇帝，庙号太祖",
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷一·太祖本纪",
+          "quote": "二十二年丁亥春，帝留兵攻夏王城，自率师渡河攻积石州。……秋七月壬午，不豫。己丑，崩于萨里川哈老徒之行宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "葬地",
+      "value": "起辇谷（位置未确认）",
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷一·太祖本纪",
+          "quote": "言讫而崩，寿六十六。葬起辇谷。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["genghis-birth", "genghis-khan", "genghis-jin", "genghis-west", "genghis-samarkand", "genghis-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "也速该（烈祖）",
+      "note": "《元史》称也速该为成吉思汗之父。",
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷一·太祖本纪",
+          "quote": "初，烈祖征塔塔儿部，获其部长铁木真。宣懿太后月伦适生帝，手握凝血如赤石。烈祖异之，因以所获铁木真名之，志武功也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "拖雷",
+      "note": "成吉思汗崩后，皇子拖雷监国。",
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷一·太祖本纪",
+          "quote": "二十二年丁亥春，帝留兵攻夏王城，自率师渡河攻积石州。……秋七月壬午，不豫。己丑，崩于萨里川哈老徒之行宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；存世成吉思汗像多为后世追绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [
+    {
+      "author": "韩儒林",
+      "title": "元朝史",
+      "publisher": "人民出版社",
+      "year": 1986,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "元朝建立前蒙古诸部与成吉思汗西征的通史叙述。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《元史·太祖本纪》为直接记载；生年为传统纪年",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["蒙古大汗与元太祖为两种身份，时间轴按角色分列。"]
+}

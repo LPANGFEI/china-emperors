@@ -1,0 +1,231 @@
+{
+  "id": "zhu-yuanzhang",
+  "name": "朱元璋",
+  "name_en": "Zhu Yuanzhang",
+  "sort_name": "朱元璋",
+  "aliases": ["洪武帝", "明太祖", "朱国瑞"],
+  "names": {
+    "family": "朱",
+    "given": "元璋",
+    "style": "国瑞"
+  },
+  "temple_name": "太祖",
+  "posthumous_name": {
+    "full": "开天行道肇纪立极大圣至神仁文义武俊德成功高皇帝",
+    "short": "高皇帝"
+  },
+  "regnal_names": ["洪武"],
+  "honorific": null,
+  "tomb_name": "孝陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "ming",
+  "roles": [
+    {
+      "regime_id": "ming",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1368,
+      "end": 1398,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["hongwu"],
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二·太祖本纪二",
+          "quote": "洪武元年春正月乙亥，祀天地于南郊，即皇帝位。定有天下之号曰明，建元洪武。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1328,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "元天历元年（公元 1328 年，据至正四年年十七推算）",
+      "note": "《明史》未载生年月日，据“至正四年年十七”推算。"
+    },
+    "place_id": "zhongli-ming",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷一·太祖本纪一",
+        "quote": "至正四年，旱蝗，大饥疫。太祖时年十七，父母兄相继殁，贫不克葬。……太祖孤无所依，乃入皇觉寺为僧。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B71",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1398,
+      "month": 5,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": "hongwu",
+      "era_year": 31,
+      "ganzhi": null,
+      "display": "洪武三十一年闰五月（公元 1398 年）"
+    },
+    "place_id": "yingtian-ming",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷三·太祖本纪三",
+        "quote": "闰月癸未，帝疾大渐。乙酉，崩于西宫，年七十有一。……辛卯，葬孝陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B73",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "xiaoling-ming",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷三·太祖本纪三",
+        "quote": "闰月癸未，帝疾大渐。乙酉，崩于西宫，年七十有一。……辛卯，葬孝陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B73",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "籍贯",
+      "value": "濠州钟离人",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷一·太祖本纪一",
+          "quote": "太祖开天行道肇纪立极大圣至神仁文义武俊德成功高皇帝，讳元璋，字国瑞，姓朱氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "在位",
+      "value": "洪武元年至三十一年（公元 1368—1398 年）",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二·太祖本纪二",
+          "quote": "洪武元年春正月乙亥，祀天地于南郊，即皇帝位。定有天下之号曰明，建元洪武。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷三·太祖本纪三",
+          "quote": "闰月癸未，帝疾大渐。乙酉，崩于西宫，年七十有一。……辛卯，葬孝陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "陵墓",
+      "value": "孝陵",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷三·太祖本纪三",
+          "quote": "闰月癸未，帝疾大渐。乙酉，崩于西宫，年七十有一。……辛卯，葬孝陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["ming-youth", "ming-guozixing", "ming-poyang", "ming-found", "ming-hu-weiyong", "ming-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "朱世珍",
+      "note": "《明史》称朱元璋父世珍，始徙濠州钟离。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷一·太祖本纪一",
+          "quote": "太祖开天行道肇纪立极大圣至神仁文义武俊德成功高皇帝，讳元璋，字国瑞，姓朱氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "朱标",
+      "note": "洪武元年立世子标为皇太子。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二·太祖本纪二",
+          "quote": "洪武元年春正月乙亥，祀天地于南郊，即皇帝位。定有天下之号曰明，建元洪武。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["zhu-yuanzhang-portrait"],
+  "image_status": "available",
+  "image_note": "明太祖坐像，明代宫廷绘画；另有面貌迥异的民间形象。",
+  "evaluations": [
+    {
+      "evaluator": "《明史》赞",
+      "type": "contemporary",
+      "quote": "帝天授智勇，统一方夏，纬武经文，为汉、唐、宋诸君所未及。",
+      "source": {
+        "work": "明史",
+        "chapter": "卷三·太祖本纪三·赞",
+        "quote": "帝天授智勇，统一方夏，纬武经文，为汉、唐、宋诸君所未及。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B73",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [
+    {
+      "author": "吴晗",
+      "title": "朱元璋传",
+      "publisher": "三联书店",
+      "year": 1965,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "朱元璋生平与明初政治的经典传记。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史》本纪为直接记载，纪年清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["生年据年龄推算，非本纪明载。"]
+}

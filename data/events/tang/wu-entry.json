@@ -1,0 +1,57 @@
+{
+  "id": "wu-entry",
+  "regime_id": "tang",
+  "title": "入宫为才人",
+  "type": "other",
+  "date": {
+    "year_ce": 637,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "zhenguan",
+    "era_year": 11,
+    "ganzhi": null,
+    "display": "贞观十一年（公元 637 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "wu-zetian",
+    "participants": []
+  },
+  "summary": "武则天年十四，太宗召入宫，立为才人。",
+  "claims": [
+    {
+      "claim_text": "武则天年十四，太宗召入宫，立为才人。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷六·则天皇后本纪",
+          "quote": "初，则天年十四时，太宗闻其美容止，召入宫，立为才人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷六·则天皇后本纪",
+      "quote": "初，则天年十四时，太宗闻其美容止，召入宫，立为才人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "年份据“年十四”与卒年推算，正史未系具体年月",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

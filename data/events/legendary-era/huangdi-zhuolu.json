@@ -1,0 +1,57 @@
+{
+  "id": "huangdi-zhuolu",
+  "regime_id": "legendary-era",
+  "title": "涿鹿之战",
+  "type": "battle",
+  "date": {
+    "year_ce": null,
+    "month": null,
+    "day": null,
+    "precision": "unknown",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "传说时代，年代无考"
+  },
+  "end_date": null,
+  "location_ids": ["zhuolu-legendary"],
+  "parties": {
+    "primary_party": "huang-di",
+    "participants": []
+  },
+  "summary": "黄帝征师诸侯，与蚩尤战于涿鹿之野，擒杀蚩尤。",
+  "claims": [
+    {
+      "claim_text": "黄帝征师诸侯，与蚩尤战于涿鹿之野，擒杀蚩尤。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷一·五帝本纪",
+          "quote": "蚩尤作乱，不用帝命。于是黄帝乃征师诸侯，与蚩尤战于涿鹿之野，遂禽杀蚩尤。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷一·五帝本纪",
+      "quote": "蚩尤作乱，不用帝命。于是黄帝乃征师诸侯，与蚩尤战于涿鹿之野，遂禽杀蚩尤。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "low",
+  "confidence_reason": "传说时代，仅见后世追述",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

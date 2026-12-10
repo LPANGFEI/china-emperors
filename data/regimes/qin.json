@@ -1,0 +1,25 @@
+{
+  "id": "qin",
+  "name": "秦",
+  "full_name": "秦朝",
+  "sort": 1,
+  "start_year": -221,
+  "end_year": -207,
+  "status": "active",
+  "render": true,
+  "color": "#3f3a34",
+  "capital_ids": ["xianyang-qin"],
+  "person_ids": ["qin-shi-huang"],
+  "description": "中国第一个中央集权的统一王朝，都咸阳。",
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷六·秦始皇本纪",
+      "quote": "秦始皇帝者，秦庄襄王子也。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

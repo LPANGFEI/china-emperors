@@ -1,0 +1,57 @@
+{
+  "id": "wu-death",
+  "regime_id": "wu-zhou",
+  "title": "崩于上阳宫",
+  "type": "other",
+  "date": {
+    "year_ce": 705,
+    "month": 11,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "shenlong",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "神龙元年十一月（公元 705 年）"
+  },
+  "end_date": null,
+  "location_ids": ["shangyanggong-wu-zhou"],
+  "parties": {
+    "primary_party": "wu-zetian",
+    "participants": []
+  },
+  "summary": "武则天崩于上阳宫仙居殿，年八十三，遗制去帝号，称则天大圣皇后，祔葬乾陵。",
+  "claims": [
+    {
+      "claim_text": "武则天崩于上阳宫仙居殿，年八十三，遗制去帝号，称则天大圣皇后，祔葬乾陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷六·则天皇后本纪",
+          "quote": "是日，崩于上阳宫之仙居殿，年八十三……二年五月庚申，祔葬于乾陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷六·则天皇后本纪",
+      "quote": "是日，崩于上阳宫之仙居殿，年八十三……二年五月庚申，祔葬于乾陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

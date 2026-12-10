@@ -1,0 +1,4 @@
+{
+  "description": "统治者称号类型（决策第 7 条）",
+  "values": ["emperor", "king", "duke", "khan", "chanyu", "tsenpo"]
+}

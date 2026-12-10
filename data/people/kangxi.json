@@ -1,0 +1,242 @@
+{
+  "id": "kangxi",
+  "name": "康熙帝",
+  "name_en": "Kangxi Emperor",
+  "sort_name": "康熙",
+  "aliases": ["玄烨", "清圣祖", "康熙皇帝"],
+  "names": {
+    "family": "爱新觉罗",
+    "given": "玄烨",
+    "style": null
+  },
+  "temple_name": "圣祖",
+  "posthumous_name": {
+    "full": "合天弘运文武睿哲恭俭宽裕孝敬诚信功德大成仁皇帝",
+    "short": "仁皇帝"
+  },
+  "regnal_names": ["康熙"],
+  "honorific": null,
+  "tomb_name": "景陵",
+  "taboo": ["玄烨"],
+  "title_type": "emperor",
+  "regime_id": "qing",
+  "roles": [
+    {
+      "regime_id": "qing",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1661,
+      "end": 1722,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["kangxi"],
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷六·圣祖本纪一",
+          "quote": "顺治十八年正月丙辰，世祖崩，帝即位，年八岁，改元康熙。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1654,
+      "month": 3,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "顺治十一年三月戊申（公元 1654 年）",
+      "note": "农历三月戊申，公历为 1654 年 5 月 4 日。"
+    },
+    "place_id": "beijing-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷六·圣祖本纪一",
+        "quote": "圣祖合天弘运文武睿哲恭俭宽裕孝敬诚信功德大成仁皇帝，讳玄烨，世祖第三子也。……顺治十一年三月戊申诞上于景仁宫。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1722,
+      "month": 11,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": "kangxi",
+      "era_year": 61,
+      "ganzhi": null,
+      "display": "康熙六十一年十一月甲午（公元 1722 年）"
+    },
+    "place_id": "changchunyuan-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷八·圣祖本纪三",
+        "quote": "十一月戊子，上不豫，还驻畅春园。……甲午，上大渐，日加戌，上崩，年六十九。……九月丁丑，葬景陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B78",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "jingling-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷八·圣祖本纪三",
+        "quote": "十一月戊子，上不豫，还驻畅春园。……甲午，上大渐，日加戌，上崩，年六十九。……九月丁丑，葬景陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B78",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "顺治帝第三子，母佟佳氏",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷六·圣祖本纪一",
+          "quote": "圣祖合天弘运文武睿哲恭俭宽裕孝敬诚信功德大成仁皇帝，讳玄烨，世祖第三子也。……顺治十一年三月戊申诞上于景仁宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "在位",
+      "value": "顺治十八年至康熙六十一年（公元 1661—1722 年）",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷六·圣祖本纪一",
+          "quote": "顺治十八年正月丙辰，世祖崩，帝即位，年八岁，改元康熙。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷八·圣祖本纪三",
+          "quote": "十一月戊子，上不豫，还驻畅春园。……甲午，上大渐，日加戌，上崩，年六十九。……九月丁丑，葬景陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B78",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "陵墓",
+      "value": "景陵",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷八·圣祖本纪三",
+          "quote": "十一月戊子，上不豫，还驻畅春园。……甲午，上大渐，日加戌，上崩，年六十九。……九月丁丑，葬景陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B78",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["kangxi-accession", "kangxi-aobai", "kangxi-sanhuan", "kangxi-taiwan", "kangxi-nerchinsk", "kangxi-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "顺治帝",
+      "note": "《清史稿》称圣祖为世祖第三子。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷六·圣祖本纪一",
+          "quote": "圣祖合天弘运文武睿哲恭俭宽裕孝敬诚信功德大成仁皇帝，讳玄烨，世祖第三子也。……顺治十一年三月戊申诞上于景仁宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "雍正帝",
+      "note": "康熙崩前命皇四子胤禛恭代祀天。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷八·圣祖本纪三",
+          "quote": "十一月戊子，上不豫，还驻畅春园。……甲午，上大渐，日加戌，上崩，年六十九。……九月丁丑，葬景陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B78",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["kangxi-portrait"],
+  "image_status": "available",
+  "image_note": "清代宫廷朝服像，康熙晚期。",
+  "evaluations": [
+    {
+      "evaluator": "《清史稿》论曰",
+      "type": "contemporary",
+      "quote": "圣祖仁孝性成，智勇天锡。早承大业，勤政爱民。",
+      "source": {
+        "work": "清史稿",
+        "chapter": "卷八·圣祖本纪三·论曰",
+        "quote": "圣祖仁孝性成，智勇天锡。早承大业，勤政爱民。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B78",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [
+    {
+      "author": "孟森",
+      "title": "清史讲义",
+      "publisher": "中华书局",
+      "year": 2010,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "清代前期政治与制度的讲义体通史。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿》本纪为直接记载，纪年清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《清史稿》为未定稿，细节需与《清实录》互证。"]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "northern-song",
+  "name": "北宋",
+  "full_name": "北宋",
+  "sort": 5,
+  "start_year": 960,
+  "end_year": 1127,
+  "status": "active",
+  "render": true,
+  "color": "#2f5d62",
+  "capital_ids": ["bianjing-song"],
+  "person_ids": ["song-taizu"],
+  "description": "赵匡胤建立的王朝，都东京开封府。",
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷一·太祖本纪一",
+      "quote": "太祖启运立极英武睿文神德圣功至明大孝皇帝讳匡胤，姓赵氏，涿郡人也。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

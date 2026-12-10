@@ -1,0 +1,335 @@
+---
+import Base from "../../layouts/Base.astro";
+import Citation from "../../components/Citation.astro";
+import {
+  loadPeople,
+  loadEvents,
+  loadPlaces,
+  loadRegimes,
+  loadImages,
+  sortEvents,
+  formatRange,
+  withBase,
+} from "../../lib/data.js";
+import {
+  EVENT_TYPES,
+  REVIEW_STATUS,
+  CONFIDENCE,
+  RELATION_TYPES,
+  PRECISION,
+  RELIABILITY,
+  TITLE_TYPES,
+} from "../../lib/labels.js";
+
+export function getStaticPaths() {
+  return loadPeople().map((person) => ({ params: { id: person.id }, props: { person } }));
+}
+
+const { person } = Astro.props;
+const eventById = new Map(loadEvents().map((event) => [event.id, event]));
+const allEvents = [...eventById.values()];
+const ownEvents = sortEvents(person.events.map((id) => eventById.get(id)).filter(Boolean));
+const places = new Map(loadPlaces().map((place) => [place.id, place]));
+const regimes = new Map(loadRegimes().map((regime) => [regime.id, regime]));
+const image = loadImages().find((item) => item.person_id === person.id) ?? null;
+
+const placeName = (id) => (id ? (places.get(id)?.name ?? id) : "—");
+const placeDetail = (id) => {
+  const place = places.get(id);
+  if (!place) return "";
+  return `${place.modern_name || ""}${place.precision ? ` · ${PRECISION[place.precision] ?? place.precision}` : ""}`;
+};
+const regimeName = (id) => regimes.get(id)?.name ?? id;
+
+const lifespan = [person.birth.date.year_ce, person.death.date.year_ce];
+const backgroundEvents = ownEvents.length
+  ? allEvents
+      .filter((event) => !person.events.includes(event.id))
+      .filter((event) => {
+        if (!event.date.year_ce) return false;
+        const start = lifespan[0] ?? lifespan[1];
+        const end = lifespan[1] ?? lifespan[0];
+        if (start === null || end === null) return false;
+        return event.date.year_ce >= start - 10 && event.date.year_ce <= end + 10;
+      })
+      .sort((a, b) => (a.date.year_ce ?? 0) - (b.date.year_ce ?? 0))
+      .slice(0, 8)
+  : [];
+---
+
+<Base title={person.name} description={`${person.name}（${person.name_en}）的生平、事件与史料出处。`}>
+  <p class="note" style="margin-bottom:18px"><a href={withBase("/")}>← 返回时间轴</a></p>
+
+  <article>
+    <header class="person-hero">
+      <figure class="portrait">
+        {
+          image ? (
+            <>
+              <div class="frame">
+                <img src={withBase(image.file.path)} alt={`${person.name}：${image.title}`} />
+              </div>
+              <figcaption>
+                {image.title}。{image.credit}（{image.collection}，{image.date}）。
+                <br />
+                可靠度：{RELIABILITY[image.reliability] ?? image.reliability} · 许可：
+                {image.license_url ? (
+                  <a href={image.license_url} rel="license noopener noreferrer">
+                    {image.license}
+                  </a>
+                ) : (
+                  image.license
+                )}
+                {image.source_url ? (
+                  <>
+                    {" · "}
+                    <a href={image.source_url} rel="noopener noreferrer">
+                      图源
+                    </a>
+                  </>
+                ) : null}
+              </figcaption>
+            </>
+          ) : (
+            <>
+              <div class="frame-none">无可靠同时代画像</div>
+              <figcaption>{person.image_note}</figcaption>
+            </>
+          )
+        }
+      </figure>
+
+      <div class="person-title">
+        <p class="kicker">{regimeName(person.regime_id)} · {TITLE_TYPES[person.title_type] ?? person.title_type}</p>
+        <h1>{person.name}</h1>
+        <p class="en">{person.name_en}</p>
+        {person.aliases.length > 0 && <p class="aliases">又称：{person.aliases.join("、")}</p>}
+
+        <div class="reign-banner">
+          {
+            person.roles.map((role) => (
+              <span class={`tag ${role.posthumous ? "dashed" : "accent"}`}>
+                {regimeName(role.regime_id)} · {role.title} · {formatRange(role.start, role.end)}
+                {role.posthumous ? "（追尊）" : ""}
+              </span>
+            ))
+          }
+        </div>
+
+        <dl class="facts">
+          <div>
+            <dt>生</dt>
+            <dd>{person.birth.date.display}<br /><span class="muted">{placeName(person.birth.place_id)}</span></dd>
+          </div>
+          <div>
+            <dt>卒</dt>
+            <dd>{person.death.date.display}<br /><span class="muted">{placeName(person.death.place_id)}</span></dd>
+          </div>
+          <div>
+            <dt>陵墓</dt>
+            <dd>
+              {placeName(person.burial.place_id)}<br /><span class="muted">{placeDetail(person.burial.place_id)}</span>
+            </dd>
+          </div>
+          <div>
+            <dt>庙号 / 谥号</dt>
+            <dd>
+              {person.temple_name ?? "—"} / {person.posthumous_name?.short ?? "—"}
+              {
+                person.posthumous_name?.full ? (
+                  <>
+                    <>
+                      <br />
+                      <span class="muted">{person.posthumous_name.full}</span>
+                    </>
+                  </>
+                ) : null
+              }
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </header>
+
+    <section class="profile-section" aria-labelledby="profile-title">
+      <div class="section-head">
+        <h2 id="profile-title">生平概要</h2>
+        <span class="note">每条均附原文</span>
+      </div>
+      <dl class="profile-grid">
+        {
+          person.profile.map((entry) => (
+            <div class="profile-row">
+              <dt>{entry.label}</dt>
+              <dd>
+                <p class="value">{entry.value}</p>
+                <Citation sources={entry.sources} />
+              </dd>
+            </div>
+          ))
+        }
+      </dl>
+    </section>
+
+    <section class="subsection" aria-labelledby="events-title">
+      <div class="section-head">
+        <h2 id="events-title">事件</h2>
+        <span class="note">{ownEvents.length} 条 · 按时间排序</span>
+      </div>
+      <ol class="event-list">
+        {
+          ownEvents.map((event) => (
+            <li class="event-item" id={`event-${event.id}`}>
+              <div class="event-date">{event.date.display}</div>
+              <h3>{event.title}</h3>
+              <div class="event-meta">
+                <span>{EVENT_TYPES[event.type] ?? event.type}</span>
+                <span>{regimeName(event.regime_id)}</span>
+                {event.location_ids.length > 0 && (
+                  <span>地点：{event.location_ids.map((id) => placeName(id)).join("、")}</span>
+                )}
+                <span>置信度：{CONFIDENCE[event.confidence] ?? event.confidence}</span>
+              </div>
+              <p class="summary">{event.summary}</p>
+
+              {(event.claims.length > 1 || event.claims.some((claim) => claim.disputed)) && (
+                <div class="claims">
+                  {event.claims.map((claim) => (
+                    <div class="claim">
+                      <p class="claim-text">{claim.claim_text}</p>
+                      {claim.disputed && <span class="tag accent">有争议的记载</span>}
+                      {claim.note && <p class="note">{claim.note}</p>}
+                      <details class="sources">
+                        <summary>该说法的出处</summary>
+                        <Citation sources={claim.sources} />
+                      </details>
+                    </div>
+                  ))}
+                </div>
+              )}
+
+              <details class="sources" open>
+                <summary>史料原文（{event.sources.length} 条）</summary>
+                <Citation sources={event.sources} />
+              </details>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    {
+      person.relations.length > 0 && (
+        <section class="subsection" aria-labelledby="relations-title">
+          <h2 id="relations-title">关系</h2>
+          <div class="profile-grid">
+            {person.relations.map((relation) => (
+              <div class="profile-row">
+                <dt>{RELATION_TYPES[relation.type] ?? relation.type}</dt>
+                <dd>
+                  <p class="value">
+                    {relation.person_id ? (
+                      <a href={withBase(`/people/${relation.person_id}/`)}>{relation.person_name}</a>
+                    ) : (
+                      relation.person_name
+                    )}
+                  </p>
+                  {relation.note && <p class="note">{relation.note}</p>}
+                  <details class="sources">
+                    <summary>出处</summary>
+                    <Citation sources={relation.sources} />
+                  </details>
+                </dd>
+              </div>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    {
+      person.evaluations.length > 0 && (
+        <section class="subsection" aria-labelledby="evaluations-title">
+          <h2 id="evaluations-title">史评</h2>
+          <div class="profile-grid">
+            {person.evaluations.map((evaluation) => (
+              <div class="profile-row">
+                <dt>
+                  {evaluation.evaluator}
+                  <br />
+                  <span class="tag">{evaluation.type === "contemporary" ? "同时代" : "后世"}</span>
+                </dt>
+                <dd>
+                  <p class="value">{evaluation.quote}</p>
+                  <Citation sources={[evaluation.source]} />
+                </dd>
+              </div>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    {
+      person.further_reading.length > 0 && (
+        <section class="subsection" aria-labelledby="reading-title">
+          <h2 id="reading-title">延伸阅读</h2>
+          <ul>
+            {person.further_reading.map((item) => (
+              <li>
+                {item.author}《{item.title}》，{item.publisher}，{item.year ?? "年份不详"}
+                {item.link ? (
+                  <>
+                    {" "}
+                    ·{" "}
+                    <a href={item.link} rel="noopener noreferrer">
+                      链接
+                    </a>
+                  </>
+                ) : null}
+                {item.note ? <span class="note">（{item.note}）</span> : null}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
+    <div class="review-box">
+      <strong>审校状态：{REVIEW_STATUS[person.review_status] ?? person.review_status}</strong> · 置信度：
+      {CONFIDENCE[person.confidence] ?? person.confidence}（{person.confidence_reason}）
+      <br />
+      {
+        person.review_status === "verified" ? (
+          <>
+            复核人：{person.verified_by}，{person.verified_date}
+            {person.self_verified ? "（自验）" : ""}。
+          </>
+        ) : (
+          <>
+            尚未人工回查原文。引文已与维基文库简体标点本自动逐字比对，仍待人工复核（verified_by / verified_date 为空）。
+          </>
+        )
+      }
+      <br />
+      本页共 {ownEvents.length} 条事件，全部附有史料原文。{person.notes.length > 0 ? person.notes.join(" ") : ""}
+    </div>
+
+    {
+      backgroundEvents.length > 0 && (
+        <section class="background-rail" aria-labelledby="background-title">
+          <h2 id="background-title">时代背景 · 同期其他条目</h2>
+          <ul>
+            {backgroundEvents.map((event) => (
+              <li>
+                <a href={withBase(`/people/${event.parties.primary_party}/`)}>
+                  {event.date.display} · {event.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+  </article>
+</Base>

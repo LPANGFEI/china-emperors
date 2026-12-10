@@ -1,0 +1,57 @@
+{
+  "id": "song-chenqiao",
+  "regime_id": "northern-song",
+  "title": "陈桥兵变",
+  "type": "coup",
+  "date": {
+    "year_ce": 960,
+    "month": 1,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "显德七年正月（公元 960 年）"
+  },
+  "end_date": null,
+  "location_ids": ["chenqiao-song"],
+  "parties": {
+    "primary_party": "song-taizu",
+    "participants": []
+  },
+  "summary": "赵匡胤率军至陈桥驿，诸将黄袍加身，拥立为天子。",
+  "claims": [
+    {
+      "claim_text": "赵匡胤率军至陈桥驿，诸将黄袍加身，拥立为天子。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷一·太祖本纪一",
+          "quote": "诸校露刃列于庭，曰：“诸军无主，愿策太尉为天子。”未及对，有以黄衣加太祖身，众皆罗拜，呼万岁，即掖太祖乘马。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷一·太祖本纪一",
+      "quote": "诸校露刃列于庭，曰：“诸军无主，愿策太尉为天子。”未及对，有以黄衣加太祖身，众皆罗拜，呼万岁，即掖太祖乘马。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

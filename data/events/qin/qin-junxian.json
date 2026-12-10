@@ -1,0 +1,57 @@
+{
+  "id": "qin-junxian",
+  "regime_id": "qin",
+  "title": "行郡县，统一制度",
+  "type": "reform",
+  "date": {
+    "year_ce": -221,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "秦王政二十六年（公元前 221 年）"
+  },
+  "end_date": null,
+  "location_ids": ["xianyang-qin"],
+  "parties": {
+    "primary_party": "qin-shi-huang",
+    "participants": []
+  },
+  "summary": "分天下为三十六郡，统一度量衡、车轨与文字。",
+  "claims": [
+    {
+      "claim_text": "分天下为三十六郡，统一度量衡、车轨与文字。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "分天下以为三十六郡，郡置守、尉、监。……一法度衡石丈尺。车同轨。书同文字。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷六·秦始皇本纪",
+      "quote": "分天下以为三十六郡，郡置守、尉、监。……一法度衡石丈尺。车同轨。书同文字。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

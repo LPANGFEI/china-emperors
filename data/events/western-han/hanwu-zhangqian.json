@@ -1,0 +1,57 @@
+{
+  "id": "hanwu-zhangqian",
+  "regime_id": "western-han",
+  "title": "张骞使月氏",
+  "type": "other",
+  "date": {
+    "year_ce": -138,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "jianyuan",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "建元三年（公元前 138 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-han"],
+  "parties": {
+    "primary_party": "han-wu-di",
+    "participants": []
+  },
+  "summary": "张骞应募出使月氏，自陇西出发，中途为匈奴所留。",
+  "claims": [
+    {
+      "claim_text": "张骞应募出使月氏，自陇西出发，中途为匈奴所留。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷一百二十三·大宛列传",
+          "quote": "骞以郎应募，使月氏，与堂邑氏（故）胡奴甘父俱出陇西。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7123",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷一百二十三·大宛列传",
+      "quote": "骞以郎应募，使月氏，与堂邑氏（故）胡奴甘父俱出陇西。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7123",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

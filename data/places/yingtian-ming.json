@@ -1,0 +1,30 @@
+{
+  "id": "yingtian-ming",
+  "name": "应天",
+  "aliases": ["南京", "京师"],
+  "modern_name": "江苏省南京市",
+  "modern_coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二·太祖本纪二",
+      "quote": "洪武元年春正月乙亥，祀天地于南郊，即皇帝位。定有天下之号曰明，建元洪武。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "明初都城应天府。"
+}

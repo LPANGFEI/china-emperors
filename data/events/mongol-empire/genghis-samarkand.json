@@ -1,0 +1,57 @@
+{
+  "id": "genghis-samarkand",
+  "regime_id": "mongol-empire",
+  "title": "定西域诸城",
+  "type": "battle",
+  "date": {
+    "year_ce": 1223,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太祖十八年（公元 1223 年）"
+  },
+  "end_date": null,
+  "location_ids": ["samarkand-mongol"],
+  "parties": {
+    "primary_party": "genghis-khan",
+    "participants": []
+  },
+  "summary": "术赤、察合台、窝阔台等会师，平定西域诸城，置达鲁花赤监治。",
+  "claims": [
+    {
+      "claim_text": "术赤、察合台、窝阔台等会师，平定西域诸城，置达鲁花赤监治。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷一·太祖本纪",
+          "quote": "十八年癸未春三月，太师、国王木华黎薨。夏，避暑八鲁弯川。皇子术赤、察合台、窝阔台及八剌之兵来会，遂定西域诸城，置达鲁花赤监治之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "元史",
+      "chapter": "卷一·太祖本纪",
+      "quote": "十八年癸未春三月，太师、国王木华黎薨。夏，避暑八鲁弯川。皇子术赤、察合台、窝阔台及八剌之兵来会，遂定西域诸城，置达鲁花赤监治之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

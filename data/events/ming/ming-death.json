@@ -1,0 +1,57 @@
+{
+  "id": "ming-death",
+  "regime_id": "ming",
+  "title": "崩于西宫",
+  "type": "other",
+  "date": {
+    "year_ce": 1398,
+    "month": 5,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "hongwu",
+    "era_year": 31,
+    "ganzhi": null,
+    "display": "洪武三十一年闰五月（公元 1398 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yingtian-ming"],
+  "parties": {
+    "primary_party": "zhu-yuanzhang",
+    "participants": []
+  },
+  "summary": "明太祖崩于西宫，年七十一，葬孝陵。",
+  "claims": [
+    {
+      "claim_text": "明太祖崩于西宫，年七十一，葬孝陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷三·太祖本纪三",
+          "quote": "闰月癸未，帝疾大渐。乙酉，崩于西宫，年七十有一。……辛卯，葬孝陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷三·太祖本纪三",
+      "quote": "闰月癸未，帝疾大渐。乙酉，崩于西宫，年七十有一。……辛卯，葬孝陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

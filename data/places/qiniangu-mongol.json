@@ -1,0 +1,30 @@
+{
+  "id": "qiniangu-mongol",
+  "name": "起辇谷",
+  "aliases": [],
+  "modern_name": "蒙古国肯特山一带（位置未确认）",
+  "modern_coords": {
+    "lat": 47.2,
+    "lng": 109.5
+  },
+  "coords": {
+    "lat": 47.2,
+    "lng": 109.5
+  },
+  "precision": "unknown",
+  "kind": "tomb",
+  "period": "蒙古",
+  "regime_ids": ["mongol-empire", "yuan"],
+  "sources": [
+    {
+      "work": "元史",
+      "chapter": "卷一·太祖本纪",
+      "quote": "言讫而崩，寿六十六。葬起辇谷。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "元太祖葬地，具体位置未有定论。"
+}

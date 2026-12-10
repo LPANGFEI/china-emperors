@@ -1,0 +1,25 @@
+{
+  "name": "china-emperors",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "site"
+  ],
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "data:build": "node scripts/build-site-data.mjs",
+    "build": "npm run validate && npm run data:build && npm --workspace site run build",
+    "dev": "npm run data:build && npm --workspace site run dev",
+    "preview": "npm --workspace site run preview",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "prettier": "^3.4.2",
+    "prettier-plugin-astro": "^0.14.1"
+  }
+}

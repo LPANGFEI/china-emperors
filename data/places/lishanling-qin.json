@@ -1,0 +1,30 @@
+{
+  "id": "lishanling-qin",
+  "name": "郦山",
+  "aliases": ["骊山", "始皇陵"],
+  "modern_name": "陕西省西安市临潼区",
+  "modern_coords": {
+    "lat": 34.38,
+    "lng": 109.27
+  },
+  "coords": {
+    "lat": 34.38,
+    "lng": 109.27
+  },
+  "precision": "exact",
+  "kind": "tomb",
+  "period": "秦",
+  "regime_ids": ["qin"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷六·秦始皇本纪",
+      "quote": "九月，葬始皇郦山。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "秦始皇陵。"
+}

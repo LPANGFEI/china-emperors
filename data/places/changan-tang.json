@@ -1,0 +1,30 @@
+{
+  "id": "changan-tang",
+  "name": "长安",
+  "aliases": ["京师"],
+  "modern_name": "陕西省西安市",
+  "modern_coords": {
+    "lat": 34.27,
+    "lng": 108.95
+  },
+  "coords": {
+    "lat": 34.27,
+    "lng": 108.95
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷二·太宗本纪上",
+      "quote": "八月癸亥，高祖传位于皇太子，太宗即位于东宫显德殿。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "唐长安城。"
+}

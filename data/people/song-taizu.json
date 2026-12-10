@@ -1,0 +1,239 @@
+{
+  "id": "song-taizu",
+  "name": "宋太祖",
+  "name_en": "Emperor Taizu of Song",
+  "sort_name": "宋太祖",
+  "aliases": ["赵匡胤", "赵九重"],
+  "names": {
+    "family": "赵",
+    "given": "匡胤",
+    "style": null
+  },
+  "temple_name": "太祖",
+  "posthumous_name": {
+    "full": "启运立极英武睿文神德圣功至明大孝皇帝",
+    "short": "太祖"
+  },
+  "regnal_names": ["建隆", "乾德", "开宝"],
+  "honorific": null,
+  "tomb_name": "永昌陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "northern-song",
+  "roles": [
+    {
+      "regime_id": "northern-song",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 960,
+      "end": 976,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["jianlong", "qiande", "kaibao"],
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷一·太祖本纪一",
+          "quote": "建隆元年春正月乙巳，大赦，改元，定有天下之号曰宋。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 927,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "后唐天成二年（公元 927 年）",
+      "note": "生于洛阳夹马营；月日待考。"
+    },
+    "place_id": "luoyang-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷一·太祖本纪一",
+        "quote": "太祖，宣祖仲子也，母杜氏。后唐天成二年，生于洛阳夹马营，赤光绕室，异香经宿不散，体有金色，三日不变。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 976,
+      "month": 10,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": "kaibao",
+      "era_year": 9,
+      "ganzhi": null,
+      "display": "开宝九年十月（公元 976 年）"
+    },
+    "place_id": "bianjing-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷三·太祖本纪三",
+        "quote": "癸丑夕，帝崩于万岁殿，年五十，殡于殿西阶……太平兴国二年四月乙卯，葬永昌陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7003",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yongchangling-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷三·太祖本纪三",
+        "quote": "癸丑夕，帝崩于万岁殿，年五十，殡于殿西阶……太平兴国二年四月乙卯，葬永昌陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7003",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "赵弘殷次子，母杜氏",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷一·太祖本纪一",
+          "quote": "太祖启运立极英武睿文神德圣功至明大孝皇帝讳匡胤，姓赵氏，涿郡人也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷一·太祖本纪一",
+          "quote": "太祖，宣祖仲子也，母杜氏。后唐天成二年，生于洛阳夹马营，赤光绕室，异香经宿不散，体有金色，三日不变。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "在位",
+      "value": "建隆元年至开宝九年（公元 960—976 年）",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷一·太祖本纪一",
+          "quote": "建隆元年春正月乙巳，大赦，改元，定有天下之号曰宋。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三·太祖本纪三",
+          "quote": "癸丑夕，帝崩于万岁殿，年五十，殡于殿西阶……太平兴国二年四月乙卯，葬永昌陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "陵墓",
+      "value": "永昌陵",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三·太祖本纪三",
+          "quote": "癸丑夕，帝崩于万岁殿，年五十，殡于殿西阶……太平兴国二年四月乙卯，葬永昌陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["song-chenqiao", "song-accession", "song-jinghu", "song-shu", "song-jiangnan", "song-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "赵弘殷（宣祖）",
+      "note": "《宋史》称太祖为宣祖仲子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷一·太祖本纪一",
+          "quote": "太祖，宣祖仲子也，母杜氏。后唐天成二年，生于洛阳夹马营，赤光绕室，异香经宿不散，体有金色，三日不变。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": null,
+      "person_name": "赵光义（宋太宗）",
+      "note": "太祖即位后赐皇弟匡义名光义。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷一·太祖本纪一",
+          "quote": "建隆元年春正月乙巳，大赦，改元，定有天下之号曰宋。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；存世宋太祖像多为后世宫廷摹绘，本站主图位留空。",
+  "evaluations": [
+    {
+      "evaluator": "《宋史》赞",
+      "type": "contemporary",
+      "quote": "五季乱极，宋太祖起介胄之中，践九五之位",
+      "source": {
+        "work": "宋史",
+        "chapter": "卷三·太祖本纪三·赞",
+        "quote": "五季乱极，宋太祖起介胄之中，践九五之位",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7003",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [
+    {
+      "author": "邓广铭",
+      "title": "宋史十讲",
+      "publisher": "中华书局",
+      "year": 2008,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "宋代政治、军事与制度问题的十篇讲稿。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·太祖本纪》为直接记载，纪年清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["“烛影斧声”之说未见本纪，本页不取。"]
+}

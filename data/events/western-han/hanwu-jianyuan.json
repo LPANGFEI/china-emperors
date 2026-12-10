@@ -1,0 +1,57 @@
+{
+  "id": "hanwu-jianyuan",
+  "regime_id": "western-han",
+  "title": "建元改元，举贤良",
+  "type": "reform",
+  "date": {
+    "year_ce": -140,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "jianyuan",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "建元元年（公元前 140 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-han"],
+  "parties": {
+    "primary_party": "han-wu-di",
+    "participants": []
+  },
+  "summary": "汉武帝即位次年改元建元，诏举贤良方正直言极谏之士。",
+  "claims": [
+    {
+      "claim_text": "汉武帝即位次年改元建元，诏举贤良方正直言极谏之士。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷六·武帝纪",
+          "quote": "建元元年冬十月，诏丞相、御史、列侯、中二千石、二千石、诸侯相举贤良方正直言极谏之士。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷六·武帝纪",
+      "quote": "建元元年冬十月，诏丞相、御史、列侯、中二千石、二千石、诸侯相举贤良方正直言极谏之士。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["“建元”为通行所说中国最早年号之一。"]
+}

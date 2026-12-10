@@ -1,0 +1,59 @@
+{
+  "id": "qianlong-huibu",
+  "regime_id": "qing",
+  "title": "平定回部",
+  "type": "battle",
+  "date": {
+    "year_ce": 1759,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "qianlong",
+    "era_year": 24,
+    "ganzhi": null,
+    "display": "乾隆二十四年（公元 1759 年）"
+  },
+  "end_date": null,
+  "location_ids": ["kashgar-qing"],
+  "parties": {
+    "primary_party": "qianlong",
+    "participants": []
+  },
+  "summary": "兆惠等奏喀什噶尔、叶尔羌回众迎降，回部平定。",
+  "claims": [
+    {
+      "claim_text": "兆惠等奏喀什噶尔、叶尔羌回众迎降，回部平定。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十二·高宗本纪三",
+          "quote": "秋七月己酉朔，兆惠等奏喀什噶尔、叶尔羌回众迎降。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B712",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷十二·高宗本纪三",
+      "quote": "秋七月己酉朔，兆惠等奏喀什噶尔、叶尔羌回众迎降。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B712",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

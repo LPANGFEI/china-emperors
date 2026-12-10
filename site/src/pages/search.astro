@@ -1,0 +1,177 @@
+---
+import Base from "../layouts/Base.astro";
+import db from "../data/db.json";
+import { withBase } from "../lib/data.js";
+
+const docs = [];
+for (const person of db.people) {
+  docs.push({
+    id: `person:${person.id}`,
+    kind: "人物",
+    title: person.name,
+    url: withBase(`/people/${person.id}/`),
+    text: [
+      person.name,
+      person.name_en,
+      person.aliases.join(" "),
+      person.regime_name,
+      person.summary,
+      person.image_status === "available" ? "画像" : "无可靠画像",
+    ].join(" "),
+    excerpt: person.summary,
+  });
+}
+for (const event of db.events) {
+  docs.push({
+    id: `event:${event.id}`,
+    kind: "事件",
+    title: event.title,
+    url: withBase(`/people/${event.person_id}/#event-${event.id}`),
+    text: [
+      event.title,
+      event.summary,
+      event.person_name,
+      event.regime_name,
+      event.display,
+      event.location_names.join(" "),
+    ].join(" "),
+    excerpt: `${event.person_name} · ${event.display} · ${event.summary}`,
+  });
+}
+for (const place of db.places) {
+  docs.push({
+    id: `place:${place.id}`,
+    kind: "地点",
+    title: place.name,
+    url: withBase("/map/"),
+    text: [place.name, place.aliases.join(" "), place.modern_name, place.period, place.note].join(" "),
+    excerpt: [place.modern_name, place.period, place.note].filter(Boolean).join(" · "),
+  });
+}
+---
+
+<Base title="检索" description="按人物、事件与地点检索中国历代帝王数据。" current="search">
+  <div class="page-head">
+    <p class="kicker">Search · 本地索引</p>
+    <h1>检索</h1>
+    <p class="lede">按人物、事件、地点检索，支持中文分词与前缀匹配。索引在浏览器内构建，不向第三方发送查询。</p>
+  </div>
+
+  <form class="search-box" id="search-form" role="search">
+    <label for="q" class="muted" style="position:absolute;left:-9999px">关键词</label>
+    <input id="q" name="q" type="search" placeholder="例如：玄武门、康熙、尼布楚、畅春园" autocomplete="off" />
+    <button type="submit">检索</button>
+  </form>
+  <div class="search-status" id="status" role="status" aria-live="polite"></div>
+  <ul class="search-results" id="results"></ul>
+
+  <p class="note" style="margin-top:30px">
+    索引共 {docs.length} 条（人物 {db.people.length}、事件 {db.events.length}、地点 {db.places.length}）。当前使用
+    MiniSearch + Intl.Segmenter 分词；若中文召回不理想，将按决策第 35 条评估替代方案。
+  </p>
+
+  <script type="application/json" id="search-data" set:html={JSON.stringify(docs)} />
+
+  <script>
+    import MiniSearch from "minisearch";
+
+    const dataEl = document.getElementById("search-data");
+    const form = document.getElementById("search-form");
+    const input = document.getElementById("q");
+    const status = document.getElementById("status");
+    const list = document.getElementById("results");
+
+    if (dataEl && form && input && status && list) {
+      const docs = JSON.parse(dataEl.textContent);
+      const segmenter = new Intl.Segmenter("zh-CN", { granularity: "word" });
+      const tokenize = (text) =>
+        Array.from(segmenter.segment(String(text)))
+          .filter((part) => part.isWordLike)
+          .map((part) => part.segment.toLowerCase());
+      const mini = new MiniSearch({
+        idField: "id",
+        fields: ["title", "text"],
+        storeFields: ["title", "url", "kind", "excerpt"],
+        tokenize,
+        searchOptions: {
+          boost: { title: 2.2 },
+          prefix: true,
+          fuzzy: 0.2,
+          combineWith: "AND",
+        },
+      });
+      mini.addAll(docs);
+
+      const fallback = (query) =>
+        docs.filter((doc) => doc.title.includes(query) || doc.text.includes(query)).map((doc) => ({ doc }));
+
+      const render = (entries, query) => {
+        list.textContent = "";
+        if (entries.length === 0) {
+          const empty = document.createElement("li");
+          empty.className = "empty";
+          empty.textContent = query ? `没有找到“${query}”相关条目。` : "没有条目。";
+          list.append(empty);
+          status.textContent = query ? "0 条结果" : "";
+          return;
+        }
+        for (const entry of entries) {
+          const doc = entry.doc ?? entry;
+          const li = document.createElement("li");
+          const kind = document.createElement("div");
+          kind.className = "kind";
+          kind.textContent = doc.kind;
+          const heading = document.createElement("h3");
+          const link = document.createElement("a");
+          link.href = doc.url;
+          link.textContent = doc.title;
+          heading.append(link);
+          const excerpt = document.createElement("p");
+          excerpt.textContent = doc.excerpt || "";
+          li.append(kind, heading, excerpt);
+          list.append(li);
+        }
+        status.textContent = query ? `找到 ${entries.length} 条结果` : `全部人物与近期条目（${entries.length}）`;
+      };
+
+      const run = (raw, updateUrl = true) => {
+        const query = raw.trim();
+        if (updateUrl) {
+          const url = new URL(window.location.href);
+          if (query) url.searchParams.set("q", query);
+          else url.searchParams.delete("q");
+          window.history.replaceState({}, "", url);
+        }
+        if (!query) {
+          render(
+            docs.filter((doc) => doc.kind === "人物"),
+            ""
+          );
+          return;
+        }
+        let results = [];
+        try {
+          results = mini.search(query);
+        } catch (error) {
+          results = [];
+        }
+        if (results.length === 0) results = fallback(query);
+        render(results.slice(0, 40), query);
+      };
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        run(input.value);
+      });
+      let timer;
+      input.addEventListener("input", () => {
+        window.clearTimeout(timer);
+        timer = window.setTimeout(() => run(input.value, false), 180);
+      });
+
+      const initial = new URLSearchParams(window.location.search).get("q") || "";
+      input.value = initial;
+      run(initial, false);
+    }
+  </script>
+</Base>

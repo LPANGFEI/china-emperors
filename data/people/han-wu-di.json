@@ -1,0 +1,239 @@
+{
+  "id": "han-wu-di",
+  "name": "汉武帝",
+  "name_en": "Emperor Wu of Han",
+  "sort_name": "汉武帝",
+  "aliases": ["刘彻", "孝武皇帝"],
+  "names": {
+    "family": "刘",
+    "given": "彻",
+    "style": null
+  },
+  "temple_name": "世宗",
+  "posthumous_name": {
+    "full": "孝武皇帝",
+    "short": "汉武帝"
+  },
+  "regnal_names": ["建元", "元狩", "后元"],
+  "honorific": null,
+  "tomb_name": "茂陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "western-han",
+  "roles": [
+    {
+      "regime_id": "western-han",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": -141,
+      "end": -87,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["jianyuan", "yuanshou", "houyuan"],
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷六·武帝纪",
+          "quote": "孝武皇帝，景帝中子也，母曰王美人。年四岁立为胶东王。七岁为皇太子，母为皇后。十六岁，后三年正月，景帝崩。甲子，太子即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": -156,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元前 156 年（据即位年十六推算）",
+      "note": "《汉书》本纪未载生年，据“十六岁”即位推算。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "汉书",
+        "chapter": "卷六·武帝纪",
+        "quote": "孝武皇帝，景帝中子也，母曰王美人。年四岁立为胶东王。七岁为皇太子，母为皇后。十六岁，后三年正月，景帝崩。甲子，太子即皇帝位",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7006",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": -87,
+      "month": 2,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": "houyuan",
+      "era_year": 2,
+      "ganzhi": null,
+      "display": "后元二年二月（公元前 87 年）"
+    },
+    "place_id": "wuzuogong-han",
+    "sources": [
+      {
+        "work": "汉书",
+        "chapter": "卷六·武帝纪",
+        "quote": "二年春正月，朝诸侯王于甘泉宫，赐宗室。二月，行幸盩厔五柞宫。……丁卯，帝崩于五柞宫，入殡于未央宫前殿。三月甲申，葬茂陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7006",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "maoling-han",
+    "sources": [
+      {
+        "work": "汉书",
+        "chapter": "卷六·武帝纪",
+        "quote": "二年春正月，朝诸侯王于甘泉宫，赐宗室。二月，行幸盩厔五柞宫。……丁卯，帝崩于五柞宫，入殡于未央宫前殿。三月甲申，葬茂陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7006",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "汉景帝中子，母王美人",
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷六·武帝纪",
+          "quote": "孝武皇帝，景帝中子也，母曰王美人。年四岁立为胶东王。七岁为皇太子，母为皇后。十六岁，后三年正月，景帝崩。甲子，太子即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "在位",
+      "value": "公元前 141—前 87 年，凡五十四年",
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷六·武帝纪",
+          "quote": "孝武皇帝，景帝中子也，母曰王美人。年四岁立为胶东王。七岁为皇太子，母为皇后。十六岁，后三年正月，景帝崩。甲子，太子即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "汉书",
+          "chapter": "卷六·武帝纪",
+          "quote": "二年春正月，朝诸侯王于甘泉宫，赐宗室。二月，行幸盩厔五柞宫。……丁卯，帝崩于五柞宫，入殡于未央宫前殿。三月甲申，葬茂陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "陵墓",
+      "value": "茂陵",
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷六·武帝纪",
+          "quote": "二年春正月，朝诸侯王于甘泉宫，赐宗室。二月，行幸盩厔五柞宫。……丁卯，帝崩于五柞宫，入殡于未央宫前殿。三月甲申，葬茂陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "hanwu-accession",
+    "hanwu-jianyuan",
+    "hanwu-confucianism",
+    "hanwu-zhangqian",
+    "hanwu-mobei",
+    "hanwu-luntai",
+    "hanwu-death"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "汉景帝",
+      "note": "《汉书》称武帝为景帝中子。",
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷六·武帝纪",
+          "quote": "孝武皇帝，景帝中子也，母曰王美人。年四岁立为胶东王。七岁为皇太子，母为皇后。十六岁，后三年正月，景帝崩。甲子，太子即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "汉昭帝",
+      "note": "武帝立皇子弗陵为皇太子。",
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷六·武帝纪",
+          "quote": "二年春正月，朝诸侯王于甘泉宫，赐宗室。二月，行幸盩厔五柞宫。……丁卯，帝崩于五柞宫，入殡于未央宫前殿。三月甲申，葬茂陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；存世汉武形象多为后世绘制，本站主图位留空。",
+  "evaluations": [
+    {
+      "evaluator": "班固",
+      "type": "contemporary",
+      "quote": "如武帝之雄材大略，不改文景之恭俭以济斯民，虽诗书所称何有加焉！",
+      "source": {
+        "work": "汉书",
+        "chapter": "卷六·武帝纪·赞",
+        "quote": "如武帝之雄材大略，不改文景之恭俭以济斯民，虽诗书所称何有加焉！",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7006",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [
+    {
+      "author": "吕思勉",
+      "title": "秦汉史",
+      "publisher": "上海古籍出版社",
+      "year": 1983,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "汉武帝一朝的政治、财政与对外经营。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《汉书·武帝纪》为直接记载，纪年清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["生年据即位年龄推算，非本纪明载。"]
+}

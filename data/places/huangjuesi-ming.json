@@ -1,0 +1,30 @@
+{
+  "id": "huangjuesi-ming",
+  "name": "皇觉寺",
+  "aliases": [],
+  "modern_name": "安徽省滁州市凤阳县",
+  "modern_coords": {
+    "lat": 32.87,
+    "lng": 117.56
+  },
+  "coords": {
+    "lat": 32.87,
+    "lng": 117.56
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷一·太祖本纪一",
+      "quote": "至正四年，旱蝗，大饥疫。太祖时年十七，父母兄相继殁，贫不克葬。……太祖孤无所依，乃入皇觉寺为僧。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "朱元璋早年出家处。"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ming-poyang",
+  "regime_id": "ming",
+  "title": "鄱阳湖之战",
+  "type": "battle",
+  "date": {
+    "year_ce": 1363,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "至正二十三年（公元 1363 年）"
+  },
+  "end_date": null,
+  "location_ids": ["poyanghu-ming"],
+  "parties": {
+    "primary_party": "zhu-yuanzhang",
+    "participants": []
+  },
+  "summary": "朱元璋亲率舟师与陈友谅战于鄱阳湖，纵火焚其巨舟，陈友谅兵大乱。",
+  "claims": [
+    {
+      "claim_text": "朱元璋亲率舟师与陈友谅战于鄱阳湖，纵火焚其巨舟，陈友谅兵大乱。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷一·太祖本纪一",
+          "quote": "友谅闻太祖至，解围，逆战于鄱阳湖。友谅兵号六十万，联巨舟为阵……纵火焚友谅舟。风烈火炽，烟焰涨天，湖水尽赤。友谅兵大乱",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷一·太祖本纪一",
+      "quote": "友谅闻太祖至，解围，逆战于鄱阳湖。友谅兵号六十万，联巨舟为阵……纵火焚友谅舟。风烈火炽，烟焰涨天，湖水尽赤。友谅兵大乱",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

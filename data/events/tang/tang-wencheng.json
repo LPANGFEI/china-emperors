@@ -1,0 +1,57 @@
+{
+  "id": "tang-wencheng",
+  "regime_id": "tang",
+  "title": "文成公主入吐蕃",
+  "type": "treaty",
+  "date": {
+    "year_ce": 641,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "zhenguan",
+    "era_year": 15,
+    "ganzhi": null,
+    "display": "贞观十五年（公元 641 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoxie-tubo"],
+  "parties": {
+    "primary_party": "tang-taizong",
+    "participants": []
+  },
+  "summary": "太宗以文成公主妻吐蕃赞普松赞干布，派江夏王李道宗持节送亲。",
+  "claims": [
+    {
+      "claim_text": "太宗以文成公主妻吐蕃赞普松赞干布，派江夏王李道宗持节送亲。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷一百九十六上·吐蕃传上",
+          "quote": "贞观十五年，太宗以文成公主妻之，令礼部尚书、江夏郡王道宗主婚，持节送公主于吐蕃。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B7196%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷一百九十六上·吐蕃传上",
+      "quote": "贞观十五年，太宗以文成公主妻之，令礼部尚书、江夏郡王道宗主婚，持节送公主于吐蕃。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B7196%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "mongol-empire",
+  "name": "蒙古",
+  "full_name": "蒙古汗国",
+  "sort": 7,
+  "start_year": 1206,
+  "end_year": 1635,
+  "status": "reserved",
+  "render": false,
+  "color": "#6b7f8c",
+  "capital_ids": [],
+  "person_ids": ["genghis-khan"],
+  "description": "成吉思汗建立的草原汗国。按决策预留为 reserved regime，v0.1 不在总览渲染。",
+  "sources": [
+    {
+      "work": "元史",
+      "chapter": "卷一·太祖本纪",
+      "quote": "元年丙寅，帝大会诸王群臣，建九游白旗，即皇帝位于斡难河之源。诸王群臣共上尊号曰成吉思皇帝。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["reserved：登记但不渲染。"]
+}

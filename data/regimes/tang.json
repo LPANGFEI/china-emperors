@@ -1,0 +1,25 @@
+{
+  "id": "tang",
+  "name": "唐",
+  "full_name": "唐朝",
+  "sort": 3,
+  "start_year": 618,
+  "end_year": 907,
+  "status": "active",
+  "render": true,
+  "color": "#b07d2b",
+  "capital_ids": ["changan-tang", "luoyang-wu-zhou"],
+  "person_ids": ["tang-taizong"],
+  "description": "李渊建立的王朝，都长安，东都洛阳；贞观年间为治世典范。",
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷二·太宗本纪上",
+      "quote": "太宗文武大圣大广孝皇帝讳世民，高祖第二子也。母曰太穆顺圣皇后窦氏。隋开皇十八年十二月戊午，生于武功之别馆。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["武则天称帝期间改国号为周，另立政权条目。"]
+}

@@ -1,0 +1,202 @@
+{
+  "id": "qin-shi-huang",
+  "name": "秦始皇",
+  "name_en": "Qin Shi Huang",
+  "sort_name": "秦始皇",
+  "aliases": ["秦王政", "赵政", "祖龙"],
+  "names": {
+    "family": "赵",
+    "given": "政",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "始皇帝",
+    "short": "秦始皇"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": "骊山",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "qin",
+  "roles": [
+    {
+      "regime_id": "qin",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": -221,
+      "end": -210,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "王曰：“去‘泰’，著‘皇’，采上古‘帝’位号，号曰‘皇帝’；他如议。”制曰：“可。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": -259,
+      "month": 1,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "秦昭王四十八年正月（公元前 259 年）",
+      "note": "生于邯郸；秦以十月为岁首，正月换算公历约为公元前 259 年初。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷六·秦始皇本纪",
+        "quote": "以秦昭王四十八年正月生于邯郸。及生，名为政，姓赵氏。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": -210,
+      "month": 7,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "始皇三十七年七月（公元前 210 年）",
+      "note": "七月丙寅为干支日，具体公历日不详。"
+    },
+    "place_id": "shaqiu-qin",
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷六·秦始皇本纪",
+        "quote": "七月丙寅，始皇崩于沙丘平台。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "lishanling-qin",
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷六·秦始皇本纪",
+        "quote": "九月，葬始皇郦山。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "秦庄襄王之子，名政，姓赵氏",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "秦始皇帝者，秦庄襄王子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "以秦昭王四十八年正月生于邯郸。及生，名为政，姓赵氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "在位",
+      "value": "秦王政二十六年至三十七年（公元前 221—前 210 年）",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "王曰：“去‘泰’，著‘皇’，采上古‘帝’位号，号曰‘皇帝’；他如议。”制曰：“可。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "陵墓",
+      "value": "郦山（秦始皇陵）",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "九月，葬始皇郦山。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["qin-unification", "qin-junxian", "qin-xufu", "qin-fenshu", "qin-great-wall", "qin-death-shaqiu"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "秦庄襄王",
+      "note": "《史记》称秦始皇为秦庄襄王之子。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "秦始皇帝者，秦庄襄王子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；后世所绘多为想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [
+    {
+      "author": "吕思勉",
+      "title": "秦汉史",
+      "publisher": "上海古籍出版社",
+      "year": 1983,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "秦汉政治制度与统一进程的通史叙述。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《史记·秦始皇本纪》为直接记载，纪年清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["“坑儒”与“焚书”分列，本页只收焚书条目。"]
+}

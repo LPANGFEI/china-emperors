@@ -1,0 +1,57 @@
+{
+  "id": "genghis-jin",
+  "regime_id": "mongol-empire",
+  "title": "南伐金朝，野狐岭之战",
+  "type": "battle",
+  "date": {
+    "year_ce": 1211,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太祖六年（公元 1211 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yehuling-mongol"],
+  "parties": {
+    "primary_party": "genghis-khan",
+    "participants": []
+  },
+  "summary": "成吉思汗自将南伐，败金将定薛于野狐岭，取大水泺、丰利等县。",
+  "claims": [
+    {
+      "claim_text": "成吉思汗自将南伐，败金将定薛于野狐岭，取大水泺、丰利等县。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷一·太祖本纪",
+          "quote": "六年辛未春，帝居怯绿连河。……二月，帝自将南伐，败金将定薛于野狐岭，取大水泺、丰利等县。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "元史",
+      "chapter": "卷一·太祖本纪",
+      "quote": "六年辛未春，帝居怯绿连河。……二月，帝自将南伐，败金将定薛于野狐岭，取大水泺、丰利等县。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

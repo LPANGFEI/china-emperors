@@ -1,0 +1,30 @@
+{
+  "id": "luoyang-song",
+  "name": "洛阳",
+  "aliases": ["夹马营"],
+  "modern_name": "河南省洛阳市",
+  "modern_coords": {
+    "lat": 34.62,
+    "lng": 112.45
+  },
+  "coords": {
+    "lat": 34.62,
+    "lng": 112.45
+  },
+  "precision": "approx",
+  "kind": "birth",
+  "period": "五代",
+  "regime_ids": ["northern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷一·太祖本纪一",
+      "quote": "太祖，宣祖仲子也，母杜氏。后唐天成二年，生于洛阳夹马营，赤光绕室，异香经宿不散，体有金色，三日不变。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宋太祖生于洛阳夹马营。"
+}

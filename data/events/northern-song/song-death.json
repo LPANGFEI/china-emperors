@@ -1,0 +1,57 @@
+{
+  "id": "song-death",
+  "regime_id": "northern-song",
+  "title": "崩于万岁殿",
+  "type": "other",
+  "date": {
+    "year_ce": 976,
+    "month": 10,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "kaibao",
+    "era_year": 9,
+    "ganzhi": null,
+    "display": "开宝九年十月（公元 976 年）"
+  },
+  "end_date": null,
+  "location_ids": ["bianjing-song"],
+  "parties": {
+    "primary_party": "song-taizu",
+    "participants": []
+  },
+  "summary": "宋太祖崩于万岁殿，年五十，葬永昌陵。",
+  "claims": [
+    {
+      "claim_text": "宋太祖崩于万岁殿，年五十，葬永昌陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三·太祖本纪三",
+          "quote": "癸丑夕，帝崩于万岁殿，年五十，殡于殿西阶……太平兴国二年四月乙卯，葬永昌陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三·太祖本纪三",
+      "quote": "癸丑夕，帝崩于万岁殿，年五十，殡于殿西阶……太平兴国二年四月乙卯，葬永昌陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

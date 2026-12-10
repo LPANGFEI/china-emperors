@@ -1,0 +1,19 @@
+{
+  "id": "tianshou",
+  "name": "天授",
+  "regime_id": "wu-zhou",
+  "ruler_ids": ["wu-zetian"],
+  "start": {
+    "year_ce": 690,
+    "month": null,
+    "day": null,
+    "display": "天授元年（公元 690 年）"
+  },
+  "end": {
+    "year_ce": 692,
+    "month": null,
+    "day": null,
+    "display": "天授末年（公元 692 年）"
+  },
+  "note": "年号起讫按通行纪年；具体改元月日待补。"
+}

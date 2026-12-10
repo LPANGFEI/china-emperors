@@ -1,0 +1,57 @@
+{
+  "id": "wu-shenlong",
+  "regime_id": "wu-zhou",
+  "title": "神龙政变，退位",
+  "type": "coup",
+  "date": {
+    "year_ce": 705,
+    "month": 1,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "shenlong",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "神龙元年正月（公元 705 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-wu-zhou"],
+  "parties": {
+    "primary_party": "wu-zetian",
+    "participants": []
+  },
+  "summary": "张柬之等率羽林兵入禁中诛张易之、张昌宗，武则天传位于皇太子，徙居上阳宫。",
+  "claims": [
+    {
+      "claim_text": "张柬之等率羽林兵入禁中诛张易之、张昌宗，武则天传位于皇太子，徙居上阳宫。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷六·则天皇后本纪",
+          "quote": "癸亥，麟台监张易之与弟司仆卿昌宗反，皇太子率左右羽林军桓彦范、敬晖等，以羽林兵入禁中诛之。……是日，上传皇帝位于皇太子，徙居上阳宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷六·则天皇后本纪",
+      "quote": "癸亥，麟台监张易之与弟司仆卿昌宗反，皇太子率左右羽林军桓彦范、敬晖等，以羽林兵入禁中诛之。……是日，上传皇帝位于皇太子，徙居上阳宫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

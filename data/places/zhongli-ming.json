@@ -1,0 +1,30 @@
+{
+  "id": "zhongli-ming",
+  "name": "钟离",
+  "aliases": ["濠州钟离"],
+  "modern_name": "安徽省滁州市凤阳县",
+  "modern_coords": {
+    "lat": 32.87,
+    "lng": 117.56
+  },
+  "coords": {
+    "lat": 32.87,
+    "lng": 117.56
+  },
+  "precision": "approx",
+  "kind": "birth",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷一·太祖本纪一",
+      "quote": "太祖开天行道肇纪立极大圣至神仁文义武俊德成功高皇帝，讳元璋，字国瑞，姓朱氏。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "朱元璋出生地。"
+}

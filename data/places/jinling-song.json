@@ -1,0 +1,30 @@
+{
+  "id": "jinling-song",
+  "name": "升州",
+  "aliases": ["金陵", "江宁府"],
+  "modern_name": "江苏省南京市",
+  "modern_coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "北宋",
+  "regime_ids": ["northern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三·太祖本纪三",
+      "quote": "乙未，曹彬克升州，俘其国主煜，江南平，凡得州十九、军三、县一百八十、户六十五万五千六十。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "南唐都城江宁府。"
+}

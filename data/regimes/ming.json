@@ -1,0 +1,25 @@
+{
+  "id": "ming",
+  "name": "明",
+  "full_name": "明朝",
+  "sort": 8,
+  "start_year": 1368,
+  "end_year": 1644,
+  "status": "active",
+  "render": true,
+  "color": "#a63d2f",
+  "capital_ids": ["yingtian-ming"],
+  "person_ids": ["zhu-yuanzhang"],
+  "description": "朱元璋建立的王朝，初都应天，永乐后迁都北京。",
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷一·太祖本纪一",
+      "quote": "太祖开天行道肇纪立极大圣至神仁文义武俊德成功高皇帝，讳元璋，字国瑞，姓朱氏。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

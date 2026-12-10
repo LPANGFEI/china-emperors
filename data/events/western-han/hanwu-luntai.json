@@ -1,0 +1,57 @@
+{
+  "id": "hanwu-luntai",
+  "regime_id": "western-han",
+  "title": "轮台诏",
+  "type": "reform",
+  "date": {
+    "year_ce": -89,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "征和四年（公元前 89 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-han"],
+  "parties": {
+    "primary_party": "han-wu-di",
+    "participants": []
+  },
+  "summary": "汉武帝下诏罢轮台屯田，转向禁苛暴、止擅赋、力本农。",
+  "claims": [
+    {
+      "claim_text": "汉武帝下诏罢轮台屯田，转向禁苛暴、止擅赋、力本农。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷九十六下·西域传下",
+          "quote": "当今务在禁苛暴，止擅赋，力本农，修马复令，以补缺，毋乏武备而已。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7096%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷九十六下·西域传下",
+      "quote": "当今务在禁苛暴，止擅赋，力本农，修马复令，以补缺，毋乏武备而已。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7096%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["诏书见《汉书·西域传下》，后世称“轮台罪己诏”。"]
+}

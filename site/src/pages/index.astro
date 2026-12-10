@@ -1,0 +1,224 @@
+---
+import Base from "../layouts/Base.astro";
+import db from "../data/db.json";
+import { scaleLinear } from "d3-scale";
+import { loadEvents, formatRange, withBase } from "../lib/data.js";
+
+const events = loadEvents();
+const citationCount = events.reduce((sum, event) => sum + event.sources.length, 0);
+
+const legendary = db.regimes.find((regime) => regime.id === "legendary-era");
+const historic = db.regimes.filter((regime) => regime.render && regime.id !== "legendary-era");
+
+const rows = historic.map((regime) => {
+  const entries = db.people
+    .filter((person) => person.roles.some((role) => role.regime_id === regime.id))
+    .flatMap((person) => person.roles.filter((role) => role.regime_id === regime.id).map((role) => ({ person, role })));
+  return { regime, entries };
+});
+
+const width = 1120;
+const left = 122;
+const plotWidth = 960;
+const rowHeight = 54;
+const top = 28;
+const rowsCount = rows.length + (legendary ? 1 : 0);
+const height = top + rowsCount * rowHeight + 54;
+const x = scaleLinear()
+  .domain([-221, 1920])
+  .range([left, left + plotWidth]);
+const ticks = [-200, 200, 600, 1000, 1400, 1800];
+const tickLabel = (year) => (year < 0 ? `前${-year}` : `${year}`);
+const barWidth = (start, end) => Math.max(6, x(Math.min(end ?? 1920, 1912) + 1) - x(start));
+
+const groups = [];
+for (const person of db.people) {
+  const existing = groups.find((group) => group.regime_id === person.regime_id);
+  if (existing) existing.people.push(person);
+  else groups.push({ regime_id: person.regime_id, regime_name: person.regime_name, people: [person] });
+}
+groups.sort((a, b) => {
+  const ra = db.regimes.find((regime) => regime.id === a.regime_id);
+  const rb = db.regimes.find((regime) => regime.id === b.regime_id);
+  return (ra?.sort ?? 99) - (rb?.sort ?? 99);
+});
+---
+
+<Base current="home">
+  <section class="home-hero">
+    <div>
+      <p class="kicker">Open data · 每条事实都有出处</p>
+      <h1>把帝王放回时间与地图里</h1>
+      <p class="lede">
+        生平、即位、年号、事件、画像与地点，拆成可核验的结构化数据。每条事实直接引古籍原文；有分歧就并列，不替史学家下结论。
+      </p>
+    </div>
+    <div class="stat-strip" aria-label="数据规模">
+      <div><strong>{db.people.length}</strong><span>位帝王</span></div>
+      <div><strong>{db.events.length}</strong><span>条事件</span></div>
+      <div><strong>{db.places.length}</strong><span>处地点</span></div>
+      <div><strong>{citationCount}</strong><span>条事件引文</span></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="timeline-title">
+    <div class="section-head">
+      <h2 id="timeline-title">帝王时间轴</h2>
+      <span class="note">横向卷轴 · 传说时代不按比例</span>
+    </div>
+    <div class="timeline-panel">
+      <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label="中国历代帝王在位时间轴">
+        <defs>
+          <pattern id="legendary-hatch" width="8" height="8" patternUnits="userSpaceOnUse">
+            <path d="M0 8L8 0" stroke="#b9ac97" stroke-width="1" opacity="0.45"></path>
+          </pattern>
+        </defs>
+
+        {
+          ticks.map((year) => (
+            <g>
+              <line x1={x(year)} x2={x(year)} y1={top - 6} y2={height - 38} stroke="#d8cebd" stroke-width="1" />
+              <text x={x(year)} y={height - 20} text-anchor="middle" font-size="11" fill="#8a8175">
+                {tickLabel(year)}
+              </text>
+            </g>
+          ))
+        }
+        <text x={left + plotWidth} y={height - 20} text-anchor="end" font-size="11" fill="#8a8175"> 1912 </text>
+
+        {
+          legendary && (
+            <g>
+              <text x={left - 12} y={top + 24} text-anchor="end" font-size="13" fill="#5b5348">
+                {legendary.name}
+              </text>
+              <a href={withBase("/people/huang-di/")}>
+                <rect
+                  x={left}
+                  y={top + 8}
+                  width={plotWidth}
+                  height={22}
+                  fill="url(#legendary-hatch)"
+                  stroke="#8a8175"
+                  stroke-dasharray="5 4"
+                  rx="2"
+                >
+                  <title>传说时代（非信史）· 黄帝</title>
+                </rect>
+                <text x={left + 14} y={top + 24} font-size="13" fill="#5b5348">
+                  传说时代（非信史）· 黄帝
+                </text>
+              </a>
+            </g>
+          )
+        }
+
+        {
+          rows.map((row, index) => {
+            const y = top + (index + (legendary ? 1 : 0)) * rowHeight;
+            return (
+              <g>
+                <text x={left - 12} y={y + 24} text-anchor="end" font-size="13" fill="#5b5348">
+                  {row.regime.name}
+                </text>
+                <line x1={left} x2={left + plotWidth} y1={y + 40} y2={y + 40} stroke="#e2d9c9" stroke-width="1" />
+                {row.entries.map(({ person, role }) => {
+                  const start = role.start ?? -221;
+                  const end = role.end ?? 1912;
+                  const w = barWidth(start, end);
+                  const bx = x(start);
+                  const label = `${person.name} · ${role.title}`;
+                  return (
+                    <a href={withBase(`/people/${person.id}/`)}>
+                      <g>
+                        <rect
+                          x={bx}
+                          y={y + 12}
+                          width={w}
+                          height={20}
+                          fill={row.regime.color}
+                          fill-opacity={role.posthumous ? 0.18 : 0.82}
+                          stroke={row.regime.color}
+                          stroke-width="1"
+                          stroke-dasharray={role.posthumous ? "4 3" : undefined}
+                          rx="2"
+                        >
+                          <title>
+                            {label} · {formatRange(role.start, role.end)}
+                            {role.posthumous ? "（追尊）" : ""}
+                          </title>
+                        </rect>
+                        {w >= 108 ? (
+                          <text x={bx + 7} y={y + 26} font-size="11" fill={role.posthumous ? "#5b5348" : "#fff8ef"}>
+                            {person.name}
+                          </text>
+                        ) : (
+                          <text x={bx + w + 6} y={y + 26} font-size="11" fill="#5b5348">
+                            {person.name}
+                          </text>
+                        )}
+                      </g>
+                    </a>
+                  );
+                })}
+              </g>
+            );
+          })
+        }
+      </svg>
+      <div class="timeline-legend">
+        <span class="legend-item"><span class="legend-swatch" style="background:#a33a2b"></span>在位</span>
+        <span class="legend-item"><span class="legend-swatch dashed"></span>追尊（未实际在位）</span>
+        <span class="legend-item"
+          ><span class="legend-swatch" style="border-style:dashed;background:transparent"></span>传说时代</span
+        >
+        <span class="legend-item">点击色块进入个人页</span>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="people-title">
+    <div class="section-head" style="margin-top:46px">
+      <h2 id="people-title">十位帝王</h2>
+      <span class="note">v0.1 · 每人 ≥5 条事件，全部带引文</span>
+    </div>
+    {
+      groups.map((group) => (
+        <div class="regime-group">
+          <div class="regime-group-header">
+            <span
+              class="regime-bar"
+              style={`background:${db.regimes.find((r) => r.id === group.regime_id)?.color ?? "#a33a2b"}`}
+            />
+            <h3>{group.regime_name}</h3>
+          </div>
+          <div class="person-cards">
+            {group.people.map((person) => (
+              <a class="person-card" href={withBase(`/people/${person.id}/`)}>
+                <span class="thumb">
+                  {person.image ? (
+                    <img src={withBase(person.image.path)} alt={`${person.name}画像`} loading="lazy" />
+                  ) : (
+                    <span class="none">
+                      无可靠
+                      <br />
+                      画像
+                    </span>
+                  )}
+                </span>
+                <span>
+                  <h3>{person.name}</h3>
+                  <p class="meta">
+                    {person.reign ? formatRange(person.reign.start, person.reign.end) : "年代无考"} ·{" "}
+                    {person.event_count} 条事件
+                  </p>
+                  <p class="summary">{person.summary}</p>
+                </span>
+              </a>
+            ))}
+          </div>
+        </div>
+      ))
+    }
+  </section>
+</Base>

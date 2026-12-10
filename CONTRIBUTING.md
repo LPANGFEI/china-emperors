@@ -16,6 +16,32 @@
 4. 找不到原文的内容只能进 `further_reading`，不许写成事实
 5. `npm run validate` 与 `npm run format:check` 必须通过
 
+### 审校字段的硬规则
+
+- `verified`：必须至少一人回查原文并逐字核对，填写 `verified_by` / `verified_date`；社区 PR 须由非提交者复核。
+- `pending`：只表示已录入、未回查；`verified_by` / `verified_date` 必须为 `null`，不能标 `self_verified: true`。
+- `disputed`：存在未解决争议，互斥说法并列在 `claims[]`，不得只留一种说法。
+- 单人阶段允许自验，但必须标 `self_verified: true`，不能冒充第二人复核。
+
+## 本地校验
+
+```bash
+npm ci
+npm run validate
+npm run format:check
+npm run build
+```
+
+`validate` 会检查 JSON Schema、taxonomy 枚举、跨文件引用、日期精度、年号引用、图片文件哈希与尺寸，以及 v0.1 的覆盖度（每人 ≥5 条事件、100% 带引文、图片或“无可靠画像”说明）。
+
+## 图片与地图
+
+- 只收 Public Domain / CC0 / CC BY / CC BY-SA；不收“仅限非商业 / 教育用途”或需单独授权的图。
+- 不使用 AI 生成图；没有可靠画像就写 `image_status: "no_reliable_portrait"` 并说明理由。
+- 展示图统一为 WebP、长边 ≤1600px、质量 80；原始图不入库，只记录 `source_url`。
+- `public/images/` 使用 Git LFS；提交前确认 `git lfs ls-files` 能看到文件。
+- 底图只用自然地理数据，不画现代国界，不使用第三方瓦片服务。
+
 ## 有争议的内容
 
 - 分歧并列 + `disputed: true`，编者不下结论

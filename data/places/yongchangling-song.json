@@ -1,0 +1,30 @@
+{
+  "id": "yongchangling-song",
+  "name": "永昌陵",
+  "aliases": [],
+  "modern_name": "河南省郑州市巩义市",
+  "modern_coords": {
+    "lat": 34.55,
+    "lng": 112.94
+  },
+  "coords": {
+    "lat": 34.55,
+    "lng": 112.94
+  },
+  "precision": "exact",
+  "kind": "tomb",
+  "period": "北宋",
+  "regime_ids": ["northern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三·太祖本纪三",
+      "quote": "癸丑夕，帝崩于万岁殿，年五十，殡于殿西阶……太平兴国二年四月乙卯，葬永昌陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宋太祖永昌陵。"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "banquan-legendary",
+  "name": "阪泉",
+  "aliases": ["阪泉之野"],
+  "modern_name": "河北省张家口市涿鹿县一带",
+  "modern_coords": {
+    "lat": 40.38,
+    "lng": 115.21
+  },
+  "coords": {
+    "lat": 40.38,
+    "lng": 115.21
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "传说时代",
+  "regime_ids": ["legendary-era"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷一·五帝本纪",
+      "quote": "轩辕乃修德振兵，治五气，艺五种，抚万民，度四方，教熊罴貔貅䝙虎，以与炎帝战于阪泉之野。三战，然后得其志。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "传说地名，今地定位取通行说法。"
+}

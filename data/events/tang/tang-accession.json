@@ -1,0 +1,57 @@
+{
+  "id": "tang-accession",
+  "regime_id": "tang",
+  "title": "即位",
+  "type": "other",
+  "date": {
+    "year_ce": 626,
+    "month": 8,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "武德九年八月（公元 626 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-taizong",
+    "participants": []
+  },
+  "summary": "高祖传位于皇太子李世民，太宗即位于东宫显德殿。",
+  "claims": [
+    {
+      "claim_text": "高祖传位于皇太子李世民，太宗即位于东宫显德殿。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷二·太宗本纪上",
+          "quote": "八月癸亥，高祖传位于皇太子，太宗即位于东宫显德殿。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷二·太宗本纪上",
+      "quote": "八月癸亥，高祖传位于皇太子，太宗即位于东宫显德殿。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

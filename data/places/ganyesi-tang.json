@@ -1,0 +1,30 @@
+{
+  "id": "ganyesi-tang",
+  "name": "感业寺",
+  "aliases": [],
+  "modern_name": "陕西省西安市",
+  "modern_coords": {
+    "lat": 34.27,
+    "lng": 108.9
+  },
+  "coords": {
+    "lat": 34.27,
+    "lng": 108.9
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷六·则天皇后本纪",
+      "quote": "初，则天年十四时，太宗闻其美容止，召入宫，立为才人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "武则天出宫后居感业寺；具体寺址待考。"
+}

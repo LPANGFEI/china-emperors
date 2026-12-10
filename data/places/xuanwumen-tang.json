@@ -1,0 +1,30 @@
+{
+  "id": "xuanwumen-tang",
+  "name": "玄武门",
+  "aliases": ["长安玄武门"],
+  "modern_name": "陕西省西安市唐长安宫城北门",
+  "modern_coords": {
+    "lat": 34.28,
+    "lng": 108.94
+  },
+  "coords": {
+    "lat": 34.28,
+    "lng": 108.94
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷二·太宗本纪上",
+      "quote": "九年，皇太子建成、齐王元吉谋害太宗。六月四日，太宗率长孙无忌、尉迟敬德、房玄龄、杜如晦、宇文士及、高士廉、侯君集、程知节、秦叔宝、段志玄、屈突通、张士贵等于玄武门诛之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "唐长安宫城玄武门，具体门址有不同考证。"
+}

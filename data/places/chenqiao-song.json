@@ -1,0 +1,30 @@
+{
+  "id": "chenqiao-song",
+  "name": "陈桥驿",
+  "aliases": ["陈桥"],
+  "modern_name": "河南省新乡市封丘县",
+  "modern_coords": {
+    "lat": 34.93,
+    "lng": 114.42
+  },
+  "coords": {
+    "lat": 34.93,
+    "lng": 114.42
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "北宋",
+  "regime_ids": ["northern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷一·太祖本纪一",
+      "quote": "诸校露刃列于庭，曰：“诸军无主，愿策太尉为天子。”未及对，有以黄衣加太祖身，众皆罗拜，呼万岁，即掖太祖乘马。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "赵匡胤黄袍加身处。"
+}

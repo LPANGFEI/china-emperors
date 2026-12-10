@@ -1,0 +1,31 @@
+{
+  "id": "beijing-qing",
+  "name": "京师",
+  "aliases": ["北京"],
+  "modern_name": "北京市",
+  "modern_coords": {
+    "lat": 39.9,
+    "lng": 116.4
+  },
+  "coords": {
+    "lat": 39.9,
+    "lng": 116.4
+  },
+  "precision": "exact",
+  "kind": "capital",
+  "period": "清",
+  "regime_ids": ["qing"],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷六·圣祖本纪一",
+      "quote": "圣祖合天弘运文武睿哲恭俭宽裕孝敬诚信功德大成仁皇帝，讳玄烨，世祖第三子也。……顺治十一年三月戊申诞上于景仁宫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "清代京师。"
+}

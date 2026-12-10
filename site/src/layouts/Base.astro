@@ -1,0 +1,72 @@
+---
+import "../styles/global.css";
+import { withBase } from "../lib/data.js";
+
+const {
+  title,
+  description = "中国古代历代帝王的生平、事迹、画像、时间轴与地图，每条事实均标注史料出处。",
+  current = "",
+} = Astro.props;
+const nav = [
+  { key: "home", href: withBase("/"), label: "总览" },
+  { key: "map", href: withBase("/map/"), label: "地图" },
+  { key: "search", href: withBase("/search/"), label: "检索" },
+  { key: "about", href: withBase("/about/"), label: "方法与许可" },
+];
+const pageTitle = title ? `${title} · 中国历代帝王志` : "中国历代帝王志";
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href={withBase("/favicon.svg")} type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到正文</a>
+    <header class="site-header">
+      <div class="shell inner">
+        <a class="brand" href={withBase("/")}>
+          <span class="seal" aria-hidden="true">帝</span>
+          <strong>中国历代帝王志</strong>
+          <span class="en">China Emperors</span>
+        </a>
+        <nav class="site-nav" aria-label="主导航">
+          {
+            nav.map((item) => (
+              <a href={item.href} aria-current={current === item.key ? "page" : undefined}>
+                {item.label}
+              </a>
+            ))
+          }
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="shell">
+        <slot />
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell inner">
+        <p>
+          数据与文档 <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a>，代码
+          <a href="https://github.com/lpangfei/china-emperors/blob/main/LICENSE">MIT</a
+          >。本项目不是学术权威著作，以所引古籍原文为准；存在已知错误与未解争议。图片与底图许可见
+          <a href="https://github.com/lpangfei/china-emperors/blob/main/ATTRIBUTION.md">ATTRIBUTION.md</a>。
+        </p>
+        <nav aria-label="页脚导航">
+          <a href={withBase("/about/")}>方法与免责声明</a>
+          <a href="https://github.com/lpangfei/china-emperors">GitHub</a>
+          <a href="https://github.com/lpangfei/china-emperors/issues/new/choose">报告错误</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

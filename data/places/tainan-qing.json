@@ -1,0 +1,31 @@
+{
+  "id": "tainan-qing",
+  "name": "台湾",
+  "aliases": ["东宁"],
+  "modern_name": "台湾省台南市",
+  "modern_coords": {
+    "lat": 22.99,
+    "lng": 120.21
+  },
+  "coords": {
+    "lat": 22.99,
+    "lng": 120.21
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "清",
+  "regime_ids": ["qing"],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷七·圣祖本纪二",
+      "quote": "戊辰，施琅疏报师入台湾，郑克塽率其属刘国轩等迎降，台湾平。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B77",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "郑克塽迎降，台湾纳入清朝版图。"
+}

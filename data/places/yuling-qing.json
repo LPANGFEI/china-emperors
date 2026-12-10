@@ -1,0 +1,31 @@
+{
+  "id": "yuling-qing",
+  "name": "裕陵",
+  "aliases": [],
+  "modern_name": "河北省唐山市遵化市",
+  "modern_coords": {
+    "lat": 40.18,
+    "lng": 117.15
+  },
+  "coords": {
+    "lat": 40.18,
+    "lng": 117.15
+  },
+  "precision": "exact",
+  "kind": "tomb",
+  "period": "清",
+  "regime_ids": ["qing"],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷十五·高宗本纪六",
+      "quote": "三年冬，上不豫。四年正月壬戌崩，寿八十有九。……九月庚午，葬裕陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B715",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "清高宗裕陵。"
+}

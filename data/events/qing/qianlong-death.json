@@ -1,0 +1,59 @@
+{
+  "id": "qianlong-death",
+  "regime_id": "qing",
+  "title": "崩",
+  "type": "other",
+  "date": {
+    "year_ce": 1799,
+    "month": 1,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "嘉庆四年正月（公元 1799 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "qianlong",
+    "participants": []
+  },
+  "summary": "乾隆帝崩，寿八十九，葬裕陵。",
+  "claims": [
+    {
+      "claim_text": "乾隆帝崩，寿八十九，葬裕陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十五·高宗本纪六",
+          "quote": "三年冬，上不豫。四年正月壬戌崩，寿八十有九。……九月庚午，葬裕陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B715",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷十五·高宗本纪六",
+      "quote": "三年冬，上不豫。四年正月壬戌崩，寿八十有九。……九月庚午，葬裕陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B715",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

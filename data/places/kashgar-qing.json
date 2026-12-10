@@ -1,0 +1,31 @@
+{
+  "id": "kashgar-qing",
+  "name": "喀什噶尔",
+  "aliases": ["喀什"],
+  "modern_name": "新疆维吾尔自治区喀什市",
+  "modern_coords": {
+    "lat": 39.47,
+    "lng": 75.99
+  },
+  "coords": {
+    "lat": 39.47,
+    "lng": 75.99
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "清",
+  "regime_ids": ["qing"],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷十二·高宗本纪三",
+      "quote": "秋七月己酉朔，兆惠等奏喀什噶尔、叶尔羌回众迎降。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B712",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "平定回部后纳入清朝版图。"
+}

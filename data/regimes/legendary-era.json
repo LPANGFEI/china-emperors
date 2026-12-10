@@ -1,0 +1,25 @@
+{
+  "id": "legendary-era",
+  "name": "传说时代",
+  "full_name": "三皇五帝传说时代",
+  "sort": 0,
+  "start_year": null,
+  "end_year": null,
+  "status": "active",
+  "render": true,
+  "color": "#8a8175",
+  "capital_ids": [],
+  "person_ids": ["huang-di"],
+  "description": "三皇五帝的传说时代。无当时文字，仅有后世追述，时间轴以虚线淡化处理，不作为信史。",
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷一·五帝本纪",
+      "quote": "黄帝者，少典之子，姓公孙，名曰轩辕。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["年代无考；《史记》所记为战国秦汉间的追述。"]
+}

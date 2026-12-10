@@ -1,0 +1,57 @@
+{
+  "id": "qin-great-wall",
+  "regime_id": "qin",
+  "title": "北逐匈奴，筑长城",
+  "type": "battle",
+  "date": {
+    "year_ce": -214,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "始皇三十三年（公元前 214 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yinshan-qin"],
+  "parties": {
+    "primary_party": "qin-shi-huang",
+    "participants": []
+  },
+  "summary": "秦始皇使蒙恬将三十万众北逐戎狄，收河南，筑长城起临洮至辽东。",
+  "claims": [
+    {
+      "claim_text": "秦始皇使蒙恬将三十万众北逐戎狄，收河南，筑长城起临洮至辽东。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷八十八·蒙恬列传",
+          "quote": "秦已并天下，乃使蒙恬将三十万众北逐戎狄，收河南。筑长城，因地形，用制险塞，起临洮，至辽东，延袤万馀里。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7088",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷八十八·蒙恬列传",
+      "quote": "秦已并天下，乃使蒙恬将三十万众北逐戎狄，收河南。筑长城，因地形，用制险塞，起临洮，至辽东，延袤万馀里。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7088",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

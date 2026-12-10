@@ -1,0 +1,207 @@
+{
+  "id": "huang-di",
+  "name": "黄帝",
+  "name_en": "Yellow Emperor",
+  "sort_name": "黄帝",
+  "aliases": ["轩辕", "轩辕氏", "有熊氏"],
+  "names": {
+    "family": "公孙",
+    "given": "轩辕",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": null,
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "legendary-era",
+  "roles": [
+    {
+      "regime_id": "legendary-era",
+      "title_type": "emperor",
+      "title": "黄帝",
+      "start": null,
+      "end": null,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷一·五帝本纪",
+          "quote": "而诸侯咸尊轩辕为天子，代神农氏，是为黄帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "传说时代，生卒年无考",
+      "note": "传说人物，无可靠生卒年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷一·五帝本纪",
+        "quote": "黄帝者，少典之子，姓公孙，名曰轩辕。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7001",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "传说时代，年代无考",
+      "note": "传说黄帝崩后葬桥山。"
+    },
+    "place_id": "qiaoshan-legendary",
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷一·五帝本纪",
+        "quote": "黄帝崩，葬桥山。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7001",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "qiaoshan-legendary",
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷一·五帝本纪",
+        "quote": "黄帝崩，葬桥山。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7001",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "少典之子，姓公孙，名轩辕",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷一·五帝本纪",
+          "quote": "黄帝者，少典之子，姓公孙，名曰轩辕。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "时代",
+      "value": "传说时代（非信史）",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷一·五帝本纪",
+          "quote": "黄帝者，少典之子，姓公孙，名曰轩辕。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "葬地",
+      "value": "桥山",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷一·五帝本纪",
+          "quote": "黄帝崩，葬桥山。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["huangdi-banquan", "huangdi-zhuolu", "huangdi-accession", "huangdi-tour", "huangdi-death", "huangdi-sons"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "少典",
+      "note": "《史记》称黄帝为少典之子。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷一·五帝本纪",
+          "quote": "黄帝者，少典之子，姓公孙，名曰轩辕。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "昌意",
+      "note": "黄帝正妃嫘祖生玄嚣、昌意。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷一·五帝本纪",
+          "quote": "黄帝者，少典之子，姓公孙，名曰轩辕。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "传说人物，无同时代画像；后世所绘均为想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [
+    {
+      "author": "徐旭生",
+      "title": "中国古史的传说时代",
+      "publisher": "科学出版社",
+      "year": 1960,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "讨论三皇五帝传说与古史辨，不作史实认定。"
+    }
+  ],
+  "confidence": "low",
+  "confidence_reason": "传说时代，仅有后世追述，无当时文字佐证",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["年代、地名均属传说系统，页面按“非信史”标注。"]
+}

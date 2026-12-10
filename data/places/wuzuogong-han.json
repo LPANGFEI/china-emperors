@@ -1,0 +1,30 @@
+{
+  "id": "wuzuogong-han",
+  "name": "五柞宫",
+  "aliases": ["盩厔五柞宫"],
+  "modern_name": "陕西省西安市周至县",
+  "modern_coords": {
+    "lat": 34.06,
+    "lng": 108.45
+  },
+  "coords": {
+    "lat": 34.06,
+    "lng": 108.45
+  },
+  "precision": "approx",
+  "kind": "death",
+  "period": "西汉",
+  "regime_ids": ["western-han"],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷六·武帝纪",
+      "quote": "二年春正月，朝诸侯王于甘泉宫，赐宗室。二月，行幸盩厔五柞宫。……丁卯，帝崩于五柞宫，入殡于未央宫前殿。三月甲申，葬茂陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "汉武帝崩于五柞宫。"
+}

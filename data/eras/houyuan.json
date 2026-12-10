@@ -1,0 +1,19 @@
+{
+  "id": "houyuan",
+  "name": "后元",
+  "regime_id": "western-han",
+  "ruler_ids": ["han-wu-di"],
+  "start": {
+    "year_ce": -88,
+    "month": null,
+    "day": null,
+    "display": "公元 88 年"
+  },
+  "end": {
+    "year_ce": -87,
+    "month": null,
+    "day": null,
+    "display": "公元 87 年"
+  },
+  "note": "年号起讫按通行纪年；具体改元月日待补。"
+}

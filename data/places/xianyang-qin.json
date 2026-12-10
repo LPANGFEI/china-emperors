@@ -1,0 +1,30 @@
+{
+  "id": "xianyang-qin",
+  "name": "咸阳",
+  "aliases": ["秦都咸阳"],
+  "modern_name": "陕西省咸阳市",
+  "modern_coords": {
+    "lat": 34.33,
+    "lng": 108.71
+  },
+  "coords": {
+    "lat": 34.33,
+    "lng": 108.71
+  },
+  "precision": "exact",
+  "kind": "capital",
+  "period": "秦",
+  "regime_ids": ["qin"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷六·秦始皇本纪",
+      "quote": "分天下以为三十六郡，郡置守、尉、监。……一法度衡石丈尺。车同轨。书同文字。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "秦都咸阳故城遗址。"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "song-accession",
+  "regime_id": "northern-song",
+  "title": "建宋改元",
+  "type": "other",
+  "date": {
+    "year_ce": 960,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "jianlong",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "建隆元年正月（公元 960 年）"
+  },
+  "end_date": null,
+  "location_ids": ["bianjing-song"],
+  "parties": {
+    "primary_party": "song-taizu",
+    "participants": []
+  },
+  "summary": "赵匡胤即位，大赦改元，定国号为宋。",
+  "claims": [
+    {
+      "claim_text": "赵匡胤即位，大赦改元，定国号为宋。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷一·太祖本纪一",
+          "quote": "建隆元年春正月乙巳，大赦，改元，定有天下之号曰宋。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷一·太祖本纪一",
+      "quote": "建隆元年春正月乙巳，大赦，改元，定有天下之号曰宋。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

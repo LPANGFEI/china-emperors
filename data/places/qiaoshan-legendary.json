@@ -1,0 +1,30 @@
+{
+  "id": "qiaoshan-legendary",
+  "name": "桥山",
+  "aliases": ["桥陵"],
+  "modern_name": "陕西省延安市黄陵县",
+  "modern_coords": {
+    "lat": 35.58,
+    "lng": 109.26
+  },
+  "coords": {
+    "lat": 35.58,
+    "lng": 109.26
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "传说时代",
+  "regime_ids": ["legendary-era"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷一·五帝本纪",
+      "quote": "黄帝崩，葬桥山。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "黄帝陵所在，历代祭祀不绝；具体葬处属传说。"
+}

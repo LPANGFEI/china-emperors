@@ -1,0 +1,4 @@
+{
+  "description": "“只看主要王朝”白名单（决策第 28 条）；十六国、十国等不在此列",
+  "regime_ids": ["legendary-era", "qin", "western-han", "tang", "northern-song", "yuan", "ming", "qing"]
+}

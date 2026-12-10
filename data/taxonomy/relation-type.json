@@ -1,0 +1,15 @@
+{
+  "description": "关系图谱边类型（决策第 32 条）",
+  "values": [
+    "father",
+    "mother",
+    "spouse",
+    "child",
+    "sibling",
+    "adopted",
+    "succeeded",
+    "usurped",
+    "abdicated_to",
+    "marriage_alliance"
+  ]
+}

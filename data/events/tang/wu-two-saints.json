@@ -1,0 +1,57 @@
+{
+  "id": "wu-two-saints",
+  "regime_id": "tang",
+  "title": "二圣临朝",
+  "type": "other",
+  "date": {
+    "year_ce": 660,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "显庆五年（公元 660 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "wu-zetian",
+    "participants": []
+  },
+  "summary": "高宗多苦风疾，百司表奏多委武后详决，内外称为“二圣”。",
+  "claims": [
+    {
+      "claim_text": "高宗多苦风疾，百司表奏多委武后详决，内外称为“二圣”。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷六·则天皇后本纪",
+          "quote": "帝自显庆已后，多苦风疾，百司表奏，皆委天后详决。自此内辅国政数十年，威势与帝无异，当时称为“二圣”。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷六·则天皇后本纪",
+      "quote": "帝自显庆已后，多苦风疾，百司表奏，皆委天后详决。自此内辅国政数十年，威势与帝无异，当时称为“二圣”。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "“显庆已后”为时段描述，年份取约数",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["具体起始年无明确记载，此处取显庆末年为约数。"]
+}

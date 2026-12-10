@@ -1,0 +1,57 @@
+{
+  "id": "genghis-west",
+  "regime_id": "mongol-empire",
+  "title": "西征花剌子模",
+  "type": "battle",
+  "date": {
+    "year_ce": 1219,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太祖十四年（公元 1219 年）"
+  },
+  "end_date": null,
+  "location_ids": ["otrar-mongol"],
+  "parties": {
+    "primary_party": "genghis-khan",
+    "participants": []
+  },
+  "summary": "西域杀蒙古使者，成吉思汗率师亲征，取讹答剌城。",
+  "claims": [
+    {
+      "claim_text": "西域杀蒙古使者，成吉思汗率师亲征，取讹答剌城。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷一·太祖本纪",
+          "quote": "十四年己卯春，张柔败武仙，降祁阳、曲阳、中山等城。夏六月，西域杀使者，帝率师亲征，取讹答剌城，擒其酋哈只儿只兰秃。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "元史",
+      "chapter": "卷一·太祖本纪",
+      "quote": "十四年己卯春，张柔败武仙，降祁阳、曲阳、中山等城。夏六月，西域杀使者，帝率师亲征，取讹答剌城，擒其酋哈只儿只兰秃。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

@@ -11,3 +11,5 @@ dist/
 coverage/
 .idea/
 .vscode/
+site/src/data/db.json
+.pagefind/

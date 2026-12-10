@@ -1,0 +1,13 @@
+{
+  "description": "事件子类（决策第 22、30 条共用）",
+  "values": [
+    { "id": "battle", "label": "战役" },
+    { "id": "coup", "label": "政变" },
+    { "id": "treaty", "label": "盟约" },
+    { "id": "reform", "label": "改革" },
+    { "id": "tour", "label": "巡幸" },
+    { "id": "sacrifice", "label": "祭祀" },
+    { "id": "exile", "label": "流亡" },
+    { "id": "other", "label": "其他" }
+  ]
+}

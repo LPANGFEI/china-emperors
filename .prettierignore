@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+site/src/data/db.json
+public/geo/
+package-lock.json
+.gitattributes
+.gitignore
+docs/DECISIONS.md

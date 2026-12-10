@@ -1,0 +1,30 @@
+{
+  "id": "shaqiu-qin",
+  "name": "沙丘",
+  "aliases": ["沙丘平台"],
+  "modern_name": "河北省邢台市广宗县",
+  "modern_coords": {
+    "lat": 37.07,
+    "lng": 115.14
+  },
+  "coords": {
+    "lat": 37.07,
+    "lng": 115.14
+  },
+  "precision": "approx",
+  "kind": "death",
+  "period": "秦",
+  "regime_ids": ["qin"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷六·秦始皇本纪",
+      "quote": "七月丙寅，始皇崩于沙丘平台。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "秦始皇崩于沙丘平台，今地取通行定位。"
+}

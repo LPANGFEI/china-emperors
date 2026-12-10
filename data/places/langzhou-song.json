@@ -1,0 +1,30 @@
+{
+  "id": "langzhou-song",
+  "name": "朗州",
+  "aliases": ["常德"],
+  "modern_name": "湖南省常德市",
+  "modern_coords": {
+    "lat": 29.03,
+    "lng": 111.7
+  },
+  "coords": {
+    "lat": 29.03,
+    "lng": 111.7
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "北宋",
+  "regime_ids": ["northern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷一·太祖本纪一",
+      "quote": "壬申，高继冲籍其钱帛刍粟来上。……戊寅，慕容延钊破三江口，下岳州，克复朗州，湖南平。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "湖南平定时的朗州。"
+}

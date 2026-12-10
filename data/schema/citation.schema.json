@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://china-emperors.dev/schema/citation.schema.json",
+  "title": "Citation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["work", "chapter", "quote", "link", "edition", "source_type"],
+  "properties": {
+    "work": { "type": "string", "minLength": 1 },
+    "chapter": { "type": "string", "minLength": 1 },
+    "quote": { "type": "string", "minLength": 1, "maxLength": 1000 },
+    "link": { "type": "string", "format": "uri" },
+    "edition": { "type": "string", "minLength": 1 },
+    "source_type": {
+      "enum": [
+        "official_history",
+        "chronicle",
+        "court_record",
+        "pre_qin_text",
+        "archaeology",
+        "archive",
+        "gazetteer",
+        "literary_collection",
+        "institutional",
+        "misc",
+        "external"
+      ]
+    },
+    "secondary": { "type": "boolean" },
+    "note": { "type": "string" }
+  }
+}

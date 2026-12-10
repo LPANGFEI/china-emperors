@@ -1,0 +1,28 @@
+---
+import { SOURCE_TYPES } from "../lib/labels.js";
+
+const { sources = [] } = Astro.props;
+---
+
+<ul class="citations">
+  {
+    sources.map((source) => (
+      <li class="citation">
+        <blockquote>{source.quote}</blockquote>
+        <div class="src">
+          《{source.work}》{source.chapter} · {source.edition}
+          {source.source_type ? <span> · {SOURCE_TYPES[source.source_type] ?? source.source_type}</span> : null}
+          {source.link ? (
+            <>
+              {" · "}
+              <a href={source.link} rel="noopener noreferrer">
+                查看原文
+              </a>
+            </>
+          ) : null}
+          {source.note ? <div class="note">{source.note}</div> : null}
+        </div>
+      </li>
+    ))
+  }
+</ul>

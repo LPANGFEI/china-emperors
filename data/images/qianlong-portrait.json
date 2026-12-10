@@ -1,0 +1,22 @@
+{
+  "id": "qianlong-portrait",
+  "person_id": "qianlong",
+  "title": "清高宗乾隆帝朝服像",
+  "kind": "portrait",
+  "reliability": "contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B8%85%E9%AB%98%E5%AE%97%E4%B9%BE%E9%9A%86%E5%B8%9D%E6%9C%9D%E6%9C%8D%E5%83%8F.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "郎世宁（Giuseppe Castiglione）绘，故宫博物院藏",
+  "date": "1736 年",
+  "collection": "故宫博物院",
+  "note": "乾隆帝朝服像。",
+  "file": {
+    "path": "/images/qianlong.webp",
+    "width": 1167,
+    "height": 1600,
+    "bytes": 307392,
+    "sha256": "8c4372e1d1b651197bf51e808dec0191e80fd852c98cbfd3599045901236bec7",
+    "format": "webp"
+  }
+}

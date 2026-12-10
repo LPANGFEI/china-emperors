@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://china-emperors.dev/schema/person.schema.json",
+  "title": "Person",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "name_en",
+    "sort_name",
+    "aliases",
+    "names",
+    "temple_name",
+    "posthumous_name",
+    "regnal_names",
+    "honorific",
+    "tomb_name",
+    "taboo",
+    "title_type",
+    "regime_id",
+    "roles",
+    "birth",
+    "death",
+    "burial",
+    "profile",
+    "events",
+    "relations",
+    "images",
+    "image_status",
+    "image_note",
+    "evaluations",
+    "further_reading",
+    "confidence",
+    "confidence_reason",
+    "review_status",
+    "verified_by",
+    "verified_date",
+    "self_verified",
+    "notes"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "name": { "type": "string", "minLength": 1 },
+    "name_en": { "type": "string", "minLength": 1 },
+    "sort_name": { "type": "string", "minLength": 1 },
+    "aliases": { "type": "array", "items": { "type": "string" } },
+    "names": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["family", "given", "style"],
+      "properties": {
+        "family": { "type": ["string", "null"] },
+        "given": { "type": ["string", "null"] },
+        "style": { "type": ["string", "null"] }
+      }
+    },
+    "temple_name": { "type": ["string", "null"] },
+    "posthumous_name": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["full", "short"],
+          "properties": {
+            "full": { "type": "string" },
+            "short": { "type": "string" }
+          }
+        },
+        { "type": "null" }
+      ]
+    },
+    "regnal_names": { "type": "array", "items": { "type": "string" } },
+    "honorific": { "type": ["string", "null"] },
+    "tomb_name": { "type": ["string", "null"] },
+    "taboo": { "type": "array", "items": { "type": "string" } },
+    "title_type": { "enum": ["emperor", "king", "duke", "khan", "chanyu", "tsenpo"] },
+    "regime_id": { "type": "string" },
+    "roles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["regime_id", "title_type", "title", "start", "end", "posthumous", "reigned", "era_ids", "sources"],
+        "properties": {
+          "regime_id": { "type": "string" },
+          "title_type": { "enum": ["emperor", "king", "duke", "khan", "chanyu", "tsenpo"] },
+          "title": { "type": "string", "minLength": 1 },
+          "start": { "type": ["integer", "null"] },
+          "end": { "type": ["integer", "null"] },
+          "posthumous": { "type": "boolean" },
+          "reigned": { "type": "boolean" },
+          "era_ids": { "type": "array", "items": { "type": "string" } },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "citation.schema.json" }
+          }
+        }
+      }
+    },
+    "birth": { "$ref": "#/$defs/lifeEvent" },
+    "death": { "$ref": "#/$defs/lifeEvent" },
+    "burial": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["place_id", "sources"],
+      "properties": {
+        "place_id": { "type": ["string", "null"] },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "citation.schema.json" }
+        }
+      }
+    },
+    "profile": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "value", "sources"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1 },
+          "value": { "type": "string", "minLength": 1 },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "citation.schema.json" }
+          }
+        }
+      }
+    },
+    "events": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type", "person_id", "person_name", "note", "sources"],
+        "properties": {
+          "type": {
+            "enum": [
+              "father",
+              "mother",
+              "spouse",
+              "child",
+              "sibling",
+              "adopted",
+              "succeeded",
+              "usurped",
+              "abdicated_to",
+              "marriage_alliance"
+            ]
+          },
+          "person_id": { "type": ["string", "null"] },
+          "person_name": { "type": "string" },
+          "note": { "type": ["string", "null"] },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "citation.schema.json" }
+          }
+        }
+      }
+    },
+    "images": { "type": "array", "items": { "type": "string" } },
+    "image_status": { "enum": ["available", "no_reliable_portrait"] },
+    "image_note": { "type": "string" },
+    "evaluations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["evaluator", "type", "quote", "source"],
+        "properties": {
+          "evaluator": { "type": "string" },
+          "type": { "enum": ["contemporary", "later"] },
+          "quote": { "type": "string" },
+          "source": { "$ref": "citation.schema.json" }
+        }
+      }
+    },
+    "further_reading": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["author", "title", "publisher", "year", "isbn", "doi", "link", "note"],
+        "properties": {
+          "author": { "type": "string" },
+          "title": { "type": "string" },
+          "publisher": { "type": "string" },
+          "year": { "type": ["integer", "null"] },
+          "isbn": { "type": "string" },
+          "doi": { "type": "string" },
+          "link": { "type": "string" },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "confidence": { "enum": ["high", "medium", "low"] },
+    "confidence_reason": { "type": "string", "minLength": 1 },
+    "review_status": { "enum": ["verified", "pending", "disputed"] },
+    "verified_by": { "type": ["string", "null"] },
+    "verified_date": { "type": ["string", "null"], "format": "date" },
+    "self_verified": { "type": "boolean" },
+    "notes": { "type": "array", "items": { "type": "string" } }
+  },
+  "$defs": {
+    "lifeEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["date", "place_id", "sources"],
+      "properties": {
+        "date": { "$ref": "event.schema.json#/$defs/date" },
+        "place_id": { "type": ["string", "null"] },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "citation.schema.json" }
+        }
+      }
+    }
+  }
+}

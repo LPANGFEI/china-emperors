@@ -1,0 +1,59 @@
+{
+  "id": "kangxi-nerchinsk",
+  "regime_id": "qing",
+  "title": "尼布楚定界",
+  "type": "treaty",
+  "date": {
+    "year_ce": 1689,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "kangxi",
+    "era_year": 28,
+    "ganzhi": null,
+    "display": "康熙二十八年（公元 1689 年）"
+  },
+  "end_date": null,
+  "location_ids": ["nerchinsk-qing"],
+  "parties": {
+    "primary_party": "kangxi",
+    "participants": []
+  },
+  "summary": "康熙帝命索额图等赴尼布楚，与俄罗斯定边界。",
+  "claims": [
+    {
+      "claim_text": "康熙帝命索额图等赴尼布楚，与俄罗斯定边界。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷七·圣祖本纪二",
+          "quote": "夏四月乙亥朔，上制孔子赞序及颜、曾、思、孟四赞，颁于学宫。壬辰，覆命索额图等赴尼布楚，与鄂罗斯定边界。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B77",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷七·圣祖本纪二",
+      "quote": "夏四月乙亥朔，上制孔子赞序及颜、曾、思、孟四赞，颁于学宫。壬辰，覆命索额图等赴尼布楚，与鄂罗斯定边界。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B77",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

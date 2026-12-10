@@ -1,0 +1,59 @@
+{
+  "id": "qianlong-abdication",
+  "regime_id": "qing",
+  "title": "传位嘉庆",
+  "type": "other",
+  "date": {
+    "year_ce": 1796,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "嘉庆元年正月（公元 1796 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "qianlong",
+    "participants": []
+  },
+  "summary": "举行授受大典，乾隆帝立皇太子为皇帝，自为太上皇帝，军国重务仍奏闻裁决。",
+  "claims": [
+    {
+      "claim_text": "举行授受大典，乾隆帝立皇太子为皇帝，自为太上皇帝，军国重务仍奏闻裁决。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十五·高宗本纪六",
+          "quote": "嘉庆元年正月戊申朔，举行授受大典，立皇太子为皇帝。尊上为太上皇帝，军国重务仍奏闻，秉训裁决，大事降旨敕。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B715",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷十五·高宗本纪六",
+      "quote": "嘉庆元年正月戊申朔，举行授受大典，立皇太子为皇帝。尊上为太上皇帝，军国重务仍奏闻，秉训裁决，大事降旨敕。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B715",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

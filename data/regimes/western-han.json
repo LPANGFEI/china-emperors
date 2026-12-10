@@ -1,0 +1,25 @@
+{
+  "id": "western-han",
+  "name": "西汉",
+  "full_name": "西汉",
+  "sort": 2,
+  "start_year": -202,
+  "end_year": 8,
+  "status": "active",
+  "render": true,
+  "color": "#8c3b2e",
+  "capital_ids": ["changan-han"],
+  "person_ids": ["han-wu-di"],
+  "description": "刘邦建立的王朝，都长安；汉武帝在位期间疆域与制度影响深远。",
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷六·武帝纪",
+      "quote": "孝武皇帝，景帝中子也，母曰王美人。年四岁立为胶东王。七岁为皇太子，母为皇后。十六岁，后三年正月，景帝崩。甲子，太子即皇帝位",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B1%89%E4%B9%A6/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,59 @@
+{
+  "id": "kangxi-aobai",
+  "regime_id": "qing",
+  "title": "擒鳌拜",
+  "type": "coup",
+  "date": {
+    "year_ce": 1669,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "kangxi",
+    "era_year": 8,
+    "ganzhi": null,
+    "display": "康熙八年（公元 1669 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "kangxi",
+    "participants": []
+  },
+  "summary": "康熙帝以侍卫扑击之戏擒辅臣鳌拜，交廷鞫治罪。",
+  "claims": [
+    {
+      "claim_text": "康熙帝以侍卫扑击之戏擒辅臣鳌拜，交廷鞫治罪。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷六·圣祖本纪一",
+          "quote": "戊申，诏逮辅臣鳌拜交廷鞫。上久悉鳌拜专横乱政，特虑其多力难制，乃选侍卫、拜唐阿年少有力者为扑击之戏。是日，鳌拜入见，即令侍卫等掊而絷之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷六·圣祖本纪一",
+      "quote": "戊申，诏逮辅臣鳌拜交廷鞫。上久悉鳌拜专横乱政，特虑其多力难制，乃选侍卫、拜唐阿年少有力者为扑击之戏。是日，鳌拜入见，即令侍卫等掊而絷之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "qianlong-siku",
+  "regime_id": "qing",
+  "title": "开四库全书馆",
+  "type": "reform",
+  "date": {
+    "year_ce": 1773,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "qianlong",
+    "era_year": 38,
+    "ganzhi": null,
+    "display": "乾隆三十八年（公元 1773 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "qianlong",
+    "participants": []
+  },
+  "summary": "乾隆帝命刘统勋等充办理四库全书总裁，开馆编纂《四库全书》。",
+  "claims": [
+    {
+      "claim_text": "乾隆帝命刘统勋等充办理四库全书总裁，开馆编纂《四库全书》。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十三·高宗本纪四",
+          "quote": "闰三月己巳，以扎拉丰阿为御前大臣。命刘统勋等充办理四库全书总裁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B713",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷十三·高宗本纪四",
+      "quote": "闰三月己巳，以扎拉丰阿为御前大臣。命刘统勋等充办理四库全书总裁。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B713",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

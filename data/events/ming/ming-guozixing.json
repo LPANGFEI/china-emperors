@@ -1,0 +1,57 @@
+{
+  "id": "ming-guozixing",
+  "regime_id": "ming",
+  "title": "投郭子兴",
+  "type": "other",
+  "date": {
+    "year_ce": 1352,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "至正十二年（公元 1352 年）"
+  },
+  "end_date": null,
+  "location_ids": ["haozhou-ming"],
+  "parties": {
+    "primary_party": "zhu-yuanzhang",
+    "participants": []
+  },
+  "summary": "朱元璋入濠州见郭子兴，被留为亲兵，战辄胜，娶郭子兴所抚马公女。",
+  "claims": [
+    {
+      "claim_text": "朱元璋入濠州见郭子兴，被留为亲兵，战辄胜，娶郭子兴所抚马公女。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷一·太祖本纪一",
+          "quote": "太祖时年二十五，谋避兵，卜于神，去留皆不吉。……遂以闰三月甲戌朔入濠见子兴。子兴奇其状貌，留为亲兵。战辄胜。遂妻以所抚马公女，即高皇后也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷一·太祖本纪一",
+      "quote": "太祖时年二十五，谋避兵，卜于神，去留皆不吉。……遂以闰三月甲戌朔入濠见子兴。子兴奇其状貌，留为亲兵。战辄胜。遂妻以所抚马公女，即高皇后也。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "zhuolu-legendary",
+  "name": "涿鹿",
+  "aliases": ["涿鹿之野"],
+  "modern_name": "河北省张家口市涿鹿县",
+  "modern_coords": {
+    "lat": 40.38,
+    "lng": 115.21
+  },
+  "coords": {
+    "lat": 40.38,
+    "lng": 115.21
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "传说时代",
+  "regime_ids": ["legendary-era"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷一·五帝本纪",
+      "quote": "蚩尤作乱，不用帝命。于是黄帝乃征师诸侯，与蚩尤战于涿鹿之野，遂禽杀蚩尤。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "传说地名，今地定位取通行说法。"
+}
