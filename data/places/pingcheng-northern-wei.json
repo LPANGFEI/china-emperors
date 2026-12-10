@@ -1,0 +1,24 @@
+{
+  "id": "pingcheng-northern-wei",
+  "name": "平城",
+  "aliases": ["平城紫宫"],
+  "modern_name": "山西省大同市",
+  "modern_coords": { "lat": 40.08, "lng": 113.3 },
+  "coords": { "lat": 40.08, "lng": 113.3 },
+  "precision": "approx",
+  "kind": "birth",
+  "period": "北魏",
+  "regime_ids": ["northern-wei"],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷七上·高祖纪上",
+      "quote": "孝文皇帝，讳宏，显祖献文皇帝之长子，母曰李夫人。皇兴元年八月戊申，生于平城紫宫",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "北魏旧都。"
+}

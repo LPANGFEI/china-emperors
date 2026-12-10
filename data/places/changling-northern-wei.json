@@ -1,0 +1,24 @@
+{
+  "id": "changling-northern-wei",
+  "name": "长陵",
+  "aliases": ["魏孝文帝长陵"],
+  "modern_name": "河南省洛阳市孟津区一带",
+  "modern_coords": { "lat": 34.79, "lng": 112.47 },
+  "coords": { "lat": 34.79, "lng": 112.47 },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "北魏",
+  "regime_ids": ["northern-wei"],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷七下·高祖纪下",
+      "quote": "五月丙申，葬长陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "孝文帝陵，在今洛阳孟津一带。"
+}

@@ -393,6 +393,22 @@ const REQUIRED_PEOPLE = [
   "zhu-yuanzhang",
   "kangxi",
   "qianlong",
+  "shang-tang",
+  "zhou-wu-wang",
+  "cao-cao",
+  "yeli-abaoji",
+  "han-gaozu",
+  "guangwu-di",
+  "jin-wudi",
+  "sui-wendi",
+  "xiaowen-di",
+  "tang-xuanzong",
+  "zhou-shizong",
+  "song-gaozong",
+  "jin-taizu",
+  "yuan-shizu",
+  "ming-shenzong",
+  "wang-mang",
 ];
 let citedEvents = 0;
 let totalEventSources = 0;
@@ -445,7 +461,7 @@ const counts = {
 console.log(
   `数据：${counts.people} 人 / ${counts.events} 事件 / ${counts.regimes} 政权 / ${counts.places} 地点 / ${counts.eras} 年号 / ${counts.images} 图`
 );
-console.log(`v0.1 覆盖：10 位人物共 ${citedEvents} 条带引文事件（${totalEventSources} 条引文）`);
+console.log(`覆盖：${REQUIRED_PEOPLE.length} 位人物共 ${citedEvents} 条带引文事件（${totalEventSources} 条引文）`);
 
 if (warnings.length > 0) {
   console.log(`\n警告 ${warnings.length} 条：`);

@@ -1,0 +1,54 @@
+{
+  "id": "guangwu-qibing",
+  "regime_id": "eastern-han",
+  "title": "起兵舂陵",
+  "type": "other",
+  "date": {
+    "year_ce": 22,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "地皇三年（公元 22 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": { "primary_party": "guangwu-di", "participants": [] },
+  "summary": "光武将宾客还舂陵，时其兄伯升已会众起兵。",
+  "claims": [
+    {
+      "claim_text": "刘秀与兄刘縯在舂陵起兵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷一上·光武帝纪上",
+          "quote": "光武遂将宾客还舂陵。时伯升已会众起兵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷一上·光武帝纪上",
+      "quote": "光武遂将宾客还舂陵。时伯升已会众起兵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《后汉书·光武帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

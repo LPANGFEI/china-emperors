@@ -1,0 +1,25 @@
+{
+  "id": "xin",
+  "name": "新",
+  "full_name": "新朝",
+  "sort": 5,
+  "start_year": 9,
+  "end_year": 23,
+  "status": "active",
+  "render": true,
+  "color": "#6e4a3a",
+  "capital_ids": [],
+  "person_ids": ["wang-mang"],
+  "description": "王莽代汉建立的新朝，都常安（长安），行王田等改制，地皇四年亡。",
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷九十九中·王莽传中",
+      "quote": "始建国元年正月朔，莽帅公侯卿士奉皇太后玺韨，上太皇太后，顺符命，去汉号焉。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7099%E4%B8%AD",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["都城为常安（即长安），本表未单列都城地点条目。"]
+}

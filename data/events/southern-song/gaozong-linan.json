@@ -1,0 +1,54 @@
+{
+  "id": "gaozong-linan",
+  "regime_id": "southern-song",
+  "title": "至临安",
+  "type": "other",
+  "date": {
+    "year_ce": 1138,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "shaoxing",
+    "era_year": 8,
+    "ganzhi": null,
+    "display": "绍兴八年（公元 1138 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song"],
+  "parties": { "primary_party": "song-gaozong", "participants": [] },
+  "summary": "高宗至临安，临安成为南宋行在。",
+  "claims": [
+    {
+      "claim_text": "绍兴八年，高宗至临安。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "戊寅，帝至临安。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "戊寅，帝至临安。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["临安为行在，非正式都城。"]
+}

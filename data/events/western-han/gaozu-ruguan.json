@@ -1,0 +1,70 @@
+{
+  "id": "gaozu-ruguan",
+  "regime_id": "western-han",
+  "title": "入关受降，约法三章",
+  "type": "other",
+  "date": {
+    "year_ce": -206,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "汉元年十月（公元前 206 年）"
+  },
+  "end_date": null,
+  "location_ids": ["bashang-han"],
+  "parties": { "primary_party": "han-gaozu", "participants": [] },
+  "summary": "沛公先诸侯至霸上，秦王子婴出降；刘邦与父老约法三章。",
+  "claims": [
+    {
+      "claim_text": "刘邦入关至霸上，子婴出降；与秦父老约法三章。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷八·高祖本纪",
+          "quote": "汉元年十月，沛公兵遂先诸侯至霸上。秦王子婴素车白马，系颈以组，封皇帝玺符节，降轵道旁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷八·高祖本纪",
+          "quote": "与父老约，法三章耳：杀人者死，伤人及盗抵罪。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷八·高祖本纪",
+      "quote": "汉元年十月，沛公兵遂先诸侯至霸上。秦王子婴素车白马，系颈以组，封皇帝玺符节，降轵道旁。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷八·高祖本纪",
+      "quote": "与父老约，法三章耳：杀人者死，伤人及盗抵罪。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《史记·高祖本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

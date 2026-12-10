@@ -1,0 +1,24 @@
+{
+  "id": "xu-wei",
+  "name": "许",
+  "aliases": ["许都", "许昌"],
+  "modern_name": "河南省许昌市",
+  "modern_coords": { "lat": 34.04, "lng": 113.85 },
+  "coords": { "lat": 34.04, "lng": 113.85 },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "东汉末",
+  "regime_ids": ["wei"],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷一·魏书·武帝纪",
+      "quote": "洛阳残破，董昭等劝太祖都许。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "建安元年曹操迎献帝都许，许为当时汉廷所在。"
+}

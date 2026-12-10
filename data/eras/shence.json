@@ -1,0 +1,19 @@
+{
+  "id": "shence",
+  "name": "神册",
+  "regime_id": "liao",
+  "ruler_ids": ["yeli-abaoji"],
+  "start": {
+    "year_ce": 916,
+    "month": 2,
+    "day": null,
+    "display": "公元 916 年（神册元年二月）"
+  },
+  "end": {
+    "year_ce": 921,
+    "month": null,
+    "day": null,
+    "display": "公元 921 年"
+  },
+  "note": "太祖称帝建元；次年（922）改元神赞。起讫按通行纪年。"
+}

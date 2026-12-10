@@ -1,0 +1,54 @@
+{
+  "id": "xuanzong-anshi",
+  "regime_id": "tang",
+  "title": "安禄山起兵范阳",
+  "type": "battle",
+  "date": {
+    "year_ce": 755,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tianbao",
+    "era_year": 14,
+    "ganzhi": null,
+    "display": "天宝十四载十一月（公元 755 年）"
+  },
+  "end_date": null,
+  "location_ids": ["fanyang-tang"],
+  "parties": { "primary_party": "tang-xuanzong", "participants": [] },
+  "summary": "范阳节度使安禄山以诛杨国忠为名，率蕃汉之兵自幽州南下。",
+  "claims": [
+    {
+      "claim_text": "安禄山自范阳起兵，以诛杨国忠为名。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷九·玄宗纪下",
+          "quote": "丙寅，范阳节度使安禄山率蕃、汉之兵十馀万，自幽州南向诣阙，以诛杨国忠为名",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷九·玄宗纪下",
+      "quote": "丙寅，范阳节度使安禄山率蕃、汉之兵十馀万，自幽州南向诣阙，以诛杨国忠为名",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书·玄宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

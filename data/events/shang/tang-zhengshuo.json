@@ -1,0 +1,55 @@
+{
+  "id": "tang-zhengshuo",
+  "regime_id": "shang",
+  "title": "改正朔，易服色",
+  "type": "reform",
+  "date": {
+    "year_ce": -1600,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "约公元前 1600 年（换算近似）",
+    "note": "夏商之际绝对年代取通行约数，非原始纪年。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": { "primary_party": "shang-tang", "participants": [] },
+  "summary": "汤胜夏后改正朔、易服色，尚白色，朝会以昼。",
+  "claims": [
+    {
+      "claim_text": "汤改正朔，易服色，上白，朝会以昼。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三·殷本纪",
+          "quote": "汤乃改正朔，易服色，上白，朝会以昼。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三·殷本纪",
+      "quote": "汤乃改正朔，易服色，上白，朝会以昼。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记·殷本纪》记载；绝对年代为约数",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

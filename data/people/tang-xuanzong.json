@@ -1,0 +1,223 @@
+{
+  "id": "tang-xuanzong",
+  "name": "唐玄宗",
+  "name_en": "Emperor Xuanzong of Tang",
+  "sort_name": "唐玄宗",
+  "aliases": ["李隆基", "唐明皇", "玄宗"],
+  "names": { "family": "李", "given": "隆基", "style": null },
+  "temple_name": "玄宗",
+  "posthumous_name": { "full": "至道大圣大明孝皇帝", "short": "唐玄宗" },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": "泰陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "tang",
+  "roles": [
+    {
+      "regime_id": "tang",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 712,
+      "end": 756,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["kaiyuan", "tianbao"],
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷八·玄宗纪上",
+          "quote": "睿宗曰：“吾因汝功业得宗社。今帝座有眚，思欲逊避，唯圣德大勋，始转祸为福。易位于汝，吾知晚矣。”上始居武德殿视事",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 685,
+      "month": 8,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "垂拱元年八月戊寅（公元 685 年）"
+    },
+    "place_id": "luoyang-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷八·玄宗纪上",
+        "quote": "玄宗至道大圣大明孝皇帝讳隆基，睿宗第三子也，母曰昭成顺圣皇后窦氏。垂拱元年秋八月戊寅，生于东都。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 762,
+      "month": 4,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "上元二年四月甲寅（公元 762 年）",
+      "note": "《旧唐书》纪作“上元二年”；按干支甲寅当宝应元年（762）四月。"
+    },
+    "place_id": "changan-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷九·玄宗纪下",
+        "quote": "上元二年四月甲寅，崩于神龙殿，时年七十八。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "tailing-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷九·玄宗纪下",
+        "quote": "以广德元年三月辛酉葬于泰陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "睿宗第三子，名隆基",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷八·玄宗纪上",
+          "quote": "玄宗至道大圣大明孝皇帝讳隆基，睿宗第三子也，母曰昭成顺圣皇后窦氏。垂拱元年秋八月戊寅，生于东都。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "唐隆政变",
+      "value": "诛韦后及其党，拥立睿宗",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷八·玄宗纪上",
+          "quote": "韦庶人惶惑走入飞骑营，为乱兵所害。于是分遣诛韦氏之党，比明，内外讨捕，皆斩之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "封禅",
+      "value": "开元十三年东封泰山",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷八·玄宗纪上",
+          "quote": "辛酉，东封泰山，发自东都。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "幸蜀",
+      "value": "天宝十五载幸蜀，称太上皇",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷九·玄宗纪下",
+          "quote": "丁酉，上用灵武册称上皇，诏称诰。己亥，上皇临轩册肃宗",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "xuanzong-tanglong",
+    "xuanzong-jiwei",
+    "xuanzong-fengshan",
+    "xuanzong-anshi",
+    "xuanzong-xingshu",
+    "xuanzong-death"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "李旦（唐睿宗）",
+      "note": "《旧唐书》称玄宗为睿宗第三子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷八·玄宗纪上",
+          "quote": "玄宗至道大圣大明孝皇帝讳隆基，睿宗第三子也，母曰昭成顺圣皇后窦氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "唐肃宗",
+      "note": "玄宗幸蜀后，肃宗即位灵武，玄宗临轩册命。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷九·玄宗纪下",
+          "quote": "丁酉，上用灵武册称上皇，诏称诰。己亥，上皇临轩册肃宗",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世唐玄宗像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [
+    {
+      "author": "陈寅恪",
+      "title": "唐代政治史述论稿",
+      "publisher": "上海古籍出版社",
+      "year": 1997,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "唐代政治史与盛衰转折的经典论述。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书·玄宗纪》为直接记载，事件年月清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["崩年《旧唐书》作上元二年，按干支当作宝应元年（762）。"]
+}

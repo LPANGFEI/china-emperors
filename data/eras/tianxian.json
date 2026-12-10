@@ -1,0 +1,19 @@
+{
+  "id": "tianxian",
+  "name": "天显",
+  "regime_id": "liao",
+  "ruler_ids": ["yeli-abaoji"],
+  "start": {
+    "year_ce": 926,
+    "month": 1,
+    "day": null,
+    "display": "公元 926 年（天显元年正月）"
+  },
+  "end": {
+    "year_ce": 937,
+    "month": null,
+    "day": null,
+    "display": "公元 937 年"
+  },
+  "note": "太祖改元当年即崩，年号行用于太宗朝；太宗会同元年（938）改元。ruler_ids 只列太祖。"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "jianyan",
+  "name": "建炎",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-gaozong"],
+  "start": { "year_ce": 1127, "month": 5, "day": null, "display": "公元 1127 年（建炎元年五月）" },
+  "end": { "year_ce": 1130, "month": null, "day": null, "display": "公元 1130 年" },
+  "note": "高宗即位改元；绍兴元年（1131）改元。"
+}

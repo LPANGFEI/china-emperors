@@ -1,0 +1,223 @@
+{
+  "id": "zhou-shizong",
+  "name": "周世宗",
+  "name_en": "Emperor Shizong of Later Zhou",
+  "sort_name": "周世宗",
+  "aliases": ["柴荣", "郭荣", "周世宗"],
+  "names": { "family": "柴", "given": "荣", "style": null },
+  "temple_name": "世宗",
+  "posthumous_name": { "full": "睿武孝文皇帝", "short": "周世宗" },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": "庆陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "houzhou",
+  "roles": [
+    {
+      "regime_id": "houzhou",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 954,
+      "end": 959,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["xiande"],
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百一十四·周书·世宗纪一",
+          "quote": "壬辰，太祖崩，秘不发丧。丙申，内出太祖遗制：“晋王荣可于柩前即位。”群臣奉帝即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7114",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 921,
+      "month": 9,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "天祐十八年九月二十四日丙午（公元 921 年）"
+    },
+    "place_id": "xingzhou-houzhou",
+    "sources": [
+      {
+        "work": "旧五代史",
+        "chapter": "卷一百一十四·周书·世宗纪一",
+        "quote": "帝以唐天祐十八年，岁在辛巳，九月二十四日丙午，生于邢州之别墅。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7114",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 959,
+      "month": 6,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "xiande",
+      "era_year": 6,
+      "ganzhi": null,
+      "display": "显德六年六月癸巳（公元 959 年）"
+    },
+    "place_id": "dongjing-houzhou",
+    "sources": [
+      {
+        "work": "旧五代史",
+        "chapter": "卷一百一十九·周书·世宗纪六",
+        "quote": "癸巳，帝崩于万岁殿，圣寿三十九。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7119",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      },
+      {
+        "work": "新五代史",
+        "chapter": "卷十二·周本纪第十二",
+        "quote": "癸巳，皇帝崩于滋德殿。〈年三十九。〉",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "qingling-houzhou",
+    "sources": [
+      {
+        "work": "旧五代史",
+        "chapter": "卷一百一十九·周书·世宗纪六",
+        "quote": "十一月壬寅朔，葬于庆陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7119",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "本姓柴氏，邢州龙冈人；为太祖郭威养子",
+      "sources": [
+        {
+          "work": "新五代史",
+          "chapter": "卷十二·周本纪第十二",
+          "quote": "世宗睿武孝文皇帝，本姓柴氏，邢州龙冈人也。柴氏女适太祖，是为圣穆皇后。后兄守礼子荣，幼从姑长太祖家，以谨厚见爱，太祖遂以为子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "显德元年奉太祖遗制柩前即位",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百一十四·周书·世宗纪一",
+          "quote": "壬辰，太祖崩，秘不发丧。丙申，内出太祖遗制：“晋王荣可于柩前即位。”群臣奉帝即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7114",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "高平之战",
+      "value": "显德元年亲征，大败北汉、契丹联军于高平",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百一十四·周书·世宗纪一",
+          "quote": "癸巳，王师与河东刘崇、契丹杨衮大战于高平，贼军败绩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7114",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "北伐",
+      "value": "显德六年北伐取三关，关南平",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百一十九·周书·世宗纪六",
+          "quote": "五月乙巳朔，帝驻跸于瓦桥关。……瀛州刺史高彦晖以本城归顺。关南平，凡得州三、县十七、户一万八千三百六十。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7119",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["shizong-jiwei", "shizong-gaoping", "shizong-fatang", "shizong-beifa", "shizong-death"],
+  "relations": [
+    {
+      "type": "adopted",
+      "person_id": null,
+      "person_name": "郭威（后周太祖）",
+      "note": "世宗本姓柴，幼从姑长太祖家，太祖以为子。",
+      "sources": [
+        {
+          "work": "新五代史",
+          "chapter": "卷十二·周本纪第十二",
+          "quote": "后兄守礼子荣，幼从姑长太祖家，以谨厚见爱，太祖遂以为子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "柴守礼",
+      "note": "生父为太祖皇后之兄柴守礼。",
+      "sources": [
+        {
+          "work": "新五代史",
+          "chapter": "卷十二·周本纪第十二",
+          "quote": "后兄守礼子荣，幼从姑长太祖家，以谨厚见爱，太祖遂以为子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世周世宗像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [
+    {
+      "author": "陶懋炳",
+      "title": "五代史略",
+      "publisher": "人民出版社",
+      "year": 1985,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "五代十国政治史的通史叙述。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧五代史》《新五代史》均直接记载，崩所殿名有异文",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["崩所殿名旧、新两史不同，事件条并列存疑。", "本姓柴，为太祖郭威养子。"]
+}

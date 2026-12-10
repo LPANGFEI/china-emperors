@@ -1,0 +1,200 @@
+{
+  "id": "han-gaozu",
+  "name": "汉高祖",
+  "name_en": "Emperor Gaozu of Han",
+  "sort_name": "汉高祖",
+  "aliases": ["刘邦", "刘季", "沛公", "汉王"],
+  "names": { "family": "刘", "given": "邦", "style": "季" },
+  "temple_name": "太祖",
+  "posthumous_name": { "full": "高皇帝", "short": "汉高祖" },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": "长陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "western-han",
+  "roles": [
+    {
+      "regime_id": "western-han",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": -202,
+      "end": -195,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷八·高祖本纪",
+          "quote": "正月，诸侯及将相相与共请尊汉王为皇帝。……甲午，乃即皇帝位氾水之阳。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "生年不详",
+      "note": "《史记·高祖本纪》未载生年；通行约数（公元前 256 年）仅备参考。"
+    },
+    "place_id": "fengyi-han",
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷八·高祖本纪",
+        "quote": "高祖，沛丰邑中阳里人，姓刘氏，字季。父曰太公，母曰刘媪。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": -195,
+      "month": 4,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "汉十二年四月甲辰（公元前 195 年）"
+    },
+    "place_id": "changan-han",
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷八·高祖本纪",
+        "quote": "四月甲辰，高祖崩长乐宫。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "changling-han",
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷八·高祖本纪",
+        "quote": "故汉兴，承敝易变，使人不倦，得天统矣。朝以十月。车服黄屋左纛。葬长陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "沛丰邑中阳里人，姓刘氏，字季",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷八·高祖本纪",
+          "quote": "高祖，沛丰邑中阳里人，姓刘氏，字季。父曰太公，母曰刘媪。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "起兵",
+      "value": "秦二世元年起兵于沛，号沛公",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷八·高祖本纪",
+          "quote": "父老乃率子弟共杀沛令，开城门迎刘季，欲以为沛令。……众莫敢为，乃立季为沛公。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "称帝",
+      "value": "汉五年即皇帝位于氾水之阳",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷八·高祖本纪",
+          "quote": "正月，诸侯及将相相与共请尊汉王为皇帝。……甲午，乃即皇帝位氾水之阳。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "尊号",
+      "value": "群臣上尊号高皇帝，庙号太祖",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷八·高祖本纪",
+          "quote": "群臣皆曰：“高祖起微细，拨乱世反之正，平定天下，为汉太祖，功最高。”上尊号为高皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["gaozu-qibing", "gaozu-ruguan", "gaozu-hongmen", "gaozu-gaixia", "gaozu-chengdi", "gaozu-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "刘太公",
+      "note": "《史记》称其父曰太公。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷八·高祖本纪",
+          "quote": "父曰太公，母曰刘媪。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；后世所绘汉高祖像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [
+    {
+      "author": "李开元",
+      "title": "汉帝国的建立与刘邦集团",
+      "publisher": "生活·读书·新知三联书店",
+      "year": 2000,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "汉初军功受益阶层与建国史的研究。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《史记·高祖本纪》为直接记载，事件年月清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["生年本纪未载；“公元前 256 年”为通行约数，仅备参考，不作事实断言。"]
+}

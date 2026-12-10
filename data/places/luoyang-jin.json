@@ -1,0 +1,24 @@
+{
+  "id": "luoyang-jin",
+  "name": "洛阳",
+  "aliases": [],
+  "modern_name": "河南省洛阳市",
+  "modern_coords": { "lat": 34.62, "lng": 112.45 },
+  "coords": { "lat": 34.62, "lng": 112.45 },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "西晋",
+  "regime_ids": ["jin"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷三·武帝纪",
+      "quote": "礼毕，即洛阳宫幸太极前殿",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "西晋都城；武帝受禅后幸洛阳宫太极前殿。"
+}

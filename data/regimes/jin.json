@@ -1,0 +1,25 @@
+{
+  "id": "jin",
+  "name": "晋",
+  "full_name": "西晋",
+  "sort": 8,
+  "start_year": 266,
+  "end_year": 316,
+  "status": "active",
+  "render": true,
+  "color": "#4b6b5e",
+  "capital_ids": ["luoyang-jin"],
+  "person_ids": ["jin-wudi"],
+  "description": "司马炎受魏禅称帝，都洛阳，太康元年平吴统一。",
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷三·武帝纪",
+      "quote": "礼毕，即洛阳宫幸太极前殿",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": "jin-litaizi",
+  "regime_id": "jin",
+  "title": "立皇子衷为皇太子",
+  "type": "other",
+  "date": {
+    "year_ce": 267,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "taishi",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "泰始三年正月丁卯（公元 267 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-jin"],
+  "parties": { "primary_party": "jin-wudi", "participants": [] },
+  "summary": "武帝立皇子司马衷为皇太子。",
+  "claims": [
+    {
+      "claim_text": "泰始三年正月，立皇子衷为皇太子。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷三·武帝纪",
+          "quote": "丁卯，立皇子衷为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷三·武帝纪",
+      "quote": "丁卯，立皇子衷为皇太子。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《晋书·武帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "dihuang",
+  "name": "地皇",
+  "regime_id": "xin",
+  "ruler_ids": ["wang-mang"],
+  "start": { "year_ce": 20, "month": null, "day": null, "display": "公元 20 年" },
+  "end": { "year_ce": 23, "month": null, "day": null, "display": "公元 23 年" },
+  "note": "新朝末年号；地皇四年（23）王莽被杀，新亡。"
+}

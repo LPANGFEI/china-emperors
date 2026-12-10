@@ -1,0 +1,24 @@
+{
+  "id": "jiyang-eastern-han",
+  "name": "济阳",
+  "aliases": ["济阳宫"],
+  "modern_name": "河南省开封市兰考县一带",
+  "modern_coords": { "lat": 34.82, "lng": 114.82 },
+  "coords": { "lat": 34.82, "lng": 114.82 },
+  "precision": "approx",
+  "kind": "birth",
+  "period": "西汉末",
+  "regime_ids": ["eastern-han"],
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷一下·光武帝纪下",
+      "quote": "皇考南顿君初为济阳令，以建平元年十二月甲子夜生光武于县舍",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "引文出《后汉书》纪末论赞所引；济阳县故城约在今兰考一带。"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "gaixia-han",
+  "name": "垓下",
+  "aliases": [],
+  "modern_name": "安徽省蚌埠市固镇县一带",
+  "modern_coords": { "lat": 33.32, "lng": 117.31 },
+  "coords": { "lat": 33.32, "lng": 117.31 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "楚汉之际",
+  "regime_ids": ["western-han"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷八·高祖本纪",
+      "quote": "五年，高祖与诸侯兵共击楚军，与项羽决胜垓下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "垓下地望有固镇、灵璧等说，本表取固镇说作示意。"
+}

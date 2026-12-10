@@ -1,0 +1,9 @@
+{
+  "id": "zhiyuan",
+  "name": "至元",
+  "regime_id": "yuan",
+  "ruler_ids": ["yuan-shizu"],
+  "start": { "year_ce": 1264, "month": null, "day": null, "display": "公元 1264 年" },
+  "end": { "year_ce": 1294, "month": null, "day": null, "display": "公元 1294 年" },
+  "note": "世祖朝主要年号；至元三十一年（1294）世祖崩。"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "wei",
+  "name": "魏",
+  "full_name": "曹魏",
+  "sort": 7,
+  "start_year": 220,
+  "end_year": 266,
+  "status": "active",
+  "render": true,
+  "color": "#525d6b",
+  "capital_ids": ["ye-wei"],
+  "person_ids": ["cao-cao"],
+  "description": "曹丕代汉后建立的王朝。曹操受封魏王，身后被追尊为武皇帝。",
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷二·魏书·文帝纪",
+      "quote": "追尊皇祖太王曰太皇帝，考武王曰武皇帝，尊王太后曰皇太后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["曹操本传为《三国志·魏书·武帝纪》；称帝者为曹丕，另见文帝纪。"]
+}

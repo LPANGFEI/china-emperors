@@ -1,0 +1,9 @@
+{
+  "id": "wanli",
+  "name": "万历",
+  "regime_id": "ming",
+  "ruler_ids": ["ming-shenzong"],
+  "start": { "year_ce": 1573, "month": null, "day": null, "display": "公元 1573 年" },
+  "end": { "year_ce": 1620, "month": null, "day": null, "display": "公元 1620 年" },
+  "note": "神宗即位次年改元；万历四十八年（1620）神宗崩。"
+}

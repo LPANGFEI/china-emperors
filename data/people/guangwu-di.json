@@ -1,0 +1,207 @@
+{
+  "id": "guangwu-di",
+  "name": "光武帝",
+  "name_en": "Emperor Guangwu of Han",
+  "sort_name": "光武帝",
+  "aliases": ["刘秀", "文叔", "光武"],
+  "names": { "family": "刘", "given": "秀", "style": "文叔" },
+  "temple_name": "世祖",
+  "posthumous_name": { "full": "光武皇帝", "short": "光武帝" },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "eastern-han",
+  "roles": [
+    {
+      "regime_id": "eastern-han",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 25,
+      "end": 57,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["jianwu", "jianwu-zhongyuan"],
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷一上·光武帝纪上",
+          "quote": "六月己未，即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": -6,
+      "month": 12,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "建平元年十二月甲子（约公元前 6—前 5 年）",
+      "note": "汉历十二月约当公历公元前 5 年初；生年取建平元年。"
+    },
+    "place_id": "jiyang-eastern-han",
+    "sources": [
+      {
+        "work": "后汉书",
+        "chapter": "卷一下·光武帝纪下",
+        "quote": "皇考南顿君初为济阳令，以建平元年十二月甲子夜生光武于县舍",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8B",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 57,
+      "month": 2,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "jianwu-zhongyuan",
+      "era_year": 2,
+      "ganzhi": null,
+      "display": "建武中元二年二月戊戌（公元 57 年）"
+    },
+    "place_id": "luoyang-eastern-han",
+    "sources": [
+      {
+        "work": "后汉书",
+        "chapter": "卷一下·光武帝纪下",
+        "quote": "帝崩于南宫前殿，年六十二。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8B",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "后汉书",
+        "chapter": "卷一下·光武帝纪下",
+        "quote": "帝崩于南宫前殿，年六十二。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8B",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "南阳蔡阳人，高祖九世之孙",
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷一上·光武帝纪上",
+          "quote": "世祖光武皇帝讳秀，字文叔，南阳蔡阳人，高祖九世之孙也",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "起兵",
+      "value": "与兄刘縯起兵舂陵",
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷一上·光武帝纪上",
+          "quote": "光武遂将宾客还舂陵。时伯升已会众起兵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "都邑",
+      "value": "定都洛阳",
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷一上·光武帝纪上",
+          "quote": "车驾入洛阳，幸南宫却非殿，遂定都焉。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "封禅",
+      "value": "建武中元元年封禅泰山",
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷一下·光武帝纪下",
+          "quote": "辛卯，柴望岱宗，登封太山；甲午，禅于梁父。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "guangwu-qibing",
+    "guangwu-kunyang",
+    "guangwu-jiwei",
+    "guangwu-luoyang",
+    "guangwu-fengshan",
+    "guangwu-death"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "南顿君",
+      "note": "《后汉书》称皇考南顿君，曾任济阳令。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷一下·光武帝纪下",
+          "quote": "皇考南顿君初为济阳令，以建平元年十二月甲子夜生光武于县舍",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；后世所绘光武帝像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [
+    {
+      "author": "林剑鸣",
+      "title": "秦汉史",
+      "publisher": "上海人民出版社",
+      "year": 1989,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "秦汉至东汉初政治史的通史叙述。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《后汉书·光武帝纪》为直接记载，事件年月清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["葬地本纪未载，burial 留空。", "生年引文出纪末论赞。"]
+}

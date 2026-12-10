@@ -1,0 +1,70 @@
+{
+  "id": "guangwu-jiwei",
+  "regime_id": "eastern-han",
+  "title": "即皇帝位，建元建武",
+  "type": "other",
+  "date": {
+    "year_ce": 25,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianwu",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "建武元年六月己未（公元 25 年）"
+  },
+  "end_date": null,
+  "location_ids": ["hao-eastern-han"],
+  "parties": { "primary_party": "guangwu-di", "participants": [] },
+  "summary": "光武即皇帝位于鄗，建元建武，改鄗为高邑。",
+  "claims": [
+    {
+      "claim_text": "光武即皇帝位，建元建武，改鄗为高邑。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷一上·光武帝纪上",
+          "quote": "六月己未，即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "后汉书",
+          "chapter": "卷一上·光武帝纪上",
+          "quote": "于是建元为建武，大赦天下，改鄗为高邑。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷一上·光武帝纪上",
+      "quote": "六月己未，即皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "后汉书",
+      "chapter": "卷一上·光武帝纪上",
+      "quote": "于是建元为建武，大赦天下，改鄗为高邑。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《后汉书·光武帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

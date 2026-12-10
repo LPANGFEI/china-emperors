@@ -1,0 +1,70 @@
+{
+  "id": "cao-death",
+  "regime_id": "wei",
+  "title": "崩于洛阳",
+  "type": "other",
+  "date": {
+    "year_ce": 220,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "建安二十五年正月庚子（公元 220 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-wei"],
+  "parties": { "primary_party": "cao-cao", "participants": [] },
+  "summary": "曹操崩于洛阳，年六十六；遗令薄葬，谥曰武王，葬高陵。",
+  "claims": [
+    {
+      "claim_text": "建安二十五年正月庚子，曹操崩于洛阳，年六十六，谥武王。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷一·魏书·武帝纪",
+          "quote": "庚子，王崩于洛阳，年六十六。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "三国志",
+          "chapter": "卷一·魏书·武帝纪",
+          "quote": "谥曰武王。二月丁卯，葬高陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷一·魏书·武帝纪",
+      "quote": "庚子，王崩于洛阳，年六十六。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "三国志",
+      "chapter": "卷一·魏书·武帝纪",
+      "quote": "谥曰武王。二月丁卯，葬高陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《三国志·武帝纪》直接记载，年月清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

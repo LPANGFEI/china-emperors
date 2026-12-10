@@ -1,0 +1,24 @@
+{
+  "id": "yingtianfu-song",
+  "name": "应天府",
+  "aliases": ["南京", "宋州"],
+  "modern_name": "河南省商丘市",
+  "modern_coords": { "lat": 34.44, "lng": 115.65 },
+  "coords": { "lat": 34.44, "lng": 115.65 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十四·高宗纪一",
+      "quote": "五月庚寅朔，帝登坛受命，礼毕恸哭，遥谢二帝，即位于府治。改元建炎。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "高宗即位处。"
+}

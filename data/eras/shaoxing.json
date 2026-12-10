@@ -1,0 +1,9 @@
+{
+  "id": "shaoxing",
+  "name": "绍兴",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-gaozong"],
+  "start": { "year_ce": 1131, "month": null, "day": null, "display": "公元 1131 年" },
+  "end": { "year_ce": 1162, "month": null, "day": null, "display": "公元 1162 年" },
+  "note": "高宗在位后期年号；绍兴三十二年（1162）禅位孝宗。"
+}

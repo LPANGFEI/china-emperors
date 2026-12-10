@@ -1,0 +1,24 @@
+{
+  "id": "bo-shang",
+  "name": "亳",
+  "aliases": ["南亳"],
+  "modern_name": "河南省商丘市一带（南亳说）",
+  "modern_coords": { "lat": 34.44, "lng": 115.65 },
+  "coords": { "lat": 34.44, "lng": 115.65 },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "商",
+  "regime_ids": ["shang"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三·殷本纪",
+      "quote": "成汤，自契至汤八迁。汤始居亳，从先王居，作帝诰。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "亳之地望有南亳、北亳、西亳诸说，本表取南亳说作示意，非定论。"
+}

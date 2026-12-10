@@ -1,0 +1,71 @@
+{
+  "id": "wu-mengjin",
+  "regime_id": "zhou",
+  "title": "盟津观兵",
+  "type": "other",
+  "date": {
+    "year_ce": -1048,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "武王九年（约公元前 1048 年）",
+    "note": "克商及观兵年代取通行约数，非原始纪年。"
+  },
+  "end_date": null,
+  "location_ids": ["mengjin-zhou"],
+  "parties": { "primary_party": "zhou-wu-wang", "participants": [] },
+  "summary": "武王东观兵至盟津，载文王木主，自称太子发；诸侯不期而会者八百，武王以天命未可而还师。",
+  "claims": [
+    {
+      "claim_text": "武王观兵盟津，八百诸侯不期而会，皆曰可伐，武王以为天命未可，乃还师归。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "九年，武王上祭于毕。东观兵，至于盟津。为文王木主，载以车，中军。武王自称太子发，言奉文王以伐，不敢自专。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "是时，诸侯不期而会盟津者八百诸侯。诸侯皆曰：“纣可伐矣。”武王曰：“女未知天命，未可也。”乃还师归。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "九年，武王上祭于毕。东观兵，至于盟津。为文王木主，载以车，中军。武王自称太子发，言奉文王以伐，不敢自专。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "是时，诸侯不期而会盟津者八百诸侯。诸侯皆曰：“纣可伐矣。”武王曰：“女未知天命，未可也。”乃还师归。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记·周本纪》记载；绝对年代为约数",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["公元前 1048 年为按克商约年前推的换算值，仅作定位。"]
+}

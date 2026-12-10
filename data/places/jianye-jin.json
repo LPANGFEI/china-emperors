@@ -1,0 +1,24 @@
+{
+  "id": "jianye-jin",
+  "name": "建业",
+  "aliases": ["建邺", "石头城"],
+  "modern_name": "江苏省南京市",
+  "modern_coords": { "lat": 32.06, "lng": 118.79 },
+  "coords": { "lat": 32.06, "lng": 118.79 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "西晋",
+  "regime_ids": ["jin"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷三·武帝纪",
+      "quote": "三月壬寅，王濬以舟师至于建邺之石头，孙皓大惧，面䌸舆榇，降于军门。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "吴都，晋平吴受降处。"
+}

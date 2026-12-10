@@ -1,0 +1,9 @@
+{
+  "id": "tianbao",
+  "name": "天宝",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-xuanzong"],
+  "start": { "year_ce": 742, "month": null, "day": null, "display": "公元 742 年" },
+  "end": { "year_ce": 756, "month": null, "day": null, "display": "公元 756 年" },
+  "note": "玄宗末年号；天宝十五载（756）肃宗改元至德。"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "shizong-fatang",
+  "regime_id": "houzhou",
+  "title": "命将伐南唐",
+  "type": "other",
+  "date": {
+    "year_ce": 955,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xiande",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "显德二年十一月乙未（公元 955 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": { "primary_party": "zhou-shizong", "participants": [] },
+  "summary": "世宗以李谷为淮南道行营都部署，出兵伐南唐。",
+  "claims": [
+    {
+      "claim_text": "显德二年十一月，以后周军伐南唐。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "新五代史",
+          "chapter": "卷十二·周本纪第十二",
+          "quote": "十一月乙未朔，李谷为淮南道行营都部署以伐唐。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "新五代史",
+      "chapter": "卷十二·周本纪第十二",
+      "quote": "十一月乙未朔，李谷为淮南道行营都部署以伐唐。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《新五代史·周本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,260 @@
+{
+  "id": "cao-cao",
+  "name": "曹操",
+  "name_en": "Cao Cao",
+  "sort_name": "曹操",
+  "aliases": ["曹孟德", "阿瞒", "魏武帝", "魏武王"],
+  "names": { "family": "曹", "given": "操", "style": "孟德" },
+  "temple_name": "太祖",
+  "posthumous_name": { "full": "武皇帝", "short": "魏武帝" },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": "高陵",
+  "taboo": [],
+  "title_type": "king",
+  "regime_id": "wei",
+  "roles": [
+    {
+      "regime_id": "wei",
+      "title_type": "king",
+      "title": "魏王",
+      "start": 216,
+      "end": 220,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷一·魏书·武帝纪",
+          "quote": "夏五月，天子进公爵为魏王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "regime_id": "wei",
+      "title_type": "emperor",
+      "title": "魏武帝（追尊）",
+      "start": 216,
+      "end": 220,
+      "posthumous": true,
+      "reigned": false,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷二·魏书·文帝纪",
+          "quote": "追尊皇祖太王曰太皇帝，考武王曰武皇帝，尊王太后曰皇太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 155,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "永寿元年（约公元 155 年）",
+      "note": "《三国志》未载生年，据卒年六十六逆推。"
+    },
+    "place_id": "qiao-wei",
+    "sources": [
+      {
+        "work": "三国志",
+        "chapter": "卷一·魏书·武帝纪",
+        "quote": "太祖武皇帝，沛国谯人也，姓曹，讳操，字孟德，汉相国参之后。",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      },
+      {
+        "work": "三国志",
+        "chapter": "卷一·魏书·武帝纪",
+        "quote": "庚子，王崩于洛阳，年六十六。",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 220,
+      "month": 1,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "建安二十五年正月庚子（公元 220 年）"
+    },
+    "place_id": "luoyang-wei",
+    "sources": [
+      {
+        "work": "三国志",
+        "chapter": "卷一·魏书·武帝纪",
+        "quote": "庚子，王崩于洛阳，年六十六。",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "gaoling-wei",
+    "sources": [
+      {
+        "work": "三国志",
+        "chapter": "卷一·魏书·武帝纪",
+        "quote": "谥曰武王。二月丁卯，葬高陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "曹嵩之子；本传称汉相国曹参之后",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷一·魏书·武帝纪",
+          "quote": "太祖武皇帝，沛国谯人也，姓曹，讳操，字孟德，汉相国参之后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "三国志",
+          "chapter": "卷一·魏书·武帝纪",
+          "quote": "桓帝世，曹腾为中常侍大长秋，封费亭侯。……养子嵩嗣，官至太尉，莫能审其生出本末。……嵩生太祖。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "起兵",
+      "value": "陈留散家财合义兵，起兵讨董卓",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷一·魏书·武帝纪",
+          "quote": "太祖至陈留，散家财，合义兵，将以诛卓。冬十二月，始起兵于己吾",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "爵位",
+      "value": "魏公、魏王；身后追尊武皇帝",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷一·魏书·武帝纪",
+          "quote": "夏五月，天子进公爵为魏王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "三国志",
+          "chapter": "卷二·魏书·文帝纪",
+          "quote": "追尊皇祖太王曰太皇帝，考武王曰武皇帝，尊王太后曰皇太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["cao-juxiaolian", "cao-qibing", "cao-ying-tianzi", "cao-guandu", "cao-wei-wang", "cao-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "曹嵩",
+      "note": "《三国志》称嵩生太祖；曹嵩为中常侍曹腾养子。",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷一·魏书·武帝纪",
+          "quote": "养子嵩嗣，官至太尉，莫能审其生出本末。……嵩生太祖。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "曹丕（魏文帝）",
+      "note": "《文帝纪》称曹丕为武帝太子。",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷二·魏书·文帝纪",
+          "quote": "文皇帝讳丕，字子桓，武帝太子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；后世演义系统所绘曹操像皆出想象，本站主图位留空。",
+  "evaluations": [
+    {
+      "evaluator": "陈寿",
+      "type": "contemporary",
+      "quote": "太祖运筹演谋，鞭挞宇内，㧛申、商之法术，该韩、白之奇策，官方授材，各因其器，矫情任算，不念旧恶，终能总御皇机，克成洪业者，惟其明略最优也。",
+      "source": {
+        "work": "三国志",
+        "chapter": "卷一·魏书·武帝纪",
+        "quote": "太祖运筹演谋，鞭挞宇内，㧛申、商之法术，该韩、白之奇策，官方授材，各因其器，矫情任算，不念旧恶，终能总御皇机，克成洪业者，惟其明略最优也。",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [
+    {
+      "author": "田余庆",
+      "title": "秦汉魏晋史探微",
+      "publisher": "中华书局",
+      "year": 2004,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "汉魏之际政治史的专题论述。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《三国志·武帝纪》为直接记载，核心事件年月清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["生年据卒年六十六逆推，非本传明文。", "引文只取《三国志》正文，裴松之注以“……”省略。"]
+}

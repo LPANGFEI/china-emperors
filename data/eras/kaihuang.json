@@ -1,0 +1,9 @@
+{
+  "id": "kaihuang",
+  "name": "开皇",
+  "regime_id": "sui",
+  "ruler_ids": ["sui-wendi"],
+  "start": { "year_ce": 581, "month": 2, "day": null, "display": "公元 581 年（开皇元年二月）" },
+  "end": { "year_ce": 600, "month": null, "day": null, "display": "公元 600 年" },
+  "note": "受禅改元；仁寿元年（601）改元。"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "gaozu-death",
+  "regime_id": "western-han",
+  "title": "崩于长乐宫",
+  "type": "other",
+  "date": {
+    "year_ce": -195,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "汉十二年四月甲辰（公元前 195 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-han"],
+  "parties": { "primary_party": "han-gaozu", "participants": [] },
+  "summary": "高祖崩于长乐宫，葬长陵，群臣上尊号为高皇帝。",
+  "claims": [
+    {
+      "claim_text": "汉十二年四月，高祖崩于长乐宫。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷八·高祖本纪",
+          "quote": "四月甲辰，高祖崩长乐宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷八·高祖本纪",
+      "quote": "四月甲辰，高祖崩长乐宫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《史记·高祖本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

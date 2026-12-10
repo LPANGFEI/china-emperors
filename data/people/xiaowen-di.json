@@ -1,0 +1,206 @@
+{
+  "id": "xiaowen-di",
+  "name": "北魏孝文帝",
+  "name_en": "Emperor Xiaowen of Northern Wei",
+  "sort_name": "北魏孝文帝",
+  "aliases": ["元宏", "拓跋宏", "魏孝文帝"],
+  "names": { "family": "元", "given": "宏", "style": null },
+  "temple_name": "高祖",
+  "posthumous_name": { "full": "孝文皇帝", "short": "北魏孝文帝" },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": "长陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "northern-wei",
+  "roles": [
+    {
+      "regime_id": "northern-wei",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 471,
+      "end": 499,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["yanxing", "chengming", "taihe"],
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷七上·高祖纪上",
+          "quote": "五年秋八月丙午，即皇帝位于太华前殿，大赦，改元延兴元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 467,
+      "month": 8,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "皇兴元年八月戊申（公元 467 年）"
+    },
+    "place_id": "pingcheng-northern-wei",
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷七上·高祖纪上",
+        "quote": "孝文皇帝，讳宏，显祖献文皇帝之长子，母曰李夫人。皇兴元年八月戊申，生于平城紫宫",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8A",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 499,
+      "month": 4,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "taihe",
+      "era_year": 23,
+      "ganzhi": null,
+      "display": "太和二十三年四月丙午（公元 499 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷七下·高祖纪下",
+        "quote": "夏四月丙午朔，帝崩于谷塘原之行宫，时年三十三。秘讳，至鲁阳发哀，还京师。上谥曰孝文皇帝，庙曰高祖。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8B",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "changling-northern-wei",
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷七下·高祖纪下",
+        "quote": "五月丙申，葬长陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8B",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "献文帝长子，名宏",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷七上·高祖纪上",
+          "quote": "孝文皇帝，讳宏，显祖献文皇帝之长子，母曰李夫人。皇兴元年八月戊申，生于平城紫宫",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "迁都",
+      "value": "太和十七年定迁都之计，营建洛京",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷七下·高祖纪下",
+          "quote": "冬十月戊寅朔，幸金墉城。诏征司空穆亮与尚书李冲、将作大匠董爵经始洛京。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "改姓",
+      "value": "太和二十年诏改皇族姓元氏",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷七下·高祖纪下",
+          "quote": "二十年春正月丁卯，诏改姓为元氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "均田",
+      "value": "太和九年诏均给天下民田",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷七上·高祖纪上",
+          "quote": "今遣使者，循行州郡，与牧守均给天下之田，还受以生死为断，劝课农桑，兴富民之本。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "xiaowen-jiwei",
+    "xiaowen-banlu",
+    "xiaowen-juntian",
+    "xiaowen-qianluo",
+    "xiaowen-gaixing",
+    "xiaowen-death"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "拓跋弘（献文帝）",
+      "note": "《魏书》称高祖为显祖献文皇帝之长子。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷七上·高祖纪上",
+          "quote": "孝文皇帝，讳宏，显祖献文皇帝之长子，母曰李夫人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世北魏孝文帝像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [
+    {
+      "author": "逯耀东",
+      "title": "从平城到洛阳：拓跋魏文化转变的历程",
+      "publisher": "中华书局",
+      "year": 2006,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "北魏迁都与文化转变的研究。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《魏书·高祖纪》为直接记载，事件年月清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["皇兴五年即位后改元延兴。", "本页姓名用改姓后“元宏”，原姓拓跋。"]
+}

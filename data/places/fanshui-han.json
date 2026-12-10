@@ -1,0 +1,24 @@
+{
+  "id": "fanshui-han",
+  "name": "氾水之阳",
+  "aliases": ["汜水"],
+  "modern_name": "山东省菏泽市定陶区一带",
+  "modern_coords": { "lat": 35.07, "lng": 115.57 },
+  "coords": { "lat": 35.07, "lng": 115.57 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "西汉初",
+  "regime_ids": ["western-han"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷八·高祖本纪",
+      "quote": "甲午，乃即皇帝位氾水之阳。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "刘邦称帝处；氾水地望有异说，本表取定陶一带示意。"
+}

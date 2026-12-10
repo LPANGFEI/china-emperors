@@ -1,0 +1,9 @@
+{
+  "id": "taishi",
+  "name": "泰始",
+  "regime_id": "jin",
+  "ruler_ids": ["jin-wudi"],
+  "start": { "year_ce": 265, "month": 12, "day": null, "display": "公元 265 年（泰始元年十二月）" },
+  "end": { "year_ce": 274, "month": null, "day": null, "display": "公元 274 年" },
+  "note": "受禅改元；咸宁元年（275）改元。"
+}

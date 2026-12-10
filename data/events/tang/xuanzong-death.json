@@ -1,0 +1,55 @@
+{
+  "id": "xuanzong-death",
+  "regime_id": "tang",
+  "title": "崩于神龙殿",
+  "type": "other",
+  "date": {
+    "year_ce": 762,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "上元二年四月甲寅（公元 762 年）",
+    "note": "《旧唐书》纪作“上元二年四月甲寅”；按干支甲寅当宝应元年（762）四月。"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": { "primary_party": "tang-xuanzong", "participants": [] },
+  "summary": "太上皇玄宗崩于神龙殿，年七十八。",
+  "claims": [
+    {
+      "claim_text": "玄宗崩于神龙殿，年七十八。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷九·玄宗纪下",
+          "quote": "上元二年四月甲寅，崩于神龙殿，时年七十八。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷九·玄宗纪下",
+      "quote": "上元二年四月甲寅，崩于神龙殿，时年七十八。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《旧唐书》纪年用“上元二年”，与干支甲寅对应的公元年有出入，已注明",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

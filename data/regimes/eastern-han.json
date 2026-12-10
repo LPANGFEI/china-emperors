@@ -1,0 +1,25 @@
+{
+  "id": "eastern-han",
+  "name": "汉",
+  "full_name": "东汉",
+  "sort": 6,
+  "start_year": 25,
+  "end_year": 220,
+  "status": "active",
+  "render": true,
+  "color": "#7a3f35",
+  "capital_ids": ["luoyang-eastern-han"],
+  "person_ids": ["guangwu-di"],
+  "description": "光武帝刘秀中兴汉室，都洛阳，史称东汉。",
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷一上·光武帝纪上",
+      "quote": "六月己未，即皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": "shenzong-jiwei",
+  "regime_id": "ming",
+  "title": "即位，以次年为万历元年",
+  "type": "other",
+  "date": {
+    "year_ce": 1572,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "隆庆六年六月甲子（公元 1572 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": { "primary_party": "ming-shenzong", "participants": [] },
+  "summary": "穆宗崩后，朱翊钧即皇帝位，以明年为万历元年。",
+  "claims": [
+    {
+      "claim_text": "隆庆六年六月，朱翊钧即位，以明年为万历元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十·神宗纪一",
+          "quote": "甲子，即皇帝位。以明年为万历元年，诏赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十·神宗纪一",
+      "quote": "甲子，即皇帝位。以明年为万历元年，诏赦天下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·神宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

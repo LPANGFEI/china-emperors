@@ -1,0 +1,199 @@
+{
+  "id": "yuan-shizu",
+  "name": "元世祖",
+  "name_en": "Kublai Khan",
+  "sort_name": "元世祖",
+  "aliases": ["忽必烈", "薛禅汗", "元世祖"],
+  "names": { "family": "孛儿只斤", "given": "忽必烈", "style": null },
+  "temple_name": "世祖",
+  "posthumous_name": { "full": "圣德神功文武皇帝", "short": "元世祖" },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "yuan",
+  "roles": [
+    {
+      "regime_id": "yuan",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1260,
+      "end": 1294,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["zhongtong", "zhiyuan"],
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷四·世祖纪一",
+          "quote": "辛卯，帝即皇帝位，以祃祃、赵璧、董文炳为燕京路宣慰使。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1215,
+      "month": 8,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "乙亥岁八月乙卯（公元 1215 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "元史",
+        "chapter": "卷四·世祖纪一",
+        "quote": "讳忽必烈，睿宗皇帝第四子。母庄圣太后，怯烈氏。以乙亥岁八月乙卯生。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7004",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1294,
+      "month": 1,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "zhiyuan",
+      "era_year": 31,
+      "ganzhi": null,
+      "display": "至元三十一年正月癸酉（公元 1294 年）"
+    },
+    "place_id": "dadu-yuan",
+    "sources": [
+      {
+        "work": "元史",
+        "chapter": "卷十七·世祖纪十四",
+        "quote": "癸酉，帝崩于紫檀殿。在位三十五年，寿八十。……葬起辇谷，从诸帝陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7017",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "元史",
+        "chapter": "卷十七·世祖纪十四",
+        "quote": "癸酉，帝崩于紫檀殿。在位三十五年，寿八十。……葬起辇谷，从诸帝陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7017",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "睿宗拖雷第四子，名忽必烈",
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷四·世祖纪一",
+          "quote": "讳忽必烈，睿宗皇帝第四子。母庄圣太后，怯烈氏。以乙亥岁八月乙卯生。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "中统元年即位于开平",
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷四·世祖纪一",
+          "quote": "辛卯，帝即皇帝位，以祃祃、赵璧、董文炳为燕京路宣慰使。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "建号",
+      "value": "至元八年建国号大元",
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷七·世祖纪四",
+          "quote": "可建国号曰大元，盖取易经“乾元”之义。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7007",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "灭宋",
+      "value": "至元十六年崖山之战，宋亡",
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷十·世祖纪七",
+          "quote": "张弘范将兵追宋二王至崖山寨，张世杰来拒战，败之，世杰遁去，广王昺偕其官属俱赴海死",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7010",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["yuan-shizu-jiwei", "yuan-shizu-dayuan", "yuan-shizu-linan", "yuan-shizu-yashan", "yuan-shizu-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "拖雷（睿宗）",
+      "note": "《元史》称世祖为睿宗皇帝第四子。",
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷四·世祖纪一",
+          "quote": "讳忽必烈，睿宗皇帝第四子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世元世祖像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [
+    {
+      "author": "韩儒林",
+      "title": "元朝史",
+      "publisher": "人民出版社",
+      "year": 1986,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "元朝历史的通史叙述。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《元史·世祖纪》为直接记载，事件年月清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["起辇谷地望不详，葬地条目留空。"]
+}

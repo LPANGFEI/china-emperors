@@ -1,0 +1,55 @@
+{
+  "id": "cao-juxiaolian",
+  "regime_id": "wei",
+  "title": "举孝廉，除洛阳北部尉",
+  "type": "other",
+  "date": {
+    "year_ce": 174,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "熹平三年（约公元 174 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-wei"],
+  "parties": { "primary_party": "cao-cao", "participants": [] },
+  "summary": "曹操年二十举孝廉为郎，除洛阳北部尉，迁顿丘令。",
+  "claims": [
+    {
+      "claim_text": "曹操年二十举孝廉，任洛阳北部尉，迁顿丘令。",
+      "disputed": false,
+      "note": "年二十为虚岁之说，故公元年取约数。",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷一·魏书·武帝纪",
+          "quote": "年二十，举孝廉为郎，除洛阳北部尉，迁顿丘令",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷一·魏书·武帝纪",
+      "quote": "年二十，举孝廉为郎，除洛阳北部尉，迁顿丘令",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《三国志·武帝纪》正面记载；公元年份按“年二十”推算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

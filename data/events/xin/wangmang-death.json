@@ -1,0 +1,70 @@
+{
+  "id": "wangmang-death",
+  "regime_id": "xin",
+  "title": "渐台被杀，新亡",
+  "type": "other",
+  "date": {
+    "year_ce": 23,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "dihuang",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "地皇四年十月（公元 23 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiantai-xin"],
+  "parties": { "primary_party": "wang-mang", "participants": [] },
+  "summary": "王莽走避渐台，兵围台，商人杜吴杀莽，新朝亡。",
+  "claims": [
+    {
+      "claim_text": "地皇四年十月，王莽走渐台，为商人杜吴所杀。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷九十九下·王莽传下",
+          "quote": "莽就车，之渐台，欲阻池水，犹抱持符命、威斗",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7099%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "汉书",
+          "chapter": "卷九十九下·王莽传下",
+          "quote": "商人杜吴杀莽，取其绶。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7099%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷九十九下·王莽传下",
+      "quote": "莽就车，之渐台，欲阻池水，犹抱持符命、威斗",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7099%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "汉书",
+      "chapter": "卷九十九下·王莽传下",
+      "quote": "商人杜吴杀莽，取其绶。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7099%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《汉书·王莽传》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,55 @@
+{
+  "id": "tang-mingtiao",
+  "regime_id": "shang",
+  "title": "鸣条之战",
+  "type": "battle",
+  "date": {
+    "year_ce": -1600,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "约公元前 1600 年（换算近似）",
+    "note": "夏商之际绝对年代取通行约数，非原始纪年。"
+  },
+  "end_date": null,
+  "location_ids": ["mingtiao-shang"],
+  "parties": { "primary_party": "shang-tang", "participants": [] },
+  "summary": "汤兴师伐桀，桀败于有娀之虚，奔鸣条，夏师败绩。",
+  "claims": [
+    {
+      "claim_text": "桀败走鸣条，夏师败绩。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三·殷本纪",
+          "quote": "桀败于有娀之虚，桀犇于鸣条，夏师败绩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三·殷本纪",
+      "quote": "桀败于有娀之虚，桀犇于鸣条，夏师败绩。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记·殷本纪》记载；绝对年代为约数",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["公元前 1600 年为通行约数，仅作时间轴定位。"]
+}

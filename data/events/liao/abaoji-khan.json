@@ -1,0 +1,55 @@
+{
+  "id": "abaoji-khan",
+  "regime_id": "liao",
+  "title": "燔柴告天，即皇帝位",
+  "type": "other",
+  "date": {
+    "year_ce": 907,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太祖元年正月庚寅（公元 907 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": { "primary_party": "yeli-abaoji", "participants": [] },
+  "summary": "阿保机于如迂王集会埚设坛燔柴告天，即皇帝位，群臣上尊号天皇帝。",
+  "claims": [
+    {
+      "claim_text": "太祖元年正月庚寅，阿保机燔柴告天，即皇帝位，受尊号天皇帝。",
+      "disputed": false,
+      "note": "《辽史》于太祖元年即书“即皇帝位”；一般以神册元年（916）建元神册为建元称帝标志。",
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷一·太祖本纪上",
+          "quote": "元年春正月庚寅，命有司设坛于如迂王集会埚，燔柴告天，即皇帝位。尊母萧氏为皇太后，立皇后萧氏。北宰相萧辖剌、南宰相耶律欧里思率群臣上尊号曰天皇帝，后曰地皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷一·太祖本纪上",
+      "quote": "元年春正月庚寅，命有司设坛于如迂王集会埚，燔柴告天，即皇帝位。尊母萧氏为皇太后，立皇后萧氏。北宰相萧辖剌、南宰相耶律欧里思率群臣上尊号曰天皇帝，后曰地皇后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《辽史·太祖本纪》记载；书名“即皇帝位”与建元称帝之别见本条注",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

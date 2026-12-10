@@ -1,0 +1,24 @@
+{
+  "id": "fanyang-tang",
+  "name": "范阳",
+  "aliases": ["幽州"],
+  "modern_name": "北京市一带",
+  "modern_coords": { "lat": 39.9, "lng": 116.4 },
+  "coords": { "lat": 39.9, "lng": 116.4 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷九·玄宗纪下",
+      "quote": "丙寅，范阳节度使安禄山率蕃、汉之兵十馀万，自幽州南向诣阙，以诛杨国忠为名",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "安禄山起兵之地。"
+}

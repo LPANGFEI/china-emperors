@@ -1,0 +1,54 @@
+{
+  "id": "gaozong-heyi",
+  "regime_id": "southern-song",
+  "title": "绍兴和议成",
+  "type": "treaty",
+  "date": {
+    "year_ce": 1141,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 11,
+    "ganzhi": null,
+    "display": "绍兴十一年十一月（公元 1141 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": { "primary_party": "song-gaozong", "participants": [] },
+  "summary": "宋金和议成，立盟书，约以淮水中流画疆，宋割唐、邓二州，岁奉银绢。",
+  "claims": [
+    {
+      "claim_text": "绍兴十一年十一月，宋金和议成，以淮水画疆、岁奉银绢。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "是月，与金国和议成，立盟书，约以淮水中流画疆，割唐、邓二州界之，岁奉银二十五万两、绢二十五万匹，休兵息民，各守境土。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "是月，与金国和议成，立盟书，约以淮水中流画疆，割唐、邓二州界之，岁奉银二十五万两、绢二十五万匹，休兵息民，各守境土。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

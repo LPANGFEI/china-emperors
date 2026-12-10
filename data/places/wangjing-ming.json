@@ -1,0 +1,24 @@
+{
+  "id": "wangjing-ming",
+  "name": "王京",
+  "aliases": ["朝鲜王京", "汉城"],
+  "modern_name": "韩国首尔特别市",
+  "modern_coords": { "lat": 37.57, "lng": 126.98 },
+  "coords": { "lat": 37.57, "lng": 126.98 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十·神宗纪一",
+      "quote": "五月，倭犯朝鲜，陷王京，朝鲜王李昖奔义州求救。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "万历朝鲜之役初期被倭军攻陷。"
+}

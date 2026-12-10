@@ -1,0 +1,54 @@
+{
+  "id": "shang-tang-death",
+  "regime_id": "shang",
+  "title": "汤崩",
+  "type": "other",
+  "date": {
+    "year_ce": null,
+    "month": null,
+    "day": null,
+    "precision": "unknown",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "约公元前 16 世纪（年代无考）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": { "primary_party": "shang-tang", "participants": [] },
+  "summary": "汤崩，太子太丁未立而卒，立太丁之弟外丙。",
+  "claims": [
+    {
+      "claim_text": "汤崩，太子太丁未立而卒，于是立外丙。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三·殷本纪",
+          "quote": "汤崩，太子太丁未立而卒，于是迺立太丁之弟外丙，是为帝外丙。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三·殷本纪",
+      "quote": "汤崩，太子太丁未立而卒，于是迺立太丁之弟外丙，是为帝外丙。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记·殷本纪》记载；崩年无考",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

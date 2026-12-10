@@ -1,0 +1,54 @@
+{
+  "id": "xiaowen-jiwei",
+  "regime_id": "northern-wei",
+  "title": "即位改元延兴",
+  "type": "other",
+  "date": {
+    "year_ce": 471,
+    "month": 8,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yanxing",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "皇兴五年八月丙午（公元 471 年）"
+  },
+  "end_date": null,
+  "location_ids": ["pingcheng-northern-wei"],
+  "parties": { "primary_party": "xiaowen-di", "participants": [] },
+  "summary": "献文帝崩后，拓跋宏即皇帝位于太华前殿，改元延兴。",
+  "claims": [
+    {
+      "claim_text": "皇兴五年八月，拓跋宏即皇帝位，改元延兴。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷七上·高祖纪上",
+          "quote": "五年秋八月丙午，即皇帝位于太华前殿，大赦，改元延兴元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷七上·高祖纪上",
+      "quote": "五年秋八月丙午，即皇帝位于太华前殿，大赦，改元延兴元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《魏书·高祖纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["“五年”为皇兴五年，即位后改元延兴。"]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "wangmang-anhangong",
+  "regime_id": "xin",
+  "title": "号安汉公",
+  "type": "other",
+  "date": {
+    "year_ce": 1,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "元始元年（公元 1 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": { "primary_party": "wang-mang", "participants": [] },
+  "summary": "王莽为太傅，号安汉公，辅政。",
+  "claims": [
+    {
+      "claim_text": "元始元年，王莽为太傅，号安汉公。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷九十九上·王莽传上",
+          "quote": "以莽为太傅，干四辅之事，号曰安汉公。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7099%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷九十九上·王莽传上",
+      "quote": "以莽为太傅，干四辅之事，号曰安汉公。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7099%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《汉书·王莽传》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": "gaozong-shanwei",
+  "regime_id": "southern-song",
+  "title": "禅位于皇太子",
+  "type": "other",
+  "date": {
+    "year_ce": 1162,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 32,
+    "ganzhi": null,
+    "display": "绍兴三十二年六月丙子（公元 1162 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song"],
+  "parties": { "primary_party": "song-gaozong", "participants": [] },
+  "summary": "高宗诏皇太子即皇帝位，自称太上皇帝，退处德寿宫。",
+  "claims": [
+    {
+      "claim_text": "绍兴三十二年六月，高宗禅位皇太子，称太上皇帝。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十二·高宗纪九",
+          "quote": "丙子，诏皇太子即皇帝位。帝称太上皇帝，退处德寿宫，皇后称太上皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十二·高宗纪九",
+      "quote": "丙子，诏皇太子即皇帝位。帝称太上皇帝，退处德寿宫，皇后称太上皇后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

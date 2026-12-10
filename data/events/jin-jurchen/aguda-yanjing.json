@@ -1,0 +1,54 @@
+{
+  "id": "aguda-yanjing",
+  "regime_id": "jin-jurchen",
+  "title": "伐燕京",
+  "type": "battle",
+  "date": {
+    "year_ce": 1122,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tianfu",
+    "era_year": 6,
+    "ganzhi": null,
+    "display": "天辅六年十二月（公元 1122 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yanjing-jin"],
+  "parties": { "primary_party": "jin-taizu", "participants": [] },
+  "summary": "太祖伐燕京，入自南门，辽知枢密院左企弓等奉表降。",
+  "claims": [
+    {
+      "claim_text": "天辅六年十二月，太祖伐燕京，辽臣奉表降。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "金史",
+          "chapter": "卷二·太祖本纪",
+          "quote": "十二月，上伐燕京。……上至燕京，入自南门，使银术哥、娄室阵于城上，乃次于城南。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "金史",
+      "chapter": "卷二·太祖本纪",
+      "quote": "十二月，上伐燕京。……上至燕京，入自南门，使银术哥、娄室阵于城上，乃次于城南。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《金史·太祖本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

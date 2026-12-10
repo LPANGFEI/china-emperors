@@ -1,0 +1,54 @@
+{
+  "id": "cao-wei-wang",
+  "regime_id": "wei",
+  "title": "进爵魏王",
+  "type": "other",
+  "date": {
+    "year_ce": 216,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "建安二十一年五月（公元 216 年）"
+  },
+  "end_date": null,
+  "location_ids": ["ye-wei"],
+  "parties": { "primary_party": "cao-cao", "participants": [] },
+  "summary": "天子进曹操爵为魏王。",
+  "claims": [
+    {
+      "claim_text": "建安二十一年五月，天子进曹操公爵为魏王。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷一·魏书·武帝纪",
+          "quote": "夏五月，天子进公爵为魏王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷一·魏书·武帝纪",
+      "quote": "夏五月，天子进公爵为魏王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《三国志·武帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,203 @@
+{
+  "id": "zhou-wu-wang",
+  "name": "周武王",
+  "name_en": "King Wu of Zhou",
+  "sort_name": "周武王",
+  "aliases": ["姬发", "太子发"],
+  "names": { "family": "姬", "given": "发", "style": null },
+  "temple_name": null,
+  "posthumous_name": { "full": "武王", "short": "周武王" },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "king",
+  "regime_id": "zhou",
+  "roles": [
+    {
+      "regime_id": "zhou",
+      "title_type": "king",
+      "title": "周王",
+      "start": null,
+      "end": null,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "西伯崩，太子发立，是为武王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "生年不详",
+      "note": "《史记·周本纪》未载生年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四·周本纪",
+        "quote": "西伯崩，太子发立，是为武王。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": -1043,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "克殷后二年（约公元前 1043 年）",
+      "note": "崩年无明确纪年，约数按克殷后二年推算。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四·周本纪",
+        "quote": "武王病。天下未集，群公惧，穆卜，周公乃祓斋，自为质，欲代武王，武王有瘳。后而崩，太子诵代立，是为成王。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四·周本纪",
+        "quote": "武王病。天下未集，群公惧，穆卜，周公乃祓斋，自为质，欲代武王，武王有瘳。后而崩，太子诵代立，是为成王。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "西伯昌（周文王）之子，名发",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "西伯崩，太子发立，是为武王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "克商",
+      "value": "牧野之战克商，纣自焚死",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "二月甲子昧爽，武王朝至于商郊牧野，乃誓。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "分封",
+      "value": "封功臣谋士，师尚父首封于齐",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "于是封功臣谋士，而师尚父为首封。封尚父于营丘，曰齐。封弟周公旦于曲阜，曰鲁。封召公奭于燕。封弟叔鲜于管，弟叔度于蔡。馀各以次受封。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["wu-mengjin", "wu-muye", "wu-ke-shang", "wu-zhen-min", "wu-fengjian", "wu-wang-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "周文王（西伯昌）",
+      "note": "《史记》称西伯崩，太子发立，是为武王。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "西伯崩，太子发立，是为武王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "周成王（诵）",
+      "note": "武王崩后，太子诵代立，是为成王。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "后而崩，太子诵代立，是为成王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；后世所绘周武王像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [
+    {
+      "author": "杨宽",
+      "title": "西周史",
+      "publisher": "上海人民出版社",
+      "year": 2003,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "西周建国与制度史的系统叙述。"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记·周本纪》为后世正史记载，克商与崩年皆取约数",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《周本纪》纪年有“十一年”“十二年”异文，克商年取通行约数。", "《史记》未载武王葬地，burial 留空。"]
+}

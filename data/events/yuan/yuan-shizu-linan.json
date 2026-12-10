@@ -1,0 +1,54 @@
+{
+  "id": "yuan-shizu-linan",
+  "regime_id": "yuan",
+  "title": "受宋降表于临安",
+  "type": "other",
+  "date": {
+    "year_ce": 1276,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "zhiyuan",
+    "era_year": 13,
+    "ganzhi": null,
+    "display": "至元十三年正月（公元 1276 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linan-yuan"],
+  "parties": { "primary_party": "yuan-shizu", "participants": [] },
+  "summary": "元军至临安，宋主称臣降表送至军前。",
+  "claims": [
+    {
+      "claim_text": "至元十三年，宋主称臣降表至元军军前。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷九·世祖纪六",
+          "quote": "辛卯，张弘范、孟祺、程鹏飞赍所易宋主称臣降表至军前。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "元史",
+      "chapter": "卷九·世祖纪六",
+      "quote": "辛卯，张弘范、孟祺、程鹏飞赍所易宋主称臣降表至军前。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7009",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《元史·世祖纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

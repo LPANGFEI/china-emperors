@@ -1,0 +1,54 @@
+{
+  "id": "jin-fawu",
+  "regime_id": "jin",
+  "title": "大举伐吴",
+  "type": "other",
+  "date": {
+    "year_ce": 279,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xianning",
+    "era_year": 5,
+    "ganzhi": null,
+    "display": "咸宁五年十一月（公元 279 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-jin"],
+  "parties": { "primary_party": "jin-wudi", "participants": [] },
+  "summary": "武帝分遣诸军大举伐吴，东西凡二十余万，贾充为大都督。",
+  "claims": [
+    {
+      "claim_text": "咸宁五年十一月，晋大发兵伐吴，遣王濬、杜预等水陆并进。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷三·武帝纪",
+          "quote": "十一月，大举伐吴，遣镇军将军、琅邪王伷出涂中，安东将军王浑出江西，建威将军王戎出武昌，平南将军胡奋出夏口，镇南大将军杜预出江陵，龙骧将军王濬、广武将军唐彬率巴蜀之卒浮江而下，东西凡二十馀万。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷三·武帝纪",
+      "quote": "十一月，大举伐吴，遣镇军将军、琅邪王伷出涂中，安东将军王浑出江西，建威将军王戎出武昌，平南将军胡奋出夏口，镇南大将军杜预出江陵，龙骧将军王濬、广武将军唐彬率巴蜀之卒浮江而下，东西凡二十馀万。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《晋书·武帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

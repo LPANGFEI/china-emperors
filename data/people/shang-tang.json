@@ -1,0 +1,195 @@
+{
+  "id": "shang-tang",
+  "name": "商汤",
+  "name_en": "Tang of Shang",
+  "sort_name": "商汤",
+  "aliases": ["成汤", "天乙", "武汤"],
+  "names": { "family": "子", "given": "天乙", "style": null },
+  "temple_name": null,
+  "posthumous_name": null,
+  "regnal_names": [],
+  "honorific": "武王",
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "king",
+  "regime_id": "shang",
+  "roles": [
+    {
+      "regime_id": "shang",
+      "title_type": "king",
+      "title": "商王",
+      "start": null,
+      "end": null,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三·殷本纪",
+          "quote": "汤既胜夏，欲迁其社，不可，作夏社。伊尹报。于是诸侯毕服，汤乃践天子位，平定海内。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "生年不详",
+      "note": "《史记·殷本纪》未载生年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷三·殷本纪",
+        "quote": "主癸卒，子天乙立，是为成汤。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元前 16 世纪（年代无考）",
+      "note": "崩年史无确数。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷三·殷本纪",
+        "quote": "汤崩，太子太丁未立而卒，于是迺立太丁之弟外丙，是为帝外丙。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷三·殷本纪",
+        "quote": "汤崩，太子太丁未立而卒，于是迺立太丁之弟外丙，是为帝外丙。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "契之后，主癸之子，名天乙",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三·殷本纪",
+          "quote": "主癸卒，子天乙立，是为成汤。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "称号",
+      "value": "伐桀胜夏，践天子位；自号武王",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三·殷本纪",
+          "quote": "于是汤曰：“吾甚武”，号曰武王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "都邑",
+      "value": "亳",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三·殷本纪",
+          "quote": "成汤，自契至汤八迁。汤始居亳，从先王居，作帝诰。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "tang-zheng-ge",
+    "tang-wang-kai-san-mian",
+    "tang-yiyin",
+    "tang-mingtiao",
+    "tang-jiantian",
+    "tang-zhengshuo",
+    "shang-tang-death"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "主癸",
+      "note": "《史记》称主癸卒，子天乙立，是为成汤。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三·殷本纪",
+          "quote": "主癸卒，子天乙立，是为成汤。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；后世所绘商汤像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [
+    {
+      "author": "宋镇豪",
+      "title": "商代史·商代史论纲",
+      "publisher": "中国社会科学出版社",
+      "year": 2010,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "商代历史与考古的综合叙述。"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记·殷本纪》为现存主要记载，商代绝对年代取通行约数",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["本页商代年份为换算约数，仅作时间轴定位。", "《史记》未载汤之葬地，burial 留空。"]
+}

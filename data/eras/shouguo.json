@@ -1,0 +1,9 @@
+{
+  "id": "shouguo",
+  "name": "收国",
+  "regime_id": "jin-jurchen",
+  "ruler_ids": ["jin-taizu"],
+  "start": { "year_ce": 1115, "month": 1, "day": null, "display": "公元 1115 年（收国元年正月）" },
+  "end": { "year_ce": 1116, "month": null, "day": null, "display": "公元 1116 年" },
+  "note": "太祖称帝建元；天辅元年（1117）改元。"
+}

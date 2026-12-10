@@ -1,0 +1,25 @@
+{
+  "id": "houzhou",
+  "name": "周",
+  "full_name": "后周",
+  "sort": 14,
+  "start_year": 951,
+  "end_year": 960,
+  "status": "active",
+  "render": true,
+  "color": "#8b6f4a",
+  "capital_ids": ["dongjing-houzhou"],
+  "person_ids": ["zhou-shizong"],
+  "description": "五代最后一个中原王朝，都东京开封；世宗柴荣北伐取三关后崩。",
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百一十四·周书·世宗纪一",
+      "quote": "壬辰，太祖崩，秘不发丧。丙申，内出太祖遗制：“晋王荣可于柩前即位。”群臣奉帝即皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7114",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

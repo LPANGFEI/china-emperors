@@ -1,0 +1,24 @@
+{
+  "id": "banruosi-sui",
+  "name": "般若寺",
+  "aliases": ["冯翊般若寺"],
+  "modern_name": "陕西省渭南市大荔县一带",
+  "modern_coords": { "lat": 34.8, "lng": 109.94 },
+  "coords": { "lat": 34.8, "lng": 109.94 },
+  "precision": "approx",
+  "kind": "birth",
+  "period": "西魏",
+  "regime_ids": ["sui"],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷一·高祖纪上",
+      "quote": "以大统七年六月癸丑夜，生高祖于冯翊般若寺",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "文帝出生处，冯翊郡治今大荔一带。"
+}

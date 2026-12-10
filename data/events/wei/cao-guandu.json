@@ -1,0 +1,70 @@
+{
+  "id": "cao-guandu",
+  "regime_id": "wei",
+  "title": "官渡之战",
+  "type": "battle",
+  "date": {
+    "year_ce": 200,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "建安五年（公元 200 年）"
+  },
+  "end_date": null,
+  "location_ids": ["guandu-wei"],
+  "parties": { "primary_party": "cao-cao", "participants": [] },
+  "summary": "曹操与袁绍相持官渡，夜袭乌巢，燔其粮谷，大破袁军。",
+  "claims": [
+    {
+      "claim_text": "曹操于官渡相拒袁绍，亲率步骑夜袭淳于琼等，破其营、焚其粮，袁军由是败。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷一·魏书·武帝纪",
+          "quote": "绍复进临官渡，起土山地道。公亦于内作之，以相应。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "三国志",
+          "chapter": "卷一·魏书·武帝纪",
+          "quote": "冬十月，绍遣车运谷，使淳于琼等五人将兵万馀人送之，宿绍营北四十里。……公乃留曹洪守，自将步骑五千人夜往，会明至。……大破琼等，皆斩之。……燔其粮谷宝货",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷一·魏书·武帝纪",
+      "quote": "绍复进临官渡，起土山地道。公亦于内作之，以相应。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "三国志",
+      "chapter": "卷一·魏书·武帝纪",
+      "quote": "冬十月，绍遣车运谷，使淳于琼等五人将兵万馀人送之，宿绍营北四十里。……公乃留曹洪守，自将步骑五千人夜往，会明至。……大破琼等，皆斩之。……燔其粮谷宝货",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《三国志·武帝纪》为直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文中的“……”为省略裴松之注文，仅存本纪正文。"]
+}

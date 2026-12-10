@@ -1,0 +1,24 @@
+{
+  "id": "kunyang-eastern-han",
+  "name": "昆阳",
+  "aliases": [],
+  "modern_name": "河南省平顶山市叶县一带",
+  "modern_coords": { "lat": 33.62, "lng": 113.35 },
+  "coords": { "lat": 33.62, "lng": 113.35 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "新末",
+  "regime_ids": ["eastern-han"],
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷一上·光武帝纪上",
+      "quote": "光武别与诸将徇昆阳、定陵、郾，皆下之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "昆阳之战战场，今叶县一带。"
+}

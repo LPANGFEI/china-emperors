@@ -1,0 +1,9 @@
+{
+  "id": "xiande",
+  "name": "显德",
+  "regime_id": "houzhou",
+  "ruler_ids": ["zhou-shizong"],
+  "start": { "year_ce": 954, "month": 1, "day": null, "display": "公元 954 年（显德元年正月）" },
+  "end": { "year_ce": 959, "month": null, "day": null, "display": "公元 959 年" },
+  "note": "太祖末年号，世宗、恭帝沿用；世宗崩于显德六年。"
+}

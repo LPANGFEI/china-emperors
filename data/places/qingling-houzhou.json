@@ -1,0 +1,24 @@
+{
+  "id": "qingling-houzhou",
+  "name": "庆陵",
+  "aliases": ["周世宗庆陵"],
+  "modern_name": "河南省郑州市新郑市一带",
+  "modern_coords": { "lat": 34.4, "lng": 113.74 },
+  "coords": { "lat": 34.4, "lng": 113.74 },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "后周",
+  "regime_ids": ["houzhou"],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百一十九·周书·世宗纪六",
+      "quote": "十一月壬寅朔，葬于庆陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7119",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "世宗陵，在今新郑一带。"
+}

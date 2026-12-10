@@ -1,0 +1,9 @@
+{
+  "id": "renshou",
+  "name": "仁寿",
+  "regime_id": "sui",
+  "ruler_ids": ["sui-wendi"],
+  "start": { "year_ce": 601, "month": null, "day": null, "display": "公元 601 年" },
+  "end": { "year_ce": 604, "month": null, "day": null, "display": "公元 604 年" },
+  "note": "文帝末年号；炀帝即位后改元大业。"
+}

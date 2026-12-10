@@ -1,0 +1,54 @@
+{
+  "id": "gaozong-jiwei",
+  "regime_id": "southern-song",
+  "title": "即位于南京应天府",
+  "type": "other",
+  "date": {
+    "year_ce": 1127,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "建炎元年五月庚寅（公元 1127 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yingtianfu-song"],
+  "parties": { "primary_party": "song-gaozong", "participants": [] },
+  "summary": "靖康之变后，康王赵构登坛受命，即位于南京应天府，改元建炎。",
+  "claims": [
+    {
+      "claim_text": "建炎元年五月，赵构即位于应天府，改元建炎。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十四·高宗纪一",
+          "quote": "五月庚寅朔，帝登坛受命，礼毕恸哭，遥谢二帝，即位于府治。改元建炎。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十四·高宗纪一",
+      "quote": "五月庚寅朔，帝登坛受命，礼毕恸哭，遥谢二帝，即位于府治。改元建炎。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

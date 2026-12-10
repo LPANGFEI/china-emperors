@@ -1,0 +1,9 @@
+{
+  "id": "jianwu",
+  "name": "建武",
+  "regime_id": "eastern-han",
+  "ruler_ids": ["guangwu-di"],
+  "start": { "year_ce": 25, "month": 6, "day": null, "display": "公元 25 年（建武元年六月）" },
+  "end": { "year_ce": 55, "month": null, "day": null, "display": "公元 55 年" },
+  "note": "光武即位改元；建武中元元年（56）改元。起讫按通行纪年。"
+}

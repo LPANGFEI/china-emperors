@@ -1,0 +1,80 @@
+{
+  "id": "shenzong-ningxia",
+  "regime_id": "ming",
+  "title": "宁夏之役",
+  "type": "battle",
+  "date": {
+    "year_ce": 1592,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "wanli",
+    "era_year": 20,
+    "ganzhi": null,
+    "display": "万历二十年三月戊辰（公元 1592 年）"
+  },
+  "end_date": {
+    "year_ce": 1592,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "wanli",
+    "era_year": 20,
+    "ganzhi": null,
+    "display": "万历二十年九月壬申（公元 1592 年）"
+  },
+  "location_ids": ["ningxia-ming"],
+  "parties": { "primary_party": "ming-shenzong", "participants": [] },
+  "summary": "宁夏副总兵哱拜据城反，官军讨之；九月宁夏平。",
+  "claims": [
+    {
+      "claim_text": "万历二十年三月哱拜反宁夏，九月平定。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十·神宗纪一",
+          "quote": "三月戊辰，宁夏致仕副总兵哱拜杀巡抚都御史党馨、副使石继芳，据城反。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十·神宗纪一",
+          "quote": "九月壬申，宁夏贼平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十·神宗纪一",
+      "quote": "三月戊辰，宁夏致仕副总兵哱拜杀巡抚都御史党馨、副使石继芳，据城反。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十·神宗纪一",
+      "quote": "九月壬申，宁夏贼平。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·神宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

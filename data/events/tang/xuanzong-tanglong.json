@@ -1,0 +1,54 @@
+{
+  "id": "xuanzong-tanglong",
+  "regime_id": "tang",
+  "title": "唐隆政变，诛韦氏",
+  "type": "coup",
+  "date": {
+    "year_ce": 710,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "唐隆元年六月（公元 710 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": { "primary_party": "tang-xuanzong", "participants": [] },
+  "summary": "临淄王李隆基与太平公主等诛韦后及其党羽，拥立睿宗。",
+  "claims": [
+    {
+      "claim_text": "李隆基诛韦庶人及其党羽。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷八·玄宗纪上",
+          "quote": "韦庶人惶惑走入飞骑营，为乱兵所害。于是分遣诛韦氏之党，比明，内外讨捕，皆斩之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷八·玄宗纪上",
+      "quote": "韦庶人惶惑走入飞骑营，为乱兵所害。于是分遣诛韦氏之党，比明，内外讨捕，皆斩之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书·玄宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

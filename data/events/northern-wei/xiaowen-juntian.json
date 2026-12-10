@@ -1,0 +1,54 @@
+{
+  "id": "xiaowen-juntian",
+  "regime_id": "northern-wei",
+  "title": "均给天下之田",
+  "type": "reform",
+  "date": {
+    "year_ce": 485,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "taihe",
+    "era_year": 9,
+    "ganzhi": null,
+    "display": "太和九年（公元 485 年）"
+  },
+  "end_date": null,
+  "location_ids": ["pingcheng-northern-wei"],
+  "parties": { "primary_party": "xiaowen-di", "participants": [] },
+  "summary": "孝文帝遣使循行州郡，与牧守均给天下民田，还受以生死为断。",
+  "claims": [
+    {
+      "claim_text": "太和九年，诏遣使者与牧守均给天下之田。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷七上·高祖纪上",
+          "quote": "今遣使者，循行州郡，与牧守均给天下之田，还受以生死为断，劝课农桑，兴富民之本。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷七上·高祖纪上",
+      "quote": "今遣使者，循行州郡，与牧守均给天下之田，还受以生死为断，劝课农桑，兴富民之本。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《魏书·高祖纪》直接记载；均田细则见《魏书·食货志》",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

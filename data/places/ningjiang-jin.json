@@ -1,0 +1,24 @@
+{
+  "id": "ningjiang-jin",
+  "name": "宁江州",
+  "aliases": ["甯江州"],
+  "modern_name": "吉林省松原市宁江区一带",
+  "modern_coords": { "lat": 45.18, "lng": 124.83 },
+  "coords": { "lat": 45.18, "lng": 124.83 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "金",
+  "regime_ids": ["jin-jurchen"],
+  "sources": [
+    {
+      "work": "金史",
+      "chapter": "卷二·太祖本纪",
+      "quote": "九月，太祖进军甯江州，次寥晦城。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "金初起兵首战之地；《金史》作“甯江州”。"
+}

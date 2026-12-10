@@ -1,0 +1,24 @@
+{
+  "id": "hao-eastern-han",
+  "name": "鄗",
+  "aliases": ["高邑"],
+  "modern_name": "河北省邢台市柏乡县一带",
+  "modern_coords": { "lat": 37.5, "lng": 114.7 },
+  "coords": { "lat": 37.5, "lng": 114.7 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "新末",
+  "regime_ids": ["eastern-han"],
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷一上·光武帝纪上",
+      "quote": "于是建元为建武，大赦天下，改鄗为高邑。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "光武帝即皇帝位处，后改名高邑。"
+}

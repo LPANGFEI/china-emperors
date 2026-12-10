@@ -1,0 +1,24 @@
+{
+  "id": "dingling-ming",
+  "name": "定陵",
+  "aliases": ["明定陵"],
+  "modern_name": "北京市昌平区一带",
+  "modern_coords": { "lat": 40.25, "lng": 116.22 },
+  "coords": { "lat": 40.25, "lng": 116.22 },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十一·神宗纪二",
+      "quote": "九月甲申，上尊谥，庙号神宗，葬定陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "明十三陵之一。"
+}

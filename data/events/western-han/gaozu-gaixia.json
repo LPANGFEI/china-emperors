@@ -1,0 +1,54 @@
+{
+  "id": "gaozu-gaixia",
+  "regime_id": "western-han",
+  "title": "垓下决战",
+  "type": "battle",
+  "date": {
+    "year_ce": -202,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "汉五年（公元前 202 年）"
+  },
+  "end_date": null,
+  "location_ids": ["gaixia-han"],
+  "parties": { "primary_party": "han-gaozu", "participants": [] },
+  "summary": "高祖与诸侯兵共击楚军，与项羽决胜垓下，楚军败。",
+  "claims": [
+    {
+      "claim_text": "汉五年，汉与诸侯联军与项羽决战于垓下。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷八·高祖本纪",
+          "quote": "五年，高祖与诸侯兵共击楚军，与项羽决胜垓下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷八·高祖本纪",
+      "quote": "五年，高祖与诸侯兵共击楚军，与项羽决胜垓下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《史记·高祖本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

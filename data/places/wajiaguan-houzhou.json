@@ -1,0 +1,24 @@
+{
+  "id": "wajiaguan-houzhou",
+  "name": "瓦桥关",
+  "aliases": ["雄州"],
+  "modern_name": "河北省保定市雄县一带",
+  "modern_coords": { "lat": 38.99, "lng": 116.11 },
+  "coords": { "lat": 38.99, "lng": 116.11 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "后周",
+  "regime_ids": ["houzhou"],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百一十九·周书·世宗纪六",
+      "quote": "五月乙巳朔，帝驻跸于瓦桥关。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7119",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "世宗北伐驻跸处；取瓦桥关后置雄州。"
+}

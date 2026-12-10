@@ -1,0 +1,24 @@
+{
+  "id": "jiantai-xin",
+  "name": "渐台",
+  "aliases": ["未央宫渐台"],
+  "modern_name": "陕西省西安市（汉长安城遗址内）",
+  "modern_coords": { "lat": 34.29, "lng": 108.94 },
+  "coords": { "lat": 34.29, "lng": 108.94 },
+  "precision": "approx",
+  "kind": "death",
+  "period": "新",
+  "regime_ids": ["xin"],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷九十九下·王莽传下",
+      "quote": "莽就车，之渐台，欲阻池水，犹抱持符命、威斗",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7099%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "王莽被杀处。"
+}

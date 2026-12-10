@@ -1,0 +1,54 @@
+{
+  "id": "jin-jiang-wei-di",
+  "regime_id": "jin",
+  "title": "魏帝降封陈留王",
+  "type": "other",
+  "date": {
+    "year_ce": 265,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "taishi",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "泰始元年十二月丁卯（公元 265 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-jin"],
+  "parties": { "primary_party": "jin-wudi", "participants": [] },
+  "summary": "受禅次日，晋封魏帝为陈留王，魏氏诸王皆为县侯。",
+  "claims": [
+    {
+      "claim_text": "晋封魏帝为陈留王，居邺宫。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷三·武帝纪",
+          "quote": "丁卯，遣太仆刘原告于太庙。封魏帝为陈留王，邑万户，居于邺宫；魏氏诸王皆为县侯。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷三·武帝纪",
+      "quote": "丁卯，遣太仆刘原告于太庙。封魏帝为陈留王，邑万户，居于邺宫；魏氏诸王皆为县侯。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《晋书·武帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

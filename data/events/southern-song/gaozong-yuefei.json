@@ -1,0 +1,54 @@
+{
+  "id": "gaozong-yuefei",
+  "regime_id": "southern-song",
+  "title": "赐岳飞死",
+  "type": "other",
+  "date": {
+    "year_ce": 1141,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 11,
+    "ganzhi": null,
+    "display": "绍兴十一年十二月癸巳（公元 1141 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song"],
+  "parties": { "primary_party": "song-gaozong", "participants": [] },
+  "summary": "高宗赐岳飞死于大理寺，其子岳云及张宪被斩。",
+  "claims": [
+    {
+      "claim_text": "绍兴十一年十二月，赐岳飞死于大理寺。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "癸巳，赐岳飞死于大理寺，斩其子云及张宪于市，家属徙广南，官属于鹏等论罪有差。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "癸巳，赐岳飞死于大理寺，斩其子云及张宪于市，家属徙广南，官属于鹏等论罪有差。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,226 @@
+{
+  "id": "ming-shenzong",
+  "name": "明神宗",
+  "name_en": "Emperor Shenzong of Ming",
+  "sort_name": "明神宗",
+  "aliases": ["朱翊钧", "万历帝", "明神宗"],
+  "names": { "family": "朱", "given": "翊钧", "style": null },
+  "temple_name": "神宗",
+  "posthumous_name": {
+    "full": "范天合道哲肃敦简光文章武安仁止孝显皇帝",
+    "short": "明神宗"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": "定陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "ming",
+  "roles": [
+    {
+      "regime_id": "ming",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1572,
+      "end": 1620,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["wanli"],
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十·神宗纪一",
+          "quote": "甲子，即皇帝位。以明年为万历元年，诏赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1563,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "嘉靖四十二年（约公元 1563 年）",
+      "note": "生年据“隆庆二年立为皇太子，时方六岁”推算。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷二十·神宗纪一",
+        "quote": "神宗范天合道哲肃敦简光文章武安仁止孝显皇帝，讳翊钧，穆宗第三子也。母贵妃李氏。隆庆二年，立为皇太子，时方六岁。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1620,
+      "month": 7,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "wanli",
+      "era_year": 48,
+      "ganzhi": null,
+      "display": "万历四十八年七月（公元 1620 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷二十一·神宗纪二",
+        "quote": "四十八年七月，神宗崩。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "dingling-ming",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷二十一·神宗纪二",
+        "quote": "九月甲申，上尊谥，庙号神宗，葬定陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "明穆宗第三子，名翊钧",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十·神宗纪一",
+          "quote": "神宗范天合道哲肃敦简光文章武安仁止孝显皇帝，讳翊钧，穆宗第三子也。母贵妃李氏。隆庆二年，立为皇太子，时方六岁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "隆庆六年即位，次年改元万历",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十·神宗纪一",
+          "quote": "甲子，即皇帝位。以明年为万历元年，诏赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "宁夏之役",
+      "value": "万历二十年哱拜反宁夏，同年平定",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十·神宗纪一",
+          "quote": "三月戊辰，宁夏致仕副总兵哱拜杀巡抚都御史党馨、副使石继芳，据城反。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "立储",
+      "value": "万历二十九年立皇长子常洛为皇太子",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·神宗纪二",
+          "quote": "冬十月己卯，立皇长子常洛为皇太子，封诸子常洵福王，常浩瑞王，常润惠王，常瀛桂王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "shenzong-jiwei",
+    "shenzong-zhangjuzheng",
+    "shenzong-ningxia",
+    "shenzong-chaoxian",
+    "shenzong-litaizi",
+    "shenzong-death"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "朱载垕（明穆宗）",
+      "note": "《明史》称神宗为穆宗第三子。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十·神宗纪一",
+          "quote": "神宗范天合道哲肃敦简光文章武安仁止孝显皇帝，讳翊钧，穆宗第三子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "朱常洛（明光宗）",
+      "note": "万历二十九年立皇长子常洛为皇太子。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·神宗纪二",
+          "quote": "冬十月己卯，立皇长子常洛为皇太子，封诸子常洵福王，常浩瑞王，常润惠王，常瀛桂王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世明神宗像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [
+    {
+      "author": "黄仁宇",
+      "title": "万历十五年",
+      "publisher": "中华书局",
+      "year": 1982,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "以万历十五年为切面的明代政治与社会叙述。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·神宗纪》为直接记载，事件年月清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["生年据“时方六岁”推算，本纪未载具体生年。", "崩于京师，本批未单列京师地点条目。"]
+}

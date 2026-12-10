@@ -1,0 +1,54 @@
+{
+  "id": "guangwu-fengshan",
+  "regime_id": "eastern-han",
+  "title": "封禅泰山",
+  "type": "sacrifice",
+  "date": {
+    "year_ce": 56,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianwu-zhongyuan",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "建武中元元年二月（公元 56 年）"
+  },
+  "end_date": null,
+  "location_ids": ["taishan-eastern-han"],
+  "parties": { "primary_party": "guangwu-di", "participants": [] },
+  "summary": "光武柴望岱宗，登封太山，禅于梁父。",
+  "claims": [
+    {
+      "claim_text": "光武登封太山，禅于梁父。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷一下·光武帝纪下",
+          "quote": "辛卯，柴望岱宗，登封太山；甲午，禅于梁父。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷一下·光武帝纪下",
+      "quote": "辛卯，柴望岱宗，登封太山；甲午，禅于梁父。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《后汉书·光武帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

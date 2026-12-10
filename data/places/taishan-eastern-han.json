@@ -1,0 +1,24 @@
+{
+  "id": "taishan-eastern-han",
+  "name": "泰山",
+  "aliases": ["岱宗", "太山"],
+  "modern_name": "山东省泰安市一带",
+  "modern_coords": { "lat": 36.25, "lng": 117.1 },
+  "coords": { "lat": 36.25, "lng": 117.1 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "东汉",
+  "regime_ids": ["eastern-han"],
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷一下·光武帝纪下",
+      "quote": "辛卯，柴望岱宗，登封太山；甲午，禅于梁父。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "光武封禅处。"
+}

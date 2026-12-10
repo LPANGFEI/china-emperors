@@ -1,0 +1,70 @@
+{
+  "id": "shizong-gaoping",
+  "regime_id": "houzhou",
+  "title": "高平之战",
+  "type": "battle",
+  "date": {
+    "year_ce": 954,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xiande",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "显德元年三月癸巳（公元 954 年）"
+  },
+  "end_date": null,
+  "location_ids": ["gaoping-houzhou"],
+  "parties": { "primary_party": "zhou-shizong", "participants": [] },
+  "summary": "世宗亲征，与北汉刘崇、契丹杨衮大战于高平，北汉军败绩。",
+  "claims": [
+    {
+      "claim_text": "显德元年三月，周军与北汉、契丹联军战于高平，贼军败绩。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百一十四·周书·世宗纪一",
+          "quote": "癸巳，王师与河东刘崇、契丹杨衮大战于高平，贼军败绩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7114",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "新五代史",
+          "chapter": "卷十二·周本纪第十二",
+          "quote": "癸巳，及刘旻战于高原，败之。……追及于高平，又败之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百一十四·周书·世宗纪一",
+      "quote": "癸巳，王师与河东刘崇、契丹杨衮大战于高平，贼军败绩。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7114",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "新五代史",
+      "chapter": "卷十二·周本纪第十二",
+      "quote": "癸巳，及刘旻战于高原，败之。……追及于高平，又败之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "两史均记高平之战；《新五代史》先作“高原”，又云“追及于高平”",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《新五代史》地名用字与《旧五代史》略异，照录。"]
+}

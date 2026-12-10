@@ -1,0 +1,24 @@
+{
+  "id": "qiao-wei",
+  "name": "谯",
+  "aliases": ["谯县", "沛国谯"],
+  "modern_name": "安徽省亳州市",
+  "modern_coords": { "lat": 33.87, "lng": 115.78 },
+  "coords": { "lat": 33.87, "lng": 115.78 },
+  "precision": "approx",
+  "kind": "birth",
+  "period": "东汉末",
+  "regime_ids": ["wei"],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷一·魏书·武帝纪",
+      "quote": "太祖武皇帝，沛国谯人也，姓曹，讳操，字孟德，汉相国参之后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "谯县故城在今亳州一带。"
+}

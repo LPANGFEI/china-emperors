@@ -1,0 +1,24 @@
+{
+  "id": "taishan-tang",
+  "name": "泰山",
+  "aliases": ["岱宗"],
+  "modern_name": "山东省泰安市一带",
+  "modern_coords": { "lat": 36.25, "lng": 117.1 },
+  "coords": { "lat": 36.25, "lng": 117.1 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷八·玄宗纪上",
+      "quote": "辛酉，东封泰山，发自东都。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "玄宗开元十三年封禅处。"
+}

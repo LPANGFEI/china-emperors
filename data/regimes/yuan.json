@@ -2,14 +2,14 @@
   "id": "yuan",
   "name": "元",
   "full_name": "元朝",
-  "sort": 6,
+  "sort": 18,
   "start_year": 1271,
   "end_year": 1368,
   "status": "active",
   "render": true,
   "color": "#4a5d7e",
   "capital_ids": [],
-  "person_ids": ["genghis-khan"],
+  "person_ids": ["genghis-khan", "yuan-shizu"],
   "description": "忽必烈定国号为元；成吉思汗为其追尊的太祖。",
   "sources": [
     {

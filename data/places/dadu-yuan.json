@@ -1,0 +1,24 @@
+{
+  "id": "dadu-yuan",
+  "name": "大都",
+  "aliases": ["中都", "燕京"],
+  "modern_name": "北京市",
+  "modern_coords": { "lat": 39.9, "lng": 116.4 },
+  "coords": { "lat": 39.9, "lng": 116.4 },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "元",
+  "regime_ids": ["yuan"],
+  "sources": [
+    {
+      "work": "元史",
+      "chapter": "卷七·世祖纪四",
+      "quote": "改中都为大都。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7007",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "至元九年改中都为大都。"
+}

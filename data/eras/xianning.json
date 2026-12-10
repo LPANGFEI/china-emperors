@@ -1,0 +1,9 @@
+{
+  "id": "xianning",
+  "name": "咸宁",
+  "regime_id": "jin",
+  "ruler_ids": ["jin-wudi"],
+  "start": { "year_ce": 275, "month": null, "day": null, "display": "公元 275 年" },
+  "end": { "year_ce": 279, "month": null, "day": null, "display": "公元 279 年" },
+  "note": "起讫按通行纪年；太康元年（280）改元。"
+}

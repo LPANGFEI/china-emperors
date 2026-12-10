@@ -1,0 +1,70 @@
+{
+  "id": "shizong-beifa",
+  "regime_id": "houzhou",
+  "title": "北伐契丹，取三关",
+  "type": "battle",
+  "date": {
+    "year_ce": 959,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xiande",
+    "era_year": 6,
+    "ganzhi": null,
+    "display": "显德六年五月（公元 959 年）"
+  },
+  "end_date": null,
+  "location_ids": ["wajiaguan-houzhou"],
+  "parties": { "primary_party": "zhou-shizong", "participants": [] },
+  "summary": "世宗北伐契丹，驻跸瓦桥关，取瀛州及益津、瓦桥等关，关南平定。",
+  "claims": [
+    {
+      "claim_text": "显德六年五月，世宗北伐取瀛州、益津关、瓦桥关，关南平。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百一十九·周书·世宗纪六",
+          "quote": "五月乙巳朔，帝驻跸于瓦桥关。……瀛州刺史高彦晖以本城归顺。关南平，凡得州三、县十七、户一万八千三百六十。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7119",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "新五代史",
+          "chapter": "卷十二·周本纪第十二",
+          "quote": "辛丑，取益津关，以为霸州。癸卯，取瓦桥关，以为雄州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百一十九·周书·世宗纪六",
+      "quote": "五月乙巳朔，帝驻跸于瓦桥关。……瀛州刺史高彦晖以本城归顺。关南平，凡得州三、县十七、户一万八千三百六十。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7119",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "新五代史",
+      "chapter": "卷十二·周本纪第十二",
+      "quote": "辛丑，取益津关，以为霸州。癸卯，取瓦桥关，以为雄州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "两史均记北伐取关南事",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《旧五代史》称“得州三”，《新五代史》分记益津、瓦桥置霸州、雄州。"]
+}

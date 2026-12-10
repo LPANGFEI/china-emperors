@@ -1,0 +1,9 @@
+{
+  "id": "taixi",
+  "name": "太熙",
+  "regime_id": "jin",
+  "ruler_ids": ["jin-wudi"],
+  "start": { "year_ce": 290, "month": null, "day": null, "display": "公元 290 年" },
+  "end": { "year_ce": 290, "month": null, "day": null, "display": "公元 290 年" },
+  "note": "武帝末年号，行用不足一年。"
+}

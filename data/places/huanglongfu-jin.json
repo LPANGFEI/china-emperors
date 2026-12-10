@@ -1,0 +1,24 @@
+{
+  "id": "huanglongfu-jin",
+  "name": "黄龙府",
+  "aliases": [],
+  "modern_name": "吉林省长春市农安县一带",
+  "modern_coords": { "lat": 44.43, "lng": 125.18 },
+  "coords": { "lat": 44.43, "lng": 125.18 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "金",
+  "regime_ids": ["jin-jurchen"],
+  "sources": [
+    {
+      "work": "金史",
+      "chapter": "卷二·太祖本纪",
+      "quote": "八月戊戌，上亲征黄龙府。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "辽军事重镇，收国元年为金所克。"
+}

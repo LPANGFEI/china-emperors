@@ -1,0 +1,24 @@
+{
+  "id": "junyangling-jin",
+  "name": "峻阳陵",
+  "aliases": [],
+  "modern_name": "河南省洛阳市偃师区一带",
+  "modern_coords": { "lat": 34.72, "lng": 112.83 },
+  "coords": { "lat": 34.72, "lng": 112.83 },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "西晋",
+  "regime_ids": ["jin"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷三·武帝纪",
+      "quote": "己酉，帝崩于含章殿，时年五十五，葬峻阳陵，庙号世祖。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "晋武帝陵，今偃师一带。"
+}

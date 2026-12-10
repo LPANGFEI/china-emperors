@@ -1,0 +1,24 @@
+{
+  "id": "xingzhou-houzhou",
+  "name": "邢州",
+  "aliases": [],
+  "modern_name": "河北省邢台市",
+  "modern_coords": { "lat": 37.07, "lng": 114.5 },
+  "coords": { "lat": 37.07, "lng": 114.5 },
+  "precision": "approx",
+  "kind": "birth",
+  "period": "后周",
+  "regime_ids": ["houzhou"],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百一十四·周书·世宗纪一",
+      "quote": "帝以唐天祐十八年，岁在辛巳，九月二十四日丙午，生于邢州之别墅。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7114",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "周世宗出生地。"
+}

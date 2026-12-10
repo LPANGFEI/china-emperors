@@ -1,0 +1,54 @@
+{
+  "id": "yuan-shizu-jiwei",
+  "regime_id": "yuan",
+  "title": "即位于开平",
+  "type": "other",
+  "date": {
+    "year_ce": 1260,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "zhongtong",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "中统元年三月辛卯（公元 1260 年）"
+  },
+  "end_date": null,
+  "location_ids": ["kaiping-yuan"],
+  "parties": { "primary_party": "yuan-shizu", "participants": [] },
+  "summary": "忽必烈会诸王大臣于开平，三让后即皇帝位。",
+  "claims": [
+    {
+      "claim_text": "中统元年三月，忽必烈即皇帝位于开平。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷四·世祖纪一",
+          "quote": "辛卯，帝即皇帝位，以祃祃、赵璧、董文炳为燕京路宣慰使。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "元史",
+      "chapter": "卷四·世祖纪一",
+      "quote": "辛卯，帝即皇帝位，以祃祃、赵璧、董文炳为燕京路宣慰使。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《元史·世祖纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["即位地点据同卷前文“车驾至开平”。"]
+}

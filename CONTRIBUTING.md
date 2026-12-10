@@ -32,7 +32,7 @@ npm run format:check
 npm run build
 ```
 
-`validate` 会检查 JSON Schema、taxonomy 枚举、跨文件引用、日期精度、年号引用、图片文件哈希与尺寸，以及 v0.1 的覆盖度（每人 ≥5 条事件、100% 带引文、图片或“无可靠画像”说明）。
+`validate` 会检查 JSON Schema、taxonomy 枚举、跨文件引用、日期精度、年号引用、图片文件哈希与尺寸，以及覆盖度（当前 26 人，每人 ≥5 条事件、100% 带引文、图片或“无可靠画像”说明）。
 
 ## 图片与地图
 

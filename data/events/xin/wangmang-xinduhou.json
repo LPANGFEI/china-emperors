@@ -1,0 +1,54 @@
+{
+  "id": "wangmang-xinduhou",
+  "regime_id": "xin",
+  "title": "封新都侯",
+  "type": "other",
+  "date": {
+    "year_ce": -16,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永始元年（公元前 16 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": { "primary_party": "wang-mang", "participants": [] },
+  "summary": "王莽封新都侯，国于南阳新野之都乡。",
+  "claims": [
+    {
+      "claim_text": "永始元年，王莽封新都侯。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷九十九上·王莽传上",
+          "quote": "永始元年，封莽为新都侯，国南阳新野之都乡，千五百户。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7099%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷九十九上·王莽传上",
+      "quote": "永始元年，封莽为新都侯，国南阳新野之都乡，千五百户。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7099%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《汉书·王莽传》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

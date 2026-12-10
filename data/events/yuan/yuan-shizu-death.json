@@ -1,0 +1,54 @@
+{
+  "id": "yuan-shizu-death",
+  "regime_id": "yuan",
+  "title": "崩于紫檀殿",
+  "type": "other",
+  "date": {
+    "year_ce": 1294,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "zhiyuan",
+    "era_year": 31,
+    "ganzhi": null,
+    "display": "至元三十一年正月癸酉（公元 1294 年）"
+  },
+  "end_date": null,
+  "location_ids": ["dadu-yuan"],
+  "parties": { "primary_party": "yuan-shizu", "participants": [] },
+  "summary": "世祖崩于紫檀殿，在位三十五年，寿八十，葬起辇谷。",
+  "claims": [
+    {
+      "claim_text": "至元三十一年正月，世祖崩于紫檀殿，寿八十。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷十七·世祖纪十四",
+          "quote": "癸酉，帝崩于紫檀殿。在位三十五年，寿八十。……葬起辇谷，从诸帝陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7017",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "元史",
+      "chapter": "卷十七·世祖纪十四",
+      "quote": "癸酉，帝崩于紫檀殿。在位三十五年，寿八十。……葬起辇谷，从诸帝陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7017",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《元史·世祖纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["起辇谷地望不详，葬地条目留空。"]
+}

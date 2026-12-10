@@ -1,0 +1,24 @@
+{
+  "id": "hongmen-han",
+  "name": "鸿门",
+  "aliases": ["鸿门坂"],
+  "modern_name": "陕西省西安市临潼区新丰镇一带",
+  "modern_coords": { "lat": 34.39, "lng": 109.26 },
+  "coords": { "lat": 34.39, "lng": 109.26 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "秦末",
+  "regime_ids": ["western-han"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷八·高祖本纪",
+      "quote": "沛公从百馀骑，驱之鸿门，见谢项羽。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "鸿门宴发生地。"
+}

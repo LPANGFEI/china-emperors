@@ -1,0 +1,55 @@
+{
+  "id": "wu-fengjian",
+  "regime_id": "zhou",
+  "title": "分封功臣与宗室",
+  "type": "other",
+  "date": {
+    "year_ce": -1045,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "克殷后（约公元前 1045 年）",
+    "note": "年代为约数。"
+  },
+  "end_date": null,
+  "location_ids": ["haojing-zhou"],
+  "parties": { "primary_party": "zhou-wu-wang", "participants": [] },
+  "summary": "武王封功臣谋士，师尚父首封于齐，周公旦于鲁，召公奭于燕，叔鲜、叔度于管、蔡。",
+  "claims": [
+    {
+      "claim_text": "武王分封功臣谋士与宗室，以师尚父为首封。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "于是封功臣谋士，而师尚父为首封。封尚父于营丘，曰齐。封弟周公旦于曲阜，曰鲁。封召公奭于燕。封弟叔鲜于管，弟叔度于蔡。馀各以次受封。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "于是封功臣谋士，而师尚父为首封。封尚父于营丘，曰齐。封弟周公旦于曲阜，曰鲁。封召公奭于燕。封弟叔鲜于管，弟叔度于蔡。馀各以次受封。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记·周本纪》记载；年代为约数",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

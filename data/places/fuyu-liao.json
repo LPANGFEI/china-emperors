@@ -1,0 +1,24 @@
+{
+  "id": "fuyu-liao",
+  "name": "扶馀府",
+  "aliases": ["扶余府"],
+  "modern_name": "吉林省长春市农安县一带（地望有异说）",
+  "modern_coords": { "lat": 44.43, "lng": 125.18 },
+  "coords": { "lat": 44.43, "lng": 125.18 },
+  "precision": "approx",
+  "kind": "death",
+  "period": "辽",
+  "regime_ids": ["liao"],
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷二·太祖本纪下",
+      "quote": "甲戌，次扶馀府，上不豫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "太祖崩于扶馀府行宫；扶馀府地望有异说，本表按农安一带示意。"
+}

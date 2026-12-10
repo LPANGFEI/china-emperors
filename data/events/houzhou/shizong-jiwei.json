@@ -1,0 +1,54 @@
+{
+  "id": "shizong-jiwei",
+  "regime_id": "houzhou",
+  "title": "柩前即位",
+  "type": "other",
+  "date": {
+    "year_ce": 954,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xiande",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "显德元年正月丙申（公元 954 年）"
+  },
+  "end_date": null,
+  "location_ids": ["dongjing-houzhou"],
+  "parties": { "primary_party": "zhou-shizong", "participants": [] },
+  "summary": "太祖郭威崩，遗制晋王柴荣于柩前即位。",
+  "claims": [
+    {
+      "claim_text": "太祖崩，柴荣奉遗制即皇帝位。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百一十四·周书·世宗纪一",
+          "quote": "壬辰，太祖崩，秘不发丧。丙申，内出太祖遗制：“晋王荣可于柩前即位。”群臣奉帝即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7114",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百一十四·周书·世宗纪一",
+      "quote": "壬辰，太祖崩，秘不发丧。丙申，内出太祖遗制：“晋王荣可于柩前即位。”群臣奉帝即皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7114",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧五代史·世宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ye-wei",
+  "name": "邺",
+  "aliases": ["邺城"],
+  "modern_name": "河北省邯郸市临漳县一带（邺城遗址）",
+  "modern_coords": { "lat": 36.35, "lng": 114.62 },
+  "coords": { "lat": 36.35, "lng": 114.62 },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "东汉末至三国魏",
+  "regime_ids": ["wei"],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷一·魏书·武帝纪",
+      "quote": "二十一年春二月，公还邺。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "曹操受封魏公、魏王后以邺为魏国都；曹魏立国后邺为五都之一。"
+}

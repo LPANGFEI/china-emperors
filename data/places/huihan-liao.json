@@ -1,0 +1,24 @@
+{
+  "id": "huihan-liao",
+  "name": "忽汗城",
+  "aliases": ["渤海王城", "上京龙泉府"],
+  "modern_name": "黑龙江省牡丹江市宁安市渤海镇一带",
+  "modern_coords": { "lat": 44.11, "lng": 129.22 },
+  "coords": { "lat": 44.11, "lng": 129.22 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "辽",
+  "regime_ids": ["liao"],
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷二·太祖本纪下",
+      "quote": "是夜围忽汗城。己巳，諲譔请降。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "渤海国都忽汗城，即渤海上京龙泉府故城。"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "shang",
+  "name": "商",
+  "full_name": "商朝",
+  "sort": 1,
+  "start_year": -1600,
+  "end_year": -1046,
+  "status": "active",
+  "render": true,
+  "color": "#6f5b3e",
+  "capital_ids": ["bo-shang"],
+  "person_ids": ["shang-tang"],
+  "description": "汤灭夏后建立的王朝，都亳。年代依通行约数换算，仅作定位。",
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三·殷本纪",
+      "quote": "汤既胜夏，欲迁其社，不可，作夏社。伊尹报。于是诸侯毕服，汤乃践天子位，平定海内。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["start_year / end_year 为约数（约前 1600—前 1046），换算近似，非原始纪年。"]
+}

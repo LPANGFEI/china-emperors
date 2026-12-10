@@ -1,0 +1,24 @@
+{
+  "id": "guandu-wei",
+  "name": "官渡",
+  "aliases": [],
+  "modern_name": "河南省郑州市中牟县一带",
+  "modern_coords": { "lat": 34.72, "lng": 114.0 },
+  "coords": { "lat": 34.72, "lng": 114.0 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "东汉末",
+  "regime_ids": ["wei"],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷一·魏书·武帝纪",
+      "quote": "绍复进临官渡，起土山地道。公亦于内作之，以相应。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "官渡之战的主要战场，今中牟一带。"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "xiaowen-death",
+  "regime_id": "northern-wei",
+  "title": "崩于谷塘原行宫",
+  "type": "other",
+  "date": {
+    "year_ce": 499,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "taihe",
+    "era_year": 23,
+    "ganzhi": null,
+    "display": "太和二十三年四月丙午（公元 499 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": { "primary_party": "xiaowen-di", "participants": [] },
+  "summary": "孝文帝崩于谷塘原之行宫，年三十三，谥孝文皇帝，庙号高祖。",
+  "claims": [
+    {
+      "claim_text": "太和二十三年四月，孝文帝崩于谷塘原行宫，年三十三。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷七下·高祖纪下",
+          "quote": "夏四月丙午朔，帝崩于谷塘原之行宫，时年三十三。秘讳，至鲁阳发哀，还京师。上谥曰孝文皇帝，庙曰高祖。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷七下·高祖纪下",
+      "quote": "夏四月丙午朔，帝崩于谷塘原之行宫，时年三十三。秘讳，至鲁阳发哀，还京师。上谥曰孝文皇帝，庙曰高祖。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《魏书·高祖纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["谷塘原行宫地望待考，事件地点暂空。"]
+}

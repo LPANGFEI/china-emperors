@@ -1,0 +1,54 @@
+{
+  "id": "wangmang-kunyang",
+  "regime_id": "xin",
+  "title": "昆阳之战",
+  "type": "battle",
+  "date": {
+    "year_ce": 23,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "dihuang",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "地皇四年六月（公元 23 年）"
+  },
+  "end_date": null,
+  "location_ids": ["kunyang-xin"],
+  "parties": { "primary_party": "wang-mang", "participants": [] },
+  "summary": "王邑、王寻围昆阳，汉兵救之，莽军败，王寻被杀。",
+  "claims": [
+    {
+      "claim_text": "地皇四年，王邑、王寻围昆阳，为汉兵所败，寻被杀。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷九十九下·王莽传下",
+          "quote": "会世祖悉发郾、定陵兵数千人来救昆阳，寻、邑易之，自将万馀人行陈，敕诸营皆按部毋得动，独迎，与汉兵战，不利。大军不敢擅相救，汉兵乘胜杀寻。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7099%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷九十九下·王莽传下",
+      "quote": "会世祖悉发郾、定陵兵数千人来救昆阳，寻、邑易之，自将万馀人行陈，敕诸营皆按部毋得动，独迎，与汉兵战，不利。大军不敢擅相救，汉兵乘胜杀寻。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7099%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《汉书·王莽传》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

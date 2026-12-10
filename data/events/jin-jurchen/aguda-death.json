@@ -1,0 +1,54 @@
+{
+  "id": "aguda-death",
+  "regime_id": "jin-jurchen",
+  "title": "崩于部堵泺西行宫",
+  "type": "other",
+  "date": {
+    "year_ce": 1123,
+    "month": 8,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tianfu",
+    "era_year": 7,
+    "ganzhi": null,
+    "display": "天辅七年八月戊申（公元 1123 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": { "primary_party": "jin-taizu", "participants": [] },
+  "summary": "太祖崩于部堵泺西行宫，年五十六。",
+  "claims": [
+    {
+      "claim_text": "天辅七年八月，太祖崩于部堵泺西行宫，年五十六。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "金史",
+          "chapter": "卷二·太祖本纪",
+          "quote": "戊申，上崩于部堵泺西行宫，年五十六。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "金史",
+      "chapter": "卷二·太祖本纪",
+      "quote": "戊申，上崩于部堵泺西行宫，年五十六。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《金史·太祖本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["部堵泺地望待考，事件地点暂空。"]
+}

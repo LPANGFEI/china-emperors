@@ -1,0 +1,70 @@
+{
+  "id": "jin-pingwu",
+  "regime_id": "jin",
+  "title": "平吴，孙皓出降",
+  "type": "battle",
+  "date": {
+    "year_ce": 280,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "taikang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "太康元年三月壬寅（公元 280 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jianye-jin"],
+  "parties": { "primary_party": "jin-wudi", "participants": [] },
+  "summary": "王濬舟师至建邺石头，孙皓面缚舆榇出降，吴平；收图籍，克州四、郡四十三。",
+  "claims": [
+    {
+      "claim_text": "太康元年三月，晋军入建邺，孙皓出降，吴国平。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷三·武帝纪",
+          "quote": "三月壬寅，王濬以舟师至于建邺之石头，孙皓大惧，面䌸舆榇，降于军门。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷三·武帝纪",
+          "quote": "收其图籍，克州四，郡四十三，县三百一十三，户五十二万三千，吏三万二千，兵二十三万，男女口二百三十万。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷三·武帝纪",
+      "quote": "三月壬寅，王濬以舟师至于建邺之石头，孙皓大惧，面䌸舆榇，降于军门。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "晋书",
+      "chapter": "卷三·武帝纪",
+      "quote": "收其图籍，克州四，郡四十三，县三百一十三，户五十二万三千，吏三万二千，兵二十三万，男女口二百三十万。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《晋书·武帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["“面䌸”为维基文库点校本用字，照录。"]
+}

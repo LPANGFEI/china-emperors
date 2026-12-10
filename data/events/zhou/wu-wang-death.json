@@ -1,0 +1,55 @@
+{
+  "id": "wu-wang-death",
+  "regime_id": "zhou",
+  "title": "武王崩",
+  "type": "other",
+  "date": {
+    "year_ce": -1043,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "克殷后二年（约公元前 1043 年）",
+    "note": "《史记》称“武王已克殷，后二年”问箕子，又云“后而崩”；崩年取约数。"
+  },
+  "end_date": null,
+  "location_ids": ["haojing-zhou"],
+  "parties": { "primary_party": "zhou-wu-wang", "participants": [] },
+  "summary": "武王病，周公欲以身代；后崩，太子诵代立，是为成王。",
+  "claims": [
+    {
+      "claim_text": "武王克殷后二年而崩，太子诵代立为成王。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "武王病。天下未集，群公惧，穆卜，周公乃祓斋，自为质，欲代武王，武王有瘳。后而崩，太子诵代立，是为成王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "武王病。天下未集，群公惧，穆卜，周公乃祓斋，自为质，欲代武王，武王有瘳。后而崩，太子诵代立，是为成王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记·周本纪》记载；崩年无明确纪年",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["崩年约数按克殷后二年推算，仅作定位。"]
+}

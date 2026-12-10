@@ -1,0 +1,24 @@
+{
+  "id": "muye-zhou",
+  "name": "牧野",
+  "aliases": ["商郊牧野"],
+  "modern_name": "河南省新乡市一带",
+  "modern_coords": { "lat": 35.31, "lng": 113.93 },
+  "coords": { "lat": 35.31, "lng": 113.93 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "西周",
+  "regime_ids": ["zhou"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "二月甲子昧爽，武王朝至于商郊牧野，乃誓。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "牧野为商都郊外之地，具体范围学界有讨论，本表作示意。"
+}

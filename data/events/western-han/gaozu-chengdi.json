@@ -1,0 +1,54 @@
+{
+  "id": "gaozu-chengdi",
+  "regime_id": "western-han",
+  "title": "氾水称帝",
+  "type": "other",
+  "date": {
+    "year_ce": -202,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "汉五年二月甲午（公元前 202 年）"
+  },
+  "end_date": null,
+  "location_ids": ["fanshui-han"],
+  "parties": { "primary_party": "han-gaozu", "participants": [] },
+  "summary": "诸侯将相共请尊汉王为皇帝，刘邦即皇帝位于氾水之阳。",
+  "claims": [
+    {
+      "claim_text": "诸侯将相共尊刘邦为皇帝，即位于氾水之阳。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷八·高祖本纪",
+          "quote": "正月，诸侯及将相相与共请尊汉王为皇帝。……甲午，乃即皇帝位氾水之阳。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷八·高祖本纪",
+      "quote": "正月，诸侯及将相相与共请尊汉王为皇帝。……甲午，乃即皇帝位氾水之阳。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《史记·高祖本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

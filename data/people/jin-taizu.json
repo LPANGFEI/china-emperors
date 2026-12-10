@@ -1,0 +1,202 @@
+{
+  "id": "jin-taizu",
+  "name": "金太祖",
+  "name_en": "Emperor Taizu of Jin",
+  "sort_name": "金太祖",
+  "aliases": ["完颜阿骨打", "完颜旻", "阿骨打"],
+  "names": { "family": "完颜", "given": "旻", "style": null },
+  "temple_name": "太祖",
+  "posthumous_name": {
+    "full": "应乾兴运昭德定功仁明庄孝大圣武元皇帝",
+    "short": "金太祖"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": "睿陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "jin-jurchen",
+  "roles": [
+    {
+      "regime_id": "jin-jurchen",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1115,
+      "end": 1123,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["shouguo", "tianfu"],
+      "sources": [
+        {
+          "work": "金史",
+          "chapter": "卷二·太祖本纪",
+          "quote": "收国元年正月壬申朔，群臣奉上尊号。是日，即皇帝位。……于是国号大金，改元收国。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1068,
+      "month": 7,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "咸雍四年七月一日（公元 1068 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "金史",
+        "chapter": "卷二·太祖本纪",
+        "quote": "咸雍四年戊申七月一日，太祖生。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1123,
+      "month": 8,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "tianfu",
+      "era_year": 7,
+      "ganzhi": null,
+      "display": "天辅七年八月戊申（公元 1123 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "金史",
+        "chapter": "卷二·太祖本纪",
+        "quote": "戊申，上崩于部堵泺西行宫，年五十六。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "金史",
+        "chapter": "卷二·太祖本纪",
+        "quote": "戊申，上崩于部堵泺西行宫，年五十六。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "完颜部世祖第二子，讳旻，本讳阿骨打",
+      "sources": [
+        {
+          "work": "金史",
+          "chapter": "卷二·太祖本纪",
+          "quote": "太祖应乾兴运昭德定功仁明庄孝大圣武元皇帝，讳旻，本讳阿骨打，世祖第二子也。母曰翼简皇后拿懒氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "起兵",
+      "value": "辽天庆四年起兵反辽，进军宁江州",
+      "sources": [
+        {
+          "work": "金史",
+          "chapter": "卷二·太祖本纪",
+          "quote": "九月，太祖进军甯江州，次寥晦城。……诸路兵皆会于来流水，得二千五百人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "称帝",
+      "value": "收国元年称帝，国号大金",
+      "sources": [
+        {
+          "work": "金史",
+          "chapter": "卷二·太祖本纪",
+          "quote": "收国元年正月壬申朔，群臣奉上尊号。是日，即皇帝位。……于是国号大金，改元收国。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "伐燕京",
+      "value": "天辅六年伐燕京，辽臣奉表降",
+      "sources": [
+        {
+          "work": "金史",
+          "chapter": "卷二·太祖本纪",
+          "quote": "十二月，上伐燕京。……上至燕京，入自南门，使银术哥、娄室阵于城上，乃次于城南。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["aguda-qibing", "aguda-chengdi", "aguda-huanglongfu", "aguda-hubudagang", "aguda-yanjing", "aguda-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "完颜劾里钵（世祖）",
+      "note": "《金史》称太祖为世祖第二子。",
+      "sources": [
+        {
+          "work": "金史",
+          "chapter": "卷二·太祖本纪",
+          "quote": "太祖应乾兴运昭德定功仁明庄孝大圣武元皇帝，讳旻，本讳阿骨打，世祖第二子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世金太祖像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [
+    {
+      "author": "张博泉",
+      "title": "金史简编",
+      "publisher": "辽宁人民出版社",
+      "year": 1984,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "金朝历史的通史叙述。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《金史·太祖本纪》为直接记载，事件年月清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["葬地本纪未载；初葬上京，后迁睿陵，见《金史》后纪。", "部堵泺地望待考。"]
+}

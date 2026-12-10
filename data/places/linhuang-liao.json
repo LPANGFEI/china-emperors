@@ -1,0 +1,24 @@
+{
+  "id": "linhuang-liao",
+  "name": "皇都",
+  "aliases": ["上京临潢府", "临潢府"],
+  "modern_name": "内蒙古自治区赤峰市巴林左旗林东镇一带",
+  "modern_coords": { "lat": 43.97, "lng": 119.24 },
+  "coords": { "lat": 43.97, "lng": 119.24 },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "辽",
+  "regime_ids": ["liao"],
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷一·太祖本纪上",
+      "quote": "癸亥，城皇都，以礼部尚书康默记充版筑使。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "太祖神册三年筑皇都；后世称上京临潢府，遗址在今巴林左旗林东镇。"
+}

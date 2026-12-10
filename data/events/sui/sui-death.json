@@ -1,0 +1,70 @@
+{
+  "id": "sui-death",
+  "regime_id": "sui",
+  "title": "崩于仁寿宫大宝殿",
+  "type": "other",
+  "date": {
+    "year_ce": 604,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "renshou",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "仁寿四年七月丁未（公元 604 年）"
+  },
+  "end_date": null,
+  "location_ids": ["renshengong-sui"],
+  "parties": { "primary_party": "sui-wendi", "participants": [] },
+  "summary": "文帝卧疾仁寿宫，七月丁未崩于大宝殿，年六十四；十月合葬太陵。",
+  "claims": [
+    {
+      "claim_text": "仁寿四年七月，文帝崩于仁寿宫大宝殿，年六十四。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷二·高祖纪下",
+          "quote": "甲辰，上以疾甚，卧于仁寿宫，与百僚辞诀，并握手歔欷。丁未，崩于大宝殿，时年六十四。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "隋书",
+          "chapter": "卷二·高祖纪下",
+          "quote": "冬十月己卯，合葬于太陵，同坟而异穴。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷二·高祖纪下",
+      "quote": "甲辰，上以疾甚，卧于仁寿宫，与百僚辞诀，并握手歔欷。丁未，崩于大宝殿，时年六十四。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "隋书",
+      "chapter": "卷二·高祖纪下",
+      "quote": "冬十月己卯，合葬于太陵，同坟而异穴。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《隋书·高祖纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

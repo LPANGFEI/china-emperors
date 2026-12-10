@@ -1,0 +1,78 @@
+{
+  "id": "shizong-death",
+  "regime_id": "houzhou",
+  "title": "崩于东京",
+  "type": "other",
+  "date": {
+    "year_ce": 959,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xiande",
+    "era_year": 6,
+    "ganzhi": null,
+    "display": "显德六年六月癸巳（公元 959 年）"
+  },
+  "end_date": null,
+  "location_ids": ["dongjing-houzhou"],
+  "parties": { "primary_party": "zhou-shizong", "participants": [] },
+  "summary": "世宗北伐遇疾还京，六月崩，年三十九；两史所记崩所殿名不同。",
+  "claims": [
+    {
+      "claim_text": "帝崩于万岁殿，圣寿三十九。",
+      "disputed": true,
+      "note": "《旧五代史》记万岁殿。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百一十九·周书·世宗纪六",
+          "quote": "癸巳，帝崩于万岁殿，圣寿三十九。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7119",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "皇帝崩于滋德殿，年三十九。",
+      "disputed": true,
+      "note": "《新五代史》记滋德殿。",
+      "sources": [
+        {
+          "work": "新五代史",
+          "chapter": "卷十二·周本纪第十二",
+          "quote": "癸巳，皇帝崩于滋德殿。〈年三十九。〉",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百一十九·周书·世宗纪六",
+      "quote": "癸巳，帝崩于万岁殿，圣寿三十九。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7119",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "新五代史",
+      "chapter": "卷十二·周本纪第十二",
+      "quote": "癸巳，皇帝崩于滋德殿。〈年三十九。〉",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "崩年一致，崩所殿名两史不同，并列存疑",
+  "review_status": "disputed",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["崩所殿名从旧、新两史异文，编者不判。"]
+}

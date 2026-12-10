@@ -1,0 +1,24 @@
+{
+  "id": "luoyang-northern-wei",
+  "name": "洛阳",
+  "aliases": ["洛京", "金墉城"],
+  "modern_name": "河南省洛阳市",
+  "modern_coords": { "lat": 34.62, "lng": 112.45 },
+  "coords": { "lat": 34.62, "lng": 112.45 },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "北魏",
+  "regime_ids": ["northern-wei"],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷七下·高祖纪下",
+      "quote": "冬十月戊寅朔，幸金墉城。诏征司空穆亮与尚书李冲、将作大匠董爵经始洛京。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "孝文帝太和十七年决策迁都，经营洛京。"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "sui-pingchen",
+  "regime_id": "sui",
+  "title": "平陈，南北统一",
+  "type": "battle",
+  "date": {
+    "year_ce": 589,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "kaihuang",
+    "era_year": 9,
+    "ganzhi": null,
+    "display": "开皇九年正月（公元 589 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-sui"],
+  "parties": { "primary_party": "sui-wendi", "participants": [] },
+  "summary": "贺若弼败陈师于蒋山，韩擒虎入建邺获陈主叔宝，陈国平。",
+  "claims": [
+    {
+      "claim_text": "开皇九年，隋军入建邺，获陈后主，陈平。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷二·高祖纪下",
+          "quote": "贺若弼败陈师于蒋山，获其将萧摩诃。韩擒虎进师入建邺，获其将任蛮奴，获陈主叔宝。陈国平，合州三十，郡一百，县四百。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷二·高祖纪下",
+      "quote": "贺若弼败陈师于蒋山，获其将萧摩诃。韩擒虎进师入建邺，获其将任蛮奴，获陈主叔宝。陈国平，合州三十，郡一百，县四百。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《隋书·高祖纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

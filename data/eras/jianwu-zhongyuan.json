@@ -1,0 +1,9 @@
+{
+  "id": "jianwu-zhongyuan",
+  "name": "建武中元",
+  "regime_id": "eastern-han",
+  "ruler_ids": ["guangwu-di"],
+  "start": { "year_ce": 56, "month": null, "day": null, "display": "公元 56 年" },
+  "end": { "year_ce": 57, "month": null, "day": null, "display": "公元 57 年" },
+  "note": "光武末年号，仅行二年；明帝即位后改元永平。"
+}

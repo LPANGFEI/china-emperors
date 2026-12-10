@@ -1,0 +1,54 @@
+{
+  "id": "cao-qibing",
+  "regime_id": "wei",
+  "title": "陈留起兵",
+  "type": "other",
+  "date": {
+    "year_ce": 189,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "中平六年十二月（公元 189 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": { "primary_party": "cao-cao", "participants": [] },
+  "summary": "曹操至陈留散家财、合义兵以诛董卓，冬十二月起兵于己吾。",
+  "claims": [
+    {
+      "claim_text": "曹操于陈留散家财合兵，起兵讨董卓。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷一·魏书·武帝纪",
+          "quote": "太祖至陈留，散家财，合义兵，将以诛卓。冬十二月，始起兵于己吾",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷一·魏书·武帝纪",
+      "quote": "太祖至陈留，散家财，合义兵，将以诛卓。冬十二月，始起兵于己吾",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《三国志·武帝纪》直接记载，年月清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

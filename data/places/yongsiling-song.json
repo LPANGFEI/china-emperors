@@ -1,0 +1,24 @@
+{
+  "id": "yongsiling-song",
+  "name": "永思陵",
+  "aliases": ["宋六陵之一"],
+  "modern_name": "浙江省绍兴市越城区一带",
+  "modern_coords": { "lat": 29.99, "lng": 120.65 },
+  "coords": { "lat": 29.99, "lng": 120.65 },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十二·高宗纪九",
+      "quote": "十六年三月丙寅，欑于会稽之永思陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "高宗攒宫，属会稽宋六陵。"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "gaozong-death",
+  "regime_id": "southern-song",
+  "title": "崩于德寿殿",
+  "type": "other",
+  "date": {
+    "year_ce": 1187,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "淳熙十四年十月乙亥（公元 1187 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song"],
+  "parties": { "primary_party": "song-gaozong", "participants": [] },
+  "summary": "太上皇高宗崩于德寿殿，年八十一。",
+  "claims": [
+    {
+      "claim_text": "淳熙十四年十月，高宗崩于德寿殿，年八十一。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十二·高宗纪九",
+          "quote": "淳熙十四年十月乙亥，崩于德壽殿，年八十一。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十二·高宗纪九",
+      "quote": "淳熙十四年十月乙亥，崩于德壽殿，年八十一。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["维基文库该页个别字未转简体（如“德壽”“諡”），引文照录。"]
+}

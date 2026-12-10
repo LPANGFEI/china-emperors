@@ -1,0 +1,24 @@
+{
+  "id": "gaoling-wei",
+  "name": "高陵",
+  "aliases": ["曹操高陵"],
+  "modern_name": "河南省安阳市一带（位置有争议）",
+  "modern_coords": { "lat": 36.1, "lng": 114.39 },
+  "coords": { "lat": 36.1, "lng": 114.39 },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "三国魏",
+  "regime_ids": ["wei"],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷一·魏书·武帝纪",
+      "quote": "谥曰武王。二月丁卯，葬高陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "文献仅记“葬高陵”，高陵具体位置有争议；本表按安阳一带示意。"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "tang-jiantian",
+  "regime_id": "shang",
+  "title": "践天子位",
+  "type": "other",
+  "date": {
+    "year_ce": -1600,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "约公元前 1600 年（换算近似）",
+    "note": "夏商之际绝对年代取通行约数，非原始纪年。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": { "primary_party": "shang-tang", "participants": [] },
+  "summary": "汤胜夏后，诸侯毕服，遂践天子位，平定海内。",
+  "claims": [
+    {
+      "claim_text": "诸侯毕服，汤践天子位。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三·殷本纪",
+          "quote": "汤既胜夏，欲迁其社，不可，作夏社。伊尹报。于是诸侯毕服，汤乃践天子位，平定海内。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三·殷本纪",
+      "quote": "汤既胜夏，欲迁其社，不可，作夏社。伊尹报。于是诸侯毕服，汤乃践天子位，平定海内。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记·殷本纪》记载；绝对年代为约数",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["公元前 1600 年为通行约数，仅作时间轴定位。"]
+}

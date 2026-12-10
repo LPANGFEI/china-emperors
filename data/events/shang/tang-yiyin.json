@@ -1,0 +1,55 @@
+{
+  "id": "tang-yiyin",
+  "regime_id": "shang",
+  "title": "伊尹归汤",
+  "type": "other",
+  "date": {
+    "year_ce": null,
+    "month": null,
+    "day": null,
+    "precision": "unknown",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "汤居亳时（年代无考）"
+  },
+  "end_date": null,
+  "location_ids": ["bo-shang"],
+  "parties": { "primary_party": "shang-tang", "participants": [] },
+  "summary": "伊尹以媵臣负鼎说汤，或云汤五聘乃肯从；汤举任以国政。",
+  "claims": [
+    {
+      "claim_text": "伊尹归汤，汤举任以国政。",
+      "disputed": false,
+      "note": "伊尹归汤之事，《史记》并存“媵臣说”与“处士聘迎说”两说，并列于原文。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三·殷本纪",
+          "quote": "伊尹名阿衡。阿衡欲奸汤而无由，乃为有莘氏媵臣，负鼎俎，以滋味说汤，致于王道。或曰，伊尹处士，汤使人聘迎之，五反，然后肯往从汤，言素王及九主之事。汤举任以国政。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三·殷本纪",
+      "quote": "伊尹名阿衡。阿衡欲奸汤而无由，乃为有莘氏媵臣，负鼎俎，以滋味说汤，致于王道。或曰，伊尹处士，汤使人聘迎之，五反，然后肯往从汤，言素王及九主之事。汤举任以国政。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记·殷本纪》并列两说，具体情节有分歧",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

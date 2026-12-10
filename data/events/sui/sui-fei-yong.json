@@ -1,0 +1,54 @@
+{
+  "id": "sui-fei-yong",
+  "regime_id": "sui",
+  "title": "废太子杨勇",
+  "type": "coup",
+  "date": {
+    "year_ce": 600,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "kaihuang",
+    "era_year": 20,
+    "ganzhi": null,
+    "display": "开皇二十年十月乙丑（公元 600 年）"
+  },
+  "end_date": null,
+  "location_ids": ["daxing-sui"],
+  "parties": { "primary_party": "sui-wendi", "participants": [] },
+  "summary": "文帝废皇太子杨勇及诸子为庶人，另立晋王杨广为太子。",
+  "claims": [
+    {
+      "claim_text": "开皇二十年十月，皇太子杨勇及诸子并废为庶人。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷二·高祖纪下",
+          "quote": "乙丑，皇太子勇及诸子并废为庶人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷二·高祖纪下",
+      "quote": "乙丑，皇太子勇及诸子并废为庶人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《隋书·高祖纪》直接记载；另立杨广为太子见同卷后文",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

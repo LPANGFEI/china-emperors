@@ -1,0 +1,24 @@
+{
+  "id": "tailing-tang",
+  "name": "泰陵",
+  "aliases": ["唐玄宗泰陵"],
+  "modern_name": "陕西省渭南市蒲城县一带",
+  "modern_coords": { "lat": 34.95, "lng": 109.6 },
+  "coords": { "lat": 34.95, "lng": 109.6 },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷九·玄宗纪下",
+      "quote": "以广德元年三月辛酉葬于泰陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "玄宗泰陵，今蒲城金粟山。"
+}

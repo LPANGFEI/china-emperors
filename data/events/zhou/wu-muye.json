@@ -1,0 +1,71 @@
+{
+  "id": "wu-muye",
+  "regime_id": "zhou",
+  "title": "牧野之战",
+  "type": "battle",
+  "date": {
+    "year_ce": -1046,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "武王十一年二月甲子（约公元前 1046 年）",
+    "note": "《史记》本纪内纪年有“十一年”“十二年”异文；克商年为通行约数。"
+  },
+  "end_date": null,
+  "location_ids": ["muye-zhou"],
+  "parties": { "primary_party": "zhou-wu-wang", "participants": [] },
+  "summary": "武王率诸侯之师陈于商郊牧野，誓师后与纣军战，纣师倒戈，武王遂克商。",
+  "claims": [
+    {
+      "claim_text": "武王会诸侯之师于牧野，誓师而战，纣师倒兵以战，武王克之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "二月甲子昧爽，武王朝至于商郊牧野，乃誓。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "誓已，诸侯兵会者车四千乘，陈师牧野。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "二月甲子昧爽，武王朝至于商郊牧野，乃誓。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "誓已，诸侯兵会者车四千乘，陈师牧野。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记·周本纪》记载；纪年有异文，克商年为约数",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["本纪纪年“十一年”与“十二年”两见，本条并列存疑。"]
+}

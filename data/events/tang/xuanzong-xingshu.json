@@ -1,0 +1,86 @@
+{
+  "id": "xuanzong-xingshu",
+  "regime_id": "tang",
+  "title": "幸蜀，册肃宗为太上皇",
+  "type": "other",
+  "date": {
+    "year_ce": 756,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tianbao",
+    "era_year": 15,
+    "ganzhi": null,
+    "display": "天宝十五载七月（公元 756 年）"
+  },
+  "end_date": null,
+  "location_ids": ["maweiyi-tang", "changan-tang"],
+  "parties": { "primary_party": "tang-xuanzong", "participants": [] },
+  "summary": "潼关失守，玄宗谋幸蜀，经马嵬驿；肃宗即位灵武，玄宗称太上皇，临轩册命。",
+  "claims": [
+    {
+      "claim_text": "玄宗离长安幸蜀，至马嵬驿军士不进；后称太上皇，册肃宗。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷九·玄宗纪下",
+          "quote": "甲午，将谋幸蜀，乃下诏亲征，仗下，从士庶恐骇，奔走于路。乙未，凌晨自延秋门出，微雨沾湿，扈从惟宰相杨国忠、韦见素、",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷九·玄宗纪下",
+          "quote": "丙辰，次马嵬驿，诸卫顿军不进。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷九·玄宗纪下",
+          "quote": "丁酉，上用灵武册称上皇，诏称诰。己亥，上皇临轩册肃宗",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷九·玄宗纪下",
+      "quote": "甲午，将谋幸蜀，乃下诏亲征，仗下，从士庶恐骇，奔走于路。乙未，凌晨自延秋门出，微雨沾湿，扈从惟宰相杨国忠、韦见素、",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷九·玄宗纪下",
+      "quote": "丙辰，次马嵬驿，诸卫顿军不进。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷九·玄宗纪下",
+      "quote": "丁酉，上用灵武册称上皇，诏称诰。己亥，上皇临轩册肃宗",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书·玄宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["第一条引文截取至“韦见素、”为止。"]
+}

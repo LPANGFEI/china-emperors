@@ -1,0 +1,24 @@
+{
+  "id": "jiankang-sui",
+  "name": "建康",
+  "aliases": ["建邺"],
+  "modern_name": "江苏省南京市",
+  "modern_coords": { "lat": 32.06, "lng": 118.79 },
+  "coords": { "lat": 32.06, "lng": 118.79 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "隋",
+  "regime_ids": ["sui"],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷二·高祖纪下",
+      "quote": "韩擒虎进师入建邺，获其将任蛮奴，获陈主叔宝。陈国平，合州三十，郡一百，县四百。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "陈都城，隋平陈受降处。"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "kunyang-xin",
+  "name": "昆阳",
+  "aliases": [],
+  "modern_name": "河南省平顶山市叶县一带",
+  "modern_coords": { "lat": 33.62, "lng": 113.35 },
+  "coords": { "lat": 33.62, "lng": 113.35 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "新",
+  "regime_ids": ["xin"],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷九十九下·王莽传下",
+      "quote": "六月，邑与司徒寻发雒阳，欲至宛，道出颍川，过昆阳。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7099%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "新莽主力覆灭之地。"
+}

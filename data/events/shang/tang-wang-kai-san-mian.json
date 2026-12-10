@@ -1,0 +1,54 @@
+{
+  "id": "tang-wang-kai-san-mian",
+  "regime_id": "shang",
+  "title": "网开三面",
+  "type": "other",
+  "date": {
+    "year_ce": null,
+    "month": null,
+    "day": null,
+    "precision": "unknown",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "汤居亳时（年代无考）"
+  },
+  "end_date": null,
+  "location_ids": ["bo-shang"],
+  "parties": { "primary_party": "shang-tang", "participants": [] },
+  "summary": "汤见野外张网四面，命去其三面，诸侯闻之，称汤德及禽兽。",
+  "claims": [
+    {
+      "claim_text": "汤去三面之网，示不尽取，诸侯以此称其德。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三·殷本纪",
+          "quote": "汤出，见野张网四面，祝曰：“自天下四方皆入吾网。”汤曰：“嘻，尽之矣！”乃去其三面，祝曰：“欲左，左；欲右，右。不用命，乃入吾网。”诸侯闻之，曰：“汤德至矣，及禽兽。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三·殷本纪",
+      "quote": "汤出，见野张网四面，祝曰：“自天下四方皆入吾网。”汤曰：“嘻，尽之矣！”乃去其三面，祝曰：“欲左，左；欲右，右。不用命，乃入吾网。”诸侯闻之，曰：“汤德至矣，及禽兽。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记·殷本纪》记载，属后世追述",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

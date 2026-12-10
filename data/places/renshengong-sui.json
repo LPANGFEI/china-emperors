@@ -1,0 +1,24 @@
+{
+  "id": "renshengong-sui",
+  "name": "仁寿宫",
+  "aliases": [],
+  "modern_name": "陕西省宝鸡市麟游县一带",
+  "modern_coords": { "lat": 34.68, "lng": 107.79 },
+  "coords": { "lat": 34.68, "lng": 107.79 },
+  "precision": "approx",
+  "kind": "death",
+  "period": "隋",
+  "regime_ids": ["sui"],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷二·高祖纪下",
+      "quote": "甲辰，上以疾甚，卧于仁寿宫，与百僚辞诀，并握手歔欷。丁未，崩于大宝殿，时年六十四。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "文帝崩于仁寿宫大宝殿。"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "sui-xindu",
+  "regime_id": "sui",
+  "title": "营建新都大兴城",
+  "type": "other",
+  "date": {
+    "year_ce": 582,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "kaihuang",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "开皇二年六月（公元 582 年）"
+  },
+  "end_date": null,
+  "location_ids": ["daxing-sui"],
+  "parties": { "primary_party": "sui-wendi", "participants": [] },
+  "summary": "文帝诏高颎、刘龙等营建新都，即大兴城。",
+  "claims": [
+    {
+      "claim_text": "开皇二年，诏高颎等创造新都。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷一·高祖纪上",
+          "quote": "左仆射高颎、将作大匠刘龙、钜鹿郡公贺娄子干、太府少卿高龙叉等创造新都。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷一·高祖纪上",
+      "quote": "左仆射高颎、将作大匠刘龙、钜鹿郡公贺娄子干、太府少卿高龙叉等创造新都。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《隋书·高祖纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

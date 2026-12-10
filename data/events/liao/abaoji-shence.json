@@ -1,0 +1,54 @@
+{
+  "id": "abaoji-shence",
+  "regime_id": "liao",
+  "title": "上尊号，建元神册",
+  "type": "other",
+  "date": {
+    "year_ce": 916,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shence",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "神册元年二月丙申（公元 916 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": { "primary_party": "yeli-abaoji", "participants": [] },
+  "summary": "太祖在龙化州受尊号大圣大明天皇帝，大赦，建元神册。",
+  "claims": [
+    {
+      "claim_text": "神册元年二月，群臣上尊号大圣大明天皇帝，大赦，建元神册。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷一·太祖本纪上",
+          "quote": "神册元年春二月丙戌朔，上在龙化州，迭烈部夷离堇耶律曷鲁等率百僚请上尊号，三表乃允。丙申，群臣及诸属国筑坛州东，上尊号曰大圣大明天皇帝，后曰应天大明地皇后。大赦，建元神册。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷一·太祖本纪上",
+      "quote": "神册元年春二月丙戌朔，上在龙化州，迭烈部夷离堇耶律曷鲁等率百僚请上尊号，三表乃允。丙申，群臣及诸属国筑坛州东，上尊号曰大圣大明天皇帝，后曰应天大明地皇后。大赦，建元神册。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《辽史·太祖本纪》直接记载，年月清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

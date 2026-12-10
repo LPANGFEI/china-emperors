@@ -1,0 +1,54 @@
+{
+  "id": "yuan-shizu-yashan",
+  "regime_id": "yuan",
+  "title": "崖山之战，宋亡",
+  "type": "battle",
+  "date": {
+    "year_ce": 1279,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "zhiyuan",
+    "era_year": 16,
+    "ganzhi": null,
+    "display": "至元十六年二月（公元 1279 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yashan-yuan"],
+  "parties": { "primary_party": "yuan-shizu", "participants": [] },
+  "summary": "张弘范追宋二王至崖山，败张世杰，宋广王昺赴海死。",
+  "claims": [
+    {
+      "claim_text": "至元十六年，元军破崖山，宋广王赴海死。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷十·世祖纪七",
+          "quote": "张弘范将兵追宋二王至崖山寨，张世杰来拒战，败之，世杰遁去，广王昺偕其官属俱赴海死",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7010",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "元史",
+      "chapter": "卷十·世祖纪七",
+      "quote": "张弘范将兵追宋二王至崖山寨，张世杰来拒战，败之，世杰遁去，广王昺偕其官属俱赴海死",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7010",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《元史·世祖纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

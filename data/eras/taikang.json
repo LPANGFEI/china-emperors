@@ -1,0 +1,9 @@
+{
+  "id": "taikang",
+  "name": "太康",
+  "regime_id": "jin",
+  "ruler_ids": ["jin-wudi"],
+  "start": { "year_ce": 280, "month": null, "day": null, "display": "公元 280 年" },
+  "end": { "year_ce": 289, "month": null, "day": null, "display": "公元 289 年" },
+  "note": "平吴之年起用；太熙元年（290）改元。"
+}

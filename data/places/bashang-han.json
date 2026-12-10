@@ -1,0 +1,24 @@
+{
+  "id": "bashang-han",
+  "name": "霸上",
+  "aliases": ["灞上"],
+  "modern_name": "陕西省西安市灞桥区一带",
+  "modern_coords": { "lat": 34.24, "lng": 109.1 },
+  "coords": { "lat": 34.24, "lng": 109.1 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "秦末",
+  "regime_ids": ["western-han"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷八·高祖本纪",
+      "quote": "汉元年十月，沛公兵遂先诸侯至霸上。秦王子婴素车白马，系颈以组，封皇帝玺符节，降轵道旁。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "刘邦入关受秦降处。"
+}

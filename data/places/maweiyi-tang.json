@@ -1,0 +1,24 @@
+{
+  "id": "maweiyi-tang",
+  "name": "马嵬驿",
+  "aliases": [],
+  "modern_name": "陕西省咸阳市兴平市一带",
+  "modern_coords": { "lat": 34.3, "lng": 108.49 },
+  "coords": { "lat": 34.3, "lng": 108.49 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷九·玄宗纪下",
+      "quote": "丙辰，次马嵬驿，诸卫顿军不进。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "玄宗幸蜀途中驻马嵬驿，禁军不进。"
+}

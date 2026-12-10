@@ -1,0 +1,24 @@
+{
+  "id": "mengjin-zhou",
+  "name": "盟津",
+  "aliases": ["孟津"],
+  "modern_name": "河南省洛阳市孟津区一带",
+  "modern_coords": { "lat": 34.83, "lng": 112.44 },
+  "coords": { "lat": 34.83, "lng": 112.44 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "西周",
+  "regime_ids": ["zhou"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "九年，武王上祭于毕。东观兵，至于盟津。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "黄河渡口，古称盟津，后世称孟津。"
+}

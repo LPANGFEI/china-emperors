@@ -1,0 +1,9 @@
+{
+  "id": "tianfu",
+  "name": "天辅",
+  "regime_id": "jin-jurchen",
+  "ruler_ids": ["jin-taizu"],
+  "start": { "year_ce": 1117, "month": null, "day": null, "display": "公元 1117 年" },
+  "end": { "year_ce": 1123, "month": null, "day": null, "display": "公元 1123 年" },
+  "note": "太祖末年号；天辅七年（1123）太祖崩，太宗沿用至天会元年。"
+}

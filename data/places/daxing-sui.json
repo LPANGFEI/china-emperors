@@ -1,0 +1,24 @@
+{
+  "id": "daxing-sui",
+  "name": "大兴城",
+  "aliases": ["长安", "京师"],
+  "modern_name": "陕西省西安市",
+  "modern_coords": { "lat": 34.27, "lng": 108.95 },
+  "coords": { "lat": 34.27, "lng": 108.95 },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "隋",
+  "regime_ids": ["sui"],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷一·高祖纪上",
+      "quote": "左仆射高颎、将作大匠刘龙、钜鹿郡公贺娄子干、太府少卿高龙叉等创造新都。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "开皇二年于汉长安城东南营建新都大兴城。"
+}

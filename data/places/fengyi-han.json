@@ -1,0 +1,24 @@
+{
+  "id": "fengyi-han",
+  "name": "沛丰邑",
+  "aliases": ["丰邑", "中阳里"],
+  "modern_name": "江苏省徐州市丰县一带",
+  "modern_coords": { "lat": 34.79, "lng": 116.59 },
+  "coords": { "lat": 34.79, "lng": 116.59 },
+  "precision": "approx",
+  "kind": "birth",
+  "period": "秦末",
+  "regime_ids": ["western-han"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷八·高祖本纪",
+      "quote": "高祖，沛丰邑中阳里人，姓刘氏，字季。父曰太公，母曰刘媪。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "沛县丰邑，今丰县一带。"
+}

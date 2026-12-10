@@ -1,0 +1,9 @@
+{
+  "id": "chengming",
+  "name": "承明",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["xiaowen-di"],
+  "start": { "year_ce": 476, "month": null, "day": null, "display": "公元 476 年" },
+  "end": { "year_ce": 476, "month": null, "day": null, "display": "公元 476 年" },
+  "note": "行用不足一年，次年改元太和。"
+}

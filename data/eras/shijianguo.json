@@ -1,0 +1,9 @@
+{
+  "id": "shijianguo",
+  "name": "始建国",
+  "regime_id": "xin",
+  "ruler_ids": ["wang-mang"],
+  "start": { "year_ce": 9, "month": 1, "day": null, "display": "公元 9 年（始建国元年正月）" },
+  "end": { "year_ce": 13, "month": null, "day": null, "display": "公元 13 年" },
+  "note": "王莽代汉建新改元；天凤元年（14）改元。"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "luoyang-tang",
+  "name": "东都",
+  "aliases": ["洛阳"],
+  "modern_name": "河南省洛阳市",
+  "modern_coords": { "lat": 34.62, "lng": 112.45 },
+  "coords": { "lat": 34.62, "lng": 112.45 },
+  "precision": "approx",
+  "kind": "birth",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷八·玄宗纪上",
+      "quote": "玄宗至道大圣大明孝皇帝讳隆基，睿宗第三子也，母曰昭成顺圣皇后窦氏。垂拱元年秋八月戊寅，生于东都。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "唐东都洛阳。"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "zuling-liao",
+  "name": "祖陵",
+  "aliases": ["辽祖陵"],
+  "modern_name": "内蒙古自治区赤峰市巴林左旗一带",
+  "modern_coords": { "lat": 43.85, "lng": 119.02 },
+  "coords": { "lat": 43.85, "lng": 119.02 },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "辽",
+  "regime_ids": ["liao"],
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷二·太祖本纪下",
+      "quote": "二年八月丁酉，葬太祖皇帝于祖陵，置祖州天城军节度使以奉陵寝。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "祖陵属祖州，故址在今巴林左旗西南一带；具体陵位有争议。"
+}

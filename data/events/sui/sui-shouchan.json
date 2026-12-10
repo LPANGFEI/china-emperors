@@ -1,0 +1,54 @@
+{
+  "id": "sui-shouchan",
+  "regime_id": "sui",
+  "title": "受禅建隋",
+  "type": "other",
+  "date": {
+    "year_ce": 581,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "kaihuang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "开皇元年二月甲子（公元 581 年）"
+  },
+  "end_date": null,
+  "location_ids": ["daxing-sui"],
+  "parties": { "primary_party": "sui-wendi", "participants": [] },
+  "summary": "杨坚自相府入宫，即皇帝位于临光殿，设坛告天，大赦改元开皇。",
+  "claims": [
+    {
+      "claim_text": "杨坚受周禅即位，改元开皇。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷一·高祖纪上",
+          "quote": "开皇元年二月甲子，上自相府常服入宫，备礼即皇帝位于临光殿。设坛于南郊，遣使柴燎告天。是日，告庙，大赦，改元。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷一·高祖纪上",
+      "quote": "开皇元年二月甲子，上自相府常服入宫，备礼即皇帝位于临光殿。设坛于南郊，遣使柴燎告天。是日，告庙，大赦，改元。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《隋书·高祖纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

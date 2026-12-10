@@ -1,0 +1,25 @@
+{
+  "id": "sui",
+  "name": "隋",
+  "full_name": "隋朝",
+  "sort": 10,
+  "start_year": 581,
+  "end_year": 618,
+  "status": "active",
+  "render": true,
+  "color": "#6d6a52",
+  "capital_ids": ["daxing-sui"],
+  "person_ids": ["sui-wendi"],
+  "description": "杨坚受周禅建隋，营大兴城，开皇九年平陈统一。",
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷一·高祖纪上",
+      "quote": "开皇元年二月甲子，上自相府常服入宫，备礼即皇帝位于临光殿。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

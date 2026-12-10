@@ -1,0 +1,54 @@
+{
+  "id": "jin-shouchan",
+  "regime_id": "jin",
+  "title": "受禅称帝",
+  "type": "other",
+  "date": {
+    "year_ce": 265,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "taishi",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "泰始元年十二月丙寅（公元 265 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-jin"],
+  "parties": { "primary_party": "jin-wudi", "participants": [] },
+  "summary": "司马炎设坛南郊，受魏禅，柴燎告天，礼毕幸洛阳宫太极前殿，大赦改元。",
+  "claims": [
+    {
+      "claim_text": "司马炎受魏禅称帝，改元泰始。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷三·武帝纪",
+          "quote": "冬十二月丙寅，设坛于南郊，百僚在位及匈奴南单于四夷会者数万人，柴燎告类于上帝曰……礼毕，即洛阳宫幸太极前殿",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷三·武帝纪",
+      "quote": "冬十二月丙寅，设坛于南郊，百僚在位及匈奴南单于四夷会者数万人，柴燎告类于上帝曰……礼毕，即洛阳宫幸太极前殿",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《晋书·武帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

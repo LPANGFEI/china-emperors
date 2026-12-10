@@ -1,0 +1,19 @@
+{
+  "id": "tianzan",
+  "name": "天赞",
+  "regime_id": "liao",
+  "ruler_ids": ["yeli-abaoji"],
+  "start": {
+    "year_ce": 922,
+    "month": null,
+    "day": null,
+    "display": "公元 922 年"
+  },
+  "end": {
+    "year_ce": 925,
+    "month": null,
+    "day": null,
+    "display": "公元 925 年"
+  },
+  "note": "起讫按通行纪年；926 年正月改元天显。"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "wu-ke-shang",
+  "regime_id": "zhou",
+  "title": "克商，纣自焚",
+  "type": "battle",
+  "date": {
+    "year_ce": -1046,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "武王十一年二月（约公元前 1046 年）",
+    "note": "克商年为通行约数。"
+  },
+  "end_date": null,
+  "location_ids": ["muye-zhou"],
+  "parties": { "primary_party": "zhou-wu-wang", "participants": [] },
+  "summary": "纣师皆倒兵以战，武王驰之，纣兵崩畔；纣走登鹿台，蒙衣其殊玉，自燔于火而死。",
+  "claims": [
+    {
+      "claim_text": "牧野战后纣师倒戈，武王入商，纣登鹿台自焚而死。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "纣师虽众，皆无战之心，心欲武王亟入。纣师皆倒兵以战，以开武王。武王驰之，纣兵皆崩畔纣。纣走，反入登于鹿台之上，蒙衣其殊玉，自燔于火而死。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "纣师虽众，皆无战之心，心欲武王亟入。纣师皆倒兵以战，以开武王。武王驰之，纣兵皆崩畔纣。纣走，反入登于鹿台之上，蒙衣其殊玉，自燔于火而死。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记·周本纪》记载；克商年为约数",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

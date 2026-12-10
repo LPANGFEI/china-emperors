@@ -1,0 +1,199 @@
+{
+  "id": "sui-wendi",
+  "name": "隋文帝",
+  "name_en": "Emperor Wen of Sui",
+  "sort_name": "隋文帝",
+  "aliases": ["杨坚", "隋文帝"],
+  "names": { "family": "杨", "given": "坚", "style": null },
+  "temple_name": "高祖",
+  "posthumous_name": { "full": "文皇帝", "short": "隋文帝" },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": "太陵（泰陵）",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "sui",
+  "roles": [
+    {
+      "regime_id": "sui",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 581,
+      "end": 604,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["kaihuang", "renshou"],
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷一·高祖纪上",
+          "quote": "开皇元年二月甲子，上自相府常服入宫，备礼即皇帝位于临光殿。设坛于南郊，遣使柴燎告天。是日，告庙，大赦，改元。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 541,
+      "month": 6,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "大统七年六月癸丑（公元 541 年）"
+    },
+    "place_id": "banruosi-sui",
+    "sources": [
+      {
+        "work": "隋书",
+        "chapter": "卷一·高祖纪上",
+        "quote": "以大统七年六月癸丑夜，生高祖于冯翊般若寺",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B701",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 604,
+      "month": 7,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "renshou",
+      "era_year": 4,
+      "ganzhi": null,
+      "display": "仁寿四年七月丁未（公元 604 年）"
+    },
+    "place_id": "renshengong-sui",
+    "sources": [
+      {
+        "work": "隋书",
+        "chapter": "卷二·高祖纪下",
+        "quote": "甲辰，上以疾甚，卧于仁寿宫，与百僚辞诀，并握手歔欷。丁未，崩于大宝殿，时年六十四。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B702",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "tailing-sui",
+    "sources": [
+      {
+        "work": "隋书",
+        "chapter": "卷二·高祖纪下",
+        "quote": "冬十月己卯，合葬于太陵，同坟而异穴。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B702",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "弘农郡华阴人，姓杨氏，讳坚",
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷一·高祖纪上",
+          "quote": "高祖文皇帝姓杨氏，讳坚，弘农郡华阴人也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "受禅",
+      "value": "开皇元年受周禅，建隋改元",
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷一·高祖纪上",
+          "quote": "开皇元年二月甲子，上自相府常服入宫，备礼即皇帝位于临光殿。设坛于南郊，遣使柴燎告天。是日，告庙，大赦，改元。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "平陈",
+      "value": "开皇九年平陈，南北统一",
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷二·高祖纪下",
+          "quote": "韩擒虎进师入建邺，获其将任蛮奴，获陈主叔宝。陈国平，合州三十，郡一百，县四百。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "废立",
+      "value": "开皇二十年废太子杨勇",
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷二·高祖纪下",
+          "quote": "乙丑，皇太子勇及诸子并废为庶人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["sui-shouchan", "sui-xindu", "sui-pingchen", "sui-fei-yong", "sui-death"],
+  "relations": [
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "杨广（隋炀帝）",
+      "note": "文帝遗诏称皇太子广“地居上嗣”。",
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷二·高祖纪下",
+          "quote": "皇太子广，地居上嗣，仁孝著闻，以其行业，堪成朕志。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世隋文帝像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [
+    {
+      "author": "韩昇",
+      "title": "隋文帝传",
+      "publisher": "人民出版社",
+      "year": 1998,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "隋文帝生平与开皇政治的研究。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《隋书·高祖纪》为直接记载，事件年月清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["生年引文原文排版有空格，已按文义录为“大统七年”。", "葬地《隋书》作“太陵”，今通称泰陵。"]
+}

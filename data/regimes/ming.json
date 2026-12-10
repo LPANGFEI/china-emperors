@@ -2,14 +2,14 @@
   "id": "ming",
   "name": "明",
   "full_name": "明朝",
-  "sort": 8,
+  "sort": 20,
   "start_year": 1368,
   "end_year": 1644,
   "status": "active",
   "render": true,
   "color": "#a63d2f",
   "capital_ids": ["yingtian-ming"],
-  "person_ids": ["zhu-yuanzhang"],
+  "person_ids": ["zhu-yuanzhang", "ming-shenzong"],
   "description": "朱元璋建立的王朝，初都应天，永乐后迁都北京。",
   "sources": [
     {

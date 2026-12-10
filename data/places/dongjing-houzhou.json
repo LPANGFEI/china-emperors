@@ -1,0 +1,24 @@
+{
+  "id": "dongjing-houzhou",
+  "name": "东京",
+  "aliases": ["开封府", "汴州"],
+  "modern_name": "河南省开封市",
+  "modern_coords": { "lat": 34.8, "lng": 114.31 },
+  "coords": { "lat": 34.8, "lng": 114.31 },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "后周",
+  "regime_ids": ["houzhou"],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百一十九·周书·世宗纪六",
+      "quote": "癸巳，帝崩于万岁殿，圣寿三十九。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7119",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "后周都城；万岁殿在东京大内。"
+}

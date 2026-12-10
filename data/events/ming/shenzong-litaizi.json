@@ -1,0 +1,54 @@
+{
+  "id": "shenzong-litaizi",
+  "regime_id": "ming",
+  "title": "立皇长子常洛为皇太子",
+  "type": "other",
+  "date": {
+    "year_ce": 1601,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "wanli",
+    "era_year": 29,
+    "ganzhi": null,
+    "display": "万历二十九年十月己卯（公元 1601 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": { "primary_party": "ming-shenzong", "participants": [] },
+  "summary": "神宗立皇长子常洛为皇太子，封诸子为王。",
+  "claims": [
+    {
+      "claim_text": "万历二十九年十月，立皇长子常洛为皇太子。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·神宗纪二",
+          "quote": "冬十月己卯，立皇长子常洛为皇太子，封诸子常洵福王，常浩瑞王，常润惠王，常瀛桂王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十一·神宗纪二",
+      "quote": "冬十月己卯，立皇长子常洛为皇太子，封诸子常洵福王，常浩瑞王，常润惠王，常瀛桂王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·神宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

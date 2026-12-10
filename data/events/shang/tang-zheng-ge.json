@@ -1,0 +1,54 @@
+{
+  "id": "tang-zheng-ge",
+  "regime_id": "shang",
+  "title": "汤征葛伯",
+  "type": "battle",
+  "date": {
+    "year_ce": null,
+    "month": null,
+    "day": null,
+    "precision": "unknown",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "汤居亳后、伐桀前（年代无考）"
+  },
+  "end_date": null,
+  "location_ids": ["ge-shang"],
+  "parties": { "primary_party": "shang-tang", "participants": [] },
+  "summary": "葛伯不祀，汤始伐之，作《汤征》。",
+  "claims": [
+    {
+      "claim_text": "葛伯不祀，汤始兴兵征葛。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三·殷本纪",
+          "quote": "汤征诸侯。葛伯不祀，汤始伐之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三·殷本纪",
+      "quote": "汤征诸侯。葛伯不祀，汤始伐之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记·殷本纪》记载，具体年代无考",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

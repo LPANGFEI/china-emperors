@@ -1,0 +1,25 @@
+{
+  "id": "southern-song",
+  "name": "宋",
+  "full_name": "南宋",
+  "sort": 17,
+  "start_year": 1127,
+  "end_year": 1279,
+  "status": "active",
+  "render": true,
+  "color": "#3f6470",
+  "capital_ids": ["linan-song"],
+  "person_ids": ["song-gaozong"],
+  "description": "靖康之变后赵构于应天府即位，后驻跸临安。",
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十四·高宗纪一",
+      "quote": "五月庚寅朔，帝登坛受命，礼毕恸哭，遥谢二帝，即位于府治。改元建炎。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

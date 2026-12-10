@@ -1,0 +1,24 @@
+{
+  "id": "luoyang-eastern-han",
+  "name": "洛阳",
+  "aliases": ["雒阳"],
+  "modern_name": "河南省洛阳市",
+  "modern_coords": { "lat": 34.62, "lng": 112.45 },
+  "coords": { "lat": 34.62, "lng": 112.45 },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "东汉",
+  "regime_ids": ["eastern-han"],
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷一上·光武帝纪上",
+      "quote": "车驾入洛阳，幸南宫却非殿，遂定都焉。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "东汉都城。"
+}

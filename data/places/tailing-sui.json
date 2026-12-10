@@ -1,0 +1,24 @@
+{
+  "id": "tailing-sui",
+  "name": "太陵",
+  "aliases": ["泰陵"],
+  "modern_name": "陕西省咸阳市杨陵区一带",
+  "modern_coords": { "lat": 34.27, "lng": 108.06 },
+  "coords": { "lat": 34.27, "lng": 108.06 },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "隋",
+  "regime_ids": ["sui"],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷二·高祖纪下",
+      "quote": "冬十月己卯，合葬于太陵，同坟而异穴。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "隋文帝与独孤皇后合葬处；《隋书》作“太陵”，今通称泰陵。"
+}

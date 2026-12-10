@@ -1,0 +1,54 @@
+{
+  "id": "yuan-shizu-dayuan",
+  "regime_id": "yuan",
+  "title": "建国号大元",
+  "type": "reform",
+  "date": {
+    "year_ce": 1271,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "zhiyuan",
+    "era_year": 8,
+    "ganzhi": null,
+    "display": "至元八年十一月（公元 1271 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": { "primary_party": "yuan-shizu", "participants": [] },
+  "summary": "忽必烈建国号曰大元，取《易经》“乾元”之义。",
+  "claims": [
+    {
+      "claim_text": "至元八年，建国号曰大元。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷七·世祖纪四",
+          "quote": "可建国号曰大元，盖取易经“乾元”之义。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7007",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "元史",
+      "chapter": "卷七·世祖纪四",
+      "quote": "可建国号曰大元，盖取易经“乾元”之义。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7007",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《元史·世祖纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,24 @@
+{
+  "id": "changling-han",
+  "name": "长陵",
+  "aliases": ["汉长陵"],
+  "modern_name": "陕西省咸阳市渭城区一带",
+  "modern_coords": { "lat": 34.42, "lng": 108.92 },
+  "coords": { "lat": 34.42, "lng": 108.92 },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "西汉",
+  "regime_ids": ["western-han"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷八·高祖本纪",
+      "quote": "故汉兴，承敝易变，使人不倦，得天统矣。朝以十月。车服黄屋左纛。葬长陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "汉高祖陵，今咸阳东原上。"
+}

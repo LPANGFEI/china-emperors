@@ -1,0 +1,24 @@
+{
+  "id": "luoyang-wei",
+  "name": "洛阳",
+  "aliases": ["雒阳"],
+  "modern_name": "河南省洛阳市",
+  "modern_coords": { "lat": 34.62, "lng": 112.45 },
+  "coords": { "lat": 34.62, "lng": 112.45 },
+  "precision": "approx",
+  "kind": "death",
+  "period": "东汉末",
+  "regime_ids": ["wei"],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷一·魏书·武帝纪",
+      "quote": "庚子，王崩于洛阳，年六十六。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "东汉都城；曹操崩于洛阳行宫。"
+}

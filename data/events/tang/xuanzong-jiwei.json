@@ -1,0 +1,54 @@
+{
+  "id": "xuanzong-jiwei",
+  "regime_id": "tang",
+  "title": "受禅即位",
+  "type": "other",
+  "date": {
+    "year_ce": 712,
+    "month": 8,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "先天元年八月（公元 712 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": { "primary_party": "tang-xuanzong", "participants": [] },
+  "summary": "睿宗传位于太子李隆基，玄宗居武德殿视事。",
+  "claims": [
+    {
+      "claim_text": "睿宗以“易位于汝”传位玄宗，玄宗即位。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷八·玄宗纪上",
+          "quote": "睿宗曰：“吾因汝功业得宗社。今帝座有眚，思欲逊避，唯圣德大勋，始转祸为福。易位于汝，吾知晚矣。”上始居武德殿视事",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷八·玄宗纪上",
+      "quote": "睿宗曰：“吾因汝功业得宗社。今帝座有眚，思欲逊避，唯圣德大勋，始转祸为福。易位于汝，吾知晚矣。”上始居武德殿视事",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书·玄宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["次年改元开元。"]
+}

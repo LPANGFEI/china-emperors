@@ -1,0 +1,24 @@
+{
+  "id": "yashan-yuan",
+  "name": "崖山",
+  "aliases": ["崖山寨"],
+  "modern_name": "广东省江门市新会区一带",
+  "modern_coords": { "lat": 22.28, "lng": 113.05 },
+  "coords": { "lat": 22.28, "lng": 113.05 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "元",
+  "regime_ids": ["yuan"],
+  "sources": [
+    {
+      "work": "元史",
+      "chapter": "卷十·世祖纪七",
+      "quote": "张弘范将兵追宋二王至崖山寨，张世杰来拒战，败之，世杰遁去，广王昺偕其官属俱赴海死",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7010",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "至元十六年宋军最后据点，宋亡。"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "zhongtong",
+  "name": "中统",
+  "regime_id": "yuan",
+  "ruler_ids": ["yuan-shizu"],
+  "start": { "year_ce": 1260, "month": 5, "day": null, "display": "公元 1260 年（中统元年五月）" },
+  "end": { "year_ce": 1263, "month": null, "day": null, "display": "公元 1263 年" },
+  "note": "世祖即位后建元；至元元年（1264）改元。"
+}

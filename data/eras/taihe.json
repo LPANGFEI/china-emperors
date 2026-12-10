@@ -1,0 +1,9 @@
+{
+  "id": "taihe",
+  "name": "太和",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["xiaowen-di"],
+  "start": { "year_ce": 477, "month": null, "day": null, "display": "公元 477 年" },
+  "end": { "year_ce": 499, "month": null, "day": null, "display": "公元 499 年" },
+  "note": "孝文帝主要改革与迁都均在此年号内。"
+}

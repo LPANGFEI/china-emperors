@@ -1,0 +1,9 @@
+{
+  "id": "tianfeng",
+  "name": "天凤",
+  "regime_id": "xin",
+  "ruler_ids": ["wang-mang"],
+  "start": { "year_ce": 14, "month": null, "day": null, "display": "公元 14 年" },
+  "end": { "year_ce": 19, "month": null, "day": null, "display": "公元 19 年" },
+  "note": "地皇元年（20）改元。"
+}

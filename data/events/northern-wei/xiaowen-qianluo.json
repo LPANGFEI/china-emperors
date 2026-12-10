@@ -1,0 +1,70 @@
+{
+  "id": "xiaowen-qianluo",
+  "regime_id": "northern-wei",
+  "title": "定迁都之计，经始洛京",
+  "type": "reform",
+  "date": {
+    "year_ce": 493,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "taihe",
+    "era_year": 17,
+    "ganzhi": null,
+    "display": "太和十七年（公元 493 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-northern-wei"],
+  "parties": { "primary_party": "xiaowen-di", "participants": [] },
+  "summary": "孝文帝借南伐之名定迁都之计，告行庙以迁都之意；十月幸金墉城，诏经始洛京。",
+  "claims": [
+    {
+      "claim_text": "太和十七年，孝文帝定迁都之计，营建洛京。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷七下·高祖纪下",
+          "quote": "乙未，解严，设坛于滑台城东，告行庙以迁都之意。大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷七下·高祖纪下",
+          "quote": "冬十月戊寅朔，幸金墉城。诏征司空穆亮与尚书李冲、将作大匠董爵经始洛京。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷七下·高祖纪下",
+      "quote": "乙未，解严，设坛于滑台城东，告行庙以迁都之意。大赦天下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "魏书",
+      "chapter": "卷七下·高祖纪下",
+      "quote": "冬十月戊寅朔，幸金墉城。诏征司空穆亮与尚书李冲、将作大匠董爵经始洛京。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《魏书·高祖纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

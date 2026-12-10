@@ -1,0 +1,24 @@
+{
+  "id": "haojing-zhou",
+  "name": "镐京",
+  "aliases": ["镐", "宗周"],
+  "modern_name": "陕西省西安市长安区一带",
+  "modern_coords": { "lat": 34.16, "lng": 108.86 },
+  "coords": { "lat": 34.16, "lng": 108.86 },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "西周",
+  "regime_ids": ["zhou"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "武王营之，成王使召公卜居，居九鼎焉，而周复都丰、镐。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "镐京与丰京并称丰镐，遗址在今西安西南。"
+}

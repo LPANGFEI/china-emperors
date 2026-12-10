@@ -1,0 +1,54 @@
+{
+  "id": "gaozu-hongmen",
+  "regime_id": "western-han",
+  "title": "赴鸿门见项羽",
+  "type": "other",
+  "date": {
+    "year_ce": -206,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "汉元年十二月（公元前 206 年）"
+  },
+  "end_date": null,
+  "location_ids": ["hongmen-han"],
+  "parties": { "primary_party": "han-gaozu", "participants": [] },
+  "summary": "刘邦从百余骑赴鸿门见谢项羽，赖樊哙、张良得脱归，立诛曹无伤。",
+  "claims": [
+    {
+      "claim_text": "刘邦赴鸿门谢项羽，得脱归。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷八·高祖本纪",
+          "quote": "沛公从百馀骑，驱之鸿门，见谢项羽。……沛公以樊哙、张良故，得解归。归，立诛曹无伤。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷八·高祖本纪",
+      "quote": "沛公从百馀骑，驱之鸿门，见谢项羽。……沛公以樊哙、张良故，得解归。归，立诛曹无伤。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《史记·高祖本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

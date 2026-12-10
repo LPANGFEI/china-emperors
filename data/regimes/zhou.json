@@ -1,0 +1,25 @@
+{
+  "id": "zhou",
+  "name": "周",
+  "full_name": "周朝（西周）",
+  "sort": 2,
+  "start_year": -1046,
+  "end_year": -771,
+  "status": "active",
+  "render": true,
+  "color": "#7c6240",
+  "capital_ids": ["haojing-zhou"],
+  "person_ids": ["zhou-wu-wang"],
+  "description": "武王克殷后建立的王朝，都镐京；东迁洛邑以前称西周。年代依通行约数换算，仅作定位。",
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "封诸侯，班赐宗彝，作《分殷之器物》。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["start_year / end_year 为约数（约前 1046—前 771），换算近似，非原始纪年。"]
+}

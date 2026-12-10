@@ -1,0 +1,246 @@
+{
+  "id": "yeli-abaoji",
+  "name": "耶律阿保机",
+  "name_en": "Yelü Abaoji",
+  "sort_name": "耶律阿保机",
+  "aliases": ["耶律亿", "啜里只", "辽太祖"],
+  "names": { "family": "耶律", "given": "亿", "style": "阿保机" },
+  "temple_name": "太祖",
+  "posthumous_name": { "full": "大圣大明神烈天皇帝", "short": "辽太祖" },
+  "regnal_names": [],
+  "honorific": "大圣大明天皇帝",
+  "tomb_name": "祖陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "liao",
+  "roles": [
+    {
+      "regime_id": "liao",
+      "title_type": "khan",
+      "title": "契丹可汗（天皇帝）",
+      "start": 907,
+      "end": 916,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷一·太祖本纪上",
+          "quote": "元年春正月庚寅，命有司设坛于如迂王集会埚，燔柴告天，即皇帝位。……北宰相萧辖剌、南宰相耶律欧里思率群臣上尊号曰天皇帝，后曰地皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "regime_id": "liao",
+      "title_type": "emperor",
+      "title": "大圣大明天皇帝",
+      "start": 916,
+      "end": 926,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["shence", "tianzan", "tianxian"],
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷一·太祖本纪上",
+          "quote": "上尊号曰大圣大明天皇帝，后曰应天大明地皇后。大赦，建元神册。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 872,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "唐咸通十三年（公元 872 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "辽史",
+        "chapter": "卷一·太祖本纪上",
+        "quote": "太祖大圣大明神烈天皇帝，姓耶律氏，讳亿，字阿保机，小字啜里只，契丹迭剌部霞濑益石烈乡耶律弥里人。德祖皇帝长子，母曰宣简皇后萧氏。唐咸通十三年生。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B71",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 926,
+      "month": 7,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "tianxian",
+      "era_year": 1,
+      "ganzhi": null,
+      "display": "天显元年七月辛巳（公元 926 年）"
+    },
+    "place_id": "fuyu-liao",
+    "sources": [
+      {
+        "work": "辽史",
+        "chapter": "卷二·太祖本纪下",
+        "quote": "甲戌，次扶馀府，上不豫。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      },
+      {
+        "work": "辽史",
+        "chapter": "卷二·太祖本纪下",
+        "quote": "是日，上崩，年五十五。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "zuling-liao",
+    "sources": [
+      {
+        "work": "辽史",
+        "chapter": "卷二·太祖本纪下",
+        "quote": "二年八月丁酉，葬太祖皇帝于祖陵，置祖州天城军节度使以奉陵寝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "契丹迭剌部人，德祖皇帝长子",
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷一·太祖本纪上",
+          "quote": "德祖皇帝长子，母曰宣简皇后萧氏。唐咸通十三年生。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "太祖元年燔柴告天即皇帝位，受尊号天皇帝",
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷一·太祖本纪上",
+          "quote": "元年春正月庚寅，命有司设坛于如迂王集会埚，燔柴告天，即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "建元",
+      "value": "神册元年（916）上尊号、建元神册",
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷一·太祖本纪上",
+          "quote": "上尊号曰大圣大明天皇帝，后曰应天大明地皇后。大赦，建元神册。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "灭渤海",
+      "value": "天显元年灭渤海，改渤海国为东丹",
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷二·太祖本纪下",
+          "quote": "丙午，改渤海国为东丹，忽汗城为天福。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["abaoji-khan", "abaoji-shence", "abaoji-capital", "abaoji-dongdan", "abaoji-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "耶律撒剌的（德祖）",
+      "note": "《辽史》称太祖为德祖皇帝长子。",
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷一·太祖本纪上",
+          "quote": "德祖皇帝长子，母曰宣简皇后萧氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "耶律倍",
+      "note": "灭渤海后册皇太子倍为人皇王，主东丹。",
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷二·太祖本纪下",
+          "quote": "册皇太子倍为人皇王以主之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世辽太祖像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [
+    {
+      "author": "傅乐焕",
+      "title": "辽史丛考",
+      "publisher": "中华书局",
+      "year": 1984,
+      "isbn": "unknown",
+      "doi": "unknown",
+      "link": "unknown",
+      "note": "辽史与契丹史事的考证文集。"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《辽史·太祖本纪》直接记载，年月清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "907 年《辽史》已书即皇帝位，916 年建元神册；本页并列两个角色。",
+    "“唐 咸通十三年”原文排版有空格，引文按文义作“唐咸通十三年”。"
+  ]
+}

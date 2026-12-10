@@ -1,0 +1,70 @@
+{
+  "id": "xuanzong-fengshan",
+  "regime_id": "tang",
+  "title": "东封泰山",
+  "type": "sacrifice",
+  "date": {
+    "year_ce": 725,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "kaiyuan",
+    "era_year": 13,
+    "ganzhi": null,
+    "display": "开元十三年（公元 725 年）"
+  },
+  "end_date": null,
+  "location_ids": ["taishan-tang"],
+  "parties": { "primary_party": "tang-xuanzong", "participants": [] },
+  "summary": "玄宗东封泰山，封泰山神为天齐王。",
+  "claims": [
+    {
+      "claim_text": "开元十三年，玄宗东封泰山，封泰山神为天齐王。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷八·玄宗纪上",
+          "quote": "辛酉，东封泰山，发自东都。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷八·玄宗纪上",
+          "quote": "封泰山神为天齐王，礼秩加三公一等，近山十里，禁其樵采。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷八·玄宗纪上",
+      "quote": "辛酉，东封泰山，发自东都。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷八·玄宗纪上",
+      "quote": "封泰山神为天齐王，礼秩加三公一等，近山十里，禁其樵采。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书·玄宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,24 @@
+{
+  "id": "pei-han",
+  "name": "沛",
+  "aliases": ["沛县"],
+  "modern_name": "江苏省徐州市沛县一带",
+  "modern_coords": { "lat": 34.73, "lng": 116.94 },
+  "coords": { "lat": 34.73, "lng": 116.94 },
+  "precision": "approx",
+  "kind": "event",
+  "period": "秦末",
+  "regime_ids": ["western-han"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷八·高祖本纪",
+      "quote": "父老乃率子弟共杀沛令，开城门迎刘季，欲以为沛令。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "刘邦起兵之地。"
+}

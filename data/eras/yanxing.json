@@ -1,0 +1,9 @@
+{
+  "id": "yanxing",
+  "name": "延兴",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["xiaowen-di"],
+  "start": { "year_ce": 471, "month": 8, "day": null, "display": "公元 471 年（延兴元年八月）" },
+  "end": { "year_ce": 476, "month": null, "day": null, "display": "公元 476 年" },
+  "note": "孝文帝即位改元；承明元年（476）再改元。"
+}

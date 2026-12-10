@@ -1,0 +1,54 @@
+{
+  "id": "jin-death",
+  "regime_id": "jin",
+  "title": "崩于含章殿",
+  "type": "other",
+  "date": {
+    "year_ce": 290,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "taixi",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "太熙元年四月己酉（公元 290 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-jin"],
+  "parties": { "primary_party": "jin-wudi", "participants": [] },
+  "summary": "武帝崩于含章殿，年五十五，葬峻阳陵。",
+  "claims": [
+    {
+      "claim_text": "太熙元年四月，武帝崩于含章殿，年五十五，葬峻阳陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷三·武帝纪",
+          "quote": "己酉，帝崩于含章殿，时年五十五，葬峻阳陵，庙号世祖。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷三·武帝纪",
+      "quote": "己酉，帝崩于含章殿，时年五十五，葬峻阳陵，庙号世祖。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7003",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《晋书·武帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}
