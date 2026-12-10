@@ -1,0 +1,30 @@
+name: 数据争议
+description: 对已收录内容的表述或判定提出异议
+title: "[争议] "
+labels: ["争议"]
+body:
+  - type: input
+    id: target
+    attributes:
+      label: 涉及条目
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: 争议点
+      description: 是事实、纪年、坐标、画像可靠性，还是别的？
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 你的依据
+      description: 请给出处（古籍原文 / 具名研究 + 页码）
+    validations:
+      required: true
+  - type: textarea
+    id: propose
+    attributes:
+      label: 建议处理
+      description: 并列一个新说法？标注 disputed？还是修改 schema？

@@ -1,0 +1,30 @@
+name: 新增人物建议
+description: 建议收录某位帝王或其他统治者
+title: "[新增] "
+labels: ["新增"]
+body:
+  - type: input
+    id: person
+    attributes:
+      label: 人物
+      description: 姓名 / 常用称号
+    validations:
+      required: true
+  - type: input
+    id: regime
+    attributes:
+      label: 所属政权与在位时间
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 主要史料
+      description: 《二十四史》本纪卷次，或其他来源
+    validations:
+      required: true
+  - type: textarea
+    id: portrait
+    attributes:
+      label: 画像情况
+      description: 有无可靠同时代画像 / 物证

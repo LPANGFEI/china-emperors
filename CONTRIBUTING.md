@@ -1,0 +1,39 @@
+# 参与指南
+
+## 报告错误
+
+用「勘误」Issue 模板，必须包含三样：**错在哪** + **出处**（书名 · 卷篇 + 原文）+ **建议改法**。
+
+## 新增人物 / 事件
+
+用「新增人物建议」模板，尽量附《二十四史》对应本纪的卷次。
+
+## 数据 PR 的要求
+
+1. 每条事实必须有 `sources[]`：`work`、`chapter`、`quote`（逐字原文）、`link`、`edition`
+2. 填 `confidence`（high / medium / low）与 `confidence_reason`
+3. 填 `review_status`、`verified_by`、`verified_date`
+4. 找不到原文的内容只能进 `further_reading`，不许写成事实
+5. `npm run validate` 与 `npm run format:check` 必须通过
+
+## 有争议的内容
+
+- 分歧并列 + `disputed: true`，编者不下结论
+- 严格区分"有争议"（`alternate_sites` / 多个 claim）和"不知道"（`unknown`）
+- 禁止无具名引用的"学界主流认为……"
+
+## 禁用表述清单
+
+以下表述不允许出现在任何数据字段中：
+
+- 民族英雄 / 汉奸 / 卖国贼 / 千古罪人 等现代定性标签
+- "功大于过""功过相抵"一类总体评价
+- "自古以来属于……"等无出处的领土表述
+- 把古代政权等同于现代国家、把历史疆域等同于现代国界的表述
+- 任何涉及当代政治的断言
+
+需要呈现评价时，引具名史评原文（见决策第 18 条）。
+
+## 行为准则
+
+见 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)。历史话题容易上头，请对事不对人。

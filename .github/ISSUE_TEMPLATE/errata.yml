@@ -1,0 +1,29 @@
+name: 勘误
+description: 指出数据中的错误
+title: "[勘误] "
+labels: ["勘误"]
+body:
+  - type: input
+    id: target
+    attributes:
+      label: 涉及条目
+      description: 人物 / 事件 / 地点 / 图片的 id 或页面地址
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: 错在哪
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 出处
+      description: 书名 · 卷篇 + 原文；电子文本请附链接
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: 建议改法
