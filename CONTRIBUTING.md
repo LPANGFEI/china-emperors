@@ -63,3 +63,10 @@ npm run build
 ## 行为准则
 
 见 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)。历史话题容易上头，请对事不对人。
+
+## 免责声明
+
+- 本项目不是学术权威著作，只是古籍记载的索引与整理。
+- 一切以所引古籍原文为准；学术引用请直接引原书。
+- 数据含已知错误与未解争议，`review_status` 如实反映审校进度。
+- 图片与底图版权见 [ATTRIBUTION.md](ATTRIBUTION.md)，各图许可独立。
