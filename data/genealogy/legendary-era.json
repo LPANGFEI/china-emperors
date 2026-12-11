@@ -1,0 +1,18 @@
+{
+  "id": "legendary-era",
+  "regime_id": "legendary-era",
+  "title": "传说时代",
+  "note": "传说时代仅收录黄帝一人，其余帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "huang-di",
+      "name": "黄帝",
+      "title": null,
+      "person_id": "huang-di",
+      "reign_start": null,
+      "reign_end": null,
+      "note": "传说人物，生卒与年代无考。"
+    }
+  ],
+  "edges": []
+}

@@ -1058,3 +1058,190 @@ details.sources .citations {
     transition: none !important;
   }
 }
+
+/* ---------------------------------------------------------------- genealogy */
+.gen-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.gen-nav a {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 3px 12px;
+  font-size: 14px;
+  color: var(--ink-soft);
+  text-decoration: none;
+  background: var(--paper-2);
+}
+
+.gen-nav a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.gen-block {
+  margin: 40px 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.gen-head h2 {
+  margin: 0 0 6px;
+}
+
+.gen-head p {
+  margin: 0 0 16px;
+  font-size: 14px;
+}
+
+.gen-chain {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.gen-step {
+  margin: 0;
+}
+
+.gen-node {
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 8px 14px;
+}
+
+.gen-title {
+  font-family: var(--serif);
+  font-weight: 600;
+}
+
+.gen-name {
+  font-weight: 600;
+}
+
+.gen-link {
+  font-size: 13px;
+}
+
+.gen-tag {
+  font-size: 12px;
+  color: var(--ink-faint);
+  border: 1px dashed var(--line-strong);
+  border-radius: 4px;
+  padding: 0 5px;
+}
+
+.gen-reign {
+  font-size: 13px;
+  color: var(--ink-faint);
+}
+
+.gen-node-note {
+  margin: 4px 0 0 14px;
+  font-size: 13px;
+  color: var(--ink-faint);
+}
+
+.gen-connector {
+  padding: 2px 0 2px 14px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  letter-spacing: 0.02em;
+}
+
+.gen-extra {
+  margin-top: 14px;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.gen-extra-title {
+  margin: 0 0 4px;
+  font-weight: 600;
+}
+
+.gen-extra ul {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+@media (max-width: 640px) {
+  .gen-node {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}
+
+/* ---------------------------------------------------------------- annotations */
+.anno {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: help;
+  border-bottom: 1px dashed var(--accent);
+}
+
+.anno:hover,
+.anno:focus-visible {
+  color: var(--accent);
+}
+
+.anno-pop {
+  position: absolute;
+  z-index: 60;
+  width: max-content;
+  max-width: min(340px, calc(100vw - 24px));
+  background: var(--paper);
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(33, 29, 24, 0.18);
+  padding: 12px 14px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.anno-pop[hidden] {
+  display: none;
+}
+
+.anno-pop-term {
+  margin: 0;
+  font-weight: 700;
+}
+
+.anno-pop-gloss {
+  margin: 6px 0;
+  color: var(--ink);
+}
+
+.anno-pop-src p {
+  margin: 6px 0 2px;
+  color: var(--ink-faint);
+  font-size: 12px;
+}
+
+.anno-pop-src blockquote {
+  margin: 4px 0 6px;
+  padding-left: 10px;
+  border-left: 2px solid var(--line-strong);
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+
+.anno-pop-src a {
+  font-size: 12px;
+}

@@ -1,0 +1,18 @@
+{
+  "id": "eastern-han",
+  "regime_id": "eastern-han",
+  "title": "东汉",
+  "note": "本朝仅收录光武帝一人；其余帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "guangwu-di",
+      "name": "光武帝",
+      "title": null,
+      "person_id": "guangwu-di",
+      "reign_start": 25,
+      "reign_end": 57,
+      "note": null
+    }
+  ],
+  "edges": []
+}

@@ -1,0 +1,19 @@
+{
+  "id": "daizong",
+  "term": "岱宗",
+  "aliases": ["太山"],
+  "category": "place",
+  "gloss": "岱宗即泰山。古以泰山为四岳之宗，帝王封禅多于此。",
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷一下·光武帝纪下",
+      "quote": "岱宗，太山也。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本",
+      "note": "李贤注"
+    }
+  ],
+  "note": null
+}

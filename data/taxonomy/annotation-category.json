@@ -1,0 +1,9 @@
+{
+  "description": "弹注分类（决策第 17 条）",
+  "values": [
+    { "id": "term", "label": "名物/词语" },
+    { "id": "office", "label": "官名" },
+    { "id": "place", "label": "地名" },
+    { "id": "allusion", "label": "典故" }
+  ]
+}

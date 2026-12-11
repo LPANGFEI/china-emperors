@@ -1,0 +1,18 @@
+{
+  "id": "wei",
+  "regime_id": "wei",
+  "title": "曹魏",
+  "note": "本朝仅收录曹操一人；其余帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "cao-cao",
+      "name": "曹操",
+      "title": null,
+      "person_id": "cao-cao",
+      "reign_start": 216,
+      "reign_end": 220,
+      "note": "受封魏王，身后追尊魏武帝。"
+    }
+  ],
+  "edges": []
+}

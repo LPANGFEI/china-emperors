@@ -1,0 +1,18 @@
+{
+  "id": "shang",
+  "regime_id": "shang",
+  "title": "商",
+  "note": "本朝仅收录商汤一人；其余帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "shang-tang",
+      "name": "商汤",
+      "title": null,
+      "person_id": "shang-tang",
+      "reign_start": null,
+      "reign_end": null,
+      "note": "年代无考。"
+    }
+  ],
+  "edges": []
+}

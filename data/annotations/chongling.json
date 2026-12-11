@@ -1,0 +1,19 @@
+{
+  "id": "chongling",
+  "term": "舂陵",
+  "aliases": ["舂陵乡"],
+  "category": "place",
+  "gloss": "舂陵本为零陵郡泠道县之乡名，西汉元帝时随侯国北迁南阳郡，仍号舂陵；光武起兵于此，故城约在今湖北枣阳一带。",
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷一上·光武帝纪上",
+      "quote": "舂陵，郷名，本属零陵泠道县，在今永州唐兴县北，元帝时徙南阳，仍号舂陵，故城今在随州枣阳县东。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本",
+      "note": "李贤注"
+    }
+  ],
+  "note": "引文为《后汉书》注文，照录原字（“郷”）。"
+}

@@ -1,0 +1,503 @@
+{
+  "id": "ming",
+  "regime_id": "ming",
+  "title": "明（太祖至神宗）",
+  "note": "节选太祖至神宗一线，含建文、景泰二帝；旁支与未收录帝系从略，非完整明帝系。",
+  "nodes": [
+    {
+      "id": "zhu-yuanzhang",
+      "name": "朱元璋",
+      "title": "明太祖",
+      "person_id": "zhu-yuanzhang",
+      "reign_start": 1368,
+      "reign_end": 1398,
+      "note": null
+    },
+    {
+      "id": "zhu-yunwen",
+      "name": "朱允炆",
+      "title": "建文帝",
+      "person_id": null,
+      "reign_start": 1398,
+      "reign_end": 1402,
+      "note": "太祖孙，懿文太子第二子；衔接人物，未单独立传。"
+    },
+    {
+      "id": "zhu-di",
+      "name": "朱棣",
+      "title": "明成祖",
+      "person_id": null,
+      "reign_start": 1402,
+      "reign_end": 1424,
+      "note": "衔接人物，未单独立传。"
+    },
+    {
+      "id": "zhu-gaochi",
+      "name": "朱高炽",
+      "title": "明仁宗",
+      "person_id": null,
+      "reign_start": 1424,
+      "reign_end": 1425,
+      "note": "衔接人物，未单独立传。"
+    },
+    {
+      "id": "zhu-zhanji",
+      "name": "朱瞻基",
+      "title": "明宣宗",
+      "person_id": null,
+      "reign_start": 1425,
+      "reign_end": 1435,
+      "note": "衔接人物，未单独立传。"
+    },
+    {
+      "id": "zhu-qizhen",
+      "name": "朱祁镇",
+      "title": "明英宗",
+      "person_id": null,
+      "reign_start": 1435,
+      "reign_end": 1464,
+      "note": "正统末土木之变被俘，景泰八年夺门复位。"
+    },
+    {
+      "id": "zhu-qiyu",
+      "name": "朱祁钰",
+      "title": "明代宗（景泰帝）",
+      "person_id": null,
+      "reign_start": 1449,
+      "reign_end": 1457,
+      "note": "英宗北狩时即位。"
+    },
+    {
+      "id": "zhu-jianshen",
+      "name": "朱见深",
+      "title": "明宪宗",
+      "person_id": null,
+      "reign_start": 1464,
+      "reign_end": 1487,
+      "note": "英宗复辟后所立，天顺八年即位。"
+    },
+    {
+      "id": "zhu-youtang",
+      "name": "朱祐樘",
+      "title": "明孝宗",
+      "person_id": null,
+      "reign_start": 1487,
+      "reign_end": 1505,
+      "note": "衔接人物，未单独立传。"
+    },
+    {
+      "id": "zhu-houzhao",
+      "name": "朱厚照",
+      "title": "明武宗",
+      "person_id": null,
+      "reign_start": 1505,
+      "reign_end": 1521,
+      "note": "衔接人物，未单独立传。"
+    },
+    {
+      "id": "zhu-houcong",
+      "name": "朱厚熜",
+      "title": "明世宗",
+      "person_id": null,
+      "reign_start": 1521,
+      "reign_end": 1566,
+      "note": "武宗无嗣，以兴献王世子入继。"
+    },
+    {
+      "id": "zhu-zaigou",
+      "name": "朱载垕",
+      "title": "明穆宗",
+      "person_id": null,
+      "reign_start": 1566,
+      "reign_end": 1572,
+      "note": "衔接人物，未单独立传。"
+    },
+    {
+      "id": "zhu-yijun",
+      "name": "朱翊钧",
+      "title": "明神宗",
+      "person_id": "ming-shenzong",
+      "reign_start": 1572,
+      "reign_end": 1620,
+      "note": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "zhu-yuanzhang",
+      "to": "zhu-yunwen",
+      "type": "succeeded",
+      "note": "皇太孙继位。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "恭闵惠皇帝讳允炆。太祖孙，懿文太子第二子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "三十一年闰五月，太祖崩。辛卯，即皇帝位。大赦天下，以明年为建文元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-yuanzhang",
+      "to": "zhu-di",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷五·成祖纪一",
+          "quote": "成祖启天弘道高明肇运圣武神功纯仁至孝文皇帝讳棣，太祖第四子也。母孝慈高皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-di",
+      "to": "zhu-yunwen",
+      "type": "usurped",
+      "note": "靖难之役后入京师即位。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷五·成祖纪一",
+          "quote": "诸王群臣上表劝进。己巳，王谒孝陵。群臣备法驾，奉宝玺，迎呼万岁。王升辇，诣奉天殿即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-di",
+      "to": "zhu-gaochi",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷八·仁宗纪",
+          "quote": "仁宗敬天体道纯诚至德弘文钦武章圣达孝昭皇帝，讳高炽，成祖长子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-di",
+      "to": "zhu-gaochi",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷八·仁宗纪",
+          "quote": "成祖崩于榆木川。八月甲辰，遗诏至，遣皇太孙迎丧开平。丁未，出夏原吉等于狱。丁巳，即皇帝位。大赦天下，以明年为洪熙元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-gaochi",
+      "to": "zhu-zhanji",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷九·宣宗纪",
+          "quote": "宣宗宪天崇道英明神圣钦文昭武宽仁纯孝章皇帝，讳瞻基，仁宗长子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-gaochi",
+      "to": "zhu-zhanji",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷九·宣宗纪",
+          "quote": "六月辛丑，还至良乡，受遗诏，入宫发丧。庚戌，即皇帝位。大赦天下，以明年为宣德元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-zhanji",
+      "to": "zhu-qizhen",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "英宗法天立道仁明诚敬昭文宪武至德广孝睿皇帝，讳祁镇，宣宗长子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-zhanji",
+      "to": "zhu-qizhen",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "宣德十年春正月，宣宗崩，壬午，即皇帝位。遵遗诏大事白皇太后行。大赦天下，以明年为正统元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-zhanji",
+      "to": "zhu-qiyu",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "恭仁康定景皇帝，讳祁钰，宣宗次子也。母贤妃吴氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-qizhen",
+      "to": "zhu-qiyu",
+      "type": "succeeded",
+      "note": "土木之变后即位，遥尊英宗为太上皇帝。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "九月癸未，王即皇帝位，遥尊皇帝为太上皇帝，以明年为景泰元年，大赦天下",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-qizhen",
+      "to": "zhu-qiyu",
+      "type": "usurped",
+      "note": "景泰八年夺门之变，英宗复位。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十二·英宗后纪",
+          "quote": "丙戌，诏赦天下，改景泰八年为天顺元年。论夺门迎复功，封石亨忠国公",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-qizhen",
+      "to": "zhu-jianshen",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "宪宗继天凝道诚明仁敬崇文肃武宏德圣孝纯皇帝，讳见深，英宗长子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-qizhen",
+      "to": "zhu-jianshen",
+      "type": "succeeded",
+      "note": "英宗复辟后传位于宪宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "天顺八年正月，英宗崩。乙亥，即皇帝位。以明年为成化元年，大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-jianshen",
+      "to": "zhu-youtang",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "孝宗建天明道诚纯中正圣文神武至仁大德敬皇帝，讳祐樘，宪宗第三子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-jianshen",
+      "to": "zhu-youtang",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "二十三年八月，宪宗崩。九月壬寅，即皇帝位。大赦天下，以明年为弘治元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-youtang",
+      "to": "zhu-houzhao",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "武宗承天达道英肃睿哲昭德显功弘文思孝毅皇帝，讳厚照，孝宗长子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-youtang",
+      "to": "zhu-houzhao",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "十八年五月，孝宗崩。壬寅，即皇帝位。以明年为正德元年，大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-houzhao",
+      "to": "zhu-houcong",
+      "type": "succeeded",
+      "note": "武宗无嗣，以兴献王世子入继。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "是日，日中，入自大明门，遣官告宗庙社稷，谒大行皇帝几筵，朝皇太后，出御奉天殿，即皇帝位。以明年为嘉靖元年，大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-houcong",
+      "to": "zhu-zaigou",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "穆宗契天隆道渊懿宽仁显文光武纯德弘孝庄皇帝，讳载垕，世宗第三子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-houcong",
+      "to": "zhu-zaigou",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "四十五年十二月庚子，世宗崩。壬子，即皇帝位。以明年为隆庆元年，大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-zaigou",
+      "to": "zhu-yijun",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十·神宗纪一",
+          "quote": "神宗范天合道哲肃敦简光文章武安仁止孝显皇帝，讳翊钧，穆宗第三子也。母贵妃李氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-zaigou",
+      "to": "zhu-yijun",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十·神宗纪一",
+          "quote": "甲子，即皇帝位。以明年为万历元年，诏赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

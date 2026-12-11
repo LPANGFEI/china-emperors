@@ -1,12 +1,14 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Citation from "../../components/Citation.astro";
+import Annotate from "../../components/Annotate.astro";
 import {
   loadPeople,
   loadEvents,
   loadPlaces,
   loadRegimes,
   loadImages,
+  loadGenealogies,
   sortEvents,
   formatRange,
   withBase,
@@ -32,6 +34,9 @@ const ownEvents = sortEvents(person.events.map((id) => eventById.get(id)).filter
 const places = new Map(loadPlaces().map((place) => [place.id, place]));
 const regimes = new Map(loadRegimes().map((regime) => [regime.id, regime]));
 const image = loadImages().find((item) => item.person_id === person.id) ?? null;
+const personGenealogy = loadGenealogies().find((genealogy) =>
+  genealogy.nodes.some((node) => node.person_id === person.id)
+);
 
 const placeName = (id) => (id ? (places.get(id)?.name ?? id) : "—");
 const placeDetail = (id) => {
@@ -104,6 +109,13 @@ const backgroundEvents = ownEvents.length
         <h1>{person.name}</h1>
         <p class="en">{person.name_en}</p>
         {person.aliases.length > 0 && <p class="aliases">又称：{person.aliases.join("、")}</p>}
+        {
+          personGenealogy ? (
+            <p class="aliases">
+              <a href={withBase("/genealogy/")}>查看本朝世系 →</a>
+            </p>
+          ) : null
+        }
 
         <div class="reign-banner">
           {
@@ -190,13 +202,17 @@ const backgroundEvents = ownEvents.length
                 )}
                 <span>置信度：{CONFIDENCE[event.confidence] ?? event.confidence}</span>
               </div>
-              <p class="summary">{event.summary}</p>
+              <p class="summary" data-annotate>
+                {event.summary}
+              </p>
 
               {(event.claims.length > 1 || event.claims.some((claim) => claim.disputed)) && (
                 <div class="claims">
                   {event.claims.map((claim) => (
                     <div class="claim">
-                      <p class="claim-text">{claim.claim_text}</p>
+                      <p class="claim-text" data-annotate>
+                        {claim.claim_text}
+                      </p>
                       {claim.disputed && <span class="tag accent">有争议的记载</span>}
                       {claim.note && <p class="note">{claim.note}</p>}
                       <details class="sources">
@@ -332,4 +348,5 @@ const backgroundEvents = ownEvents.length
       )
     }
   </article>
+  <Annotate />
 </Base>

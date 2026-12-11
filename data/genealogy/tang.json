@@ -1,0 +1,281 @@
+{
+  "id": "tang",
+  "regime_id": "tang",
+  "title": "唐（高祖至玄宗）",
+  "note": "仅示高祖至玄宗一段，含武周；中间帝位更迭已按正史衔接，非完整唐帝系。",
+  "nodes": [
+    {
+      "id": "li-yuan",
+      "name": "李渊",
+      "title": "唐高祖",
+      "person_id": null,
+      "reign_start": 618,
+      "reign_end": 626,
+      "note": "衔接人物，未单独立传。"
+    },
+    {
+      "id": "li-shimin",
+      "name": "李世民",
+      "title": "唐太宗",
+      "person_id": "tang-taizong",
+      "reign_start": 626,
+      "reign_end": 649,
+      "note": null
+    },
+    {
+      "id": "li-zhi",
+      "name": "李治",
+      "title": "唐高宗",
+      "person_id": null,
+      "reign_start": 649,
+      "reign_end": 683,
+      "note": "衔接人物，未单独立传。"
+    },
+    {
+      "id": "wu-zetian",
+      "name": "武则天",
+      "title": "武周皇帝",
+      "person_id": "wu-zetian",
+      "reign_start": 690,
+      "reign_end": 705,
+      "note": "高宗皇后，天授元年称帝，改国号为周。"
+    },
+    {
+      "id": "li-xian",
+      "name": "李显",
+      "title": "唐中宗",
+      "person_id": null,
+      "reign_start": 683,
+      "reign_end": 710,
+      "note": "嗣圣元年一度被废，神龙元年复位。"
+    },
+    {
+      "id": "li-dan",
+      "name": "李旦",
+      "title": "唐睿宗",
+      "person_id": null,
+      "reign_start": 684,
+      "reign_end": 712,
+      "note": "武后临朝时曾立为帝，唐隆元年复位。"
+    },
+    {
+      "id": "li-longji",
+      "name": "李隆基",
+      "title": "唐玄宗",
+      "person_id": "tang-xuanzong",
+      "reign_start": 712,
+      "reign_end": 756,
+      "note": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "li-yuan",
+      "to": "li-shimin",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷二·太宗本纪上",
+          "quote": "太宗文武大圣大广孝皇帝讳世民，高祖第二子也。母曰太穆顺圣皇后窦氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-yuan",
+      "to": "li-shimin",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷二·太宗本纪上",
+          "quote": "八月癸亥，高祖传位于皇太子，太宗即位于东宫显德殿。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-shimin",
+      "to": "li-zhi",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷四·高宗本纪上",
+          "quote": "高宗天皇大圣大弘孝皇帝，讳治，太宗第九子也，母曰文德顺圣长孙皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-shimin",
+      "to": "li-zhi",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷四·高宗本纪上",
+          "quote": "六月甲戌朔，皇太子即皇帝位，时年二十二。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-zhi",
+      "to": "wu-zetian",
+      "type": "spouse",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷六·则天皇后本纪",
+          "quote": "永徽六年，废王皇后而立武宸妃为皇后。高宗称天皇，武后亦称天后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "wu-zetian",
+      "to": "li-xian",
+      "type": "succeeded",
+      "note": "神龙元年则天传位于太子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "乙巳，则天传位于皇太子。丙午，即皇帝位于通天宫，大赦天下",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-xian",
+      "to": "li-dan",
+      "type": "succeeded",
+      "note": "中宗崩后少帝重茂短暂在位，睿宗以相王入继。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "请叔父相王即皇帝位。朕退守本籓，归于旧邸。……是日即皇帝位，御承天门楼，大赦天下",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-dan",
+      "to": "li-longji",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷八·玄宗本纪上",
+          "quote": "玄宗至道大圣大明孝皇帝讳隆基，睿宗第三子也，母曰昭成顺圣皇后窦氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-dan",
+      "to": "li-longji",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "八月庚子，帝传位于皇太子，自称太上皇帝",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-zhi",
+      "to": "li-xian",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "中宗大和圣昭孝皇帝讳显，高宗第七子，母曰则天顺圣皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-zhi",
+      "to": "li-dan",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "睿宗玄真大圣大兴孝皇帝，讳旦，高宗第八子，中宗母弟。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-dan",
+      "to": "li-xian",
+      "type": "sibling",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "睿宗玄真大圣大兴孝皇帝，讳旦，高宗第八子，中宗母弟。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "wu-zetian",
+      "to": "li-dan",
+      "type": "usurped",
+      "note": "天授元年革唐命，降睿宗为皇嗣。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷六·则天皇后本纪",
+          "quote": "九月九日壬午，革唐命，改国号为周。改元为天授，大赦天下，赐酺七日。乙酉，加尊号曰圣神皇帝，降皇帝为皇嗣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "qing",
+  "regime_id": "qing",
+  "title": "清（盛世三帝）",
+  "note": "仅示康熙、雍正、乾隆三帝衔接，非完整清帝系。",
+  "nodes": [
+    {
+      "id": "kangxi",
+      "name": "康熙",
+      "title": "清圣祖",
+      "person_id": "kangxi",
+      "reign_start": 1661,
+      "reign_end": 1722,
+      "note": null
+    },
+    {
+      "id": "yongzheng",
+      "name": "雍正",
+      "title": "清世宗",
+      "person_id": null,
+      "reign_start": 1723,
+      "reign_end": 1735,
+      "note": "圣祖第四子；衔接人物，未单独立传。"
+    },
+    {
+      "id": "qianlong",
+      "name": "乾隆",
+      "title": "清高宗",
+      "person_id": "qianlong",
+      "reign_start": 1735,
+      "reign_end": 1796,
+      "note": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "kangxi",
+      "to": "yongzheng",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷九·世宗本纪",
+          "quote": "武英明宽仁信毅睿圣大孝至诚宪皇帝讳胤禛，圣祖第四子也。母孝恭仁皇后乌雅氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "kangxi",
+      "to": "yongzheng",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷九·世宗本纪",
+          "quote": "甲午，圣祖大渐，召于斋宫，宣诏嗣位。圣祖崩。辛丑，上即位，以明年为雍正元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "yongzheng",
+      "to": "qianlong",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十·高宗本纪一",
+          "quote": "立极敷文奋武钦明孝慈神圣纯皇帝，讳弘历，世宗第四子，母孝圣宪皇后，康熙五十年八月十三日生于雍亲王府邸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "yongzheng",
+      "to": "qianlong",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十·高宗本纪一",
+          "quote": "庄亲王允禄等启雍正元年立皇太子密封，宣诏即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

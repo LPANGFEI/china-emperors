@@ -44,12 +44,58 @@ const people = listJson(path.join(DATA, "people"))
 const places = listJson(path.join(DATA, "places")).map(readJson);
 const eras = listJson(path.join(DATA, "eras")).map(readJson);
 const images = listJson(path.join(DATA, "images")).map(readJson);
+const genealogies = listJson(path.join(DATA, "genealogy")).map(readJson);
+const annotations = listJson(path.join(DATA, "annotations")).map(readJson);
 const events = listEvents(path.join(DATA, "events")).sort(byDate);
 
 const regimeName = new Map(regimes.map((regime) => [regime.id, regime.name]));
+const regimeSort = new Map(regimes.map((regime) => [regime.id, regime.sort]));
 const eventById = new Map(events.map((event) => [event.id, event]));
 const placeById = new Map(places.map((place) => [place.id, place]));
 const imageById = new Map(images.map((image) => [image.id, image]));
+const personById = new Map(people.map((person) => [person.id, person]));
+
+const genealogySummaries = genealogies
+  .map((genealogy) => ({
+    id: genealogy.id,
+    regime_id: genealogy.regime_id,
+    regime_name: regimeName.get(genealogy.regime_id) ?? genealogy.regime_id,
+    regime_sort: regimeSort.get(genealogy.regime_id) ?? 999,
+    title: genealogy.title,
+    note: genealogy.note,
+    nodes: genealogy.nodes.map((node) => ({
+      id: node.id,
+      name: node.name,
+      title: node.title,
+      person_id: node.person_id,
+      person_name: node.person_id ? (personById.get(node.person_id)?.name ?? null) : null,
+      reign_start: node.reign_start,
+      reign_end: node.reign_end,
+      note: node.note,
+    })),
+    edges: genealogy.edges.map((edge) => ({
+      from: edge.from,
+      to: edge.to,
+      type: edge.type,
+      note: edge.note,
+    })),
+  }))
+  .sort((a, b) => a.regime_sort - b.regime_sort || a.id.localeCompare(b.id));
+
+const annotationSummaries = annotations.map((annotation) => ({
+  id: annotation.id,
+  term: annotation.term,
+  aliases: annotation.aliases,
+  category: annotation.category,
+  gloss: annotation.gloss,
+  sources: annotation.sources.map((source) => ({
+    work: source.work,
+    chapter: source.chapter,
+    quote: source.quote,
+    link: source.link,
+    note: source.note ?? null,
+  })),
+}));
 
 const personSummaries = people.map((person) => {
   const ownEvents = person.events.map((id) => eventById.get(id)).filter(Boolean);
@@ -155,10 +201,12 @@ const db = {
   events: eventSummaries,
   places: placeSummaries,
   eras: eras.map((era) => ({ id: era.id, name: era.name, regime_id: era.regime_id, start: era.start, end: era.end })),
+  genealogies: genealogySummaries,
+  annotations: annotationSummaries,
 };
 
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 fs.writeFileSync(OUT, `${JSON.stringify(db, null, 2)}\n`, "utf8");
 console.log(
-  `db.json：${db.people.length} 人 / ${db.events.length} 事件 / ${db.places.length} 地点 / ${db.regimes.length} 政权 -> ${path.relative(ROOT, OUT)}`
+  `db.json：${db.people.length} 人 / ${db.events.length} 事件 / ${db.places.length} 地点 / ${db.regimes.length} 政权 / ${db.genealogies.length} 世系图 / ${db.annotations.length} 弹注 -> ${path.relative(ROOT, OUT)}`
 );

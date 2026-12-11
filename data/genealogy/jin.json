@@ -1,0 +1,18 @@
+{
+  "id": "jin",
+  "regime_id": "jin",
+  "title": "西晋",
+  "note": "本朝仅收录晋武帝一人；其余帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "jin-wudi",
+      "name": "晋武帝",
+      "title": null,
+      "person_id": "jin-wudi",
+      "reign_start": 265,
+      "reign_end": 290,
+      "note": null
+    }
+  ],
+  "edges": []
+}

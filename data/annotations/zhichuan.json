@@ -1,0 +1,19 @@
+{
+  "id": "zhichuan",
+  "term": "滍川",
+  "aliases": ["滍水"],
+  "category": "place",
+  "gloss": "即滍水，出今河南鲁山西尧山，东南经昆阳城北入汝水；昆阳之战时盛溢，王莽军溺死者甚众。",
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷一上·光武帝纪上",
+      "quote": "《水经》曰，滍水出南阳鲁阳县西尧山，东南经昆阳城北，东入汝。滍音直理反。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本",
+      "note": "李贤注"
+    }
+  ],
+  "note": null
+}

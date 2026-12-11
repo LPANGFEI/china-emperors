@@ -1,0 +1,18 @@
+{
+  "id": "northern-song",
+  "regime_id": "northern-song",
+  "title": "北宋",
+  "note": "本朝仅收录宋太祖一人；其余帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "song-taizu",
+      "name": "宋太祖",
+      "title": null,
+      "person_id": "song-taizu",
+      "reign_start": 960,
+      "reign_end": 976,
+      "note": null
+    }
+  ],
+  "edges": []
+}

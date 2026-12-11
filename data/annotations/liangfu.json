@@ -1,0 +1,19 @@
+{
+  "id": "liangfu",
+  "term": "梁父",
+  "aliases": [],
+  "category": "place",
+  "gloss": "泰山下的小山，古封禅礼成后禅祭于此。",
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷一下·光武帝纪下",
+      "quote": "梁父，太山下小山也。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本",
+      "note": "李贤注"
+    }
+  ],
+  "note": null
+}

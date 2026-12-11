@@ -1,0 +1,18 @@
+{
+  "id": "zhou",
+  "regime_id": "zhou",
+  "title": "周",
+  "note": "本朝仅收录周武王一人；其余帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "zhou-wu-wang",
+      "name": "周武王",
+      "title": null,
+      "person_id": "zhou-wu-wang",
+      "reign_start": null,
+      "reign_end": null,
+      "note": "克商至崩，年代为约数。"
+    }
+  ],
+  "edges": []
+}

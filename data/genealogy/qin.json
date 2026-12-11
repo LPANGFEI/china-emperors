@@ -1,0 +1,18 @@
+{
+  "id": "qin",
+  "regime_id": "qin",
+  "title": "秦",
+  "note": "本朝仅收录秦始皇一人；其余帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "qin-shi-huang",
+      "name": "秦始皇",
+      "title": null,
+      "person_id": "qin-shi-huang",
+      "reign_start": -221,
+      "reign_end": -210,
+      "note": "称皇帝至崩。"
+    }
+  ],
+  "edges": []
+}

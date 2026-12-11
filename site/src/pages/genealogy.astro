@@ -1,0 +1,145 @@
+---
+import Base from "../layouts/Base.astro";
+import { loadGenealogies, loadPeople, loadRegimes, withBase } from "../lib/data.js";
+
+const EDGE_LABELS = {
+  father: "父",
+  mother: "母",
+  spouse: "配偶",
+  child: "子",
+  sibling: "兄弟",
+  adopted: "养",
+  succeeded: "嗣位",
+  usurped: "篡位",
+  abdicated_to: "禅位",
+  marriage_alliance: "联姻",
+};
+
+const people = new Map(loadPeople().map((person) => [person.id, person]));
+const regimes = new Map(loadRegimes().map((regime) => [regime.id, regime]));
+
+const genealogies = loadGenealogies()
+  .map((genealogy) => {
+    const nodeName = new Map(genealogy.nodes.map((node) => [node.id, node.name]));
+    const used = new Set();
+    const connectors = [];
+    for (let index = 0; index < genealogy.nodes.length - 1; index += 1) {
+      const from = genealogy.nodes[index].id;
+      const to = genealogy.nodes[index + 1].id;
+      const pair = genealogy.edges.filter(
+        (edge) => (edge.from === from && edge.to === to) || (edge.from === to && edge.to === from)
+      );
+      pair.forEach((edge) => used.add(edge));
+      connectors.push(
+        pair.length > 0
+          ? [
+              ...new Set(
+                pair.map((edge) => {
+                  const label = EDGE_LABELS[edge.type] ?? edge.type;
+                  return edge.from === from ? label : `被${label}`;
+                })
+              ),
+            ].join(" · ")
+          : "……"
+      );
+    }
+    const extras = genealogy.edges
+      .filter((edge) => !used.has(edge))
+      .map((edge) => ({
+        ...edge,
+        fromName: nodeName.get(edge.from) ?? edge.from,
+        toName: nodeName.get(edge.to) ?? edge.to,
+        label: EDGE_LABELS[edge.type] ?? edge.type,
+      }));
+    return { ...genealogy, connectors, extras };
+  })
+  .sort(
+    (a, b) =>
+      (regimes.get(a.regime_id)?.sort ?? 999) - (regimes.get(b.regime_id)?.sort ?? 999) || a.id.localeCompare(b.id)
+  );
+
+const shortYear = (year) => {
+  if (year === null || year === undefined) return null;
+  return year < 0 ? `前 ${-year}` : `${year}`;
+};
+const reignText = (node) => {
+  const start = shortYear(node.reign_start);
+  const end = shortYear(node.reign_end);
+  if (start && end) return `${start}–${end}`;
+  if (start) return `${start} 起`;
+  if (end) return `至 ${end}`;
+  return "";
+};
+---
+
+<Base
+  title="帝王世系"
+  description="中国历代帝王的世系与传承关系；仅示收录帝王与必要衔接人物，每条关系均带正史引文。"
+  current="genealogy"
+>
+  <section class="page-head">
+    <p class="kicker">关系与传承</p>
+    <h1>帝王世系</h1>
+    <p class="lede">
+      按政权排列，仅示本站收录帝王与必要衔接人物，<strong>非完整帝系</strong
+      >。节点间的字表示关系类型；每条关系均带正史引文，来源见数据文件与人物页。
+    </p>
+    {
+      genealogies.length > 0 ? (
+        <nav class="gen-nav" aria-label="世系朝代">
+          {genealogies.map((genealogy) => (
+            <a href={`#gen-${genealogy.regime_id}`}>{regimes.get(genealogy.regime_id)?.name ?? genealogy.regime_id}</a>
+          ))}
+        </nav>
+      ) : (
+        <p class="muted">暂无世系数据。</p>
+      )
+    }
+  </section>
+
+  {
+    genealogies.map((genealogy) => (
+      <section class="gen-block" id={`gen-${genealogy.regime_id}`}>
+        <div class="gen-head">
+          <h2>{genealogy.title}</h2>
+          <p class="muted">{genealogy.note}</p>
+        </div>
+        <ol class="gen-chain">
+          {genealogy.nodes.map((node, index) => (
+            <li class="gen-step">
+              <div class="gen-node">
+                {node.title ? <span class="gen-title">{node.title}</span> : null}
+                <span class="gen-name">{node.name}</span>
+                {node.person_id ? (
+                  <a class="gen-link" href={withBase(`/people/${node.person_id}/`)}>
+                    人物页
+                  </a>
+                ) : (
+                  <span class="gen-tag">未收录</span>
+                )}
+                {reignText(node) ? <span class="gen-reign">{reignText(node)}</span> : null}
+              </div>
+              {node.note ? <p class="gen-node-note">{node.note}</p> : null}
+              {index < genealogy.nodes.length - 1 ? (
+                <div class="gen-connector">▾ {genealogy.connectors[index]}</div>
+              ) : null}
+            </li>
+          ))}
+        </ol>
+        {genealogy.extras.length > 0 ? (
+          <div class="gen-extra">
+            <p class="gen-extra-title">其他关系</p>
+            <ul>
+              {genealogy.extras.map((edge) => (
+                <li>
+                  <strong>{edge.label}</strong>：{edge.fromName} → {edge.toName}
+                  {edge.note ? `（${edge.note}）` : null}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
+      </section>
+    ))
+  }
+</Base>

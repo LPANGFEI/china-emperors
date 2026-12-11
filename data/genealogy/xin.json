@@ -1,0 +1,18 @@
+{
+  "id": "xin",
+  "regime_id": "xin",
+  "title": "新",
+  "note": "本朝仅收录王莽一人；其余帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "wang-mang",
+      "name": "王莽",
+      "title": null,
+      "person_id": "wang-mang",
+      "reign_start": 9,
+      "reign_end": 23,
+      "note": "新朝皇帝。"
+    }
+  ],
+  "edges": []
+}

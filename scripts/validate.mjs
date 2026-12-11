@@ -77,6 +77,7 @@ const imageReliabilities = taxonomy("image-reliability");
 const placeKinds = taxonomy("place-kind");
 const placePrecisions = taxonomy("place-precision");
 const relationTypes = taxonomy("relation-type");
+const annotationCategories = taxonomy("annotation-category");
 
 // ---------------------------------------------------------------- load
 const regimes = listJson(path.join(DATA, "regimes")).map((file) => ({
@@ -92,6 +93,8 @@ const events = listEventFiles(path.join(DATA, "events")).map(({ file, regimeDir 
   regimeDir,
   doc: readJson(file),
 }));
+const genealogies = listJson(path.join(DATA, "genealogy")).map((file) => ({ file, doc: readJson(file) }));
+const annotations = listJson(path.join(DATA, "annotations")).map((file) => ({ file, doc: readJson(file) }));
 
 for (const { file, doc } of regimes)
   validateBySchema("https://china-emperors.dev/schema/regime.schema.json", doc, file);
@@ -100,6 +103,10 @@ for (const { file, doc } of eras) validateBySchema("https://china-emperors.dev/s
 for (const { file, doc } of places) validateBySchema("https://china-emperors.dev/schema/place.schema.json", doc, file);
 for (const { file, doc } of images) validateBySchema("https://china-emperors.dev/schema/image.schema.json", doc, file);
 for (const { file, doc } of events) validateBySchema("https://china-emperors.dev/schema/event.schema.json", doc, file);
+for (const { file, doc } of genealogies)
+  validateBySchema("https://china-emperors.dev/schema/genealogy.schema.json", doc, file);
+for (const { file, doc } of annotations)
+  validateBySchema("https://china-emperors.dev/schema/annotation.schema.json", doc, file);
 
 // ---------------------------------------------------------------- ids
 const indexById = (items, label) => {
@@ -117,6 +124,7 @@ const eraById = indexById(eras, "era");
 const placeById = indexById(places, "place");
 const imageById = indexById(images, "image");
 const eventById = indexById(events, "event");
+indexById(annotations, "annotation");
 
 const checkEnum = (value, allowed, where, label) => {
   if (value !== null && value !== undefined && !allowed.has(value)) {
@@ -320,6 +328,40 @@ for (const { file, regimeDir, doc } of events) {
   checkReview(doc, file);
 }
 
+// ---------------------------------------------------------------- genealogy
+for (const { file, doc } of genealogies) {
+  if (path.basename(file) !== `${doc.regime_id}.json`) {
+    fail(file, `世系文件名应为 ${doc.regime_id}.json`);
+  }
+  if (!regimeById.has(doc.regime_id)) fail(file, `regime_id 不存在：${doc.regime_id}`);
+  const nodeIds = new Set();
+  for (const node of doc.nodes) {
+    const where = `${file} node ${node.id}`;
+    if (nodeIds.has(node.id)) fail(file, `节点 id 重复：${node.id}`);
+    nodeIds.add(node.id);
+    if (node.person_id !== null && !personById.has(node.person_id)) {
+      fail(where, `person_id 不存在：${node.person_id}`);
+    }
+    if (node.reign_start !== null && node.reign_end !== null && node.reign_start > node.reign_end) {
+      fail(where, "reign_start 晚于 reign_end");
+    }
+  }
+  for (const [index, edge] of doc.edges.entries()) {
+    const where = `${file} edges[${index}]`;
+    if (!nodeIds.has(edge.from)) fail(where, `from 节点不存在：${edge.from}`);
+    if (!nodeIds.has(edge.to)) fail(where, `to 节点不存在：${edge.to}`);
+    if (edge.from === edge.to) fail(where, "自环边");
+    checkEnum(edge.type, relationTypes, where, "type");
+    checkCitations(edge.sources, where);
+  }
+}
+
+// ---------------------------------------------------------------- annotations
+for (const { file, doc } of annotations) {
+  checkEnum(doc.category, annotationCategories, file, "category");
+  checkCitations(doc.sources, file);
+}
+
 // ---------------------------------------------------------------- images
 const webpSize = (buffer) => {
   if (buffer.length < 30 || buffer.toString("ascii", 0, 4) !== "RIFF" || buffer.toString("ascii", 8, 12) !== "WEBP") {
@@ -412,6 +454,12 @@ const REQUIRED_PEOPLE = [
 ];
 let citedEvents = 0;
 let totalEventSources = 0;
+const genealogyPersonIds = new Set(
+  genealogies.flatMap(({ doc }) => doc.nodes.map((node) => node.person_id).filter(Boolean))
+);
+for (const id of REQUIRED_PEOPLE) {
+  if (!genealogyPersonIds.has(id)) fail("coverage", `世系图缺少人物：${id}`);
+}
 for (const id of REQUIRED_PEOPLE) {
   const person = personById.get(id);
   if (!person) {
@@ -456,10 +504,12 @@ const counts = {
   places: places.length,
   eras: eras.length,
   images: images.length,
+  genealogies: genealogies.length,
+  annotations: annotations.length,
 };
 
 console.log(
-  `数据：${counts.people} 人 / ${counts.events} 事件 / ${counts.regimes} 政权 / ${counts.places} 地点 / ${counts.eras} 年号 / ${counts.images} 图`
+  `数据：${counts.people} 人 / ${counts.events} 事件 / ${counts.regimes} 政权 / ${counts.places} 地点 / ${counts.eras} 年号 / ${counts.images} 图 / ${counts.genealogies} 世系图 / ${counts.annotations} 弹注`
 );
 console.log(`覆盖：${REQUIRED_PEOPLE.length} 位人物共 ${citedEvents} 条带引文事件（${totalEventSources} 条引文）`);
 

@@ -1,0 +1,183 @@
+{
+  "id": "western-han",
+  "regime_id": "western-han",
+  "title": "西汉（高祖至武帝）",
+  "note": "仅示高祖至武帝一线；惠帝崩后少帝恭、弘在位数年，大臣诛诸吕迎立代王，本图略之。非完整西汉帝系。",
+  "nodes": [
+    {
+      "id": "han-gaozu",
+      "name": "刘邦",
+      "title": "汉高祖",
+      "person_id": "han-gaozu",
+      "reign_start": -202,
+      "reign_end": -195,
+      "note": null
+    },
+    {
+      "id": "liu-ying",
+      "name": "刘盈",
+      "title": "汉惠帝",
+      "person_id": null,
+      "reign_start": -195,
+      "reign_end": -188,
+      "note": "衔接人物，未单独立传。"
+    },
+    {
+      "id": "liu-heng",
+      "name": "刘恒",
+      "title": "汉文帝",
+      "person_id": null,
+      "reign_start": -180,
+      "reign_end": -157,
+      "note": "衔接人物，未单独立传。"
+    },
+    {
+      "id": "liu-qi",
+      "name": "刘启",
+      "title": "汉景帝",
+      "person_id": null,
+      "reign_start": -157,
+      "reign_end": -141,
+      "note": "衔接人物，未单独立传。"
+    },
+    {
+      "id": "liu-che",
+      "name": "刘彻",
+      "title": "汉武帝",
+      "person_id": "han-wu-di",
+      "reign_start": -141,
+      "reign_end": -87,
+      "note": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "han-gaozu",
+      "to": "liu-ying",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷二·惠帝纪",
+          "quote": "孝惠皇帝，高祖太子也，母曰吕皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "han-gaozu",
+      "to": "liu-ying",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷二·惠帝纪",
+          "quote": "十二年四月，高祖崩。五月丙寅，太子即皇帝位，尊皇后曰皇太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "han-gaozu",
+      "to": "liu-heng",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷四·文帝纪",
+          "quote": "孝文皇帝，高祖中子也，母曰薄姬。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "liu-ying",
+      "to": "liu-heng",
+      "type": "succeeded",
+      "note": "惠帝崩后少帝恭、弘相继，大臣诛诸吕，迎立代王。",
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷四·文帝纪",
+          "quote": "遂即天子位。群臣以次侍。使太仆婴、东牟侯兴居先清宫，奉天子法驾迎代邸。皇帝即日夕入未央宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "liu-heng",
+      "to": "liu-qi",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷五·景帝纪",
+          "quote": "孝景皇帝，文帝太子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "liu-heng",
+      "to": "liu-qi",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷五·景帝纪",
+          "quote": "后七年六月，文帝崩。丁未，太子即皇帝位，尊皇太后薄氏曰太皇太后，皇后曰皇太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "liu-qi",
+      "to": "liu-che",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷六·武帝纪",
+          "quote": "孝武皇帝，景帝中子也，母曰王美人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "liu-qi",
+      "to": "liu-che",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷六·武帝纪",
+          "quote": "十六岁，后三年正月，景帝崩。甲子，太子即皇帝位，尊皇太后窦氏曰太皇太后，皇后曰皇太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

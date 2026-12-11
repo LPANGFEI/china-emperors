@@ -1,0 +1,18 @@
+{
+  "id": "wu-zhou",
+  "regime_id": "wu-zhou",
+  "title": "武周",
+  "note": "本朝仅收录武则天一人；其余帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "wu-zetian",
+      "name": "武则天",
+      "title": null,
+      "person_id": "wu-zetian",
+      "reign_start": 690,
+      "reign_end": 705,
+      "note": null
+    }
+  ],
+  "edges": []
+}

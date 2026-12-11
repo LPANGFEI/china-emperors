@@ -1,0 +1,18 @@
+{
+  "id": "jin-jurchen",
+  "regime_id": "jin-jurchen",
+  "title": "金",
+  "note": "本朝仅收录金太祖一人；其余帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "jin-taizu",
+      "name": "金太祖",
+      "title": null,
+      "person_id": "jin-taizu",
+      "reign_start": 1115,
+      "reign_end": 1123,
+      "note": null
+    }
+  ],
+  "edges": []
+}

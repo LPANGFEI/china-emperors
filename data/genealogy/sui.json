@@ -1,0 +1,18 @@
+{
+  "id": "sui",
+  "regime_id": "sui",
+  "title": "隋",
+  "note": "本朝仅收录隋文帝一人；其余帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "sui-wendi",
+      "name": "隋文帝",
+      "title": null,
+      "person_id": "sui-wendi",
+      "reign_start": 581,
+      "reign_end": 604,
+      "note": null
+    }
+  ],
+  "edges": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "northern-wei",
+  "regime_id": "northern-wei",
+  "title": "北魏",
+  "note": "本朝仅收录孝文帝一人；其余帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "xiaowen-di",
+      "name": "北魏孝文帝",
+      "title": null,
+      "person_id": "xiaowen-di",
+      "reign_start": 471,
+      "reign_end": 499,
+      "note": null
+    }
+  ],
+  "edges": []
+}

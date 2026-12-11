@@ -1,0 +1,69 @@
+{
+  "id": "yuan",
+  "regime_id": "yuan",
+  "title": "元（太祖至世祖）",
+  "note": "大汗位传承经窝阔台、贵由、蒙哥诸系，本图仅示成吉思汗至忽必烈的血统，非完整大汗世系。",
+  "nodes": [
+    {
+      "id": "genghis-khan",
+      "name": "成吉思汗",
+      "title": "元太祖（追尊）",
+      "person_id": "genghis-khan",
+      "reign_start": 1206,
+      "reign_end": 1227,
+      "note": null
+    },
+    {
+      "id": "tuolei",
+      "name": "拖雷",
+      "title": "元睿宗（追尊）",
+      "person_id": null,
+      "reign_start": null,
+      "reign_end": null,
+      "note": "监国；衔接人物，未单独立传。"
+    },
+    {
+      "id": "yuan-shizu",
+      "name": "忽必烈",
+      "title": "元世祖",
+      "person_id": "yuan-shizu",
+      "reign_start": 1260,
+      "reign_end": 1294,
+      "note": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "genghis-khan",
+      "to": "tuolei",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷一百一十五·睿宗传",
+          "quote": "睿宗景襄皇帝，讳拖雷，太祖第四子，太宗母弟也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7115",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "tuolei",
+      "to": "yuan-shizu",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "元史",
+          "chapter": "卷四·世祖纪一",
+          "quote": "讳忽必烈，睿宗皇帝第四子。母庄圣太后，怯烈氏。以乙亥岁八月乙卯生。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

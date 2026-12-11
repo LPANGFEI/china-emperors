@@ -1,0 +1,19 @@
+{
+  "id": "hao",
+  "term": "鄗",
+  "aliases": ["高邑"],
+  "category": "place",
+  "gloss": "鄗为常山郡属县，光武于此即皇帝位，后改名高邑；故城约在今河北柏乡一带。",
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷一上·光武帝纪上",
+      "quote": "县名，今赵州高邑县也。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本",
+      "note": "李贤注"
+    }
+  ],
+  "note": null
+}

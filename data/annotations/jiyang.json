@@ -1,0 +1,19 @@
+{
+  "id": "jiyang",
+  "term": "济阳",
+  "aliases": ["济阳宫"],
+  "category": "place",
+  "gloss": "济阳县，属陈留郡，光武生于济阳宫；故城地望有今山东曹县、河南兰考等说，本表地点页取兰考说。",
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷一下·光武帝纪下",
+      "quote": "济阳，县，故城在今曹州冤句县西南。皇考南顿君初为济阳令，以哀帝建平元年帝生于济阳宫，故复之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本",
+      "note": "李贤注"
+    }
+  ],
+  "note": null
+}

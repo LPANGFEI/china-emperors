@@ -20,6 +20,8 @@ export const loadPerson = (id) => readJson(path.join(dataDir, "people", `${id}.j
 export const loadPlaces = () => listJson(path.join(dataDir, "places")).map(readJson);
 export const loadEras = () => listJson(path.join(dataDir, "eras")).map(readJson);
 export const loadImages = () => listJson(path.join(dataDir, "images")).map(readJson);
+export const loadGenealogies = () => listJson(path.join(dataDir, "genealogy")).map(readJson);
+export const loadAnnotations = () => listJson(path.join(dataDir, "annotations")).map(readJson);
 
 export const loadEvents = () => {
   const root = path.join(dataDir, "events");

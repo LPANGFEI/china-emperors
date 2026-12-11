@@ -1,0 +1,18 @@
+{
+  "id": "houzhou",
+  "regime_id": "houzhou",
+  "title": "后周",
+  "note": "本朝仅收录周世宗一人；其余帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "zhou-shizong",
+      "name": "周世宗",
+      "title": null,
+      "person_id": "zhou-shizong",
+      "reign_start": 954,
+      "reign_end": 959,
+      "note": null
+    }
+  ],
+  "edges": []
+}

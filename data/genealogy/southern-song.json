@@ -1,0 +1,18 @@
+{
+  "id": "southern-song",
+  "regime_id": "southern-song",
+  "title": "南宋",
+  "note": "本朝仅收录宋高宗一人；其余帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "song-gaozong",
+      "name": "宋高宗",
+      "title": null,
+      "person_id": "song-gaozong",
+      "reign_start": 1127,
+      "reign_end": 1162,
+      "note": null
+    }
+  ],
+  "edges": []
+}

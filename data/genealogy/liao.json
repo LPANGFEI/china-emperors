@@ -1,0 +1,18 @@
+{
+  "id": "liao",
+  "regime_id": "liao",
+  "title": "辽",
+  "note": "本朝仅收录辽太祖一人；其余帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "yeli-abaoji",
+      "name": "耶律阿保机",
+      "title": null,
+      "person_id": "yeli-abaoji",
+      "reign_start": 907,
+      "reign_end": 926,
+      "note": "即契丹可汗位至崩。"
+    }
+  ],
+  "edges": []
+}

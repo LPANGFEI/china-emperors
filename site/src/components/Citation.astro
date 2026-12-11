@@ -8,7 +8,7 @@ const { sources = [] } = Astro.props;
   {
     sources.map((source) => (
       <li class="citation">
-        <blockquote>{source.quote}</blockquote>
+        <blockquote data-annotate>{source.quote}</blockquote>
         <div class="src">
           《{source.work}》{source.chapter} · {source.edition}
           {source.source_type ? <span> · {SOURCE_TYPES[source.source_type] ?? source.source_type}</span> : null}

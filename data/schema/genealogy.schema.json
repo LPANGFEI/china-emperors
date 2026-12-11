@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://china-emperors.dev/schema/genealogy.schema.json",
+  "title": "Genealogy",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "regime_id", "title", "note", "nodes", "edges"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "regime_id": { "type": "string" },
+    "title": { "type": "string", "minLength": 1 },
+    "note": { "type": "string" },
+    "nodes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "title", "person_id", "reign_start", "reign_end", "note"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "name": { "type": "string", "minLength": 1 },
+          "title": { "type": ["string", "null"] },
+          "person_id": { "type": ["string", "null"] },
+          "reign_start": { "type": ["integer", "null"] },
+          "reign_end": { "type": ["integer", "null"] },
+          "note": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["from", "to", "type", "note", "sources"],
+        "properties": {
+          "from": { "type": "string" },
+          "to": { "type": "string" },
+          "type": {
+            "enum": [
+              "father",
+              "mother",
+              "spouse",
+              "child",
+              "sibling",
+              "adopted",
+              "succeeded",
+              "usurped",
+              "abdicated_to",
+              "marriage_alliance"
+            ]
+          },
+          "note": { "type": ["string", "null"] },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "citation.schema.json" }
+          }
+        }
+      }
+    }
+  }
+}

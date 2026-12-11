@@ -1,0 +1,137 @@
+---
+import { loadAnnotations } from "../lib/data.js";
+
+const CATEGORY_LABELS = {
+  term: "名物/词语",
+  office: "官名",
+  place: "地名",
+  allusion: "典故",
+};
+
+const annotations = loadAnnotations().map((annotation) => ({
+  id: annotation.id,
+  term: annotation.term,
+  aliases: annotation.aliases,
+  category: CATEGORY_LABELS[annotation.category] ?? annotation.category,
+  gloss: annotation.gloss,
+  sources: annotation.sources.map((source) => ({
+    work: source.work,
+    chapter: source.chapter,
+    quote: source.quote,
+    link: source.link,
+    note: source.note ?? null,
+  })),
+}));
+---
+
+<script type="application/json" id="annotation-data" set:html={JSON.stringify(annotations)} />
+<div class="anno-pop" id="anno-pop" role="dialog" aria-label="弹注" hidden>
+  <p class="anno-pop-term"></p>
+  <p class="anno-pop-gloss"></p>
+  <div class="anno-pop-src"></div>
+</div>
+<script is:inline>
+  (() => {
+    const dataEl = document.getElementById("annotation-data");
+    const pop = document.getElementById("anno-pop");
+    if (!dataEl || !pop) return;
+    const annotations = JSON.parse(dataEl.textContent);
+    const terms = [];
+    for (const annotation of annotations) {
+      for (const term of [annotation.term, ...annotation.aliases]) terms.push({ term, annotation });
+    }
+    terms.sort((a, b) => b.term.length - a.term.length);
+    const termEl = pop.querySelector(".anno-pop-term");
+    const glossEl = pop.querySelector(".anno-pop-gloss");
+    const srcEl = pop.querySelector(".anno-pop-src");
+    const findMatch = (text) => {
+      let best = null;
+      for (const entry of terms) {
+        const index = text.indexOf(entry.term);
+        if (index < 0) continue;
+        if (!best || index < best.index || (index === best.index && entry.term.length > best.term.length)) {
+          best = { index, term: entry.term, annotation: entry.annotation };
+        }
+      }
+      return best;
+    };
+    const annotateNode = (node) => {
+      if (node.nodeType !== Node.TEXT_NODE) return;
+      const text = node.nodeValue;
+      const match = findMatch(text);
+      if (!match) return;
+      const before = text.slice(0, match.index);
+      const after = text.slice(match.index + match.term.length);
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "anno";
+      button.dataset.anno = match.annotation.id;
+      button.setAttribute("aria-expanded", "false");
+      button.textContent = match.term;
+      const fragment = document.createDocumentFragment();
+      if (before) fragment.appendChild(document.createTextNode(before));
+      fragment.appendChild(button);
+      const afterNode = document.createTextNode(after);
+      fragment.appendChild(afterNode);
+      node.parentNode.replaceChild(fragment, node);
+      annotateNode(afterNode);
+    };
+    for (const host of document.querySelectorAll("[data-annotate]")) {
+      const walker = document.createTreeWalker(host, NodeFilter.SHOW_TEXT);
+      const nodes = [];
+      while (walker.nextNode()) nodes.push(walker.currentNode);
+      for (const node of nodes) annotateNode(node);
+    }
+    const hide = () => {
+      pop.hidden = true;
+      for (const button of document.querySelectorAll('.anno[aria-expanded="true"]')) {
+        button.setAttribute("aria-expanded", "false");
+      }
+    };
+    const show = (button) => {
+      const annotation = annotations.find((item) => item.id === button.dataset.anno);
+      if (!annotation) return;
+      hide();
+      termEl.textContent = `${annotation.term} · ${annotation.category}`;
+      glossEl.textContent = annotation.gloss;
+      srcEl.textContent = "";
+      for (const source of annotation.sources) {
+        const meta = document.createElement("p");
+        meta.textContent = `《${source.work}》${source.chapter}${source.note ? `（${source.note}）` : ""}`;
+        srcEl.appendChild(meta);
+        const quote = document.createElement("blockquote");
+        quote.textContent = source.quote;
+        srcEl.appendChild(quote);
+        if (source.link) {
+          const link = document.createElement("a");
+          link.href = source.link;
+          link.rel = "noopener noreferrer";
+          link.textContent = "查看原文";
+          srcEl.appendChild(link);
+        }
+      }
+      const rect = button.getBoundingClientRect();
+      pop.hidden = false;
+      const width = pop.offsetWidth;
+      const margin = 12;
+      let left = rect.left + window.scrollX;
+      const maxLeft = window.scrollX + document.documentElement.clientWidth - width - margin;
+      left = Math.max(window.scrollX + margin, Math.min(left, maxLeft));
+      pop.style.left = `${left}px`;
+      pop.style.top = `${rect.bottom + window.scrollY + 8}px`;
+      button.setAttribute("aria-expanded", "true");
+    };
+    document.addEventListener("click", (event) => {
+      const button = event.target.closest(".anno");
+      if (button) {
+        show(button);
+        return;
+      }
+      if (!pop.contains(event.target)) hide();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") hide();
+    });
+    window.addEventListener("scroll", hide, { passive: true });
+  })();
+</script>
