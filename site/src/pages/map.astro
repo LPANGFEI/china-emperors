@@ -14,6 +14,7 @@ const colors = {
   event: "#3f6d8e",
 };
 const places = db.places.filter((place) => place.coords);
+const territories = db.territories;
 const withCoords = places.length;
 ---
 
@@ -27,7 +28,7 @@ const withCoords = places.length;
     <h1>帝王与事件地点</h1>
     <p class="lede">
       {withCoords} 处地点，按都城、出生地、卒地、陵墓、封地与事件地点分类。底图仅使用 Natural Earth 自然地理数据，不画现代国界；点位精度分“确址
-      / 大致定位 / 无法定位”，争议地点在数据中并列候选。
+      / 大致定位 / 无法定位”，争议地点在数据中并列候选。另附秦、西汉、唐三朝疆域示意层（编者手绘，非精确边界）。
     </p>
   </div>
 
@@ -41,6 +42,16 @@ const withCoords = places.length;
         </label>
       ))
     }
+    <span class="divider" aria-hidden="true"></span>
+    {
+      territories.map((territory) => (
+        <label>
+          <input type="checkbox" data-territory={territory.id} />
+          <span class="dot" style={`background:${territory.color}`} />
+          {territory.regime_name}（示意）
+        </label>
+      ))
+    }
     <span class="note" style="margin-left:auto">底图：Natural Earth（公有领域）</span>
   </div>
 
@@ -49,7 +60,7 @@ const withCoords = places.length;
   </div>
 
   <p class="map-note">
-    地图为静态矢量渲染，不加载第三方瓦片；现代海岸线与地形仅作定位参照。古代海岸线、湖泊与河道与今天不同，点位不代表精确疆界。若浏览器禁用
+    地图为静态矢量渲染，不加载第三方瓦片；现代海岸线与地形仅作定位参照。古代海岸线、湖泊与河道与今天不同，点位不代表精确疆界。疆域示意层由编者据史籍所载大致范围手绘，仅作空间关系参照，不表示精确边界或现代国界。若浏览器禁用
     JavaScript，可在下方列表查看同样的地点数据。
   </p>
 
@@ -81,6 +92,7 @@ const withCoords = places.length;
   </details>
 
   <script type="application/json" id="places-data" set:html={JSON.stringify(places)} />
+  <script type="application/json" id="territories-data" set:html={JSON.stringify(territories)} />
 
   <script>
     import L from "leaflet";
@@ -170,6 +182,45 @@ const withCoords = places.length;
       }
 
       window.setTimeout(() => map.invalidateSize(), 120);
+
+      const territoryEl = document.getElementById("territories-data");
+      if (territoryEl) {
+        const territories = JSON.parse(territoryEl.textContent);
+        const territoryLayers = new Map();
+        for (const territory of territories) {
+          const group = L.layerGroup();
+          for (const polygon of territory.polygons) {
+            const ring = polygon.geometry.coordinates[0].map(([lng, lat]) => [lat, lng]);
+            const layer = L.polygon(ring, {
+              color: territory.color,
+              weight: 1.5,
+              dashArray: "6 4",
+              fillColor: territory.color,
+              fillOpacity: 0.12,
+            });
+            layer.bindPopup(
+              `<strong>${escapeHtml(polygon.name)}</strong>（示意）<br>` +
+                `${escapeHtml(polygon.note)}<br>` +
+                `<span style="color:#8a8175">${escapeHtml(territory.note)}</span>`
+            );
+            layer.bindTooltip(`${polygon.name}（示意）`, {
+              permanent: true,
+              direction: "center",
+              className: "territory-label",
+            });
+            layer.addTo(group);
+          }
+          territoryLayers.set(territory.id, group);
+        }
+        for (const input of document.querySelectorAll("[data-territory]")) {
+          input.addEventListener("change", () => {
+            const layer = territoryLayers.get(input.dataset.territory);
+            if (!layer) return;
+            if (input.checked) map.addLayer(layer);
+            else map.removeLayer(layer);
+          });
+        }
+      }
     }
   </script>
 </Base>

@@ -46,10 +46,12 @@ const eras = listJson(path.join(DATA, "eras")).map(readJson);
 const images = listJson(path.join(DATA, "images")).map(readJson);
 const genealogies = listJson(path.join(DATA, "genealogy")).map(readJson);
 const annotations = listJson(path.join(DATA, "annotations")).map(readJson);
+const territories = listJson(path.join(DATA, "territories")).map(readJson);
 const events = listEvents(path.join(DATA, "events")).sort(byDate);
 
 const regimeName = new Map(regimes.map((regime) => [regime.id, regime.name]));
 const regimeSort = new Map(regimes.map((regime) => [regime.id, regime.sort]));
+const regimeColor = new Map(regimes.map((regime) => [regime.id, regime.color]));
 const eventById = new Map(events.map((event) => [event.id, event]));
 const placeById = new Map(places.map((place) => [place.id, place]));
 const imageById = new Map(images.map((image) => [image.id, image]));
@@ -96,6 +98,25 @@ const annotationSummaries = annotations.map((annotation) => ({
     note: source.note ?? null,
   })),
 }));
+
+const territorySummaries = territories
+  .map((territory) => ({
+    id: territory.id,
+    regime_id: territory.regime_id,
+    regime_name: regimeName.get(territory.regime_id) ?? territory.regime_id,
+    regime_sort: regimeSort.get(territory.regime_id) ?? 999,
+    color: regimeColor.get(territory.regime_id) ?? "#8a8175",
+    title: territory.title,
+    source_type: territory.source_type,
+    note: territory.note,
+    polygons: territory.polygons.map((polygon) => ({
+      id: polygon.id,
+      name: polygon.name,
+      note: polygon.note,
+      geometry: polygon.geometry,
+    })),
+  }))
+  .sort((a, b) => a.regime_sort - b.regime_sort || a.id.localeCompare(b.id));
 
 const personSummaries = people.map((person) => {
   const ownEvents = person.events.map((id) => eventById.get(id)).filter(Boolean);
@@ -203,10 +224,11 @@ const db = {
   eras: eras.map((era) => ({ id: era.id, name: era.name, regime_id: era.regime_id, start: era.start, end: era.end })),
   genealogies: genealogySummaries,
   annotations: annotationSummaries,
+  territories: territorySummaries,
 };
 
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 fs.writeFileSync(OUT, `${JSON.stringify(db, null, 2)}\n`, "utf8");
 console.log(
-  `db.json：${db.people.length} 人 / ${db.events.length} 事件 / ${db.places.length} 地点 / ${db.regimes.length} 政权 / ${db.genealogies.length} 世系图 / ${db.annotations.length} 弹注 -> ${path.relative(ROOT, OUT)}`
+  `db.json：${db.people.length} 人 / ${db.events.length} 事件 / ${db.places.length} 地点 / ${db.regimes.length} 政权 / ${db.genealogies.length} 世系图 / ${db.annotations.length} 弹注 / ${db.territories.length} 疆域示意 -> ${path.relative(ROOT, OUT)}`
 );

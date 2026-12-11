@@ -95,6 +95,7 @@ const events = listEventFiles(path.join(DATA, "events")).map(({ file, regimeDir 
 }));
 const genealogies = listJson(path.join(DATA, "genealogy")).map((file) => ({ file, doc: readJson(file) }));
 const annotations = listJson(path.join(DATA, "annotations")).map((file) => ({ file, doc: readJson(file) }));
+const territories = listJson(path.join(DATA, "territories")).map((file) => ({ file, doc: readJson(file) }));
 
 for (const { file, doc } of regimes)
   validateBySchema("https://china-emperors.dev/schema/regime.schema.json", doc, file);
@@ -107,6 +108,8 @@ for (const { file, doc } of genealogies)
   validateBySchema("https://china-emperors.dev/schema/genealogy.schema.json", doc, file);
 for (const { file, doc } of annotations)
   validateBySchema("https://china-emperors.dev/schema/annotation.schema.json", doc, file);
+for (const { file, doc } of territories)
+  validateBySchema("https://china-emperors.dev/schema/territory.schema.json", doc, file);
 
 // ---------------------------------------------------------------- ids
 const indexById = (items, label) => {
@@ -362,6 +365,39 @@ for (const { file, doc } of annotations) {
   checkCitations(doc.sources, file);
 }
 
+// ---------------------------------------------------------------- territories
+for (const { file, doc } of territories) {
+  if (path.basename(file) !== `${doc.regime_id}.json`) {
+    fail(file, `疆域文件名应为 ${doc.regime_id}.json`);
+  }
+  if (!regimeById.has(doc.regime_id)) fail(file, `regime_id 不存在：${doc.regime_id}`);
+  if (doc.source_type === "self_drawn" && !doc.note.includes("示意")) {
+    fail(file, "self_drawn 数据的 note 必须标注“示意”");
+  }
+  const polygonIds = new Set();
+  for (const polygon of doc.polygons) {
+    const where = `${file} polygon ${polygon.id}`;
+    if (polygonIds.has(polygon.id)) fail(file, `多边形 id 重复：${polygon.id}`);
+    polygonIds.add(polygon.id);
+    const ring = polygon.geometry.coordinates[0];
+    if (!Array.isArray(ring) || ring.length < 4) {
+      fail(where, "多边形环至少 4 个点");
+      continue;
+    }
+    const first = ring[0];
+    const last = ring[ring.length - 1];
+    if (first[0] !== last[0] || first[1] !== last[1]) fail(where, "多边形环未闭合");
+    for (const point of ring) {
+      if (!Array.isArray(point) || point.length !== 2 || typeof point[0] !== "number" || typeof point[1] !== "number") {
+        fail(where, "坐标点必须为 [lng, lat] 数字对");
+        continue;
+      }
+      const [lng, lat] = point;
+      if (lng < -180 || lng > 180 || lat < -90 || lat > 90) fail(where, `坐标越界：${lng},${lat}`);
+    }
+  }
+}
+
 // ---------------------------------------------------------------- images
 const webpSize = (buffer) => {
   if (buffer.length < 30 || buffer.toString("ascii", 0, 4) !== "RIFF" || buffer.toString("ascii", 8, 12) !== "WEBP") {
@@ -460,6 +496,10 @@ const genealogyPersonIds = new Set(
 for (const id of REQUIRED_PEOPLE) {
   if (!genealogyPersonIds.has(id)) fail("coverage", `世系图缺少人物：${id}`);
 }
+const REQUIRED_TERRITORIES = ["qin", "western-han", "tang"];
+for (const id of REQUIRED_TERRITORIES) {
+  if (!territories.some(({ doc }) => doc.regime_id === id)) fail("coverage", `缺少疆域示意：${id}`);
+}
 for (const id of REQUIRED_PEOPLE) {
   const person = personById.get(id);
   if (!person) {
@@ -506,10 +546,11 @@ const counts = {
   images: images.length,
   genealogies: genealogies.length,
   annotations: annotations.length,
+  territories: territories.length,
 };
 
 console.log(
-  `数据：${counts.people} 人 / ${counts.events} 事件 / ${counts.regimes} 政权 / ${counts.places} 地点 / ${counts.eras} 年号 / ${counts.images} 图 / ${counts.genealogies} 世系图 / ${counts.annotations} 弹注`
+  `数据：${counts.people} 人 / ${counts.events} 事件 / ${counts.regimes} 政权 / ${counts.places} 地点 / ${counts.eras} 年号 / ${counts.images} 图 / ${counts.genealogies} 世系图 / ${counts.annotations} 弹注 / ${counts.territories} 疆域示意`
 );
 console.log(`覆盖：${REQUIRED_PEOPLE.length} 位人物共 ${citedEvents} 条带引文事件（${totalEventSources} 条引文）`);
 

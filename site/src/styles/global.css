@@ -1245,3 +1245,25 @@ details.sources .citations {
 .anno-pop-src a {
   font-size: 12px;
 }
+
+/* ---------------------------------------------------------------- territory */
+.map-controls .divider {
+  width: 1px;
+  height: 18px;
+  background: var(--line);
+  margin: 0 4px;
+}
+
+.territory-label {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-family: var(--serif);
+  padding: 0;
+}
+
+.territory-label::before {
+  display: none;
+}
