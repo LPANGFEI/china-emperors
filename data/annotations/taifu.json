@@ -1,0 +1,18 @@
+{
+  "id": "taifu",
+  "term": "太傅",
+  "aliases": [],
+  "category": "office",
+  "gloss": "太傅为古官，西汉高后时初置，金印紫绶，位尊而无常职，多为辅政之衔。",
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷十九上·百官公卿表上",
+      "quote": "太傅，古官，高后元年初置，金印紫绶。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7019",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}

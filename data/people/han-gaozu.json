@@ -4,9 +4,16 @@
   "name_en": "Emperor Gaozu of Han",
   "sort_name": "汉高祖",
   "aliases": ["刘邦", "刘季", "沛公", "汉王"],
-  "names": { "family": "刘", "given": "邦", "style": "季" },
+  "names": {
+    "family": "刘",
+    "given": "邦",
+    "style": "季"
+  },
   "temple_name": "太祖",
-  "posthumous_name": { "full": "高皇帝", "short": "汉高祖" },
+  "posthumous_name": {
+    "full": "高皇帝",
+    "short": "汉高祖"
+  },
   "regnal_names": [],
   "honorific": null,
   "tomb_name": "长陵",
@@ -148,6 +155,20 @@
           "work": "史记",
           "chapter": "卷八·高祖本纪",
           "quote": "群臣皆曰：“高祖起微细，拨乱世反之正，平定天下，为汉太祖，功最高。”上尊号为高皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "制度",
+      "value": "承秦制度，朝以十月，车服黄屋左纛",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷八·高祖本纪",
+          "quote": "故汉兴，承敝易变，使人不倦，得天统矣。朝以十月。车服黄屋左纛。葬长陵。",
           "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"

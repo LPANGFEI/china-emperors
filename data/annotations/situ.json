@@ -1,0 +1,18 @@
+{
+  "id": "situ",
+  "term": "司徒",
+  "aliases": ["大司徒"],
+  "category": "office",
+  "gloss": "司徒由丞相改名而来（哀帝元寿二年更名大司徒），掌丞天子、助理万机；新莽沿置大司徒。",
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷十九上·百官公卿表上",
+      "quote": "相国、丞相，皆秦官，金印紫绶，掌丞天子助理万机。……哀帝元寿二年更名大司徒。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7019",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "引文省略应劭等注。"
+}

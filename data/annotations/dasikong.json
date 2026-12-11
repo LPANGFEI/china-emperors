@@ -1,0 +1,18 @@
+{
+  "id": "dasikong",
+  "term": "大司空",
+  "aliases": ["御史大夫"],
+  "category": "office",
+  "gloss": "大司空由御史大夫改名（成帝绥和元年），掌副丞相事，禄比丞相；新莽以王邑为大司空。",
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷十九上·百官公卿表上",
+      "quote": "御史大夫，秦官，位上卿，银印青绶，掌副丞相。……成帝绥和元年更名大司空，禄比丞相，置长史如中丞，官职如故。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7019",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "引文省略应劭、臣瓒等注。"
+}

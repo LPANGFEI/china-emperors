@@ -1,0 +1,26 @@
+{
+  "id": "huangwu-zuodao",
+  "term": "黄屋左纛",
+  "aliases": ["左纛"],
+  "category": "term",
+  "gloss": "黄屋指帝王车盖，左纛为车左以牦牛尾制成的大旗，皆天子车驾仪制；《史记》以“车服黄屋左纛”概括汉家制度。",
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷八·高祖本纪",
+      "quote": "故汉兴，承敝易变，使人不倦，得天统矣。朝以十月。车服黄屋左纛。葬长陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "后汉书",
+      "chapter": "志第三十·舆服下",
+      "quote": "左纛以牦牛尾为之，在左𬴂马轭上，大如斗，是为德车。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B7119",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "“𬴂”为维基文库用字，照录。"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "zhongchangshi",
+  "term": "中常侍",
+  "aliases": [],
+  "category": "office",
+  "gloss": "中常侍为加官，侍从皇帝左右、掌顾问应对；东汉无常数，秩千石（后比二千石），多任宦者。",
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "志第二十六·百官三",
+      "quote": "中常侍，千石。本注曰：宦者，无员。后增秩比二千石。掌侍左右，从入内宫，赞导内众事，顾问应对给事。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B7116",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本",
+      "note": "本注"
+    },
+    {
+      "work": "汉书",
+      "chapter": "卷十九上·百官公卿表上",
+      "quote": "左右曹、诸吏、散骑、中常侍，皆加官",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7019",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}
