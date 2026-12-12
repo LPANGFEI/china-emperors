@@ -1,0 +1,74 @@
+{
+  "id": "goujian-xuzhou",
+  "regime_id": "yue",
+  "title": "徐州会盟",
+  "type": "treaty",
+  "date": {
+    "year_ce": -472,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "灭吴次年（约公元前 472 年）",
+    "note": "《史记》系于平吴之后，未给年。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "yue-goujian",
+    "participants": []
+  },
+  "summary": "勾践北渡淮，与齐、晋诸侯会于徐州，致贡于周；周元王赐胙，命为伯。",
+  "claims": [
+    {
+      "claim_text": "勾践北渡淮，与齐、晋诸侯会于徐州，致贡于周；周元王赐胙，命为伯。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十一·越王句践世家",
+          "quote": "句践已平吴，乃以兵北渡淮，与齐、晋诸侯会於徐州，致贡於周。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷四十一·越王句践世家",
+          "quote": "周元王使人赐句践胙，命为伯。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十一·越王句践世家",
+      "quote": "句践已平吴，乃以兵北渡淮，与齐、晋诸侯会於徐州，致贡於周。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷四十一·越王句践世家",
+      "quote": "周元王使人赐句践胙，命为伯。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

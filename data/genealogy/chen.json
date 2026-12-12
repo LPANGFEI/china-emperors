@@ -1,0 +1,18 @@
+{
+  "id": "chen",
+  "regime_id": "chen",
+  "title": "陈",
+  "note": "本朝仅收录陈武帝一人；文帝以下待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "chen-wudi",
+      "name": "陈霸先",
+      "title": "陈武帝",
+      "person_id": "chen-wudi",
+      "reign_start": 557,
+      "reign_end": 559,
+      "note": null
+    }
+  ],
+  "edges": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "liang",
+  "regime_id": "liang",
+  "title": "梁",
+  "note": "本朝仅收录梁武帝一人；简文、元帝以下待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "xiao-yan",
+      "name": "萧衍",
+      "title": "梁武帝",
+      "person_id": "xiao-yan",
+      "reign_start": 502,
+      "reign_end": 549,
+      "note": null
+    }
+  ],
+  "edges": []
+}

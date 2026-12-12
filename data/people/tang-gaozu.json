@@ -1,0 +1,231 @@
+{
+  "aliases": ["李渊", "神尧皇帝", "唐国公"],
+  "names": {
+    "family": "李",
+    "given": "渊",
+    "style": null
+  },
+  "temple_name": "高祖",
+  "posthumous_name": {
+    "full": "神尧大圣大光孝皇帝",
+    "short": "神尧"
+  },
+  "regnal_names": ["武德"],
+  "honorific": null,
+  "tomb_name": "献陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "tang",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 618,
+      "end": 626,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["wude-tang"],
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷一·高祖本纪",
+          "quote": "甲子，高祖即皇帝位于太极殿，命刑部尚书萧造兼太尉，告于南郊，大赦天下，改隋义宁二年为唐武德元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "李昞（唐世祖）",
+      "note": "高祖之父，袭唐国公。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷一·高祖本纪",
+          "quote": "皇考讳昞，周安州总管、柱国大将军，袭唐国公，谥曰仁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "tang-taizong",
+      "person_name": "唐太宗",
+      "note": "李世民为高祖第二子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷二·太宗本纪上",
+          "quote": "太宗文武大圣大广孝皇帝讳世民，高祖第二子也。母曰太穆顺圣皇后窦氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "李建成（隐太子）",
+      "note": "高祖长子，玄武门之变被杀。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷一·高祖本纪",
+          "quote": "六月庚申，秦王以皇太子建成与齐王元吉同谋害己，率兵诛之。诏立秦王为皇太子，继统万机，大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["玄武门之变后传位太宗，被尊为太上皇。"],
+  "id": "tang-gaozu",
+  "name": "唐高祖",
+  "name_en": "Emperor Gaozu of Tang",
+  "sort_name": "唐高祖",
+  "regime_id": "tang",
+  "birth": {
+    "date": {
+      "year_ce": 566,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "周天和元年（公元 566 年）"
+    },
+    "place_id": "changan-beizhou",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷一·高祖本纪",
+        "quote": "高祖以周天和元年生于长安，七岁袭唐国公。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 635,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "贞观九年（公元 635 年）"
+    },
+    "place_id": "taian-gong-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷一·高祖本纪",
+        "quote": "九年五月庚子，高祖大渐，下诏：“既殡之后，皇帝宜于别所视军国大事。其服轻重，悉从汉制，以日易月。园陵制度，务从俭约。”是日，崩于太安宫之垂拱前殿，年七十。群臣上谥曰大武皇帝，庙号高祖。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "xianling-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷一·高祖本纪",
+        "quote": "十月庚寅，葬于献陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "陇西李氏，凉武昭王暠七代孙；父李昞袭唐国公。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷一·高祖本纪",
+          "quote": "高祖神尧大圣大光孝皇帝，姓李氏，讳渊。其先陇西狄道人，凉武昭王暠七代孙也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷一·高祖本纪",
+          "quote": "皇考讳昞，周安州总管、柱国大将军，袭唐国公，谥曰仁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "太原起兵，攻拔长安，受隋禅建唐；武德四年擒窦建德、降王世充；玄武门之变后传位太宗。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷一·高祖本纪",
+          "quote": "五月甲子，高祖与威、君雅视事，太宗密严兵于外，以备非常。遣开阳府司马刘政会告威等谋反，即斩之以徇，遂起义兵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷一·高祖本纪",
+          "quote": "五月己未，秦王大破窦建德之众于武牢，擒建德，河北悉平。丙寅，王世充举东都降，河南平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷一·高祖本纪",
+          "quote": "六月庚申，秦王以皇太子建成与齐王元吉同谋害己，率兵诛之。诏立秦王为皇太子，继统万机，大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "tang-gaozu-xifeng",
+    "tang-gaozu-qibing",
+    "tang-gaozu-rucheng",
+    "tang-gaozu-shouchan",
+    "tang-gaozu-pingqunxiong",
+    "tang-gaozu-xuanwumen",
+    "tang-gaozu-beng"
+  ],
+  "image_note": "无同时代画像传世；后世李渊像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《旧唐书·高祖本纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

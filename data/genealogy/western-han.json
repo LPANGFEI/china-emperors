@@ -1,8 +1,8 @@
 {
   "id": "western-han",
   "regime_id": "western-han",
-  "title": "西汉（高祖至武帝）",
-  "note": "仅示高祖至武帝一线；惠帝崩后少帝恭、弘在位数年，大臣诛诸吕迎立代王，本图略之。非完整西汉帝系。",
+  "title": "西汉（高祖至元帝）",
+  "note": "示高祖至元帝一线；惠帝后诸吕之变、宣帝承戾太子一系，详见相关列传。非完整西汉帝系。",
   "nodes": [
     {
       "id": "han-gaozu",
@@ -26,19 +26,19 @@
       "id": "liu-heng",
       "name": "刘恒",
       "title": "汉文帝",
-      "person_id": null,
+      "person_id": "han-wendi",
       "reign_start": -180,
       "reign_end": -157,
-      "note": "衔接人物，未单独立传。"
+      "note": null
     },
     {
       "id": "liu-qi",
       "name": "刘启",
       "title": "汉景帝",
-      "person_id": null,
+      "person_id": "han-jingdi",
       "reign_start": -157,
       "reign_end": -141,
-      "note": "衔接人物，未单独立传。"
+      "note": null
     },
     {
       "id": "liu-che",
@@ -47,6 +47,24 @@
       "person_id": "han-wu-di",
       "reign_start": -141,
       "reign_end": -87,
+      "note": null
+    },
+    {
+      "id": "han-xuandi",
+      "name": "刘询",
+      "title": "汉宣帝",
+      "person_id": "han-xuandi",
+      "reign_start": -74,
+      "reign_end": -49,
+      "note": "武帝曾孙、戾太子之孙，昭帝崩后迎立。"
+    },
+    {
+      "id": "han-yuandi",
+      "name": "刘奭",
+      "title": "汉元帝",
+      "person_id": "han-yuandi",
+      "reign_start": -49,
+      "reign_end": -33,
       "note": null
     }
   ],
@@ -174,6 +192,22 @@
           "chapter": "卷六·武帝纪",
           "quote": "十六岁，后三年正月，景帝崩。甲子，太子即皇帝位，尊皇太后窦氏曰太皇太后，皇后曰皇太后。",
           "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "han-xuandi",
+      "to": "han-yuandi",
+      "type": "father",
+      "note": "父子（元帝为宣帝太子）",
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷九·元帝纪",
+          "quote": "孝元皇帝，宣帝太子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }

@@ -2,14 +2,14 @@
   "id": "zhou",
   "name": "周",
   "full_name": "周朝（西周）",
-  "sort": 2,
+  "sort": 3,
   "start_year": -1046,
   "end_year": -771,
   "status": "active",
   "render": true,
   "color": "#7c6240",
   "capital_ids": ["haojing-zhou"],
-  "person_ids": ["zhou-wu-wang"],
+  "person_ids": ["zhou-wu-wang", "zhou-you-wang"],
   "description": "武王克殷后建立的王朝，都镐京；东迁洛邑以前称西周。年代依通行约数换算，仅作定位。",
   "sources": [
     {

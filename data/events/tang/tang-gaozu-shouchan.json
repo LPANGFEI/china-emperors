@@ -1,0 +1,58 @@
+{
+  "id": "tang-gaozu-shouchan",
+  "regime_id": "tang",
+  "title": "受禅建唐",
+  "type": "other",
+  "date": {
+    "year_ce": 618,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "武德元年（公元 618 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-gaozu",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "李渊即皇帝位于太极殿，改隋义宁二年为唐武德元年。",
+  "claims": [
+    {
+      "claim_text": "李渊即皇帝位于太极殿，改隋义宁二年为唐武德元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷一·高祖本纪",
+          "quote": "甲子，高祖即皇帝位于太极殿，命刑部尚书萧造兼太尉，告于南郊，大赦天下，改隋义宁二年为唐武德元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷一·高祖本纪",
+      "quote": "甲子，高祖即皇帝位于太极殿，命刑部尚书萧造兼太尉，告于南郊，大赦天下，改隋义宁二年为唐武德元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

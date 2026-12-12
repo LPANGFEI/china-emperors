@@ -1,0 +1,74 @@
+{
+  "id": "zhongzong-shenlong",
+  "regime_id": "tang",
+  "title": "神龙政变，中宗复位",
+  "type": "coup",
+  "date": {
+    "year_ce": 705,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "神龙元年（公元 705 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-tang"],
+  "parties": {
+    "primary_party": "tang-zhongzong",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "张柬之等率羽林兵诛张易之、昌宗，迎皇太子监国；则天传位，中宗即位于通天宫。",
+  "claims": [
+    {
+      "claim_text": "张柬之等率羽林兵诛张易之、昌宗，迎皇太子监国；则天传位，中宗即位于通天宫。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "神龙元年正月，凤阁侍郎张柬之、鸾台侍郎崔玄𬀩、左羽林将军敬晖、右羽林将军桓彦范、司刑少卿袁恕己等定策率羽林兵诛易之、昌宗，迎皇太子监国，总司庶政。大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "乙巳，则天传位于皇太子。丙午，即皇帝位于通天宫，大赦天下",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷七·中宗睿宗本纪",
+      "quote": "神龙元年正月，凤阁侍郎张柬之、鸾台侍郎崔玄𬀩、左羽林将军敬晖、右羽林将军桓彦范、司刑少卿袁恕己等定策率羽林兵诛易之、昌宗，迎皇太子监国，总司庶政。大赦天下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷七·中宗睿宗本纪",
+      "quote": "乙巳，则天传位于皇太子。丙午，即皇帝位于通天宫，大赦天下",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

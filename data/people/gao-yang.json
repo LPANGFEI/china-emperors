@@ -1,0 +1,233 @@
+{
+  "aliases": ["高洋", "子进"],
+  "names": {
+    "family": "高",
+    "given": "洋",
+    "style": "子进"
+  },
+  "temple_name": "显祖",
+  "posthumous_name": {
+    "full": "文宣皇帝",
+    "short": "文宣"
+  },
+  "regnal_names": ["天保"],
+  "honorific": null,
+  "tomb_name": "武宁陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "northern-qi",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 550,
+      "end": 559,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["tianbao-beiqi"],
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "戊午，乃即皇帝位于南郊",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "gao-huan",
+      "person_name": "高欢（北齐神武帝）",
+      "note": "北齐奠基者，东魏权臣。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "显祖文宣皇帝讳洋，字子进，高祖第二子，世宗之母弟。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": "gao-cheng",
+      "person_name": "高澄（北齐文襄帝）",
+      "note": "高洋同母兄，武定七年遇害。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "显祖文宣皇帝讳洋，字子进，高祖第二子，世宗之母弟。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "武定七年八月，世宗遇害",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "高殷",
+      "note": "高洋太子，即位后为孝昭帝所废。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "丁亥，诏立王子殷为皇太子，王后李氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["庙号初为威宗，武平初改为显祖文宣皇帝。", "生年通行作 526 年；《北齐书》记卒年三十一，两说相差三年。"],
+  "id": "gao-yang",
+  "name": "北齐文宣帝",
+  "name_en": "Emperor Wenxuan of Northern Qi",
+  "sort_name": "北齐文宣帝",
+  "regime_id": "northern-qi",
+  "birth": {
+    "date": {
+      "year_ce": 526,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 526 年（通行系年）",
+      "note": "《北齐书》未载生年；本书载卒年三十一，若据此逆推约当 529 年，与通行生年不合，此处从通行系年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "北齐书",
+        "chapter": "卷四·文宣帝纪",
+        "quote": "冬十月甲午，帝暴崩于晋阳宫德阳堂，时年三十一。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 559,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "天保十年（公元 559 年）",
+      "note": "《北齐书》作「时年三十一」，与通行生年 526 不合。"
+    },
+    "place_id": "jinyang-bei",
+    "sources": [
+      {
+        "work": "北齐书",
+        "chapter": "卷四·文宣帝纪",
+        "quote": "冬十月甲午，帝暴崩于晋阳宫德阳堂，时年三十一。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "wuningling-beiqi",
+    "sources": [
+      {
+        "work": "北齐书",
+        "chapter": "卷四·文宣帝纪",
+        "quote": "乾明元年二月丙申，葬于武宁陵，谥曰文宣皇帝，庙号威宗。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "高欢第二子，高澄同母弟；武定七年高澄遇害，继总庶政，次年受禅建齐。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "显祖文宣皇帝讳洋，字子进，高祖第二子，世宗之母弟。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "武定七年八月，世宗遇害",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "初践大位留心政术，以法驭下，数年致治；后纵酒肆欲，诛戮元氏，昏邪残暴，末年暴崩。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "始则存心政事，风化肃然，数年之间，翕斯致治。其后纵酒肆欲，事极倡狂，昏邪残暴，近世未有。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "诸元宗室咸加屠剿",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "gao-yang-jicheng",
+    "gao-yang-shouchan",
+    "gao-yang-kumoxi",
+    "gao-yang-qidan",
+    "gao-yang-changcheng",
+    "gao-yang-tuyuan",
+    "gao-yang-beng"
+  ],
+  "image_note": "无同时代画像传世；后世高洋像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《北齐书·文宣帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

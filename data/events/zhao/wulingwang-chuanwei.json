@@ -1,0 +1,58 @@
+{
+  "id": "wulingwang-chuanwei",
+  "regime_id": "zhao",
+  "title": "传位自称主父",
+  "type": "other",
+  "date": {
+    "year_ce": -299,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": "戊申",
+    "display": "赵武灵王二十七年五月（公元前 299 年）",
+    "note": "《史记》记「五月戊申」。"
+  },
+  "end_date": null,
+  "location_ids": ["handan-zhao"],
+  "parties": {
+    "primary_party": "zhao-wulingwang",
+    "participants": []
+  },
+  "summary": "武灵王大朝东宫，传国于王子何，是为惠文王；自号主父。",
+  "claims": [
+    {
+      "claim_text": "武灵王大朝东宫，传国于王子何，是为惠文王；自号主父。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十三·赵世家",
+          "quote": "二十七年五月戊申，大朝於东宫，传国，立王子何以为王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十三·赵世家",
+      "quote": "二十七年五月戊申，大朝於东宫，传国，立王子何以为王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

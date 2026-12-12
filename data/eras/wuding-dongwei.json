@@ -1,0 +1,19 @@
+{
+  "id": "wuding-dongwei",
+  "name": "武定",
+  "regime_id": "eastern-wei",
+  "ruler_ids": ["yuan-shanjian"],
+  "start": {
+    "year_ce": 543,
+    "month": null,
+    "day": null,
+    "display": "公元 543 年"
+  },
+  "end": {
+    "year_ce": 550,
+    "month": null,
+    "day": null,
+    "display": "公元 550 年"
+  },
+  "note": "东魏最后年号；武定八年禅位于北齐。"
+}

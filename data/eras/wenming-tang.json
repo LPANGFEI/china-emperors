@@ -1,0 +1,19 @@
+{
+  "id": "wenming-tang",
+  "name": "文明",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-ruizong"],
+  "start": {
+    "year_ce": 684,
+    "month": null,
+    "day": null,
+    "display": "文明元年（公元 684 年）"
+  },
+  "end": {
+    "year_ce": 684,
+    "month": null,
+    "day": null,
+    "display": "文明末年（公元 684 年）"
+  },
+  "note": "唐睿宗首次在位年号，武后临朝。"
+}

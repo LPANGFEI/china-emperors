@@ -1,0 +1,191 @@
+{
+  "aliases": ["萧赜", "宣远", "龙儿"],
+  "names": {
+    "family": "萧",
+    "given": "赜",
+    "style": "宣远"
+  },
+  "temple_name": "世祖",
+  "posthumous_name": {
+    "full": "武皇帝",
+    "short": "武"
+  },
+  "regnal_names": ["永明"],
+  "honorific": null,
+  "tomb_name": "景安陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "southern-qi",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 482,
+      "end": 493,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["yongming-nanqi"],
+      "sources": [
+        {
+          "work": "南齐书",
+          "chapter": "卷三·武帝纪",
+          "quote": "建元四年三月壬戌，太祖崩，上即位，大赦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "xiao-daocheng",
+      "person_name": "齐高帝",
+      "note": "萧赜为萧道成长子。",
+      "sources": [
+        {
+          "work": "南齐书",
+          "chapter": "卷三·武帝纪",
+          "quote": "世祖武皇帝讳赜，字宣远，太祖长子也。小讳龙儿。生于建康青溪宅",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["生年据卒年五十四逆推。"],
+  "id": "xiao-ze",
+  "name": "齐武帝",
+  "name_en": "Emperor Wu of Southern Qi",
+  "sort_name": "齐武帝",
+  "regime_id": "southern-qi",
+  "birth": {
+    "date": {
+      "year_ce": 440,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 440 年（据卒年五十四逆推）",
+      "note": "《南齐书》未载生年，由「年五十四」逆推。"
+    },
+    "place_id": "jiankang-nanqi",
+    "sources": [
+      {
+        "work": "南齐书",
+        "chapter": "卷三·武帝纪",
+        "quote": "世祖武皇帝讳赜，字宣远，太祖长子也。小讳龙儿。生于建康青溪宅",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 493,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "永明十一年（公元 493 年）"
+    },
+    "place_id": "jiankang-nanqi",
+    "sources": [
+      {
+        "work": "南齐书",
+        "chapter": "卷三·武帝纪",
+        "quote": "是日上崩，年五十四。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "jinganling-nanqi",
+    "sources": [
+      {
+        "work": "南齐书",
+        "chapter": "卷三·武帝纪",
+        "quote": "九月丙寅，葬景安陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "高帝长子，生于建康青溪宅；建元四年即位。",
+      "sources": [
+        {
+          "work": "南齐书",
+          "chapter": "卷三·武帝纪",
+          "quote": "世祖武皇帝讳赜，字宣远，太祖长子也。小讳龙儿。生于建康青溪宅",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "南齐书",
+          "chapter": "卷三·武帝纪",
+          "quote": "建元四年三月壬戌，太祖崩，上即位，大赦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "为治总大体，以富国为先；兴学、蠲三调，永明中内外宁和。",
+      "sources": [
+        {
+          "work": "南齐书",
+          "chapter": "卷三·武帝纪",
+          "quote": "宜高选学官，广延胄子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "南齐书",
+          "chapter": "卷三·武帝纪",
+          "quote": "凡下贫之家，可蠲三调二年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "xiao-ze-jiwei",
+    "xiao-ze-xingxue",
+    "xiao-ze-tangyuzhi",
+    "xiao-ze-juanfu",
+    "xiao-ze-taizi",
+    "xiao-ze-beng"
+  ],
+  "image_note": "无同时代画像传世；后世萧赜像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《南齐书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

@@ -1,0 +1,57 @@
+{
+  "id": "dayu-accession",
+  "regime_id": "xia",
+  "title": "即位为夏后",
+  "type": "other",
+  "date": {
+    "year_ce": null,
+    "month": null,
+    "day": null,
+    "precision": "unknown",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "舜崩三年丧毕之后，公元纪年无考"
+  },
+  "end_date": null,
+  "location_ids": ["yangcheng-xia"],
+  "parties": {
+    "primary_party": "da-yu",
+    "participants": []
+  },
+  "summary": "舜荐禹为嗣；舜崩，禹辞避商均于阳城，诸侯皆去商均而朝禹，禹即天子位，国号曰夏后。",
+  "claims": [
+    {
+      "claim_text": "舜荐禹为嗣；舜崩，禹辞避商均于阳城，诸侯皆去商均而朝禹，禹即天子位，国号曰夏后。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷二·夏本纪",
+          "quote": "帝舜荐禹于天，为嗣。十七年而帝舜崩。三年丧毕，禹辞辟舜之子商均于阳城。天下诸侯皆去商均而朝禹。禹于是遂即天子位，南面朝天下，国号曰夏后，姓姒氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷二·夏本纪",
+      "quote": "帝舜荐禹于天，为嗣。十七年而帝舜崩。三年丧毕，禹辞辟舜之子商均于阳城。天下诸侯皆去商均而朝禹。禹于是遂即天子位，南面朝天下，国号曰夏后，姓姒氏。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "low",
+  "confidence_reason": "夏代纪年无考，仅后世追述（《史记·夏本纪》）",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

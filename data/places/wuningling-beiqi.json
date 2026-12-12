@@ -1,0 +1,30 @@
+{
+  "id": "wuningling-beiqi",
+  "name": "武宁陵",
+  "aliases": [],
+  "modern_name": "河北省磁县一带",
+  "modern_coords": {
+    "lat": 36.37,
+    "lng": 114.38
+  },
+  "coords": {
+    "lat": 36.37,
+    "lng": 114.38
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "北朝·北齐",
+  "regime_ids": ["northern-qi"],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷四·文宣帝纪",
+      "quote": "乾明元年二月丙申，葬于武宁陵，谥曰文宣皇帝，庙号威宗。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "北齐文宣帝陵，在今磁县。"
+}

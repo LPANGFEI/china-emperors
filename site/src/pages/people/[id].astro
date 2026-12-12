@@ -30,9 +30,12 @@ export function getStaticPaths() {
 const { person } = Astro.props;
 const eventById = new Map(loadEvents().map((event) => [event.id, event]));
 const allEvents = [...eventById.values()];
-const ownEvents = sortEvents(person.events.map((id) => eventById.get(id)).filter(Boolean));
+const listedEvents = person.events.map((id) => eventById.get(id)).filter(Boolean);
+const ownEvents = sortEvents(listedEvents.filter((event) => event.parties.primary_party === person.id));
+const externalEvents = sortEvents(listedEvents.filter((event) => event.parties.primary_party !== person.id));
 const places = new Map(loadPlaces().map((place) => [place.id, place]));
 const regimes = new Map(loadRegimes().map((regime) => [regime.id, regime]));
+const peopleNames = new Map(loadPeople().map((item) => [item.id, item.name]));
 const image = loadImages().find((item) => item.person_id === person.id) ?? null;
 const personGenealogy = loadGenealogies().find((genealogy) =>
   genealogy.nodes.some((node) => node.person_id === person.id)
@@ -47,19 +50,18 @@ const placeDetail = (id) => {
 const regimeName = (id) => regimes.get(id)?.name ?? id;
 
 const lifespan = [person.birth.date.year_ce, person.death.date.year_ce];
-const backgroundEvents = ownEvents.length
-  ? allEvents
-      .filter((event) => !person.events.includes(event.id))
-      .filter((event) => {
-        if (!event.date.year_ce) return false;
-        const start = lifespan[0] ?? lifespan[1];
-        const end = lifespan[1] ?? lifespan[0];
-        if (start === null || end === null) return false;
-        return event.date.year_ce >= start - 10 && event.date.year_ce <= end + 10;
-      })
-      .sort((a, b) => (a.date.year_ce ?? 0) - (b.date.year_ce ?? 0))
-      .slice(0, 8)
-  : [];
+const lifespanStart = lifespan[0] ?? lifespan[1];
+const lifespanEnd = lifespan[1] ?? lifespan[0];
+const backgroundEvents =
+  lifespanStart !== null && lifespanEnd !== null
+    ? allEvents
+        .filter((event) => event.world_event === true)
+        .filter((event) => !person.events.includes(event.id))
+        .filter((event) => event.date.year_ce !== null)
+        .filter((event) => event.date.year_ce >= lifespanStart && event.date.year_ce <= lifespanEnd)
+        .sort((a, b) => (a.date.year_ce ?? 0) - (b.date.year_ce ?? 0))
+        .slice(0, 8)
+    : [];
 ---
 
 <Base title={person.name} description={`${person.name}（${person.name_en}）的生平、事件与史料出处。`}>
@@ -235,6 +237,45 @@ const backgroundEvents = ownEvents.length
     </section>
 
     {
+      externalEvents.length > 0 && (
+        <section class="subsection" aria-labelledby="external-title">
+          <div class="section-head">
+            <h2 id="external-title">外部事件</h2>
+            <span class="note">{externalEvents.length} 条 · 以他人为主方、本人参与</span>
+          </div>
+          <ol class="event-list">
+            {externalEvents.map((event) => (
+              <li class="event-item external" id={`event-${event.id}`}>
+                <div class="event-date">
+                  {event.date.display} ·{" "}
+                  <a href={withBase(`/people/${event.parties.primary_party}/#event-${event.id}`)}>
+                    主方：{peopleNames.get(event.parties.primary_party) ?? event.parties.primary_party}
+                  </a>
+                </div>
+                <h3>{event.title}</h3>
+                <div class="event-meta">
+                  <span class="tag">外部事件</span>
+                  <span>{EVENT_TYPES[event.type] ?? event.type}</span>
+                  <span>{regimeName(event.regime_id)}</span>
+                  {event.location_ids.length > 0 && (
+                    <span>地点：{event.location_ids.map((id) => placeName(id)).join("、")}</span>
+                  )}
+                </div>
+                <p class="summary" data-annotate>
+                  {event.summary}
+                </p>
+                <details class="sources" open>
+                  <summary>史料原文（{event.sources.length} 条）</summary>
+                  <Citation sources={event.sources} />
+                </details>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )
+    }
+
+    {
       person.relations.length > 0 && (
         <section class="subsection" aria-labelledby="relations-title">
           <h2 id="relations-title">关系</h2>
@@ -334,11 +375,11 @@ const backgroundEvents = ownEvents.length
     {
       backgroundEvents.length > 0 && (
         <section class="background-rail" aria-labelledby="background-title">
-          <h2 id="background-title">时代背景 · 同期其他条目</h2>
+          <h2 id="background-title">时代背景 · 同期天下大事</h2>
           <ul>
             {backgroundEvents.map((event) => (
               <li>
-                <a href={withBase(`/people/${event.parties.primary_party}/`)}>
+                <a href={withBase(`/people/${event.parties.primary_party}/#event-${event.id}`)}>
                   {event.date.display} · {event.title}
                 </a>
               </li>

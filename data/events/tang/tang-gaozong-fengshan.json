@@ -1,0 +1,58 @@
+{
+  "id": "tang-gaozong-fengshan",
+  "regime_id": "tang",
+  "title": "封禅泰山",
+  "type": "sacrifice",
+  "date": {
+    "year_ce": 666,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "麟德三年（乾封元年，公元 666 年）"
+  },
+  "end_date": null,
+  "location_ids": ["taishan-tang"],
+  "parties": {
+    "primary_party": "tang-gaozong",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "高宗至泰山，亲祀昊天上帝于封祀坛，行封禅之礼，禅于社首，皇后为亚献。",
+  "claims": [
+    {
+      "claim_text": "高宗至泰山，亲祀昊天上帝于封祀坛，行封禅之礼，禅于社首，皇后为亚献。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷五·高宗本纪下",
+          "quote": "麟德三年春正月戊辰朔，车驾至泰山顿。是日亲祀昊天上帝于封祀坛，以高祖、太宗配飨。己巳，帝升山行封禅之礼。庚午，禅于社首，祭皇地祇，以太穆太皇太后、文德皇太后配飨；皇后为亚献，越国太妃燕氏为终献。辛未，御降禅坛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷五·高宗本纪下",
+      "quote": "麟德三年春正月戊辰朔，车驾至泰山顿。是日亲祀昊天上帝于封祀坛，以高祖、太宗配飨。己巳，帝升山行封禅之礼。庚午，禅于社首，祭皇地祇，以太穆太皇太后、文德皇太后配飨；皇后为亚献，越国太妃燕氏为终献。辛未，御降禅坛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["麟德三年正月封禅，礼成后改元乾封。"]
+}

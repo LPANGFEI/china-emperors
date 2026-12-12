@@ -1,0 +1,30 @@
+{
+  "id": "ye-qianqin",
+  "name": "邺",
+  "aliases": ["临漳"],
+  "modern_name": "河北省临漳县西南邺城遗址",
+  "modern_coords": {
+    "lat": 36.32,
+    "lng": 114.62
+  },
+  "coords": {
+    "lat": 36.32,
+    "lng": 114.62
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "十六国·前秦",
+  "regime_ids": ["former-qin"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百十三·载记第十三·苻坚上",
+      "quote": "坚遂攻邺，陷之。慕容𬀩出奔高阳，坚将郭庆执而送之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "前燕都城；苻坚灭燕入邺。"
+}

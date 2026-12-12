@@ -1,0 +1,30 @@
+{
+  "id": "chuningling-song",
+  "name": "初宁陵",
+  "aliases": [],
+  "modern_name": "江苏省南京市蒋山（紫金山）一带",
+  "modern_coords": {
+    "lat": 32.08,
+    "lng": 118.85
+  },
+  "coords": {
+    "lat": 32.08,
+    "lng": 118.85
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "南朝·宋",
+  "regime_ids": ["liu-song"],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷三·武帝纪下",
+      "quote": "秋七月己酉，葬丹阳建康县蒋山初宁陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宋武帝陵。"
+}

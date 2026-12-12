@@ -1,0 +1,30 @@
+{
+  "id": "shouyangling-wei",
+  "name": "首阳陵",
+  "aliases": [],
+  "modern_name": "河南省洛阳市偃师区首阳山一带",
+  "modern_coords": {
+    "lat": 34.75,
+    "lng": 112.85
+  },
+  "coords": {
+    "lat": 34.75,
+    "lng": 112.85
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "三国·魏",
+  "regime_ids": ["wei"],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷二·魏书·文帝纪",
+      "quote": "六月戊寅，葬首阳陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "魏文帝陵，依其终制因山为体，不封不树。"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "yuwen-yong-mieqi",
+  "regime_id": "northern-zhou",
+  "title": "平邺，灭北齐",
+  "type": "battle",
+  "date": {
+    "year_ce": 577,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "建德六年（公元 577 年）"
+  },
+  "end_date": null,
+  "location_ids": ["ye-beiqi"],
+  "parties": {
+    "primary_party": "yuwen-yong",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "周军围邺，齐人拒守，诸军奋击大破之，遂平邺；尉迟勤擒齐主高纬及其太子恒于青州，北齐亡。",
+  "claims": [
+    {
+      "claim_text": "周军围邺，齐人拒守，诸军奋击大破之，遂平邺；尉迟勤擒齐主高纬及其太子恒于青州，北齐亡。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷六·武帝纪下",
+          "quote": "癸巳，帝率诸军围之，齐人拒守，诸军奋击，大破之，遂平邺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷六·武帝纪下",
+          "quote": "尉迟勤擒齐主及其太子恒于青州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷六·武帝纪下",
+      "quote": "癸巳，帝率诸军围之，齐人拒守，诸军奋击，大破之，遂平邺。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "周书",
+      "chapter": "卷六·武帝纪下",
+      "quote": "尉迟勤擒齐主及其太子恒于青州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《周书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

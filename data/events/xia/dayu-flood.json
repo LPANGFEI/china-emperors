@@ -1,0 +1,73 @@
+{
+  "id": "dayu-flood",
+  "regime_id": "xia",
+  "title": "受命治水",
+  "type": "other",
+  "date": {
+    "year_ce": null,
+    "month": null,
+    "day": null,
+    "precision": "unknown",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "约公元前 21 世纪（年代无考）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "da-yu",
+    "participants": []
+  },
+  "summary": "帝尧时洪水滔天，鲧治水无功被殛；舜举鲧子禹，使续鲧之业，命其平水土。",
+  "claims": [
+    {
+      "claim_text": "帝尧时洪水滔天，鲧治水无功被殛；舜举鲧子禹，使续鲧之业，命其平水土。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷二·夏本纪",
+          "quote": "当帝尧之时，鸿水滔天，浩浩怀山襄陵，下民其忧。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷二·夏本纪",
+          "quote": "于是舜举鲧子禹，而使续鲧之业。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷二·夏本纪",
+      "quote": "当帝尧之时，鸿水滔天，浩浩怀山襄陵，下民其忧。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷二·夏本纪",
+      "quote": "于是舜举鲧子禹，而使续鲧之业。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "low",
+  "confidence_reason": "夏代纪年无考，仅后世追述（《史记·夏本纪》）",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

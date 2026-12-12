@@ -1,0 +1,168 @@
+{
+  "id": "han-yuandi",
+  "name": "汉元帝",
+  "name_en": "Emperor Yuan of Han",
+  "sort_name": "汉元帝",
+  "aliases": ["刘奭"],
+  "names": {
+    "family": "刘",
+    "given": "奭",
+    "style": null
+  },
+  "temple_name": "高宗",
+  "posthumous_name": {
+    "full": "孝元皇帝",
+    "short": "元"
+  },
+  "regnal_names": ["初元", "永光", "建昭", "竟宁"],
+  "honorific": null,
+  "tomb_name": "渭陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "western-han",
+  "roles": [
+    {
+      "regime_id": "western-han",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": -49,
+      "end": -33,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["chuyuan", "jingning"],
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷九·元帝纪",
+          "quote": "孝元皇帝，宣帝太子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": -75,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元前 75 年（通行换算）",
+      "note": "《汉书》未直书生年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "汉书",
+        "chapter": "卷九·元帝纪",
+        "quote": "孝元皇帝，宣帝太子也。母曰共哀许皇后，宣帝微时生民间。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": -33,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "竟宁元年（公元前 33 年）"
+    },
+    "place_id": "changan-han",
+    "sources": [
+      {
+        "work": "汉书",
+        "chapter": "卷九·元帝纪",
+        "quote": "五月壬辰，帝崩于未央宫。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "weiling-han",
+    "sources": [
+      {
+        "work": "汉书",
+        "chapter": "卷九·元帝纪",
+        "quote": "秋七月丙戌，葬渭陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "宣帝太子，刘奭",
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷九·元帝纪",
+          "quote": "孝元皇帝，宣帝太子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "柔仁好儒，即位后征用儒生；罢珠崖郡",
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷九·元帝纪",
+          "quote": "乃罢珠崖。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["yuandi-jiwei", "yuandi-zhuyai", "yuandi-zhaojun", "yuandi-gongyu", "yuandi-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "han-xuandi",
+      "person_name": "汉宣帝",
+      "note": "元帝为宣帝太子。",
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷九·元帝纪",
+          "quote": "孝元皇帝，宣帝太子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘汉元帝像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《汉书》未直书生年，通行作前 75 年。"],
+  "confidence_reason": "《汉书·元帝纪》为后世正史记载；纪年确切"
+}

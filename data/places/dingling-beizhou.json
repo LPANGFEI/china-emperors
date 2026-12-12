@@ -1,0 +1,30 @@
+{
+  "id": "dingling-beizhou",
+  "name": "定陵",
+  "aliases": [],
+  "modern_name": "陕西省咸阳市渭城区底张街道一带",
+  "modern_coords": {
+    "lat": 34.42,
+    "lng": 108.72
+  },
+  "coords": {
+    "lat": 34.42,
+    "lng": 108.72
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "北周",
+  "regime_ids": ["northern-zhou"],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷七·宣帝纪",
+      "quote": "七月丙申，葬定陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "北周宣帝陵，具体方位待考古确认。"
+}

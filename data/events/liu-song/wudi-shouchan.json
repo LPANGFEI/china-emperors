@@ -1,0 +1,74 @@
+{
+  "id": "wudi-shouchan",
+  "regime_id": "liu-song",
+  "title": "受晋禅，建宋",
+  "type": "other",
+  "date": {
+    "year_ce": 420,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永初元年（公元 420 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-song"],
+  "parties": {
+    "primary_party": "song-wudi",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "刘裕设坛南郊即皇帝位，改晋元熙二年为永初元年，宋台建。",
+  "claims": [
+    {
+      "claim_text": "刘裕设坛南郊即皇帝位，改晋元熙二年为永初元年，宋台建。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷三·武帝纪下",
+          "quote": "永初元年夏六月丁卯，设坛于南郊，即皇帝位，柴燎告天。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋书",
+          "chapter": "卷三·武帝纪下",
+          "quote": "改晋元熙二年为永初元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷三·武帝纪下",
+      "quote": "永初元年夏六月丁卯，设坛于南郊，即皇帝位，柴燎告天。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋书",
+      "chapter": "卷三·武帝纪下",
+      "quote": "改晋元熙二年为永初元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《宋书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

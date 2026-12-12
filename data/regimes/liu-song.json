@@ -1,0 +1,25 @@
+{
+  "id": "liu-song",
+  "name": "宋",
+  "full_name": "刘宋",
+  "sort": 22,
+  "start_year": 420,
+  "end_year": 479,
+  "status": "active",
+  "render": true,
+  "color": "#a34f4f",
+  "capital_ids": ["jiankang-song"],
+  "person_ids": ["song-wudi", "song-wendi"],
+  "description": "刘裕所建，都建康；据有江南，元嘉中号称治世，后渐衰乱，为萧齐所代。",
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷三·武帝纪下",
+      "quote": "永初元年夏六月丁卯，设坛于南郊，即皇帝位，柴燎告天。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["刘裕受晋禅建宋，为南朝之始。", "479 年为南齐所代。"]
+}

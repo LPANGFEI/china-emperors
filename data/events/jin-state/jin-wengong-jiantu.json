@@ -1,0 +1,107 @@
+{
+  "id": "jin-wengong-jiantu",
+  "regime_id": "jin-state",
+  "title": "践土会盟",
+  "type": "treaty",
+  "date": {
+    "year_ce": -632,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": "丁未",
+    "display": "晋文公五年五月（公元前 632 年）",
+    "note": "《史记》记「五月丁未」。"
+  },
+  "end_date": null,
+  "location_ids": ["jiantu-jin"],
+  "parties": {
+    "primary_party": "jin-wengong",
+    "participants": []
+  },
+  "summary": "文公献楚俘于周，作王宫于践土，率诸侯朝王；天子命晋侯为伯。",
+  "claims": [
+    {
+      "claim_text": "文公献楚俘于周，作王宫于践土，率诸侯朝王；天子命晋侯为伯。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "五月丁未，献楚俘于周，驷介百乘，徒兵千。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "天子使王子虎命晋侯为伯，赐大辂，彤弓矢百，玈弓矢千，秬鬯一卣，珪瓒，虎贲三百人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "甲午，晋师还至衡雍，作王宫于践土。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "壬申，遂率诸侯朝王于践土。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三十九·晋世家",
+      "quote": "五月丁未，献楚俘于周，驷介百乘，徒兵千。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷三十九·晋世家",
+      "quote": "天子使王子虎命晋侯为伯，赐大辂，彤弓矢百，玈弓矢千，秬鬯一卣，珪瓒，虎贲三百人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷三十九·晋世家",
+      "quote": "甲午，晋师还至衡雍，作王宫于践土。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷三十九·晋世家",
+      "quote": "壬申，遂率诸侯朝王于践土。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [],
+  "world_event": true
+}

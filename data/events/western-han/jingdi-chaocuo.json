@@ -1,0 +1,57 @@
+{
+  "id": "jingdi-chaocuo",
+  "regime_id": "western-han",
+  "title": "诛晁错",
+  "type": "coup",
+  "date": {
+    "year_ce": -154,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "景帝三年（公元前 154 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "han-jingdi",
+    "participants": []
+  },
+  "summary": "景帝为平息七国之乱诛御史大夫晁错，遣袁盎谕告，七国仍不止，遂西围梁。",
+  "claims": [
+    {
+      "claim_text": "景帝为平息七国之乱诛御史大夫晁错，遣袁盎谕告，七国仍不止，遂西围梁。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷十一·孝景本纪",
+          "quote": "天子为诛晁错，遣袁盎谕告，不止，遂西围梁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7011",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷十一·孝景本纪",
+      "quote": "天子为诛晁错，遣袁盎谕告，不止，遂西围梁。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7011",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

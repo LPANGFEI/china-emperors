@@ -1,0 +1,58 @@
+{
+  "id": "xiwendi-dongfa",
+  "regime_id": "western-wei",
+  "title": "与宇文泰东伐洛阳",
+  "type": "battle",
+  "date": {
+    "year_ce": 538,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大统四年（公元 538 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-northern-wei"],
+  "parties": {
+    "primary_party": "yuan-baoju",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "东魏将侯景等围洛阳，西魏文帝与安定公宇文泰东伐，九月车驾还。",
+  "claims": [
+    {
+      "claim_text": "东魏将侯景等围洛阳，西魏文帝与安定公宇文泰东伐，九月车驾还。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "北史",
+          "chapter": "卷五·西魏文帝纪",
+          "quote": "秋七月，东魏将侯景等围洛阳，帝与安定公宇文泰东伐。九月，车驾至自东伐。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "北史",
+      "chapter": "卷五·西魏文帝纪",
+      "quote": "秋七月，东魏将侯景等围洛阳，帝与安定公宇文泰东伐。九月，车驾至自东伐。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

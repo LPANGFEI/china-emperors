@@ -1,0 +1,58 @@
+{
+  "id": "wudi-tuduan",
+  "regime_id": "liu-song",
+  "title": "依界土断",
+  "type": "reform",
+  "date": {
+    "year_ce": 413,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "义熙九年（公元 413 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-song"],
+  "parties": {
+    "primary_party": "song-wudi",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "刘裕上表请依庚戌土断之科，整顿侨寓郡县，除徐、兖、青三州居晋陵者外皆依界土断。",
+  "claims": [
+    {
+      "claim_text": "刘裕上表请依庚戌土断之科，整顿侨寓郡县，除徐、兖、青三州居晋陵者外皆依界土断。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷二·武帝纪中",
+          "quote": "于是依界土断，唯徐、兖、青三州居晋陵者，不在断例。诸流寓郡县，多被并省。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷二·武帝纪中",
+      "quote": "于是依界土断，唯徐、兖、青三州居晋陵者，不在断例。诸流寓郡县，多被并省。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《宋书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "jingling-xiaozhuang",
+  "name": "静陵",
+  "aliases": [],
+  "modern_name": "河南省洛阳市北邙山一带",
+  "modern_coords": {
+    "lat": 34.75,
+    "lng": 112.42
+  },
+  "coords": {
+    "lat": 34.75,
+    "lng": 112.42
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "北魏",
+  "regime_ids": ["northern-wei"],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷十·孝庄纪",
+      "quote": "太昌元年又谥孝庄皇帝，庙号敬宗。十一月，葬于静陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "北魏孝庄帝陵。"
+}

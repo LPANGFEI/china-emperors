@@ -1,0 +1,57 @@
+{
+  "id": "xiandi-jiwei",
+  "regime_id": "eastern-han",
+  "title": "封陈留王",
+  "type": "other",
+  "date": {
+    "year_ce": 189,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "中平六年（公元 189 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "han-xiandi",
+    "participants": []
+  },
+  "summary": "中平六年，少帝即位，刘协封勃海王，徙封陈留王；同年董卓废少帝，立协为帝。",
+  "claims": [
+    {
+      "claim_text": "中平六年，少帝即位，刘协封勃海王，徙封陈留王；同年董卓废少帝，立协为帝。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷九·孝献帝纪",
+          "quote": "中平六年四月，少帝即位，封帝为勃海王，徙封陈留王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷九·孝献帝纪",
+      "quote": "中平六年四月，少帝即位，封帝为勃海王，徙封陈留王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

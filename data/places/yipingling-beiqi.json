@@ -1,0 +1,30 @@
+{
+  "id": "yipingling-beiqi",
+  "name": "义平陵",
+  "aliases": [],
+  "modern_name": "河北省临漳县漳河以西一带",
+  "modern_coords": {
+    "lat": 36.3,
+    "lng": 114.55
+  },
+  "coords": {
+    "lat": 36.3,
+    "lng": 114.55
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "北齐",
+  "regime_ids": ["northern-qi"],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷二·神武帝纪下",
+      "quote": "天保初，追崇为献武帝，庙号太祖，陵曰义平。天统元年，改谥神武皇帝，庙号高祖。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "高欢陵，天保初追崇时所名。"
+}

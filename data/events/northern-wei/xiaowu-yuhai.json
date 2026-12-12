@@ -1,0 +1,75 @@
+{
+  "id": "xiaowu-yuhai",
+  "regime_id": "northern-wei",
+  "title": "为宇文泰所害",
+  "type": "other",
+  "date": {
+    "year_ce": 534,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永熙三年闰十二月（公元 534 年）",
+    "note": "闰十二月，公历已入 535 年初。"
+  },
+  "end_date": null,
+  "location_ids": ["changan-beizhou"],
+  "parties": {
+    "primary_party": "xiaowu-di",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "永熙三年闰十二月，孝武帝为宇文黑獭所害，时年二十五；殡于草堂佛寺，后葬云陵。",
+  "claims": [
+    {
+      "claim_text": "永熙三年闰十二月，孝武帝为宇文黑獭所害，时年二十五；殡于草堂佛寺，后葬云陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷十一·出帝纪",
+          "quote": "闰十二月癸巳，帝为宇文黑獭所害，时年二十五。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北史",
+          "chapter": "卷五·孝武帝纪",
+          "quote": "殡于草堂佛寺。十馀年乃葬云陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷十一·出帝纪",
+      "quote": "闰十二月癸巳，帝为宇文黑獭所害，时年二十五。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B711",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "北史",
+      "chapter": "卷五·孝武帝纪",
+      "quote": "殡于草堂佛寺。十馀年乃葬云陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《北史》云殡草堂佛寺，十馀年后葬云陵，非本年事。"]
+}

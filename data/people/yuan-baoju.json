@@ -1,0 +1,183 @@
+{
+  "aliases": ["元宝炬"],
+  "names": {
+    "family": "元",
+    "given": "宝炬",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "文皇帝",
+    "short": "文"
+  },
+  "regnal_names": ["大统"],
+  "honorific": null,
+  "tomb_name": "永陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "western-wei",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 535,
+      "end": 551,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["datong-western-wei"],
+      "sources": [
+        {
+          "work": "北史",
+          "chapter": "卷五·西魏文帝纪",
+          "quote": "大统元年春正月戊申，皇帝即位于城西，大赦，改元。追尊皇考为文景皇帝，皇妣杨氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "元愉（京兆王）",
+      "note": "西魏文帝之父，孝文帝之子。",
+      "sources": [
+        {
+          "work": "北史",
+          "chapter": "卷五·西魏文帝纪",
+          "quote": "文皇帝讳宝炬，孝文皇帝之孙，京兆王愉之子也。母曰杨氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["西魏皇帝元宝炬，宇文泰奉立，权归宇文氏。"],
+  "id": "yuan-baoju",
+  "name": "西魏文帝",
+  "name_en": "Emperor Wen of Western Wei",
+  "sort_name": "西魏文帝",
+  "regime_id": "western-wei",
+  "birth": {
+    "date": {
+      "year_ce": 507,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 507 年（据卒年四十五逆推）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "北史",
+        "chapter": "卷五·西魏文帝纪",
+        "quote": "十七年春三月庚戌，帝崩于乾安殿，时年四十五。夏四月庚辰，葬于永陵，上谥曰文皇帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 551,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "大统十七年（公元 551 年）"
+    },
+    "place_id": "changan-beizhou",
+    "sources": [
+      {
+        "work": "北史",
+        "chapter": "卷五·西魏文帝纪",
+        "quote": "十七年春三月庚戌，帝崩于乾安殿，时年四十五。夏四月庚辰，葬于永陵，上谥曰文皇帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yongling-western-wei",
+    "sources": [
+      {
+        "work": "北史",
+        "chapter": "卷五·西魏文帝纪",
+        "quote": "十七年春三月庚戌，帝崩于乾安殿，时年四十五。夏四月庚辰，葬于永陵，上谥曰文皇帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "孝文帝之孙，京兆王元愉之子，母杨氏。",
+      "sources": [
+        {
+          "work": "北史",
+          "chapter": "卷五·西魏文帝纪",
+          "quote": "文皇帝讳宝炬，孝文皇帝之孙，京兆王愉之子也。母曰杨氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "大统年间权归宇文泰；西魏与东魏并立，文帝立后、和亲蠕蠕，东伐洛阳，崩于乾安殿。",
+      "sources": [
+        {
+          "work": "北史",
+          "chapter": "卷五·西魏文帝纪",
+          "quote": "废皇后乙氏。三月，立蠕蠕女郁久闾氏为皇后，大赦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北史",
+          "chapter": "卷五·西魏文帝纪",
+          "quote": "十七年春三月庚戌，帝崩于乾安殿，时年四十五。夏四月庚辰，葬于永陵，上谥曰文皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "xiwendi-jiwei",
+    "xiwendi-yuwentai",
+    "xiwendi-lihou",
+    "xiwendi-rouran",
+    "xiwendi-dongfa",
+    "xiwendi-liutiao",
+    "xiwendi-beng"
+  ],
+  "image_note": "无同时代画像传世；后世元宝炬像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《北史·魏本纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

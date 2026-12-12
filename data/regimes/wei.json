@@ -2,14 +2,14 @@
   "id": "wei",
   "name": "魏",
   "full_name": "曹魏",
-  "sort": 7,
+  "sort": 15,
   "start_year": 220,
   "end_year": 266,
   "status": "active",
   "render": true,
   "color": "#525d6b",
-  "capital_ids": ["ye-wei"],
-  "person_ids": ["cao-cao"],
+  "capital_ids": ["ye-wei", "luoyang-wei"],
+  "person_ids": ["cao-cao", "cao-pi", "cao-rui"],
   "description": "曹丕代汉后建立的王朝。曹操受封魏王，身后被追尊为武皇帝。",
   "sources": [
     {

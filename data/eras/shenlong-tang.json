@@ -1,0 +1,19 @@
+{
+  "id": "shenlong-tang",
+  "name": "神龙",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-zhongzong"],
+  "start": {
+    "year_ce": 705,
+    "month": null,
+    "day": null,
+    "display": "神龙元年（公元 705 年）"
+  },
+  "end": {
+    "year_ce": 707,
+    "month": null,
+    "day": null,
+    "display": "神龙末年（公元 707 年）"
+  },
+  "note": "唐中宗复位后沿用神龙年号；与武周 shenlong 分段收录，同一字号跨两朝。"
+}

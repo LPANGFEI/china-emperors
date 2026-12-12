@@ -1,0 +1,175 @@
+{
+  "aliases": ["杨侑", "代王", "酅国公"],
+  "names": {
+    "family": "杨",
+    "given": "侑",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "恭皇帝",
+    "short": "恭"
+  },
+  "regnal_names": ["义宁"],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "sui",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 617,
+      "end": 618,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["yining-sui"],
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷五·恭帝纪",
+          "quote": "义宁元年十一月壬戌，上即皇帝位于大兴殿。诏曰：“王道丧乱，天步不康，古往今来，代有其事，属之于朕，逢此百罹，彼苍者天，胡宁斯忍！襁褓之岁，夙遭悯凶，孺子之辰，太上播越，兴言感动，实疚于怀。太尉唐公，膺期作宰，时称舟楫，大拯横流，纠合义兵，翼戴皇室，与国休戚，再匡区夏，爰奉明诏，弼予幼冲，显命光临，天威咫尺，对扬尊号，悼心失图。一人在远，三让不遂，僶俛南面，厝身无所，苟利社稷，莫敢或违，俯从群议，奉遵圣旨。可大赦天下，改大业十三年为义宁元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "杨昭（元德太子）",
+      "note": "恭帝之父，炀帝长子。",
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷五·恭帝纪",
+          "quote": "恭皇帝讳侑，元德太子之子也。母曰韦妃。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["恭帝为李渊所立，政归唐公；《隋书》未载陵墓。"],
+  "id": "yang-you",
+  "name": "隋恭帝",
+  "name_en": "Emperor Gong of Sui",
+  "sort_name": "隋恭帝",
+  "regime_id": "sui",
+  "birth": {
+    "date": {
+      "year_ce": 605,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 605 年（据卒年十五逆推）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "隋书",
+        "chapter": "卷五·恭帝纪",
+        "quote": "武德二年夏五月崩，时年十五。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 619,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "武德二年（公元 619 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "隋书",
+        "chapter": "卷五·恭帝纪",
+        "quote": "武德二年夏五月崩，时年十五。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "隋书",
+        "chapter": "卷五·恭帝纪",
+        "quote": "武德二年夏五月崩，时年十五。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "元德太子杨昭之子，炀帝之孙，母韦妃。",
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷五·恭帝纪",
+          "quote": "恭皇帝讳侑，元德太子之子也。母曰韦妃。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "李渊入长安后立为帝，改元义宁；次年禅位大唐，降封酅国公。",
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷五·恭帝纪",
+          "quote": "义宁元年十一月壬戌，上即皇帝位于大兴殿。诏曰：“王道丧乱，天步不康，古往今来，代有其事，属之于朕，逢此百罹，彼苍者天，胡宁斯忍！襁褓之岁，夙遭悯凶，孺子之辰，太上播越，兴言感动，实疚于怀。太尉唐公，膺期作宰，时称舟楫，大拯横流，纠合义兵，翼戴皇室，与国休戚，再匡区夏，爰奉明诏，弼予幼冲，显命光临，天威咫尺，对扬尊号，悼心失图。一人在远，三让不遂，僶俛南面，厝身无所，苟利社稷，莫敢或违，俯从群议，奉遵圣旨。可大赦天下，改大业十三年为义宁元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "隋书",
+          "chapter": "卷五·恭帝纪",
+          "quote": "是日，上逊位于大唐，以为酅国公。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["gongdi-fengwang", "gongdi-zhenjing", "gongdi-jiwei", "gongdi-shouli", "gongdi-shanwei", "gongdi-beng"],
+  "image_note": "无同时代画像传世；后世杨侑像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《隋书·恭帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

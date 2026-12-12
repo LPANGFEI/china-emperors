@@ -1,0 +1,30 @@
+{
+  "id": "qiaoling-tang",
+  "name": "桥陵",
+  "aliases": [],
+  "modern_name": "陕西省渭南市蒲城县一带",
+  "modern_coords": {
+    "lat": 34.95,
+    "lng": 109.52
+  },
+  "coords": {
+    "lat": 34.95,
+    "lng": 109.52
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷七·中宗睿宗本纪",
+      "quote": "冬十月庚午，葬于桥陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "唐睿宗陵。"
+}

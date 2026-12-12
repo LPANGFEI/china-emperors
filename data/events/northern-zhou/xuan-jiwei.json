@@ -1,0 +1,74 @@
+{
+  "id": "xuan-jiwei",
+  "regime_id": "northern-zhou",
+  "title": "即位，诛齐王宪",
+  "type": "coup",
+  "date": {
+    "year_ce": 578,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "宣政元年（公元 578 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-beizhou"],
+  "parties": {
+    "primary_party": "yuwen-yun",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "武帝崩，皇太子宇文赟即皇帝位；旋诛上柱国、齐王宇文宪。",
+  "claims": [
+    {
+      "claim_text": "武帝崩，皇太子宇文赟即皇帝位；旋诛上柱国、齐王宇文宪。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷七·宣帝纪",
+          "quote": "宣政元年六月丁酉，高祖崩。戊戌，皇太子即皇帝位，尊皇后为皇太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷七·宣帝纪",
+          "quote": "甲子，诛上柱国、齐王宪。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷七·宣帝纪",
+      "quote": "宣政元年六月丁酉，高祖崩。戊戌，皇太子即皇帝位，尊皇后为皇太后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "周书",
+      "chapter": "卷七·宣帝纪",
+      "quote": "甲子，诛上柱国、齐王宪。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

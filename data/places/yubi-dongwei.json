@@ -1,0 +1,30 @@
+{
+  "id": "yubi-dongwei",
+  "name": "玉壁",
+  "aliases": [],
+  "modern_name": "山西省稷山县西南",
+  "modern_coords": {
+    "lat": 35.6,
+    "lng": 110.98
+  },
+  "coords": {
+    "lat": 35.6,
+    "lng": 110.98
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "西魏—东魏",
+  "regime_ids": ["eastern-wei", "northern-zhou"],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷二·神武帝纪下",
+      "quote": "顿军五旬，城不拔，死者七万人，聚为一冢。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "韦孝宽守玉壁，高欢攻城五旬不拔，死者七万。"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "shi-le-qinliuyao",
+  "regime_id": "later-zhao",
+  "title": "洛阳之战，擒刘曜",
+  "type": "battle",
+  "date": {
+    "year_ce": 328,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太和元年（公元 328 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-houzhao"],
+  "parties": {
+    "primary_party": "shi-le",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "刘曜围洛阳，石勒亲率步骑驰救，夹击曜军，曜军大溃，石堪擒曜；前赵自此衰亡。",
+  "claims": [
+    {
+      "claim_text": "刘曜围洛阳，石勒亲率步骑驰救，夹击曜军，曜军大溃，石堪擒曜；前赵自此衰亡。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百五·载记第五·石勒下",
+          "quote": "勒躬贯甲胄，出自阊阖，夹击之。曜军大溃，石堪执曜，送之以徇于军",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百五·载记第五·石勒下",
+      "quote": "勒躬贯甲胄，出自阊阖，夹击之。曜军大溃，石堪执曜，送之以徇于军",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》为后世正史记载；纪年与通鉴互证",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

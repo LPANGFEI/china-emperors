@@ -1,0 +1,57 @@
+{
+  "id": "jin-wengong-guiguo",
+  "regime_id": "jin-state",
+  "title": "归国即位",
+  "type": "other",
+  "date": {
+    "year_ce": -636,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "晋文公元年春（公元前 636 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiang-jin"],
+  "parties": {
+    "primary_party": "jin-wengong",
+    "participants": []
+  },
+  "summary": "秦送重耳至河，入晋即位，是为文公。",
+  "claims": [
+    {
+      "claim_text": "秦送重耳至河，入晋即位，是为文公。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "文公元年春，秦送重耳至河。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三十九·晋世家",
+      "quote": "文公元年春，秦送重耳至河。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,58 @@
+{
+  "id": "yuwen-yong-jinfo",
+  "regime_id": "northern-zhou",
+  "title": "断佛道二教",
+  "type": "reform",
+  "date": {
+    "year_ce": 574,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "建德三年（公元 574 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-beizhou"],
+  "parties": {
+    "primary_party": "yuwen-yong",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "宇文邕诏断佛、道二教，经像悉毁，罢沙门、道士并令还民，禁诸淫祀。",
+  "claims": [
+    {
+      "claim_text": "宇文邕诏断佛、道二教，经像悉毁，罢沙门、道士并令还民，禁诸淫祀。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷五·武帝纪上",
+          "quote": "丙子，初断佛、道二教，经像悉毁，罢沙门、道士，并令还民。并禁诸淫祀，礼典所不载者，尽除之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷五·武帝纪上",
+      "quote": "丙子，初断佛、道二教，经像悉毁，罢沙门、道士，并令还民。并禁诸淫祀，礼典所不载者，尽除之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《周书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

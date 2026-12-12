@@ -1,0 +1,30 @@
+{
+  "id": "yongan-shu",
+  "name": "永安宫",
+  "aliases": ["白帝城"],
+  "modern_name": "重庆市奉节县",
+  "modern_coords": {
+    "lat": 31.02,
+    "lng": 109.47
+  },
+  "coords": {
+    "lat": 31.02,
+    "lng": 109.47
+  },
+  "precision": "approx",
+  "kind": "death",
+  "period": "三国·蜀汉",
+  "regime_ids": ["shu-han"],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷三十二·蜀书·先主传",
+      "quote": "夏四月癸巳，先主殂于永安宫，时年六十三。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B732",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "刘备夷陵败后驻此，崩于永安宫；今奉节白帝城一带。"
+}

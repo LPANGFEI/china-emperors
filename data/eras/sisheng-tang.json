@@ -1,0 +1,19 @@
+{
+  "id": "sisheng-tang",
+  "name": "嗣圣",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-zhongzong"],
+  "start": {
+    "year_ce": 684,
+    "month": null,
+    "day": null,
+    "display": "嗣圣元年（公元 684 年）"
+  },
+  "end": {
+    "year_ce": 684,
+    "month": null,
+    "day": null,
+    "display": "嗣圣末年（公元 684 年）"
+  },
+  "note": "唐中宗首次在位年号，旋即被废。"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "ruizong-jingyun",
+  "regime_id": "tang",
+  "title": "立平王为太子，改元景云",
+  "type": "other",
+  "date": {
+    "year_ce": 710,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "景云元年（公元 710 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-ruizong",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "睿宗册平王李隆基为皇太子，大赦天下，改元景云。",
+  "claims": [
+    {
+      "claim_text": "睿宗册平王李隆基为皇太子，大赦天下，改元景云。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "己巳，册平王为皇太子。大赦天下，改元为景云。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷七·中宗睿宗本纪",
+      "quote": "己巳，册平王为皇太子。大赦天下，改元为景云。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,74 @@
+{
+  "id": "xiao-yan-qibing",
+  "regime_id": "liang",
+  "title": "襄阳起兵",
+  "type": "battle",
+  "date": {
+    "year_ce": 500,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永元二年（公元 500 年）"
+  },
+  "end_date": null,
+  "location_ids": ["xiangyang-liang"],
+  "parties": {
+    "primary_party": "xiao-yan",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "齐东昏侯诛戮朝臣，萧衍兄懿被害，萧衍于襄阳密谋起兵，伐竹沉檀为舟装之备，是日建牙。",
+  "claims": [
+    {
+      "claim_text": "齐东昏侯诛戮朝臣，萧衍兄懿被害，萧衍于襄阳密谋起兵，伐竹沉檀为舟装之备，是日建牙。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "梁书",
+          "chapter": "卷一·武帝纪上",
+          "quote": "永元二年冬，懿被害信至，高祖密召长史王茂、中兵吕僧珍、别驾柳庆远、功曹史起士瞻等谋之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "梁书",
+          "chapter": "卷一·武帝纪上",
+          "quote": "是日建牙。于是收集得甲士万馀人，马千馀匹，船三千艘，出檀溪竹木装舰。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "梁书",
+      "chapter": "卷一·武帝纪上",
+      "quote": "永元二年冬，懿被害信至，高祖密召长史王茂、中兵吕僧珍、别驾柳庆远、功曹史起士瞻等谋之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "梁书",
+      "chapter": "卷一·武帝纪上",
+      "quote": "是日建牙。于是收集得甲士万馀人，马千馀匹，船三千艘，出檀溪竹木装舰。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《梁书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,90 @@
+{
+  "id": "chen-wudi-houjing",
+  "regime_id": "chen",
+  "title": "会王僧辩，破侯景",
+  "type": "battle",
+  "date": {
+    "year_ce": 552,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大宝三年（公元 552 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-chen"],
+  "parties": {
+    "primary_party": "chen-wudi",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "陈霸先率甲士三万、舟舰二千自豫章东下，与王僧辩会师，破侯景于建康；侯景弃台城东走。",
+  "claims": [
+    {
+      "claim_text": "陈霸先率甲士三万、舟舰二千自豫章东下，与王僧辩会师，破侯景于建康；侯景弃台城东走。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "陈书",
+          "chapter": "卷一·高祖纪上",
+          "quote": "高祖与王琳、杜龛等以铁骑悉力乘之，贼退据其栅。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "陈书",
+          "chapter": "卷一·高祖纪上",
+          "quote": "景与百馀骑弃桕执刀，左右冲阵，阵不动，景众大溃，逐北至西明门。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "陈书",
+          "chapter": "卷一·高祖纪上",
+          "quote": "景至阙下，不敢入台，遣腹心取其二子而遁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "陈书",
+      "chapter": "卷一·高祖纪上",
+      "quote": "高祖与王琳、杜龛等以铁骑悉力乘之，贼退据其栅。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "陈书",
+      "chapter": "卷一·高祖纪上",
+      "quote": "景与百馀骑弃桕执刀，左右冲阵，阵不动，景众大溃，逐北至西明门。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "陈书",
+      "chapter": "卷一·高祖纪上",
+      "quote": "景至阙下，不敢入台，遣腹心取其二子而遁。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《陈书·高祖纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["是年三月破侯景于建康，十一月梁元帝即位江陵，始改元承圣。"]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "jinyang-bei",
+  "name": "晋阳",
+  "aliases": [],
+  "modern_name": "山西省太原市晋源区一带",
+  "modern_coords": {
+    "lat": 37.72,
+    "lng": 112.48
+  },
+  "coords": {
+    "lat": 37.72,
+    "lng": 112.48
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "北朝·北齐—北周",
+  "regime_ids": ["northern-qi", "northern-zhou"],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷四·文宣帝纪",
+      "quote": "冬十月甲午，帝暴崩于晋阳宫德阳堂，时年三十一。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "北齐陪都，高洋暴崩于晋阳宫；后北周灭齐亦在此。"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "weiling-han",
+  "name": "渭陵",
+  "aliases": [],
+  "modern_name": "陕西省咸阳市渭城区周陵镇一带",
+  "modern_coords": {
+    "lat": 34.38,
+    "lng": 108.75
+  },
+  "coords": {
+    "lat": 34.38,
+    "lng": 108.75
+  },
+  "precision": "exact",
+  "kind": "tomb",
+  "period": "西汉",
+  "regime_ids": ["western-han"],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷九·元帝纪",
+      "quote": "秋七月丙戌，葬渭陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "汉元帝陵，考古确认。"
+}

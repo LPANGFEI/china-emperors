@@ -1,0 +1,74 @@
+{
+  "id": "tang-gaozu-xuanwumen",
+  "regime_id": "tang",
+  "title": "玄武门之变，传位太宗",
+  "type": "coup",
+  "date": {
+    "year_ce": 626,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "武德九年（公元 626 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-gaozu",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "秦王李世民以建成、元吉同谋害己，率兵诛之，诏立为皇太子；八月高祖传位，被尊为太上皇。",
+  "claims": [
+    {
+      "claim_text": "秦王李世民以建成、元吉同谋害己，率兵诛之，诏立为皇太子；八月高祖传位，被尊为太上皇。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷一·高祖本纪",
+          "quote": "六月庚申，秦王以皇太子建成与齐王元吉同谋害己，率兵诛之。诏立秦王为皇太子，继统万机，大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷一·高祖本纪",
+          "quote": "八月癸亥，诏传位于皇太子。尊帝为太上皇，徙居弘义宫，改名太安宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷一·高祖本纪",
+      "quote": "六月庚申，秦王以皇太子建成与齐王元吉同谋害己，率兵诛之。诏立秦王为皇太子，继统万机，大赦天下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷一·高祖本纪",
+      "quote": "八月癸亥，诏传位于皇太子。尊帝为太上皇，徙居弘义宫，改名太安宫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

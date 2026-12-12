@@ -1,0 +1,25 @@
+{
+  "id": "western-wei",
+  "name": "魏",
+  "full_name": "西魏",
+  "sort": 26,
+  "start_year": 535,
+  "end_year": 557,
+  "status": "active",
+  "render": true,
+  "color": "#6f6a80",
+  "capital_ids": ["changan-beizhou"],
+  "person_ids": ["yuan-baoju"],
+  "description": "宇文泰奉元宝炬于长安所建，与东魏并立；557 年为北周所代。",
+  "sources": [
+    {
+      "work": "北史",
+      "chapter": "卷五·西魏文帝纪",
+      "quote": "大统元年春正月戊申，皇帝即位于城西，大赦，改元。追尊皇考为文景皇帝，皇妣杨氏为皇后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["535 年元宝炬即位于长安城西，改元大统。", "557 年宇文觉受禅建北周。"]
+}

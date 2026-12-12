@@ -2,14 +2,14 @@
   "id": "tang",
   "name": "唐",
   "full_name": "唐朝",
-  "sort": 11,
+  "sort": 31,
   "start_year": 618,
   "end_year": 907,
   "status": "active",
   "render": true,
   "color": "#b07d2b",
-  "capital_ids": ["changan-tang", "luoyang-wu-zhou"],
-  "person_ids": ["tang-taizong", "tang-xuanzong"],
+  "capital_ids": ["changan-tang", "luoyang-tang"],
+  "person_ids": ["tang-gaozu", "tang-taizong", "tang-gaozong", "tang-zhongzong", "tang-ruizong", "tang-xuanzong"],
   "description": "李渊建立的王朝，都长安，东都洛阳；贞观年间为治世典范。",
   "sources": [
     {

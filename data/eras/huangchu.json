@@ -1,0 +1,19 @@
+{
+  "id": "huangchu",
+  "name": "黄初",
+  "regime_id": "wei",
+  "ruler_ids": ["cao-pi"],
+  "start": {
+    "year_ce": 220,
+    "month": null,
+    "day": null,
+    "display": "公元 220 年"
+  },
+  "end": {
+    "year_ce": 226,
+    "month": null,
+    "day": null,
+    "display": "公元 226 年"
+  },
+  "note": "文帝受禅改元；起讫按通行纪年。"
+}

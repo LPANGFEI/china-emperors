@@ -1,0 +1,170 @@
+{
+  "id": "chu-zhuangwang",
+  "name": "楚庄王",
+  "name_en": "King Zhuang of Chu",
+  "sort_name": "楚庄王",
+  "aliases": ["熊侣", "旅", "庄王"],
+  "names": {
+    "family": "芈",
+    "given": null,
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "楚庄王",
+    "short": "庄"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "king",
+  "regime_id": "chu",
+  "roles": [
+    {
+      "regime_id": "chu",
+      "title_type": "king",
+      "title": "王",
+      "start": -613,
+      "end": -591,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十·楚世家",
+          "quote": "庄王即位三年，不出号令，日夜为乐，令国中曰：“有敢谏者死无赦！”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7040",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "生年无考",
+      "note": "《史记·楚世家》未载生年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四十·楚世家",
+        "quote": "庄王即位三年，不出号令，日夜为乐，令国中曰：“有敢谏者死无赦！”",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7040",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": -591,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "楚庄王二十三年（公元前 591 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四十·楚世家",
+        "quote": "二十三年，庄王卒，子共王审立。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7040",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四十·楚世家",
+        "quote": "二十三年，庄王卒，子共王审立。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7040",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "即位",
+      "value": "即位三年不出号令，日夜为乐；伍举进谏，庄王以「三年不蜚，蜚将冲天」对",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十·楚世家",
+          "quote": "庄王即位三年，不出号令，日夜为乐，令国中曰：“有敢谏者死无赦！”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7040",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷四十·楚世家",
+          "quote": "庄王曰：“三年不蜚，蜚将沖天；三年不鸣，鸣将惊人。举退矣，吾知之矣。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7040",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "霸业",
+      "value": "问鼎周郊，败晋于河上，围宋而服之",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十·楚世家",
+          "quote": "楚王问鼎小大轻重，对曰：“在德不在鼎。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7040",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "chu-zhuangwang-yiming",
+    "chu-zhuangwang-wending",
+    "chu-zhuangwang-bizhan",
+    "chu-zhuangwang-weisong",
+    "chu-zhuangwang-death"
+  ],
+  "relations": [],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘庄王像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "confidence_reason": "《史记·楚世家》为后世正史记载；春秋纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "庄王名侣（一作旅），芈姓熊氏。",
+    "邲之战《楚世家》作「大败晋师河上」，与《左传》「邲」对读。",
+    "名侣（一作旅），《史记》正文未载，见《史记索隐》引《世本》；本页姓名从通行说法。",
+    "《史记》未载葬地。"
+  ]
+}

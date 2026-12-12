@@ -39,7 +39,8 @@ export const sortEvents = (events) => {
     if (!date || date.year_ce === null) return -9999;
     return date.year_ce * 10000 + (date.month ?? 0) * 100 + (date.day ?? 0);
   };
-  return [...events].sort((a, b) => value(a.date) - value(b.date) || a.id.localeCompare(b.id));
+  // 稳定排序：同精度/无年份事件保持数据中的录入顺序（决策第 27 条）
+  return [...events].sort((a, b) => value(a.date) - value(b.date));
 };
 
 export const formatYear = (year) => {

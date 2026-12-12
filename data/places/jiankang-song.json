@@ -1,0 +1,30 @@
+{
+  "id": "jiankang-song",
+  "name": "建康",
+  "aliases": [],
+  "modern_name": "江苏省南京市",
+  "modern_coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "南朝·宋",
+  "regime_ids": ["liu-song"],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷三·武帝纪下",
+      "quote": "永初元年夏六月丁卯，设坛于南郊，即皇帝位，柴燎告天。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "刘宋都城。"
+}

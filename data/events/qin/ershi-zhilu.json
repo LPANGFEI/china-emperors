@@ -1,0 +1,74 @@
+{
+  "id": "ershi-zhilu",
+  "regime_id": "qin",
+  "title": "指鹿为马",
+  "type": "coup",
+  "date": {
+    "year_ce": -207,
+    "month": 8,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": "己亥",
+    "display": "秦二世三年八月（公元前 207 年）",
+    "note": "《史记》记「八月己亥」。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "qin-er-shi",
+    "participants": []
+  },
+  "summary": "赵高欲为乱，持鹿献于二世曰「马也」；左右或默或阿顺，言鹿者阴中被法。",
+  "claims": [
+    {
+      "claim_text": "赵高欲为乱，持鹿献于二世曰「马也」；左右或默或阿顺，言鹿者阴中被法。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "八月己亥，赵高欲为乱，恐群臣不听，乃先设验，持鹿献于二世，曰：“马也。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "二世笑曰：“丞相误邪？谓鹿为马。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷六·秦始皇本纪",
+      "quote": "八月己亥，赵高欲为乱，恐群臣不听，乃先设验，持鹿献于二世，曰：“马也。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷六·秦始皇本纪",
+      "quote": "二世笑曰：“丞相误邪？谓鹿为马。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

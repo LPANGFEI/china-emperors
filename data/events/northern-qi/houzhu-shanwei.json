@@ -1,0 +1,58 @@
+{
+  "id": "houzhu-shanwei",
+  "regime_id": "northern-qi",
+  "title": "禅位幼主",
+  "type": "other",
+  "date": {
+    "year_ce": 577,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "承光元年（公元 577 年）"
+  },
+  "end_date": null,
+  "location_ids": ["ye-beiqi"],
+  "parties": {
+    "primary_party": "gao-wei",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "后主禅位皇太子高恒，幼主即位，改元承光，尊后主为太上皇帝。",
+  "claims": [
+    {
+      "claim_text": "后主禅位皇太子高恒，幼主即位，改元承光，尊后主为太上皇帝。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷八·后主纪",
+          "quote": "隆化二年春正月乙亥，即皇帝位，时八岁，改元为承光元年，大赦，尊皇太后为太皇太后，帝为太上皇帝，后为太上皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷八·后主纪",
+      "quote": "隆化二年春正月乙亥，即皇帝位，时八岁，改元为承光元年，大赦，尊皇太后为太皇太后，帝为太上皇帝，后为太上皇后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "wananling-chen",
+  "name": "万安陵",
+  "aliases": [],
+  "modern_name": "江苏省南京市江宁区一带",
+  "modern_coords": {
+    "lat": 31.95,
+    "lng": 118.85
+  },
+  "coords": {
+    "lat": 31.95,
+    "lng": 118.85
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "南朝·陈",
+  "regime_ids": ["chen"],
+  "sources": [
+    {
+      "work": "陈书",
+      "chapter": "卷二·高祖纪下",
+      "quote": "景申，葬万安陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "陈武帝陵。"
+}

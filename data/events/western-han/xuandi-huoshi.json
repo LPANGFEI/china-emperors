@@ -1,0 +1,58 @@
+{
+  "id": "xuandi-huoshi",
+  "regime_id": "western-han",
+  "title": "霍禹谋反",
+  "type": "coup",
+  "date": {
+    "year_ce": -66,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "地节四年（公元前 66 年）",
+    "note": "霍氏之诛据通行纪年。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "han-xuandi",
+    "participants": []
+  },
+  "summary": "霍光死后，其子大司马霍禹谋反，宣帝诛霍氏。",
+  "claims": [
+    {
+      "claim_text": "霍光死后，其子大司马霍禹谋反，宣帝诛霍氏。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷八·宣帝纪",
+          "quote": "秋七月，大司马霍禹谋反。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷八·宣帝纪",
+      "quote": "秋七月，大司马霍禹谋反。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

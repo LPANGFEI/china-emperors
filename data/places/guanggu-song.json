@@ -1,0 +1,30 @@
+{
+  "id": "guanggu-song",
+  "name": "广固",
+  "aliases": [],
+  "modern_name": "山东省青州市西北",
+  "modern_coords": {
+    "lat": 36.7,
+    "lng": 118.48
+  },
+  "coords": {
+    "lat": 36.7,
+    "lng": 118.48
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南朝·宋",
+  "regime_ids": ["liu-song"],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷一·武帝纪上",
+      "quote": "六年二月丁亥，屠广固。超逾城走，征虏贼曹乔胥获之，杀其王公以下，纳口万馀，马二千匹，送超京师，斩于建康市。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "南燕都城；刘裕破广固，慕容超被执。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "huanglong-wu",
+  "name": "黄龙",
+  "regime_id": "wu",
+  "ruler_ids": ["sun-quan"],
+  "start": {
+    "year_ce": 229,
+    "month": null,
+    "day": null,
+    "display": "公元 229 年"
+  },
+  "end": {
+    "year_ce": 231,
+    "month": null,
+    "day": null,
+    "display": "公元 231 年"
+  },
+  "note": "孙权称帝改元；与汉宣帝黄龙同名，按政权分条。"
+}

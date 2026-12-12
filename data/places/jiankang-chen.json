@@ -1,0 +1,30 @@
+{
+  "id": "jiankang-chen",
+  "name": "建康",
+  "aliases": [],
+  "modern_name": "江苏省南京市",
+  "modern_coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "南朝·陈",
+  "regime_ids": ["chen"],
+  "sources": [
+    {
+      "work": "陈书",
+      "chapter": "卷二·高祖纪下",
+      "quote": "永定元年冬十月乙亥，高祖即皇帝位于南郊",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "陈都建康。"
+}

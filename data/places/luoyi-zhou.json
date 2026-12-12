@@ -1,0 +1,30 @@
+{
+  "id": "luoyi-zhou",
+  "name": "雒邑",
+  "aliases": ["洛邑", "成周", "王城"],
+  "modern_name": "河南省洛阳市",
+  "modern_coords": {
+    "lat": 34.67,
+    "lng": 112.43
+  },
+  "coords": {
+    "lat": 34.67,
+    "lng": 112.43
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "东周",
+  "regime_ids": ["dongzhou"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "平王立，东迁于雒邑，辟戎寇。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "平王东迁之都，今洛阳市区一带，王城遗址有考古工作。"
+}

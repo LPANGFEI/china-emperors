@@ -1,0 +1,19 @@
+{
+  "id": "dengguo-northern-wei",
+  "name": "登国",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["daowu-di"],
+  "start": {
+    "year_ce": 386,
+    "month": null,
+    "day": null,
+    "display": "公元 386 年"
+  },
+  "end": {
+    "year_ce": 395,
+    "month": null,
+    "day": null,
+    "display": "公元 395 年"
+  },
+  "note": "道武帝建元；登国十年参合陂大破后燕。"
+}

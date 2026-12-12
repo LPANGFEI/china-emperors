@@ -1,0 +1,19 @@
+{
+  "id": "taiji-tang",
+  "name": "太极",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-ruizong"],
+  "start": {
+    "year_ce": 712,
+    "month": null,
+    "day": null,
+    "display": "太极元年（公元 712 年）"
+  },
+  "end": {
+    "year_ce": 712,
+    "month": null,
+    "day": null,
+    "display": "太极末年（公元 712 年）"
+  },
+  "note": "唐睿宗年号。"
+}

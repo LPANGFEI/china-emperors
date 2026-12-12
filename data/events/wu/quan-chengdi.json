@@ -1,0 +1,74 @@
+{
+  "id": "quan-chengdi",
+  "regime_id": "wu",
+  "title": "称帝",
+  "type": "other",
+  "date": {
+    "year_ce": 229,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "huanglong-wu",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "黄龙元年（公元 229 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "sun-quan",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "黄龙元年春，公卿百司劝权正尊号；丙申，孙权南郊即皇帝位。",
+  "claims": [
+    {
+      "claim_text": "黄龙元年春，公卿百司劝权正尊号；丙申，孙权南郊即皇帝位。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷四十七·吴书·吴主传",
+          "quote": "黄龙元年春，公卿百司皆劝权正尊号。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B747",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "三国志",
+          "chapter": "卷四十七·吴书·吴主传",
+          "quote": "丙申，南郊即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B747",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷四十七·吴书·吴主传",
+      "quote": "黄龙元年春，公卿百司皆劝权正尊号。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B747",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "三国志",
+      "chapter": "卷四十七·吴书·吴主传",
+      "quote": "丙申，南郊即皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B747",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

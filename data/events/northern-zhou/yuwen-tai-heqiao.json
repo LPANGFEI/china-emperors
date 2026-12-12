@@ -1,0 +1,74 @@
+{
+  "id": "yuwen-tai-heqiao",
+  "regime_id": "northern-zhou",
+  "title": "河桥之战",
+  "type": "battle",
+  "date": {
+    "year_ce": 538,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大统四年（公元 538 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-northern-wei"],
+  "parties": {
+    "primary_party": "yuwen-tai",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "侯景等围独孤信于洛阳，宇文泰驰救，与东魏军战于河桥、邙山，斩高敖曹等；旋以诸军失利班师，洛阳失守。",
+  "claims": [
+    {
+      "claim_text": "侯景等围独孤信于洛阳，宇文泰驰救，与东魏军战于河桥、邙山，斩高敖曹等；旋以诸军失利班师，洛阳失守。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷二·文帝纪下",
+          "quote": "景等北据河桥，南属邙山为阵，与诸军合战。太祖马中流矢，惊逸，遂失所之，因此军中扰乱。都督李穆下马授太祖，军以复振。于是大捷，斩高敖曹及其仪同李猛、西兖州刺史宋显等，虏其甲士一万五千，赴河死者以万数。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷二·文帝纪下",
+          "quote": "由是乃班师，洛阳亦失守。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷二·文帝纪下",
+      "quote": "景等北据河桥，南属邙山为阵，与诸军合战。太祖马中流矢，惊逸，遂失所之，因此军中扰乱。都督李穆下马授太祖，军以复振。于是大捷，斩高敖曹及其仪同李猛、西兖州刺史宋显等，虏其甲士一万五千，赴河死者以万数。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "周书",
+      "chapter": "卷二·文帝纪下",
+      "quote": "由是乃班师，洛阳亦失守。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《周书·文帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

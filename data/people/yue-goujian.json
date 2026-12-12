@@ -1,0 +1,183 @@
+{
+  "id": "yue-goujian",
+  "name": "越王勾践",
+  "name_en": "King Goujian of Yue",
+  "sort_name": "越王勾践",
+  "aliases": ["句践", "勾践"],
+  "names": {
+    "family": "姒",
+    "given": "勾践",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": null,
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "king",
+  "regime_id": "yue",
+  "roles": [
+    {
+      "regime_id": "yue",
+      "title_type": "king",
+      "title": "王",
+      "start": -496,
+      "end": -465,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十一·越王句践世家",
+          "quote": "三年，句践闻吴王夫差日夜勒兵，且以报越，越欲先吴未發往伐之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "生年无考",
+      "note": "《史记·越王句践世家》未载生年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四十一·越王句践世家",
+        "quote": "越王句践，其先禹之苗裔，而夏后帝少康之庶子也。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": -465,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "越王勾践卒年（公元前 465 年，通行换算）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四十一·越王句践世家",
+        "quote": "句践卒，子王鼫与立。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四十一·越王句践世家",
+        "quote": "句践卒，子王鼫与立。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "禹之苗裔，夏后帝少康之庶子之后，封于会稽",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十一·越王句践世家",
+          "quote": "越王句践，其先禹之苗裔，而夏后帝少康之庶子也。封於会稽，以奉守禹之祀。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "复仇",
+      "value": "困于会稽而返国，苦身焦思，尝胆自励，终灭吴",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十一·越王句践世家",
+          "quote": "吴既赦越，越王句践反国，乃苦身焦思，置胆於坐，坐卧即仰胆，饮食亦尝胆也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "霸业",
+      "value": "平吴后北渡淮会诸侯，致贡于周，号称霸王",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十一·越王句践世家",
+          "quote": "句践已平吴，乃以兵北渡淮，与齐、晋诸侯会於徐州，致贡於周。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["goujian-fujiao", "goujian-changdan", "goujian-miewu", "goujian-xuzhou", "goujian-fanli", "goujian-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "允常",
+      "note": "允常死，勾践继为越君。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十一·越王句践世家",
+          "quote": "允常卒，子句践立，是为越王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘勾践像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "confidence_reason": "《史记·越王句践世家》为后世正史记载；灭吴与卒年按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "《史记》作「句践」，本页从通行「勾践」。",
+    "灭吴与卒年按通行换算（前 473、前 465）。",
+    "《史记》未载葬地。"
+  ]
+}

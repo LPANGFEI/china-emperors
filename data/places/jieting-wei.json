@@ -1,0 +1,30 @@
+{
+  "id": "jieting-wei",
+  "name": "街亭",
+  "aliases": [],
+  "modern_name": "甘肃省天水市秦安县陇城镇一带",
+  "modern_coords": {
+    "lat": 34.98,
+    "lng": 106.22
+  },
+  "coords": {
+    "lat": 34.98,
+    "lng": 106.22
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "三国·魏",
+  "regime_ids": ["wei"],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷三·魏书·明帝纪",
+      "quote": "右将军张郃击亮于街亭，大破之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B703",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "张郃破马谡处；今地有秦安陇城镇、张家川等说，取通行定位。"
+}

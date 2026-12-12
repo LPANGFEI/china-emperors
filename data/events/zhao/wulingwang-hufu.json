@@ -1,0 +1,74 @@
+{
+  "id": "wulingwang-hufu",
+  "regime_id": "zhao",
+  "title": "胡服骑射",
+  "type": "reform",
+  "date": {
+    "year_ce": -307,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "赵武灵王十九年（公元前 307 年）",
+    "note": "《史记》记「十九年春正月，大朝信宫」。"
+  },
+  "end_date": null,
+  "location_ids": ["handan-zhao"],
+  "parties": {
+    "primary_party": "zhao-wulingwang",
+    "participants": []
+  },
+  "summary": "武灵王大朝信宫，议胡服骑射；北略中山之地，西至河。",
+  "claims": [
+    {
+      "claim_text": "武灵王大朝信宫，议胡服骑射；北略中山之地，西至河。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十三·赵世家",
+          "quote": "十九年春正月，大朝信宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷四十三·赵世家",
+          "quote": "王北略中山之地，至於房子，遂之代，北至无穷，西至河，登黄华之上。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十三·赵世家",
+      "quote": "十九年春正月，大朝信宫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷四十三·赵世家",
+      "quote": "王北略中山之地，至於房子，遂之代，北至无穷，西至河，登黄华之上。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

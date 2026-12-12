@@ -1,0 +1,74 @@
+{
+  "id": "yang-guang-liaodong",
+  "regime_id": "sui",
+  "title": "亲征辽东",
+  "type": "battle",
+  "date": {
+    "year_ce": 612,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大业八年（公元 612 年）"
+  },
+  "end_date": null,
+  "location_ids": ["liaodong-sui"],
+  "parties": {
+    "primary_party": "yang-guang",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "炀帝亲征高丽，总兵一百一十三万三千八百，号二百万；车驾渡辽，大战东岸破之，进围辽东城。",
+  "claims": [
+    {
+      "claim_text": "炀帝亲征高丽，总兵一百一十三万三千八百，号二百万；车驾渡辽，大战东岸破之，进围辽东城。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷四·炀帝纪下",
+          "quote": "总一百一十三万三千八百，号二百万，其馈运者倍之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "隋书",
+          "chapter": "卷四·炀帝纪下",
+          "quote": "甲午，车驾渡辽。大战于东岸，击贼破之，进围辽东。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷四·炀帝纪下",
+      "quote": "总一百一十三万三千八百，号二百万，其馈运者倍之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "隋书",
+      "chapter": "卷四·炀帝纪下",
+      "quote": "甲午，车驾渡辽。大战于东岸，击贼破之，进围辽东。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《隋书·炀帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["同年宇文述等败于萨水，九军并陷，遂班师。"]
+}

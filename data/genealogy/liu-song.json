@@ -1,0 +1,44 @@
+{
+  "id": "liu-song",
+  "regime_id": "liu-song",
+  "title": "刘宋",
+  "note": "仅列武帝、文帝两代；少帝、孝武以下待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "song-wudi",
+      "name": "刘裕",
+      "title": "宋武帝",
+      "person_id": "song-wudi",
+      "reign_start": 420,
+      "reign_end": 422,
+      "note": null
+    },
+    {
+      "id": "song-wendi",
+      "name": "刘义隆",
+      "title": "宋文帝",
+      "person_id": "song-wendi",
+      "reign_start": 424,
+      "reign_end": 453,
+      "note": "武帝第三子。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "song-wudi",
+      "to": "song-wendi",
+      "type": "father",
+      "note": "父子。",
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷五·文帝纪",
+          "quote": "太祖文皇帝讳义隆，小字车儿，武帝第三子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

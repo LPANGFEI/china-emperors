@@ -1,0 +1,57 @@
+{
+  "id": "xiandi-yidaizhao",
+  "regime_id": "eastern-han",
+  "title": "董承受密诏",
+  "type": "coup",
+  "date": {
+    "year_ce": 200,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "建安五年（公元 200 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "han-xiandi",
+    "participants": []
+  },
+  "summary": "车骑将军董承等受密诏诛曹操，事泄。",
+  "claims": [
+    {
+      "claim_text": "车骑将军董承等受密诏诛曹操，事泄。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷九·孝献帝纪",
+          "quote": "五年春正月，车骑将军董承、偏将军王服、越骑校尉种辑受密诏诛曹操，事泄。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷九·孝献帝纪",
+      "quote": "五年春正月，车骑将军董承、偏将军王服、越骑校尉种辑受密诏诛曹操，事泄。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

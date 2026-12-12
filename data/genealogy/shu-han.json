@@ -1,0 +1,18 @@
+{
+  "id": "shu-han",
+  "regime_id": "shu-han",
+  "title": "蜀汉",
+  "note": "本页仅收录先主刘备一人，世系待补。",
+  "nodes": [
+    {
+      "id": "liu-bei",
+      "name": "刘备",
+      "title": "先主",
+      "person_id": "liu-bei",
+      "reign_start": 221,
+      "reign_end": 223,
+      "note": null
+    }
+  ],
+  "edges": []
+}

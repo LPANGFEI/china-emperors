@@ -1,0 +1,19 @@
+{
+  "id": "jinglong-tang",
+  "name": "景龙",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-zhongzong"],
+  "start": {
+    "year_ce": 707,
+    "month": null,
+    "day": null,
+    "display": "景龙元年（公元 707 年）"
+  },
+  "end": {
+    "year_ce": 710,
+    "month": null,
+    "day": null,
+    "display": "景龙末年（公元 710 年）"
+  },
+  "note": "唐中宗年号。"
+}

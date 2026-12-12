@@ -1,0 +1,30 @@
+{
+  "id": "handan-zhao",
+  "name": "邯郸",
+  "aliases": [],
+  "modern_name": "河北省邯郸市",
+  "modern_coords": {
+    "lat": 36.61,
+    "lng": 114.49
+  },
+  "coords": {
+    "lat": 36.61,
+    "lng": 114.49
+  },
+  "precision": "exact",
+  "kind": "capital",
+  "period": "战国·赵",
+  "regime_ids": ["zhao"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十三·赵世家",
+      "quote": "赵稷、渉宾以邯郸反。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "赵都邯郸，赵王城遗址考古确认；所引为邯郸见于《赵世家》之证。"
+}

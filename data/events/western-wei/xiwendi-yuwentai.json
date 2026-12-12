@@ -1,0 +1,58 @@
+{
+  "id": "xiwendi-yuwentai",
+  "regime_id": "western-wei",
+  "title": "以宇文泰都督中外诸军",
+  "type": "other",
+  "date": {
+    "year_ce": 535,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大统元年（公元 535 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-beizhou"],
+  "parties": {
+    "primary_party": "yuan-baoju",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "西魏文帝进宇文泰都督中外诸军、录尚书事、大行台，改封安定郡公。",
+  "claims": [
+    {
+      "claim_text": "西魏文帝进宇文泰都督中外诸军、录尚书事、大行台，改封安定郡公。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "北史",
+          "chapter": "卷五·西魏文帝纪",
+          "quote": "己酉，进丞相、略阳公宇文泰都督中外诸军、录尚书事、大行台，改封安定郡公。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "北史",
+      "chapter": "卷五·西魏文帝纪",
+      "quote": "己酉，进丞相、略阳公宇文泰都督中外诸军、录尚书事、大行台，改封安定郡公。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

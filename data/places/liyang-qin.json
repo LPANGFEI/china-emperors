@@ -1,0 +1,30 @@
+{
+  "id": "liyang-qin",
+  "name": "栎阳",
+  "aliases": [],
+  "modern_name": "陕西省西安市阎良区一带",
+  "modern_coords": {
+    "lat": 34.66,
+    "lng": 109.23
+  },
+  "coords": {
+    "lat": 34.66,
+    "lng": 109.23
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "战国·秦",
+  "regime_ids": ["qin-state"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷五·秦本纪",
+      "quote": "献公即位，镇抚边境，徙治栎阳，且欲东伐，复缪公之故地，修缪公之政令。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "秦献公徙治栎阳，孝公十二年徙咸阳；栎阳城遗址有考古工作。"
+}

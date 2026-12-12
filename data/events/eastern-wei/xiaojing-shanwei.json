@@ -1,0 +1,74 @@
+{
+  "id": "xiaojing-shanwei",
+  "regime_id": "eastern-wei",
+  "title": "禅位北齐",
+  "type": "other",
+  "date": {
+    "year_ce": 550,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "武定八年（公元 550 年）"
+  },
+  "end_date": null,
+  "location_ids": ["ye-dongwei"],
+  "parties": {
+    "primary_party": "yuan-shanjian",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "高洋受禅，孝静帝下诏归位于齐国，即日逊于别宫；北齐封为中山王。",
+  "claims": [
+    {
+      "claim_text": "高洋受禅，孝静帝下诏归位于齐国，即日逊于别宫；北齐封为中山王。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷十二·孝静纪",
+          "quote": "丙辰，诏归帝位于齐国，即日逊于别宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷十二·孝静纪",
+          "quote": "齐天保元年五月己未，封帝为中山王，邑一万户",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷十二·孝静纪",
+      "quote": "丙辰，诏归帝位于齐国，即日逊于别宫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B712",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "魏书",
+      "chapter": "卷十二·孝静纪",
+      "quote": "齐天保元年五月己未，封帝为中山王，邑一万户",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B712",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书·孝静纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

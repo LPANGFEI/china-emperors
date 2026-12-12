@@ -1,0 +1,198 @@
+{
+  "id": "zhou-ping-wang",
+  "name": "周平王",
+  "name_en": "King Ping of Zhou",
+  "sort_name": "周平王",
+  "aliases": ["宜臼", "平王"],
+  "names": {
+    "family": "姬",
+    "given": "宜臼",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "周平王",
+    "short": "平"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "king",
+  "regime_id": "dongzhou",
+  "roles": [
+    {
+      "regime_id": "dongzhou",
+      "title_type": "king",
+      "title": "王",
+      "start": -770,
+      "end": -720,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "于是诸侯乃即申侯而共立故幽王太子宜臼，是为平王，以奉周祀。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "生年无考",
+      "note": "《史记·周本纪》未载生年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四·周本纪",
+        "quote": "于是诸侯乃即申侯而共立故幽王太子宜臼，是为平王，以奉周祀。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": -720,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "周平王五十一年（公元前 720 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四·周本纪",
+        "quote": "五十一年，平王崩，太子泄父早死，立其子林，是为桓王。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四·周本纪",
+        "quote": "五十一年，平王崩，太子泄父早死，立其子林，是为桓王。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "周幽王太子，姬姓，名宜臼",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "于是诸侯乃即申侯而共立故幽王太子宜臼，是为平王，以奉周祀。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "东迁",
+      "value": "即位后东迁雒邑，东周自此始",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "平王立，东迁于雒邑，辟戎寇。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "时局",
+      "value": "周室衰微，诸侯强并弱，政由方伯",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "平王之时，周室衰微，诸侯彊并弱，齐、楚、秦、晋始大，政由方伯。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["pingwang-accession", "pingwang-dongqian", "pingwang-fengqin", "pingwang-mengshi", "pingwang-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "zhou-you-wang",
+      "person_name": "周幽王",
+      "note": "平王为幽王太子，幽王死后被共立。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "于是诸侯乃即申侯而共立故幽王太子宜臼，是为平王，以奉周祀。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "succeeded",
+      "person_id": null,
+      "person_name": "周桓王",
+      "note": "平王崩后，其孙林继位，是为桓王；桓王为平王之孙，非子。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "五十一年，平王崩，太子泄父早死，立其子林，是为桓王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘平王像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "confidence_reason": "《史记·周本纪》为后世正史记载；共和以后纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["平王元年（前 770）为东周之始；纪年按通行换算。", "封秦襄公事见《史记·秦本纪》。", "《史记》未载葬地。"]
+}

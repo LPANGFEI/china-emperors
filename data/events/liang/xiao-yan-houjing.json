@@ -1,0 +1,58 @@
+{
+  "id": "xiao-yan-houjing",
+  "regime_id": "liang",
+  "title": "侯景举兵",
+  "type": "battle",
+  "date": {
+    "year_ce": 548,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太清二年（公元 548 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "xiao-yan",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "侯景举兵反梁，攻马头、木栅、荆山等戍，直指建康。",
+  "claims": [
+    {
+      "claim_text": "侯景举兵反梁，攻马头、木栅、荆山等戍，直指建康。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "梁书",
+          "chapter": "卷三·武帝纪下",
+          "quote": "戊戌，侯景举兵反，擅攻马头、木栅、荆山等戍。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "梁书",
+      "chapter": "卷三·武帝纪下",
+      "quote": "戊戌，侯景举兵反，擅攻马头、木栅、荆山等戍。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《梁书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["侯景先于太清元年（547）以十三州内属，封河南王；次年反。"]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "xia",
+  "regime_id": "xia",
+  "title": "夏后氏",
+  "note": "仅列鲧、禹、启三代，夏代其余世系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "gun",
+      "name": "鲧",
+      "title": null,
+      "person_id": null,
+      "reign_start": null,
+      "reign_end": null,
+      "note": "禹之父，治水无功被殛。"
+    },
+    {
+      "id": "da-yu",
+      "name": "大禹",
+      "title": "夏后",
+      "person_id": "da-yu",
+      "reign_start": null,
+      "reign_end": null,
+      "note": "年代无考。"
+    },
+    {
+      "id": "qi",
+      "name": "启",
+      "title": null,
+      "person_id": null,
+      "reign_start": null,
+      "reign_end": null,
+      "note": "禹之子，继位为夏后帝启。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "gun",
+      "to": "da-yu",
+      "type": "father",
+      "note": "父子",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷二·夏本纪",
+          "quote": "禹之父曰鲧，鲧之父曰帝颛顼，颛顼之父曰昌意，昌意之父曰黄帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "da-yu",
+      "to": "qi",
+      "type": "father",
+      "note": "父子",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷二·夏本纪",
+          "quote": "夏后帝启，禹之子，其母涂山氏之女也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

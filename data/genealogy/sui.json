@@ -2,7 +2,7 @@
   "id": "sui",
   "regime_id": "sui",
   "title": "隋",
-  "note": "本朝仅收录隋文帝一人；其余帝系待补，非完整世系。",
+  "note": "列文帝、炀帝、恭帝；元德太子杨昭一支未单列。",
   "nodes": [
     {
       "id": "sui-wendi",
@@ -12,7 +12,42 @@
       "reign_start": 581,
       "reign_end": 604,
       "note": null
+    },
+    {
+      "id": "yang-guang",
+      "name": "杨广",
+      "title": "隋炀帝",
+      "person_id": "yang-guang",
+      "reign_start": 604,
+      "reign_end": 618,
+      "note": "文帝第二子。"
+    },
+    {
+      "id": "yang-you",
+      "name": "杨侑",
+      "title": "隋恭帝",
+      "person_id": "yang-you",
+      "reign_start": 617,
+      "reign_end": 618,
+      "note": "炀帝之孙、元德太子杨昭之子。"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "sui-wendi",
+      "to": "yang-guang",
+      "type": "father",
+      "note": "父子。",
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷三·炀帝纪上",
+          "quote": "炀皇帝讳广，一名英，小字阿𡡉，高祖第二子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
 }

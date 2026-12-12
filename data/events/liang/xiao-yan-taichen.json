@@ -1,0 +1,90 @@
+{
+  "id": "xiao-yan-taichen",
+  "regime_id": "liang",
+  "title": "台城陷，梁武帝崩",
+  "type": "other",
+  "date": {
+    "year_ce": 549,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太清三年（公元 549 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-liang"],
+  "parties": {
+    "primary_party": "xiao-yan",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "侯景攻陷宫城，纵兵大掠；梁武帝忧愤寝疾，崩于净居殿，时年八十六，葬修陵。",
+  "claims": [
+    {
+      "claim_text": "侯景攻陷宫城，纵兵大掠；梁武帝忧愤寝疾，崩于净居殿，时年八十六，葬修陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "梁书",
+          "chapter": "卷三·武帝纪下",
+          "quote": "丁卯，贼攻陷宫城，纵兵大掠。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "梁书",
+          "chapter": "卷三·武帝纪下",
+          "quote": "五月丙辰，高祖崩于净居殿，时年八十六。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "梁书",
+          "chapter": "卷三·武帝纪下",
+          "quote": "乙卯，葬于修陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "梁书",
+      "chapter": "卷三·武帝纪下",
+      "quote": "丁卯，贼攻陷宫城，纵兵大掠。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "梁书",
+      "chapter": "卷三·武帝纪下",
+      "quote": "五月丙辰，高祖崩于净居殿，时年八十六。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "梁书",
+      "chapter": "卷三·武帝纪下",
+      "quote": "乙卯，葬于修陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《梁书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

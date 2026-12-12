@@ -1,0 +1,25 @@
+{
+  "id": "northern-qi",
+  "name": "齐",
+  "full_name": "北齐",
+  "sort": 27,
+  "start_year": 550,
+  "end_year": 577,
+  "status": "active",
+  "render": true,
+  "color": "#5f7f8a",
+  "capital_ids": ["ye-beiqi", "jinyang-bei"],
+  "person_ids": ["gao-huan", "gao-cheng", "gao-yang", "gao-wei"],
+  "description": "高洋受东魏禅所建，都邺，以晋阳为陪都；国势一度强盛，后主昏乱，577 年为北周所灭。",
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷四·文宣帝纪",
+      "quote": "戊午，乃即皇帝位于南郊",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["高洋于天保元年受东魏禅。", "577 年北周武帝灭齐。"]
+}

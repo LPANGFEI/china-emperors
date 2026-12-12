@@ -1,0 +1,58 @@
+{
+  "id": "tang-gaozong-erheng",
+  "regime_id": "tang",
+  "title": "武则天预政，内外称二圣",
+  "type": "other",
+  "date": {
+    "year_ce": 675,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "上元二年（公元 675 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-tang"],
+  "parties": {
+    "primary_party": "tang-gaozong",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "高宗风疹不能听朝，政事皆决于天后；每视朝，天后垂帘于御座后，内外称为二圣。",
+  "claims": [
+    {
+      "claim_text": "高宗风疹不能听朝，政事皆决于天后；每视朝，天后垂帘于御座后，内外称为二圣。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷五·高宗本纪下",
+          "quote": "时帝风疹不能听朝，政事皆决于天后。自诛上官仪后，上每视朝，天后垂帘于御座后，政事大小皆预闻之，内外称为“二圣”。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷五·高宗本纪下",
+      "quote": "时帝风疹不能听朝，政事皆决于天后。自诛上官仪后，上每视朝，天后垂帘于御座后，政事大小皆预闻之，内外称为“二圣”。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,58 @@
+{
+  "id": "yang-guang-jiangdu",
+  "regime_id": "sui",
+  "title": "江都之变，隋亡",
+  "type": "coup",
+  "date": {
+    "year_ce": 618,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大业十四年（公元 618 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiangdu-sui"],
+  "parties": {
+    "primary_party": "yang-guang",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "宇文化及等以骁果作乱入犯宫闱，炀帝崩于温室，时年五十；初葬吴公台下，唐平江南后改葬雷塘。",
+  "claims": [
+    {
+      "claim_text": "宇文化及等以骁果作乱入犯宫闱，炀帝崩于温室，时年五十；初葬吴公台下，唐平江南后改葬雷塘。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷四·炀帝纪下",
+          "quote": "上崩于温室，时年五十。萧后令宫人撤床箦为棺以埋之。化及发后，右御卫将军陈棱奉梓宫于成象殿，葬吴公台下。发敛之始，容貌若生，众咸异之。大唐平江南之后，改葬雷塘。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷四·炀帝纪下",
+      "quote": "上崩于温室，时年五十。萧后令宫人撤床箦为棺以埋之。化及发后，右御卫将军陈棱奉梓宫于成象殿，葬吴公台下。发敛之始，容貌若生，众咸异之。大唐平江南之后，改葬雷塘。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《隋书·炀帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

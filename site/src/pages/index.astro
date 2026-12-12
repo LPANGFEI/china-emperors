@@ -9,6 +9,8 @@ const citationCount = events.reduce((sum, event) => sum + event.sources.length, 
 
 const legendary = db.regimes.find((regime) => regime.id === "legendary-era");
 const historic = db.regimes.filter((regime) => regime.render && regime.id !== "legendary-era");
+const worldEvents = db.events.filter((event) => event.world_event && event.year !== null);
+const railOffset = worldEvents.length > 0 ? 1 : 0;
 
 const rows = historic.map((regime) => {
   const entries = db.people
@@ -22,12 +24,12 @@ const left = 122;
 const plotWidth = 960;
 const rowHeight = 54;
 const top = 28;
-const rowsCount = rows.length + (legendary ? 1 : 0);
+const rowsCount = rows.length + (legendary ? 1 : 0) + railOffset;
 const height = top + rowsCount * rowHeight + 54;
 const x = scaleLinear()
-  .domain([-221, 1920])
+  .domain([-2100, 1920])
   .range([left, left + plotWidth]);
-const ticks = [-200, 200, 600, 1000, 1400, 1800];
+const ticks = [-2000, -1500, -1000, -500, 0, 500, 1000, 1500];
 const tickLabel = (year) => (year < 0 ? `前${-year}` : `${year}`);
 const barWidth = (start, end) => Math.max(6, x(Math.min(end ?? 1920, 1912) + 1) - x(start));
 
@@ -87,15 +89,35 @@ groups.sort((a, b) => {
         <text x={left + plotWidth} y={height - 20} text-anchor="end" font-size="11" fill="#8a8175"> 1912 </text>
 
         {
+          worldEvents.length > 0 && (
+            <g id="world-rail">
+              <text x={left - 12} y={top + 24} text-anchor="end" font-size="13" fill="#5b5348">
+                天下大事
+              </text>
+              <line x1={left} x2={left + plotWidth} y1={top + 40} y2={top + 40} stroke="#e2d9c9" stroke-width="1" />
+              {worldEvents.map((event, index) => (
+                <a href={withBase(`/people/${event.person_id}/#event-${event.id}`)}>
+                  <g>
+                    <circle cx={x(event.year)} cy={top + 24 + (index % 3) * 5} r="3.5" fill="#3f6d8e">
+                      <title>{`${event.display} · ${event.title}`}</title>
+                    </circle>
+                  </g>
+                </a>
+              ))}
+            </g>
+          )
+        }
+
+        {
           legendary && (
             <g>
-              <text x={left - 12} y={top + 24} text-anchor="end" font-size="13" fill="#5b5348">
+              <text x={left - 12} y={top + railOffset * rowHeight + 24} text-anchor="end" font-size="13" fill="#5b5348">
                 {legendary.name}
               </text>
               <a href={withBase("/people/huang-di/")}>
                 <rect
                   x={left}
-                  y={top + 8}
+                  y={top + railOffset * rowHeight + 8}
                   width={plotWidth}
                   height={22}
                   fill="url(#legendary-hatch)"
@@ -105,7 +127,7 @@ groups.sort((a, b) => {
                 >
                   <title>传说时代（非信史）· 黄帝</title>
                 </rect>
-                <text x={left + 14} y={top + 24} font-size="13" fill="#5b5348">
+                <text x={left + 14} y={top + railOffset * rowHeight + 24} font-size="13" fill="#5b5348">
                   传说时代（非信史）· 黄帝
                 </text>
               </a>
@@ -115,7 +137,7 @@ groups.sort((a, b) => {
 
         {
           rows.map((row, index) => {
-            const y = top + (index + (legendary ? 1 : 0)) * rowHeight;
+            const y = top + (index + (legendary ? 1 : 0) + railOffset) * rowHeight;
             return (
               <g>
                 <text x={left - 12} y={y + 24} text-anchor="end" font-size="13" fill="#5b5348">
@@ -123,7 +145,34 @@ groups.sort((a, b) => {
                 </text>
                 <line x1={left} x2={left + plotWidth} y1={y + 40} y2={y + 40} stroke="#e2d9c9" stroke-width="1" />
                 {row.entries.map(({ person, role }) => {
-                  const start = role.start ?? -221;
+                  const externalEvents = db.events.filter(
+                    (event) => event.participant_ids.includes(person.id) && event.year !== null
+                  );
+                  if (role.start === null && role.end === null) {
+                    return (
+                      <a href={withBase(`/people/${person.id}/`)}>
+                        <g>
+                          <rect
+                            x={left}
+                            y={y + 12}
+                            width="64"
+                            height="20"
+                            fill="url(#legendary-hatch)"
+                            stroke={row.regime.color}
+                            stroke-width="1"
+                            stroke-dasharray="4 3"
+                            rx="2"
+                          >
+                            <title>{`${person.name} · ${role.title} · 年代无考`}</title>
+                          </rect>
+                          <text x={left + 70} y={y + 26} font-size="11" fill="#5b5348">
+                            {person.name}
+                          </text>
+                        </g>
+                      </a>
+                    );
+                  }
+                  const start = role.start;
                   const end = role.end ?? 1912;
                   const w = barWidth(start, end);
                   const bx = x(start);
@@ -148,6 +197,20 @@ groups.sort((a, b) => {
                             {role.posthumous ? "（追尊）" : ""}
                           </title>
                         </rect>
+                        {externalEvents.map((event) => (
+                          <rect
+                            x={x(event.year) - 3}
+                            y={y + 15}
+                            width="6"
+                            height="6"
+                            transform={`rotate(45 ${x(event.year)} ${y + 18})`}
+                            fill="#fffdf8"
+                            stroke="#3f6d8e"
+                            stroke-width="1.2"
+                          >
+                            <title>{`外部事件 · ${event.title} · ${event.display}`}</title>
+                          </rect>
+                        ))}
                         {w >= 108 ? (
                           <text x={bx + 7} y={y + 26} font-size="11" fill={role.posthumous ? "#5b5348" : "#fff8ef"}>
                             {person.name}
@@ -166,21 +229,41 @@ groups.sort((a, b) => {
           })
         }
       </svg>
+      {
+        worldEvents.length > 0 && (
+          <div class="timeline-controls">
+            <label>
+              <input type="checkbox" id="world-rail-toggle" checked /> 显示「天下大事」轨
+            </label>
+          </div>
+        )
+      }
       <div class="timeline-legend">
         <span class="legend-item"><span class="legend-swatch" style="background:#a33a2b"></span>在位</span>
         <span class="legend-item"><span class="legend-swatch dashed"></span>追尊（未实际在位）</span>
         <span class="legend-item"
           ><span class="legend-swatch" style="border-style:dashed;background:transparent"></span>传说时代</span
         >
+        <span class="legend-item"><span class="legend-swatch diamond"></span>外部事件（本人参与）</span>
+        <span class="legend-item"><span class="legend-swatch dot"></span>天下大事</span>
         <span class="legend-item">点击色块进入个人页</span>
       </div>
     </div>
+    <script is:inline>
+      const worldToggle = document.getElementById("world-rail-toggle");
+      const worldRail = document.getElementById("world-rail");
+      if (worldToggle && worldRail) {
+        worldToggle.addEventListener("change", () => {
+          worldRail.style.display = worldToggle.checked ? "" : "none";
+        });
+      }
+    </script>
   </section>
 
   <section aria-labelledby="people-title">
     <div class="section-head" style="margin-top:46px">
-      <h2 id="people-title">十位帝王</h2>
-      <span class="note">v0.1 · 每人 ≥5 条事件，全部带引文</span>
+      <h2 id="people-title">{db.people.length} 位帝王</h2>
+      <span class="note">v0.3 · 每人 ≥5 条事件，全部带引文</span>
     </div>
     {
       groups.map((group) => (

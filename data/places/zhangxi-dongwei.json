@@ -1,0 +1,30 @@
+{
+  "id": "zhangxi-dongwei",
+  "name": "漳西山岗",
+  "aliases": [],
+  "modern_name": "河北省临漳县漳河以西一带",
+  "modern_coords": {
+    "lat": 36.28,
+    "lng": 114.55
+  },
+  "coords": {
+    "lat": 36.28,
+    "lng": 114.55
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "东魏",
+  "regime_ids": ["eastern-wei"],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷十二·孝静纪",
+      "quote": "三年二月，奉谥曰孝静皇帝，葬于漳西山岗。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B712",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "东魏孝静帝陵。"
+}

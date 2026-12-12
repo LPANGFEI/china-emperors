@@ -1,0 +1,29 @@
+{
+  "id": "northern-zhou",
+  "name": "周",
+  "full_name": "北周",
+  "sort": 29,
+  "start_year": 557,
+  "end_year": 581,
+  "status": "active",
+  "render": true,
+  "color": "#4f6f9a",
+  "capital_ids": ["changan-beizhou"],
+  "person_ids": ["yuwen-tai", "yuwen-jue", "yuwen-yong", "yuwen-yun"],
+  "description": "宇文氏所建，都长安；武帝宇文邕诛权臣、禁佛道、灭北齐，统一北方，宣帝以后大权归杨坚。",
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷五·武帝纪上",
+      "quote": "武成二年夏四月，世宗崩，遗诏传帝位于高祖。高祖固让，百官劝进，乃从之。壬寅，即皇帝位，大赦天下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": [
+    "557 年宇文觉受西魏禅。",
+    "581 年杨坚代周建隋。",
+    "建国年份据通行系年（557 年宇文觉受西魏禅）；所附引文为宇文邕即位，非建国之证。"
+  ]
+}

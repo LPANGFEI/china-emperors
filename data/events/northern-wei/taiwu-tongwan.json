@@ -1,0 +1,74 @@
+{
+  "id": "taiwu-tongwan",
+  "regime_id": "northern-wei",
+  "title": "破统万，逐赫连昌",
+  "type": "battle",
+  "date": {
+    "year_ce": 427,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "始光四年（公元 427 年）"
+  },
+  "end_date": null,
+  "location_ids": ["tongwan-northern-wei"],
+  "parties": {
+    "primary_party": "taiwu-di",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "太武帝西讨赫连昌，轻骑至统万，诱昌出战而大破之；车驾入城，获昌宫人珍宝，留兵镇统万。",
+  "claims": [
+    {
+      "claim_text": "太武帝西讨赫连昌，轻骑至统万，诱昌出战而大破之；车驾入城，获昌宫人珍宝，留兵镇统万。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷四上·世祖纪上",
+          "quote": "六月甲辰，昌引众出城，大破之。事在昌传。昌将麾下数百骑西南走，奔上邽，诸军乘胜追至城北，死者万馀人，临阵杀昌弟河南公满及其兄子蒙逊。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷四上·世祖纪上",
+          "quote": "乙巳，车驾入城，虏昌群弟及其诸母、姊妹、妻妾、宫人万数，府库珍宝车旗器物不可胜计，擒昌尚书王买、薛超等及司马德宗将毛修之、秦雍人士数千人，获马三十馀万匹，牛羊数千万。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷四上·世祖纪上",
+      "quote": "六月甲辰，昌引众出城，大破之。事在昌传。昌将麾下数百骑西南走，奔上邽，诸军乘胜追至城北，死者万馀人，临阵杀昌弟河南公满及其兄子蒙逊。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "魏书",
+      "chapter": "卷四上·世祖纪上",
+      "quote": "乙巳，车驾入城，虏昌群弟及其诸母、姊妹、妻妾、宫人万数，府库珍宝车旗器物不可胜计，擒昌尚书王买、薛超等及司马德宗将毛修之、秦雍人士数千人，获马三十馀万匹，牛羊数千万。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书·世祖纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["赫连夏至神䴥四年（431）赫连定被擒始亡，统万之役尚未灭夏。"]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "xuan-chuanwei",
+  "regime_id": "northern-zhou",
+  "title": "传位太子，自称天元皇帝",
+  "type": "other",
+  "date": {
+    "year_ce": 579,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大象元年（公元 579 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-beizhou"],
+  "parties": {
+    "primary_party": "yuwen-yun",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "宣帝传位于太子宇文衍，改大成元年为大象元年，自称天元皇帝，所居称天台。",
+  "claims": [
+    {
+      "claim_text": "宣帝传位于太子宇文衍，改大成元年为大象元年，自称天元皇帝，所居称天台。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷七·宣帝纪",
+          "quote": "朕今传位于衍。乃眷四海，深合讴歌之望；俾予一人，高蹈风尘之表。万方兆庶，知朕意焉。可大赦天下，改大成元年为大象元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷七·宣帝纪",
+          "quote": "帝于是自称天元皇帝，所居称天台，冕有二十四旒，〈（室）〉〔车〕服旗鼓，皆以二十四为节。内史、御正皆置上大夫。皇帝衍称正阳宫，置纳言、御正、诸卫等官，皆准天台。尊皇太后为天元皇太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷七·宣帝纪",
+      "quote": "朕今传位于衍。乃眷四海，深合讴歌之望；俾予一人，高蹈风尘之表。万方兆庶，知朕意焉。可大赦天下，改大成元年为大象元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "周书",
+      "chapter": "卷七·宣帝纪",
+      "quote": "帝于是自称天元皇帝，所居称天台，冕有二十四旒，〈（室）〉〔车〕服旗鼓，皆以二十四为节。内史、御正皆置上大夫。皇帝衍称正阳宫，置纳言、御正、诸卫等官，皆准天台。尊皇太后为天元皇太后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

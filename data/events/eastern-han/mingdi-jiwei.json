@@ -1,0 +1,57 @@
+{
+  "id": "mingdi-jiwei",
+  "regime_id": "eastern-han",
+  "title": "即位",
+  "type": "other",
+  "date": {
+    "year_ce": 57,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "中元二年（公元 57 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "han-mingdi",
+    "participants": []
+  },
+  "summary": "光武第四子刘庄即位，是为明帝。",
+  "claims": [
+    {
+      "claim_text": "光武第四子刘庄即位，是为明帝。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷二·显宗孝明帝纪",
+          "quote": "中元二年二月戊戌，即皇帝位，年三十。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷二·显宗孝明帝纪",
+      "quote": "中元二年二月戊戌，即皇帝位，年三十。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

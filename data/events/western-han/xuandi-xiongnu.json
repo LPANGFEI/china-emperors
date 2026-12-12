@@ -1,0 +1,57 @@
+{
+  "id": "xuandi-xiongnu",
+  "regime_id": "western-han",
+  "title": "匈奴和亲",
+  "type": "treaty",
+  "date": {
+    "year_ce": -60,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "神爵二年（公元前 60 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "han-xuandi",
+    "participants": []
+  },
+  "summary": "匈奴单于遣名王奉献，贺正月，始与汉和亲。",
+  "claims": [
+    {
+      "claim_text": "匈奴单于遣名王奉献，贺正月，始与汉和亲。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷八·宣帝纪",
+          "quote": "匈奴单于遣名王奉献，贺正月，始和亲。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷八·宣帝纪",
+      "quote": "匈奴单于遣名王奉献，贺正月，始和亲。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

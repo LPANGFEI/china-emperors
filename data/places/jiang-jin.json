@@ -1,0 +1,30 @@
+{
+  "id": "jiang-jin",
+  "name": "绛",
+  "aliases": ["翼", "故绛"],
+  "modern_name": "山西省临汾市翼城县、曲沃县一带",
+  "modern_coords": {
+    "lat": 35.72,
+    "lng": 111.65
+  },
+  "coords": {
+    "lat": 35.72,
+    "lng": 111.65
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "春秋·晋",
+  "regime_ids": ["jin-state"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三十九·晋世家",
+      "quote": "乃使尽杀诸公子，而城聚都之，命曰绛，始都绛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "晋献公所都之绛；具体城址学界有翼城、曲沃等异说，本条目取通行定位。"
+}

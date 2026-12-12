@@ -1,0 +1,25 @@
+{
+  "id": "wu",
+  "name": "吴",
+  "full_name": "东吴",
+  "sort": 17,
+  "start_year": 229,
+  "end_year": 280,
+  "status": "active",
+  "render": true,
+  "color": "#4b5f6b",
+  "capital_ids": ["jianye-wu"],
+  "person_ids": ["sun-quan"],
+  "description": "孙权称帝所建，都建业；天纪四年（280）为晋所灭。",
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷四十七·吴书·吴主传",
+      "quote": "黄龙元年春，公卿百司皆劝权正尊号。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B747",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["孙权黄武元年（222）称王建元，黄龙元年（229）称帝。"]
+}

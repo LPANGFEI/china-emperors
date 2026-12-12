@@ -4,9 +4,16 @@
   "name_en": "Emperor Xiaowen of Northern Wei",
   "sort_name": "北魏孝文帝",
   "aliases": ["元宏", "拓跋宏", "魏孝文帝"],
-  "names": { "family": "元", "given": "宏", "style": null },
+  "names": {
+    "family": "元",
+    "given": "宏",
+    "style": null
+  },
   "temple_name": "高祖",
-  "posthumous_name": { "full": "孝文皇帝", "short": "北魏孝文帝" },
+  "posthumous_name": {
+    "full": "孝文皇帝",
+    "short": "北魏孝文帝"
+  },
   "regnal_names": [],
   "honorific": null,
   "tomb_name": "长陵",
@@ -174,6 +181,22 @@
           "chapter": "卷七上·高祖纪上",
           "quote": "孝文皇帝，讳宏，显祖献文皇帝之长子，母曰李夫人。",
           "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B77%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "xuanwu-di",
+      "person_name": "北魏宣武帝",
+      "note": "元恪为孝文帝第二子。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷八·世宗纪",
+          "quote": "世宗宣武皇帝，讳恪，高祖孝文皇帝第二子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B78",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }

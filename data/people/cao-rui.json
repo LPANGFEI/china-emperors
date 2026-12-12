@@ -1,0 +1,176 @@
+{
+  "id": "cao-rui",
+  "name": "曹叡",
+  "name_en": "Cao Rui",
+  "sort_name": "曹叡",
+  "aliases": ["魏明帝", "元仲"],
+  "names": {
+    "family": "曹",
+    "given": "叡",
+    "style": "元仲"
+  },
+  "temple_name": "烈祖",
+  "posthumous_name": {
+    "full": "明皇帝",
+    "short": "明"
+  },
+  "regnal_names": ["太和", "青龙", "景初"],
+  "honorific": null,
+  "tomb_name": "高平陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "wei",
+  "roles": [
+    {
+      "regime_id": "wei",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 226,
+      "end": 239,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["taihe-caowei"],
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷三·魏书·明帝纪",
+          "quote": "明皇帝讳叡，字元仲，文帝太子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 204,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 204 年（据崩时年三十六推算）",
+      "note": "由「时年三十六」逆推。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "三国志",
+        "chapter": "卷三·魏书·明帝纪",
+        "quote": "时年三十六。",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B703",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 239,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "景初三年（公元 239 年）"
+    },
+    "place_id": "luoyang-wei",
+    "sources": [
+      {
+        "work": "三国志",
+        "chapter": "卷三·魏书·明帝纪",
+        "quote": "即日，帝崩于嘉福殿",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B703",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      },
+      {
+        "work": "三国志",
+        "chapter": "卷三·魏书·明帝纪",
+        "quote": "时年三十六。",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B703",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "gaopingling-wei",
+    "sources": [
+      {
+        "work": "三国志",
+        "chapter": "卷三·魏书·明帝纪",
+        "quote": "癸丑，葬高平陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B703",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "文帝曹丕太子，字元仲",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷三·魏书·明帝纪",
+          "quote": "明皇帝讳叡，字元仲，文帝太子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "军事",
+      "value": "遣张郃击诸葛亮于街亭，大破之",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷三·魏书·明帝纪",
+          "quote": "右将军张郃击亮于街亭，大破之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["rui-jiwei", "rui-jieting", "rui-huanglong", "rui-tuogu", "rui-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "cao-pi",
+      "person_name": "曹丕",
+      "note": "曹叡为文帝太子。",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷三·魏书·明帝纪",
+          "quote": "明皇帝讳叡，字元仲，文帝太子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘曹叡像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["生年由崩时年岁逆推。"],
+  "confidence_reason": "《三国志·魏书·明帝纪》为后世正史记载；纪年确切"
+}

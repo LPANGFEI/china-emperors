@@ -1,0 +1,58 @@
+{
+  "id": "youwang-fenghuo",
+  "regime_id": "zhou",
+  "title": "烽火取悦褒姒",
+  "type": "other",
+  "date": {
+    "year_ce": -771,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "周幽王末年（公元前 771 年前后）",
+    "note": "《史记》未系年；以幽王末年作排序锚点。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhou-you-wang",
+    "participants": []
+  },
+  "summary": "幽王为烽燧大鼓以取悦褒姒，数举烽火；诸侯屡至而无寇，其后不信，益亦不至。",
+  "claims": [
+    {
+      "claim_text": "幽王为烽燧大鼓以取悦褒姒，数举烽火；诸侯屡至而无寇，其后不信，益亦不至。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "褒姒不好笑，幽王欲其笑万方，故不笑。幽王为烽燧大鼓，有寇至则举烽火。诸侯悉至，至而无寇，褒姒乃大笑。幽王说之，为数举烽火。其后不信，诸侯益亦不至。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "褒姒不好笑，幽王欲其笑万方，故不笑。幽王为烽燧大鼓，有寇至则举烽火。诸侯悉至，至而无寇，褒姒乃大笑。幽王说之，为数举烽火。其后不信，诸侯益亦不至。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

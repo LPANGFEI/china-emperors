@@ -1,0 +1,30 @@
+{
+  "id": "jinzhou-beizhou",
+  "name": "晋州",
+  "aliases": ["平阳"],
+  "modern_name": "山西省临汾市一带",
+  "modern_coords": {
+    "lat": 36.09,
+    "lng": 111.52
+  },
+  "coords": {
+    "lat": 36.09,
+    "lng": 111.52
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "北齐—北周",
+  "regime_ids": ["northern-qi", "northern-zhou"],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷八·后主纪",
+      "quote": "冬十月丙辰，帝大狩于祁连池。周师攻晋州。癸亥，帝还晋阳。甲子，出兵，大集晋祠。庚午，帝发晋阳。癸酉，帝列阵而行，上鸡栖原，与周齐王宪相对，至夜不战，周师敛阵而退。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "周武帝攻晋州、齐军败于城南处。"
+}

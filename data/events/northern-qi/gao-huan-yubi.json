@@ -1,0 +1,90 @@
+{
+  "id": "gao-huan-yubi",
+  "regime_id": "northern-qi",
+  "title": "玉壁之败",
+  "type": "battle",
+  "date": {
+    "year_ce": 546,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "武定四年（公元 546 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yubi-dongwei"],
+  "parties": {
+    "primary_party": "gao-huan",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "高欢围玉壁五旬不拔，死者七万；有疾班师，使斛律金作《敕勒歌》，自和之而流涕。",
+  "claims": [
+    {
+      "claim_text": "高欢围玉壁五旬不拔，死者七万；有疾班师，使斛律金作《敕勒歌》，自和之而流涕。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷二·神武帝纪下",
+          "quote": "顿军五旬，城不拔，死者七万人，聚为一冢。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷二·神武帝纪下",
+          "quote": "十一月庚子，舆疾班师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷二·神武帝纪下",
+          "quote": "使斛律金作《敕勒歌》，神武自和之，哀感流涕。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷二·神武帝纪下",
+      "quote": "顿军五旬，城不拔，死者七万人，聚为一冢。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "北齐书",
+      "chapter": "卷二·神武帝纪下",
+      "quote": "十一月庚子，舆疾班师。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "北齐书",
+      "chapter": "卷二·神武帝纪下",
+      "quote": "使斛律金作《敕勒歌》，神武自和之，哀感流涕。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《北齐书·神武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

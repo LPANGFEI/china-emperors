@@ -1,0 +1,74 @@
+{
+  "id": "chen-wudi-qibing",
+  "regime_id": "chen",
+  "title": "始兴起兵",
+  "type": "battle",
+  "date": {
+    "year_ce": 550,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大宝元年（公元 550 年）"
+  },
+  "end_date": null,
+  "location_ids": ["shixing-chen"],
+  "parties": {
+    "primary_party": "chen-wudi",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "侯景乱后，陈霸先自始兴发兵，越大庾岭，破蔡路养于南野，进顿南康。",
+  "claims": [
+    {
+      "claim_text": "侯景乱后，陈霸先自始兴发兵，越大庾岭，破蔡路养于南野，进顿南康。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "陈书",
+          "chapter": "卷一·高祖纪上",
+          "quote": "大宝元年正月，高祖发自始兴，次大庾岭。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "陈书",
+          "chapter": "卷一·高祖纪上",
+          "quote": "路养出军顿南野，依山水立四城以拒高祖。高祖与战，大破之，路养脱身窜走，高祖进顿南康。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "陈书",
+      "chapter": "卷一·高祖纪上",
+      "quote": "大宝元年正月，高祖发自始兴，次大庾岭。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "陈书",
+      "chapter": "卷一·高祖纪上",
+      "quote": "路养出军顿南野，依山水立四城以拒高祖。高祖与战，大破之，路养脱身窜走，高祖进顿南康。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《陈书·高祖纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

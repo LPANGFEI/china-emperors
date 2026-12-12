@@ -1,0 +1,19 @@
+{
+  "id": "jiande-beizhou",
+  "name": "建德",
+  "regime_id": "northern-zhou",
+  "ruler_ids": ["yuwen-yong"],
+  "start": {
+    "year_ce": 572,
+    "month": null,
+    "day": null,
+    "display": "公元 572 年"
+  },
+  "end": {
+    "year_ce": 578,
+    "month": null,
+    "day": null,
+    "display": "公元 578 年"
+  },
+  "note": "北周武帝年号；建德六年灭北齐，宣政元年武帝崩。"
+}

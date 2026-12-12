@@ -1,0 +1,74 @@
+{
+  "id": "shi-le-death",
+  "regime_id": "later-zhao",
+  "title": "石勒卒",
+  "type": "other",
+  "date": {
+    "year_ce": 333,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "建平四年（公元 333 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "shi-le",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "石勒卒，时年六十，在位十五年；遗令薄葬，夜瘗山谷，备文物虚葬，号高平陵，庙号高祖。",
+  "claims": [
+    {
+      "claim_text": "石勒卒，时年六十，在位十五年；遗令薄葬，夜瘗山谷，备文物虚葬，号高平陵，庙号高祖。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百五·载记第五·石勒下",
+          "quote": "以咸和七年死，时年六十，在位十五年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百五·载记第五·石勒下",
+          "quote": "夜瘗山谷，莫知其所，备文物虚葬，号高平陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百五·载记第五·石勒下",
+      "quote": "以咸和七年死，时年六十，在位十五年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "晋书",
+      "chapter": "卷一百五·载记第五·石勒下",
+      "quote": "夜瘗山谷，莫知其所，备文物虚葬，号高平陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》为后世正史记载；纪年与通鉴互证",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《晋书》原文作「咸和七年死」；咸和七年为公元 332 年，与建平四年（333）相差一年，此处从通行系年。"]
+}

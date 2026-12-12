@@ -1,0 +1,58 @@
+{
+  "id": "tang-gaozu-qibing",
+  "regime_id": "tang",
+  "title": "晋阳起兵",
+  "type": "other",
+  "date": {
+    "year_ce": 617,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大业十三年（公元 617 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jinyang-bei"],
+  "parties": {
+    "primary_party": "tang-gaozu",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "李渊为太原留守，太宗与刘文静等劝举义兵；五月斩王威、高君雅，遂起义兵。",
+  "claims": [
+    {
+      "claim_text": "李渊为太原留守，太宗与刘文静等劝举义兵；五月斩王威、高君雅，遂起义兵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷一·高祖本纪",
+          "quote": "五月甲子，高祖与威、君雅视事，太宗密严兵于外，以备非常。遣开阳府司马刘政会告威等谋反，即斩之以徇，遂起义兵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷一·高祖本纪",
+      "quote": "五月甲子，高祖与威、君雅视事，太宗密严兵于外，以备非常。遣开阳府司马刘政会告威等谋反，即斩之以徇，遂起义兵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

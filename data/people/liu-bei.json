@@ -1,0 +1,151 @@
+{
+  "id": "liu-bei",
+  "name": "刘备",
+  "name_en": "Liu Bei",
+  "sort_name": "刘备",
+  "aliases": ["刘玄德", "汉昭烈帝", "先主"],
+  "names": {
+    "family": "刘",
+    "given": "备",
+    "style": "玄德"
+  },
+  "temple_name": "烈祖",
+  "posthumous_name": {
+    "full": "昭烈皇帝",
+    "short": "昭烈"
+  },
+  "regnal_names": ["章武"],
+  "honorific": null,
+  "tomb_name": "惠陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "shu-han",
+  "roles": [
+    {
+      "regime_id": "shu-han",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 221,
+      "end": 223,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["zhangwu"],
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷三十二·蜀书·先主传",
+          "quote": "章武元年夏四月，大赦，改年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B732",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 161,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 161 年（据崩时年六十三推算）",
+      "note": "由「时年六十三」逆推。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "三国志",
+        "chapter": "卷三十二·蜀书·先主传",
+        "quote": "夏四月癸巳，先主殂于永安宫，时年六十三。",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B732",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 223,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "章武三年四月（公元 223 年）"
+    },
+    "place_id": "yongan-shu",
+    "sources": [
+      {
+        "work": "三国志",
+        "chapter": "卷三十二·蜀书·先主传",
+        "quote": "夏四月癸巳，先主殂于永安宫，时年六十三。",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B732",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "huiling-shu",
+    "sources": [
+      {
+        "work": "三国志",
+        "chapter": "卷三十二·蜀书·先主传",
+        "quote": "秋，八月，葬惠陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B732",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "涿郡人，汉景帝子中山靖王胜之后",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷三十二·蜀书·先主传",
+          "quote": "先主姓刘，讳备，字玄德，涿郡涿县人，汉景帝子中山靖王胜之后也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B732",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "立国",
+      "value": "章武元年即皇帝位于成都武担之南",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷三十二·蜀书·先主传",
+          "quote": "即皇帝位于成都武担之南。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B732",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["bei-chibi", "bei-jingzhou", "bei-rushu", "bei-hanzhong", "bei-chengdi", "bei-yiling", "bei-death"],
+  "relations": [],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘刘备像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["生年由崩时年岁逆推。"],
+  "confidence_reason": "《三国志·蜀书·先主传》为后世正史记载；纪年确切"
+}

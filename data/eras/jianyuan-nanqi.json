@@ -1,0 +1,19 @@
+{
+  "id": "jianyuan-nanqi",
+  "name": "建元",
+  "regime_id": "southern-qi",
+  "ruler_ids": ["xiao-daocheng"],
+  "start": {
+    "year_ce": 479,
+    "month": null,
+    "day": null,
+    "display": "公元 479 年"
+  },
+  "end": {
+    "year_ce": 482,
+    "month": null,
+    "day": null,
+    "display": "公元 482 年"
+  },
+  "note": "齐高帝年号。"
+}

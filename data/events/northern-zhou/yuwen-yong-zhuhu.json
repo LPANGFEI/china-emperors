@@ -1,0 +1,74 @@
+{
+  "id": "yuwen-yong-zhuhu",
+  "regime_id": "northern-zhou",
+  "title": "诛宇文护，亲览万机",
+  "type": "coup",
+  "date": {
+    "year_ce": 572,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "建德元年（公元 572 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-beizhou"],
+  "parties": {
+    "primary_party": "yuwen-yong",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "建德元年三月，宇文邕诛大冢宰晋国公宇文护及其子会、至等，罢中外府，始亲万机。",
+  "claims": [
+    {
+      "claim_text": "建德元年三月，宇文邕诛大冢宰晋国公宇文护及其子会、至等，罢中外府，始亲万机。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷五·武帝纪上",
+          "quote": "丙辰，诛大冢宰晋国公护、护子柱国谭国公会、会弟大将军莒国公至、崇业公静",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷六·武帝纪下",
+          "quote": "帝沉毅有智谋。初以晋公护专权，常自晦迹，人莫测其深浅。及诛护之后，始亲万机。克己励精，听览不怠。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷五·武帝纪上",
+      "quote": "丙辰，诛大冢宰晋国公护、护子柱国谭国公会、会弟大将军莒国公至、崇业公静",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "周书",
+      "chapter": "卷六·武帝纪下",
+      "quote": "帝沉毅有智谋。初以晋公护专权，常自晦迹，人莫测其深浅。及诛护之后，始亲万机。克己励精，听览不怠。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《周书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

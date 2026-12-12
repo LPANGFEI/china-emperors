@@ -1,0 +1,73 @@
+{
+  "id": "chu-zhuangwang-wending",
+  "regime_id": "chu",
+  "title": "问鼎周郊",
+  "type": "other",
+  "date": {
+    "year_ce": -606,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "楚庄王八年（公元前 606 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyi-zhou"],
+  "parties": {
+    "primary_party": "chu-zhuangwang",
+    "participants": []
+  },
+  "summary": "庄王伐陆浑戎，观兵于周郊，问周鼎小大轻重；王孙满以「在德不在鼎」对。",
+  "claims": [
+    {
+      "claim_text": "庄王伐陆浑戎，观兵于周郊，问周鼎小大轻重；王孙满以「在德不在鼎」对。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十·楚世家",
+          "quote": "八年，伐陆浑戎，遂至洛，观兵於周郊。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7040",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷四十·楚世家",
+          "quote": "楚王问鼎小大轻重，对曰：“在德不在鼎。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7040",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十·楚世家",
+      "quote": "八年，伐陆浑戎，遂至洛，观兵於周郊。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7040",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷四十·楚世家",
+      "quote": "楚王问鼎小大轻重，对曰：“在德不在鼎。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7040",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

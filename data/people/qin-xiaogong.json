@@ -1,0 +1,193 @@
+{
+  "id": "qin-xiaogong",
+  "name": "秦孝公",
+  "name_en": "Duke Xiao of Qin",
+  "sort_name": "秦孝公",
+  "aliases": ["渠梁", "孝公"],
+  "names": {
+    "family": "嬴",
+    "given": "渠梁",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "秦孝公",
+    "short": "孝"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "duke",
+  "regime_id": "qin-state",
+  "roles": [
+    {
+      "regime_id": "qin-state",
+      "title_type": "duke",
+      "title": "公",
+      "start": -361,
+      "end": -338,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷五·秦本纪",
+          "quote": "二十四年，献公卒，子孝公立，年已二十一岁矣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": -381,
+      "month": 1,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "秦献公四年正月（公元前 381 年）",
+      "note": "「正月庚寅」之日干支不换算。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷五·秦本纪",
+        "quote": "四年正月庚寅，孝公生。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": -338,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "秦孝公二十四年（公元前 338 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷五·秦本纪",
+        "quote": "孝公卒，子惠文君立。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷五·秦本纪",
+        "quote": "孝公卒，子惠文君立。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "秦献公之子，嬴姓，名渠梁",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷五·秦本纪",
+          "quote": "二十四年，献公卒，子孝公立，年已二十一岁矣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "图强",
+      "value": "下求贤令，用卫鞅变法，迁都咸阳，天子致伯",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷五·秦本纪",
+          "quote": "十二年，作为咸阳，筑冀阙，秦徙都之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "时局",
+      "value": "周室微，诸侯力政，秦僻在雍州，不与中国诸侯之会盟",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷五·秦本纪",
+          "quote": "孝公元年，河山以东彊国六，与齐威、楚宣、魏惠、燕悼、韩哀、赵成侯并。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "xiaogong-jiwei",
+    "xiaogong-qiuxian",
+    "xiaogong-shangyang",
+    "xiaogong-xiangyang",
+    "xiaogong-zhibo",
+    "xiaogong-death"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "秦献公",
+      "note": "献公卒，孝公继位。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷五·秦本纪",
+          "quote": "二十四年，献公卒，子孝公立，年已二十一岁矣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘孝公像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "confidence_reason": "《史记·秦本纪》为后世正史记载；战国纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "孝公生年据《秦本纪》「四年正月庚寅，孝公生」为前 381 年。",
+    "商鞅事详见《史记·商君列传》，本页只取《秦本纪》所载。",
+    "《史记》未载葬地。"
+  ]
+}

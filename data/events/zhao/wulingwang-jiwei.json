@@ -1,0 +1,57 @@
+{
+  "id": "wulingwang-jiwei",
+  "regime_id": "zhao",
+  "title": "即位",
+  "type": "other",
+  "date": {
+    "year_ce": -325,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "赵武灵王元年（公元前 325 年）"
+  },
+  "end_date": null,
+  "location_ids": ["handan-zhao"],
+  "parties": {
+    "primary_party": "zhao-wulingwang",
+    "participants": []
+  },
+  "summary": "武灵王即位，阳文君赵豹为相。",
+  "claims": [
+    {
+      "claim_text": "武灵王即位，阳文君赵豹为相。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十三·赵世家",
+          "quote": "武灵王元年，阳文君赵豹相。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十三·赵世家",
+      "quote": "武灵王元年，阳文君赵豹相。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

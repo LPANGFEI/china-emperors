@@ -1,0 +1,19 @@
+{
+  "id": "tiantong-beiqi",
+  "name": "天统",
+  "regime_id": "northern-qi",
+  "ruler_ids": ["gao-wei"],
+  "start": {
+    "year_ce": 565,
+    "month": null,
+    "day": null,
+    "display": "天统元年（公元 565 年）"
+  },
+  "end": {
+    "year_ce": 569,
+    "month": null,
+    "day": null,
+    "display": "天统末年（公元 569 年）"
+  },
+  "note": "北齐后主年号。"
+}

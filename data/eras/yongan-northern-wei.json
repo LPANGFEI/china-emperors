@@ -1,0 +1,19 @@
+{
+  "id": "yongan-northern-wei",
+  "name": "永安",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["xiaozhuang-di"],
+  "start": {
+    "year_ce": 528,
+    "month": null,
+    "day": null,
+    "display": "公元 528 年"
+  },
+  "end": {
+    "year_ce": 530,
+    "month": null,
+    "day": null,
+    "display": "公元 530 年"
+  },
+  "note": "孝庄帝年号；永安三年诛尔朱荣，旋为尔朱兆所害。"
+}

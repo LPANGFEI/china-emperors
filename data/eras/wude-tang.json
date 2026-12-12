@@ -1,0 +1,19 @@
+{
+  "id": "wude-tang",
+  "name": "武德",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-gaozu"],
+  "start": {
+    "year_ce": 618,
+    "month": null,
+    "day": null,
+    "display": "武德元年（公元 618 年）"
+  },
+  "end": {
+    "year_ce": 626,
+    "month": null,
+    "day": null,
+    "display": "武德末年（公元 626 年）"
+  },
+  "note": "唐高祖年号。"
+}

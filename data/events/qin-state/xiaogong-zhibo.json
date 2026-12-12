@@ -1,0 +1,83 @@
+{
+  "id": "xiaogong-zhibo",
+  "regime_id": "qin-state",
+  "title": "天子致伯",
+  "type": "other",
+  "date": {
+    "year_ce": -343,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "秦孝公十九年（公元前 343 年）"
+  },
+  "end_date": {
+    "year_ce": -342,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "秦孝公二十年（公元前 342 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "qin-xiaogong",
+    "participants": []
+  },
+  "summary": "周天子致伯于秦，诸侯毕贺；秦使公子少官率师会诸侯于逢泽，朝天子。",
+  "claims": [
+    {
+      "claim_text": "周天子致伯于秦，诸侯毕贺；秦使公子少官率师会诸侯于逢泽，朝天子。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷五·秦本纪",
+          "quote": "十九年，天子致伯。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷五·秦本纪",
+          "quote": "二十年，诸侯毕贺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷五·秦本纪",
+      "quote": "十九年，天子致伯。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷五·秦本纪",
+      "quote": "二十年，诸侯毕贺。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

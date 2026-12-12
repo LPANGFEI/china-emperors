@@ -1,0 +1,58 @@
+{
+  "id": "tang-gaozong-gaoli",
+  "regime_id": "tang",
+  "title": "破高丽，置安东都护府",
+  "type": "battle",
+  "date": {
+    "year_ce": 668,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "总章元年（公元 668 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "tang-gaozong",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "司空李勣破高丽，拔平壤城，擒高藏、男建等；以其地置安东都护府，分置四十二州。",
+  "claims": [
+    {
+      "claim_text": "司空李勣破高丽，拔平壤城，擒高藏、男建等；以其地置安东都护府，分置四十二州。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷五·高宗本纪下",
+          "quote": "九月癸巳，司空、英国公𪟝破高丽，拔平壤城，擒其王高藏及其大臣男建等以归。境内尽降，其城一百七十，户六十九万七千，以其地为安东都护府，分置四十二州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷五·高宗本纪下",
+      "quote": "九月癸巳，司空、英国公𪟝破高丽，拔平壤城，擒其王高藏及其大臣男建等以归。境内尽降，其城一百七十，户六十九万七千，以其地为安东都护府，分置四十二州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

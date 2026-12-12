@@ -1,0 +1,182 @@
+{
+  "id": "zhao-wulingwang",
+  "name": "赵武灵王",
+  "name_en": "King Wuling of Zhao",
+  "sort_name": "赵武灵王",
+  "aliases": ["赵雍", "主父", "武灵王"],
+  "names": {
+    "family": "嬴",
+    "given": "雍",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "赵武灵王",
+    "short": "武灵"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "king",
+  "regime_id": "zhao",
+  "roles": [
+    {
+      "regime_id": "zhao",
+      "title_type": "king",
+      "title": "王",
+      "start": -325,
+      "end": -299,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十三·赵世家",
+          "quote": "武灵王元年，阳文君赵豹相。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "生年无考",
+      "note": "《史记·赵世家》未载生年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四十三·赵世家",
+        "quote": "武灵王元年，阳文君赵豹相。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": -295,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "赵惠文王四年（公元前 295 年）"
+    },
+    "place_id": "shaqiu-zhao",
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四十三·赵世家",
+        "quote": "主父欲出不得，又不得食，探爵鷇而食之，三月餘而饿死沙丘宫。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四十三·赵世家",
+        "quote": "主父欲出不得，又不得食，探爵鷇而食之，三月餘而饿死沙丘宫。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "变法",
+      "value": "胡服骑射，教百姓胡服以备骑战",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十三·赵世家",
+          "quote": "使王绁公子成曰：“寡人胡服，将以朝也，亦欲叔服之。家聽於亲而国聽於君，古今之公行也。子不反亲，臣不逆君，兄弟之通义也。今寡人作教易服而叔不服，吾恐天下议之也。制国有常，利民为本；从政有经，令行为上。明德先论於贱，而行政先信於贵。今胡服之意，非以养欲而乐志也；事有所止而功有所出，事成功立，然後善也。今寡人恐叔之逆从政之经，以辅叔之议。且寡人闻之，事利国者行无邪，因贵戚者名不累，故願慕公叔之义，以成胡服之功。使绁谒之叔，请服焉。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "拓地",
+      "value": "北略中山、西略胡地",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十三·赵世家",
+          "quote": "二十年，王略中山地，至寧葭；西略胡地，至楡中。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "结局",
+      "value": "传位于子后自称主父，沙丘之乱中饿死",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十三·赵世家",
+          "quote": "主父欲出不得，又不得食，探爵鷇而食之，三月餘而饿死沙丘宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["wulingwang-jiwei", "wulingwang-hufu", "wulingwang-zhongshan", "wulingwang-chuanwei", "wulingwang-shaqiu"],
+  "relations": [
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "赵惠文王",
+      "note": "武灵王传国于王子何，是为惠文王。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十三·赵世家",
+          "quote": "二十七年五月戊申，大朝於东宫，传国，立王子何以为王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘武灵王像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "confidence_reason": "《史记·赵世家》为后世正史记载；战国纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["武灵王传国后自称「主父」，仍主军政，卒于沙丘宫之乱。", "赵为嬴姓赵氏，与秦同祖。", "《史记》未载葬地。"]
+}

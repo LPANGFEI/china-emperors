@@ -1,0 +1,30 @@
+{
+  "id": "tongwan-northern-wei",
+  "name": "统万城",
+  "aliases": ["统万"],
+  "modern_name": "陕西省靖边县红墩界镇白城则村",
+  "modern_coords": {
+    "lat": 37.99,
+    "lng": 108.86
+  },
+  "coords": {
+    "lat": 37.99,
+    "lng": 108.86
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "十六国—北魏",
+  "regime_ids": ["northern-wei"],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷四上·世祖纪上",
+      "quote": "乙巳，车驾入城，虏昌群弟及其诸母、姊妹、妻妾、宫人万数，府库珍宝车旗器物不可胜计，擒昌尚书王买、薛超等及司马德宗将毛修之、秦雍人士数千人，获马三十馀万匹，牛羊数千万。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "赫连夏都城；太武帝攻破统万，昌西走上邽。"
+}

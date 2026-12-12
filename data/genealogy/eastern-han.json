@@ -2,7 +2,7 @@
   "id": "eastern-han",
   "regime_id": "eastern-han",
   "title": "东汉",
-  "note": "本朝仅收录光武帝一人；其余帝系待补，非完整世系。",
+  "note": "仅列光武、明帝、献帝三帝，中间帝系与献帝所承待补。",
   "nodes": [
     {
       "id": "guangwu-di",
@@ -12,7 +12,42 @@
       "reign_start": 25,
       "reign_end": 57,
       "note": null
+    },
+    {
+      "id": "han-mingdi",
+      "name": "刘庄",
+      "title": "汉明帝",
+      "person_id": "han-mingdi",
+      "reign_start": 57,
+      "reign_end": 75,
+      "note": null
+    },
+    {
+      "id": "han-xiandi",
+      "name": "刘协",
+      "title": "汉献帝",
+      "person_id": "han-xiandi",
+      "reign_start": 189,
+      "reign_end": 220,
+      "note": "灵帝中子，董卓所立。"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "guangwu-di",
+      "to": "han-mingdi",
+      "type": "father",
+      "note": "父子（明帝为光武第四子）",
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷二·显宗孝明帝纪",
+          "quote": "光武第四子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,58 @@
+{
+  "id": "ruizong-chuanwei",
+  "regime_id": "tang",
+  "title": "传位玄宗，自称太上皇",
+  "type": "other",
+  "date": {
+    "year_ce": 712,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "延和元年（公元 712 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-ruizong",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "睿宗传位于皇太子李隆基，自称太上皇帝，五日一度受朝于太极殿。",
+  "claims": [
+    {
+      "claim_text": "睿宗传位于皇太子李隆基，自称太上皇帝，五日一度受朝于太极殿。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "八月庚子，帝传位于皇太子，自称太上皇帝，五日一度受朝于太极殿，自称曰朕，三品已上除授及大刑狱，并自决之，其处分事称诰、令。皇帝每日受朝于武德殿，自称曰予，三品已下除授及徒罪并令决之，其处分事称制、敕。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷七·中宗睿宗本纪",
+      "quote": "八月庚子，帝传位于皇太子，自称太上皇帝，五日一度受朝于太极殿，自称曰朕，三品已上除授及大刑狱，并自决之，其处分事称诰、令。皇帝每日受朝于武德殿，自称曰予，三品已下除授及徒罪并令决之，其处分事称制、敕。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

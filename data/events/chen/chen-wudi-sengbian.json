@@ -1,0 +1,74 @@
+{
+  "id": "chen-wudi-sengbian",
+  "regime_id": "chen",
+  "title": "袭杀王僧辩",
+  "type": "coup",
+  "date": {
+    "year_ce": 555,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "承圣四年（公元 555 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-chen"],
+  "parties": {
+    "primary_party": "chen-wudi",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "王僧辩纳北齐所送贞阳侯萧渊明为帝，陈霸先自京口举兵袭建康，擒杀王僧辩。",
+  "claims": [
+    {
+      "claim_text": "王僧辩纳北齐所送贞阳侯萧渊明为帝，陈霸先自京口举兵袭建康，擒杀王僧辩。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "陈书",
+          "chapter": "卷一·高祖纪上",
+          "quote": "九月壬寅，高祖召徐度、侯安都、周文育等谋之，仍部列将士，分赏金帛，水陆俱进。是夜发南徐州讨王僧辩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "陈书",
+          "chapter": "卷一·高祖纪上",
+          "quote": "是夜缢僧辩及𬱟。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "陈书",
+      "chapter": "卷一·高祖纪上",
+      "quote": "九月壬寅，高祖召徐度、侯安都、周文育等谋之，仍部列将士，分赏金帛，水陆俱进。是夜发南徐州讨王僧辩。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "陈书",
+      "chapter": "卷一·高祖纪上",
+      "quote": "是夜缢僧辩及𬱟。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《陈书·高祖纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

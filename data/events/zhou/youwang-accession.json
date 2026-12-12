@@ -1,0 +1,57 @@
+{
+  "id": "youwang-accession",
+  "regime_id": "zhou",
+  "title": "即位",
+  "type": "other",
+  "date": {
+    "year_ce": -782,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "周宣王四十六年（公元前 782 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhou-you-wang",
+    "participants": []
+  },
+  "summary": "宣王崩，太子宫𣵀继位，是为幽王。",
+  "claims": [
+    {
+      "claim_text": "宣王崩，太子宫𣵀继位，是为幽王。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "四十六年，宣王崩，子幽王宫𣵀（又作湦）立。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "四十六年，宣王崩，子幽王宫𣵀（又作湦）立。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["「宫𣵀」为点校本用字，校记「又作湦」。"]
+}

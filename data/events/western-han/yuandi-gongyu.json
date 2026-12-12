@@ -1,0 +1,57 @@
+{
+  "id": "yuandi-gongyu",
+  "regime_id": "western-han",
+  "title": "贡禹卒",
+  "type": "other",
+  "date": {
+    "year_ce": -44,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "初元五年（公元前 44 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "han-yuandi",
+    "participants": []
+  },
+  "summary": "御史大夫贡禹卒。",
+  "claims": [
+    {
+      "claim_text": "御史大夫贡禹卒。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷九·元帝纪",
+          "quote": "冬十二月丁未，御史大夫贡禹卒。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷九·元帝纪",
+      "quote": "冬十二月丁未，御史大夫贡禹卒。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

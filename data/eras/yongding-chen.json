@@ -1,0 +1,19 @@
+{
+  "id": "yongding-chen",
+  "name": "永定",
+  "regime_id": "chen",
+  "ruler_ids": ["chen-wudi"],
+  "start": {
+    "year_ce": 557,
+    "month": null,
+    "day": null,
+    "display": "公元 557 年"
+  },
+  "end": {
+    "year_ce": 559,
+    "month": null,
+    "day": null,
+    "display": "公元 559 年"
+  },
+  "note": "陈武帝年号。"
+}

@@ -1,0 +1,159 @@
+{
+  "id": "sun-quan",
+  "name": "孙权",
+  "name_en": "Sun Quan",
+  "sort_name": "孙权",
+  "aliases": ["孙仲谋", "吴大帝", "吴王"],
+  "names": {
+    "family": "孙",
+    "given": "权",
+    "style": "仲谋"
+  },
+  "temple_name": "太祖",
+  "posthumous_name": {
+    "full": "大皇帝",
+    "short": "大"
+  },
+  "regnal_names": ["黄武", "黄龙", "嘉禾", "赤乌", "太元", "神凤"],
+  "honorific": null,
+  "tomb_name": "蒋陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "wu",
+  "roles": [
+    {
+      "regime_id": "wu",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 229,
+      "end": 252,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["huanglong-wu"],
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷四十七·吴书·吴主传",
+          "quote": "黄龙元年春，公卿百司皆劝权正尊号。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B747",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 182,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 182 年（据崩时年七十一推算）",
+      "note": "由「时年七十一」逆推。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "三国志",
+        "chapter": "卷四十七·吴书·吴主传",
+        "quote": "夏四月，权薨，时年七十一，谥曰大皇帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B747",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 252,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "神凤元年四月（公元 252 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "三国志",
+        "chapter": "卷四十七·吴书·吴主传",
+        "quote": "夏四月，权薨，时年七十一，谥曰大皇帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B747",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "jiangling-wu",
+    "sources": [
+      {
+        "work": "三国志",
+        "chapter": "卷四十七·吴书·吴主传",
+        "quote": "秋七月，葬蒋陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B747",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "孙策之弟，字仲谋；策薨后以事授权",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷四十七·吴书·吴主传",
+          "quote": "策薨，以事授权，权哭未及息。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B747",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "立国",
+      "value": "黄龙元年即皇帝位，迁都建业",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷四十七·吴书·吴主传",
+          "quote": "丙申，南郊即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B747",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "quan-tongshi",
+    "bei-chibi",
+    "pi-quan-chenfan",
+    "quan-chengdi",
+    "quan-jianye",
+    "quan-shenfeng",
+    "quan-death"
+  ],
+  "relations": [],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘孙权像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["孙权黄武元年称王建元，黄龙元年称帝；本页 role 以称帝起算。", "生年由崩时年岁逆推。"],
+  "confidence_reason": "《三国志·吴书·吴主传》为后世正史记载；纪年确切"
+}

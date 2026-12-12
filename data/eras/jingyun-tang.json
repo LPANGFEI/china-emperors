@@ -1,0 +1,19 @@
+{
+  "id": "jingyun-tang",
+  "name": "景云",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-ruizong"],
+  "start": {
+    "year_ce": 710,
+    "month": null,
+    "day": null,
+    "display": "景云元年（公元 710 年）"
+  },
+  "end": {
+    "year_ce": 711,
+    "month": null,
+    "day": null,
+    "display": "景云末年（公元 711 年）"
+  },
+  "note": "唐睿宗复位后年号。"
+}

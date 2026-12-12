@@ -2,14 +2,14 @@
   "id": "northern-wei",
   "name": "魏",
   "full_name": "北魏",
-  "sort": 9,
+  "sort": 21,
   "start_year": 386,
   "end_year": 534,
   "status": "active",
   "render": true,
   "color": "#5a6472",
   "capital_ids": ["pingcheng-northern-wei", "luoyang-northern-wei"],
-  "person_ids": ["xiaowen-di"],
+  "person_ids": ["daowu-di", "taiwu-di", "xiaowen-di", "xuanwu-di", "xiaoming-di", "xiaozhuang-di", "xiaowu-di"],
   "description": "鲜卑拓跋氏所建，孝文帝时迁都洛阳并改姓元氏。",
   "sources": [
     {

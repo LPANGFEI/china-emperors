@@ -1,0 +1,74 @@
+{
+  "id": "daowu-canhebei",
+  "regime_id": "northern-wei",
+  "title": "参合陂大破后燕",
+  "type": "battle",
+  "date": {
+    "year_ce": 395,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "登国十年（公元 395 年）"
+  },
+  "end_date": null,
+  "location_ids": ["canhebei-northern-wei"],
+  "parties": {
+    "primary_party": "daowu-di",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "慕容宝烧船夜遁，拓跋珪进军济河，追至参合陂大破之，生擒燕文武将吏数千人。",
+  "claims": [
+    {
+      "claim_text": "慕容宝烧船夜遁，拓跋珪进军济河，追至参合陂大破之，生擒燕文武将吏数千人。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷二·太祖纪",
+          "quote": "冬十月辛未，宝烧船夜遁。\n十一月己卯，帝进军济河。乙酉夕，至参合陂。丙戌，大破之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷二·太祖纪",
+          "quote": "生擒其陈留王绍、鲁阳王倭奴、桂林王道成、济阴公尹国、北地王世子锺葵、安定王世子羊儿以下文武将吏数千人，器甲辎重、军资杂财十馀万计。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷二·太祖纪",
+      "quote": "冬十月辛未，宝烧船夜遁。\n十一月己卯，帝进军济河。乙酉夕，至参合陂。丙戌，大破之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "魏书",
+      "chapter": "卷二·太祖纪",
+      "quote": "生擒其陈留王绍、鲁阳王倭奴、桂林王道成、济阴公尹国、北地王世子锺葵、安定王世子羊儿以下文武将吏数千人，器甲辎重、军资杂财十馀万计。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书·太祖纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

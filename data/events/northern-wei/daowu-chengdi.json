@@ -1,0 +1,58 @@
+{
+  "id": "daowu-chengdi",
+  "regime_id": "northern-wei",
+  "title": "即皇帝位",
+  "type": "other",
+  "date": {
+    "year_ce": 398,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "天兴元年（公元 398 年）"
+  },
+  "end_date": null,
+  "location_ids": ["pingcheng-northern-wei"],
+  "parties": {
+    "primary_party": "daowu-di",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "群臣劝进，拓跋珪三让乃许；十二月临天文殿受玺绶，大赦改年。",
+  "claims": [
+    {
+      "claim_text": "群臣劝进，拓跋珪三让乃许；十二月临天文殿受玺绶，大赦改年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷二·太祖纪",
+          "quote": "十有二月己丑，帝临天文殿，太尉、司徒进玺绶，百官咸称万岁。大赦，改年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷二·太祖纪",
+      "quote": "十有二月己丑，帝临天文殿，太尉、司徒进玺绶，百官咸称万岁。大赦，改年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书·太祖纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

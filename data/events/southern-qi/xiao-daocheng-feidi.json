@@ -1,0 +1,74 @@
+{
+  "id": "xiao-daocheng-feidi",
+  "regime_id": "southern-qi",
+  "title": "废苍梧王，立顺帝",
+  "type": "coup",
+  "date": {
+    "year_ce": 477,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "元徽五年（公元 477 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-nanqi"],
+  "parties": {
+    "primary_party": "xiao-daocheng",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "苍梧王凶暴，左右杨玉夫等弑之；萧道成与袁粲、褚渊等定议，迎立顺帝。",
+  "claims": [
+    {
+      "claim_text": "苍梧王凶暴，左右杨玉夫等弑之；萧道成与袁粲、褚渊等定议，迎立顺帝。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "南齐书",
+          "chapter": "卷一·高帝纪上",
+          "quote": "玉夫与其党陈奉伯等二十五人同谋，于毡屋中取千牛刀杀苍梧王",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "南齐书",
+          "chapter": "卷一·高帝纪上",
+          "quote": "太祖乃下议，备法驾诣东城，迎立顺帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "南齐书",
+      "chapter": "卷一·高帝纪上",
+      "quote": "玉夫与其党陈奉伯等二十五人同谋，于毡屋中取千牛刀杀苍梧王",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "南齐书",
+      "chapter": "卷一·高帝纪上",
+      "quote": "太祖乃下议，备法驾诣东城，迎立顺帝。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《南齐书·高帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

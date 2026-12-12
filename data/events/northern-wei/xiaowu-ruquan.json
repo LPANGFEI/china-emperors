@@ -1,0 +1,58 @@
+{
+  "id": "xiaowu-ruquan",
+  "regime_id": "northern-wei",
+  "title": "入长安，宇文泰奉迎",
+  "type": "other",
+  "date": {
+    "year_ce": 534,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永熙三年（公元 534 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-beizhou"],
+  "parties": {
+    "primary_party": "xiaowu-di",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "宇文泰迎孝武帝于东阳，帝劳之；遂入长安，以雍州公廨为宫，大赦。",
+  "claims": [
+    {
+      "claim_text": "宇文泰迎孝武帝于东阳，帝劳之；遂入长安，以雍州公廨为宫，大赦。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "北史",
+          "chapter": "卷五·孝武帝纪",
+          "quote": "宇文泰迎帝于东阳，帝劳之，将士皆呼万岁。遂入长安。以雍州公廨为宫，大赦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "北史",
+      "chapter": "卷五·孝武帝纪",
+      "quote": "宇文泰迎帝于东阳，帝劳之，将士皆呼万岁。遂入长安。以雍州公廨为宫，大赦。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "yongling-western-wei",
+  "name": "永陵",
+  "aliases": [],
+  "modern_name": "陕西省富平县一带",
+  "modern_coords": {
+    "lat": 34.74,
+    "lng": 109.19
+  },
+  "coords": {
+    "lat": 34.74,
+    "lng": 109.19
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "西魏",
+  "regime_ids": ["western-wei"],
+  "sources": [
+    {
+      "work": "北史",
+      "chapter": "卷五·西魏文帝纪",
+      "quote": "十七年春三月庚戌，帝崩于乾安殿，时年四十五。夏四月庚辰，葬于永陵，上谥曰文皇帝。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "西魏文帝陵。"
+}

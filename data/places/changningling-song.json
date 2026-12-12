@@ -1,0 +1,30 @@
+{
+  "id": "changningling-song",
+  "name": "长宁陵",
+  "aliases": [],
+  "modern_name": "江苏省南京市紫金山一带（位置有争议）",
+  "modern_coords": {
+    "lat": 32.08,
+    "lng": 118.85
+  },
+  "coords": {
+    "lat": 32.08,
+    "lng": 118.85
+  },
+  "precision": "unknown",
+  "kind": "tomb",
+  "period": "南朝·宋",
+  "regime_ids": ["liu-song"],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷五·文帝纪",
+      "quote": "甲子，上崩于含章殿。时年四十七。谥曰景皇帝，庙曰中宗。三月癸巳，葬长宁陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宋文帝陵，确切位置有争议。"
+}

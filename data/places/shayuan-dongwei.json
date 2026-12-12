@@ -1,0 +1,30 @@
+{
+  "id": "shayuan-dongwei",
+  "name": "沙苑",
+  "aliases": ["渭曲"],
+  "modern_name": "陕西省大荔县南一带",
+  "modern_coords": {
+    "lat": 34.65,
+    "lng": 109.85
+  },
+  "coords": {
+    "lat": 34.65,
+    "lng": 109.85
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "西魏—东魏",
+  "regime_ids": ["eastern-wei", "northern-zhou"],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷二·神武帝纪下",
+      "quote": "十月壬辰，神武西讨，自蒲津济，众二十万。周文军于沙苑。神武以地阢厄少却，西人鼓噪而进，军大乱，弃器甲十有八万，神武跨橐驼，候船以归。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "大统三年高欢攻西魏，于沙苑大败；宇文泰军于此。"
+}

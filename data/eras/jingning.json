@@ -1,0 +1,19 @@
+{
+  "id": "jingning",
+  "name": "竟宁",
+  "regime_id": "western-han",
+  "ruler_ids": ["han-yuandi"],
+  "start": {
+    "year_ce": -33,
+    "month": null,
+    "day": null,
+    "display": "公元前 33 年"
+  },
+  "end": {
+    "year_ce": -33,
+    "month": null,
+    "day": null,
+    "display": "公元前 33 年"
+  },
+  "note": "元帝年号，仅一年；昭君出塞在此年。"
+}

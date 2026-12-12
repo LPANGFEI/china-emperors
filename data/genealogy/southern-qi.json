@@ -1,0 +1,44 @@
+{
+  "id": "southern-qi",
+  "regime_id": "southern-qi",
+  "title": "南齐",
+  "note": "仅列高帝、武帝两代；郁林王以下待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "xiao-daocheng",
+      "name": "萧道成",
+      "title": "齐高帝",
+      "person_id": "xiao-daocheng",
+      "reign_start": 479,
+      "reign_end": 482,
+      "note": null
+    },
+    {
+      "id": "xiao-ze",
+      "name": "萧赜",
+      "title": "齐武帝",
+      "person_id": "xiao-ze",
+      "reign_start": 482,
+      "reign_end": 493,
+      "note": "高帝长子。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "xiao-daocheng",
+      "to": "xiao-ze",
+      "type": "father",
+      "note": "父子。",
+      "sources": [
+        {
+          "work": "南齐书",
+          "chapter": "卷三·武帝纪",
+          "quote": "世祖武皇帝讳赜，字宣远，太祖长子也。小讳龙儿。生于建康青溪宅",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

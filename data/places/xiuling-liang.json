@@ -1,0 +1,30 @@
+{
+  "id": "xiuling-liang",
+  "name": "修陵",
+  "aliases": [],
+  "modern_name": "江苏省丹阳市荆林一带",
+  "modern_coords": {
+    "lat": 31.98,
+    "lng": 119.65
+  },
+  "coords": {
+    "lat": 31.98,
+    "lng": 119.65
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "南朝·梁",
+  "regime_ids": ["liang"],
+  "sources": [
+    {
+      "work": "梁书",
+      "chapter": "卷三·武帝纪下",
+      "quote": "乙卯，葬于修陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "梁武帝陵，在今丹阳。"
+}

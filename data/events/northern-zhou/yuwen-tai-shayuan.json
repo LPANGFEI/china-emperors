@@ -1,0 +1,74 @@
+{
+  "id": "yuwen-tai-shayuan",
+  "regime_id": "northern-zhou",
+  "title": "沙苑之战",
+  "type": "battle",
+  "date": {
+    "year_ce": 537,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大统三年（公元 537 年）"
+  },
+  "end_date": null,
+  "location_ids": ["shayuan-dongwei"],
+  "parties": {
+    "primary_party": "yuwen-tai",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "高欢越山渡河来攻，宇文泰据渭曲背水为阵，伏兵芦中，大破东魏军，斩六千馀级，降者二万馀人。",
+  "claims": [
+    {
+      "claim_text": "高欢越山渡河来攻，宇文泰据渭曲背水为阵，伏兵芦中，大破东魏军，斩六千馀级，降者二万馀人。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷二·文帝纪下",
+          "quote": "冬十月壬辰，至沙苑，距齐神武军六十馀里。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷二·文帝纪下",
+          "quote": "申时，齐神武至，望太祖军少，竞驰而进，不为行列，总萃于左军。兵将交，太祖鸣鼓，士皆奋起。于谨等六军与之合战，李弼等率铁骑横击之，绝其军为二队，大破之，斩六千馀级，临阵降者二万馀人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷二·文帝纪下",
+      "quote": "冬十月壬辰，至沙苑，距齐神武军六十馀里。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "周书",
+      "chapter": "卷二·文帝纪下",
+      "quote": "申时，齐神武至，望太祖军少，竞驰而进，不为行列，总萃于左军。兵将交，太祖鸣鼓，士皆奋起。于谨等六军与之合战，李弼等率铁骑横击之，绝其军为二队，大破之，斩六千馀级，临阵降者二万馀人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《周书·文帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -8,10 +8,10 @@
       "id": "li-yuan",
       "name": "李渊",
       "title": "唐高祖",
-      "person_id": null,
+      "person_id": "tang-gaozu",
       "reign_start": 618,
       "reign_end": 626,
-      "note": "衔接人物，未单独立传。"
+      "note": null
     },
     {
       "id": "li-shimin",
@@ -26,10 +26,10 @@
       "id": "li-zhi",
       "name": "李治",
       "title": "唐高宗",
-      "person_id": null,
+      "person_id": "tang-gaozong",
       "reign_start": 649,
       "reign_end": 683,
-      "note": "衔接人物，未单独立传。"
+      "note": null
     },
     {
       "id": "wu-zetian",
@@ -44,19 +44,19 @@
       "id": "li-xian",
       "name": "李显",
       "title": "唐中宗",
-      "person_id": null,
+      "person_id": "tang-zhongzong",
       "reign_start": 683,
       "reign_end": 710,
-      "note": "嗣圣元年一度被废，神龙元年复位。"
+      "note": "两度在位（683—684、705—710）；嗣圣元年被废为庐陵王。"
     },
     {
       "id": "li-dan",
       "name": "李旦",
       "title": "唐睿宗",
-      "person_id": null,
+      "person_id": "tang-ruizong",
       "reign_start": 684,
       "reign_end": 712,
-      "note": "武后临朝时曾立为帝，唐隆元年复位。"
+      "note": "两度在位（684—690、710—712）。"
     },
     {
       "id": "li-longji",
@@ -272,6 +272,38 @@
           "chapter": "卷六·则天皇后本纪",
           "quote": "九月九日壬午，革唐命，改国号为周。改元为天授，大赦天下，赐酺七日。乙酉，加尊号曰圣神皇帝，降皇帝为皇嗣。",
           "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "wu-zetian",
+      "to": "li-xian",
+      "type": "mother",
+      "note": "武则天为中宗生母。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "中宗大和圣昭孝皇帝讳显，高宗第七子，母曰则天顺圣皇后。显庆元年十一月乙丑，生于长安。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "wu-zetian",
+      "to": "li-dan",
+      "type": "mother",
+      "note": "武则天为睿宗生母。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "睿宗玄真大圣大兴孝皇帝，讳旦，高宗第八子，中宗母弟。龙朔二年六月己未，生于长安。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }

@@ -4,9 +4,16 @@
   "name_en": "Cao Cao",
   "sort_name": "曹操",
   "aliases": ["曹孟德", "阿瞒", "魏武帝", "魏武王"],
-  "names": { "family": "曹", "given": "操", "style": "孟德" },
+  "names": {
+    "family": "曹",
+    "given": "操",
+    "style": "孟德"
+  },
   "temple_name": "太祖",
-  "posthumous_name": { "full": "武皇帝", "short": "魏武帝" },
+  "posthumous_name": {
+    "full": "武皇帝",
+    "short": "魏武帝"
+  },
   "regnal_names": [],
   "honorific": null,
   "tomb_name": "高陵",
@@ -185,7 +192,16 @@
       ]
     }
   ],
-  "events": ["cao-juxiaolian", "cao-qibing", "cao-ying-tianzi", "cao-guandu", "cao-wei-wang", "cao-death"],
+  "events": [
+    "cao-juxiaolian",
+    "cao-qibing",
+    "cao-ying-tianzi",
+    "cao-guandu",
+    "cao-wei-wang",
+    "cao-death",
+    "bei-chibi",
+    "xiandi-xudu"
+  ],
   "relations": [
     {
       "type": "father",

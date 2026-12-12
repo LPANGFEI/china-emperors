@@ -1,0 +1,30 @@
+{
+  "id": "heshang-chu",
+  "name": "河上",
+  "aliases": [],
+  "modern_name": "河南省郑州市荥阳市一带（黄河南岸）",
+  "modern_coords": {
+    "lat": 34.82,
+    "lng": 113.43
+  },
+  "coords": {
+    "lat": 34.82,
+    "lng": 113.43
+  },
+  "precision": "unknown",
+  "kind": "event",
+  "period": "春秋",
+  "regime_ids": ["chu"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十·楚世家",
+      "quote": "夏六月，晋救郑，与楚战，大败晋师河上，遂至衡雍而归。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7040",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "《楚世家》但称「河上」，具体地点不详；《左传》以邲之战系此役，今地不可确指。"
+}

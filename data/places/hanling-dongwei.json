@@ -1,0 +1,30 @@
+{
+  "id": "hanling-dongwei",
+  "name": "韩陵",
+  "aliases": ["韩陵山"],
+  "modern_name": "河南省安阳市东北一带",
+  "modern_coords": {
+    "lat": 36.13,
+    "lng": 114.4
+  },
+  "coords": {
+    "lat": 36.13,
+    "lng": 114.4
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "北魏—东魏",
+  "regime_ids": ["northern-wei", "eastern-wei"],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷一·神武帝纪上",
+      "quote": "乃于韩陵为圆阵，连牛驴以塞归道，于是将士皆有死志，四面赴击之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "高欢结圆阵大破尔朱氏联军处；战在 532 年，时尚无东魏。"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "yue",
+  "name": "越",
+  "full_name": "越国",
+  "sort": 7,
+  "start_year": null,
+  "end_year": -306,
+  "status": "active",
+  "render": true,
+  "color": "#4f6b62",
+  "capital_ids": ["kuaiji-yue"],
+  "person_ids": ["yue-goujian"],
+  "description": "姒姓诸侯国，都会稽；勾践灭吴后北上会盟，号称霸王。建国年代无考，亡国年代取通行约数。",
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十一·越王句践世家",
+      "quote": "越王句践，其先禹之苗裔，而夏后帝少康之庶子也。封於会稽，以奉守禹之祀。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["建国年代无考，start_year 留空；end_year 取楚灭越通行约数（前 306）。"]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "chibi-jingzhou",
+  "name": "赤壁",
+  "aliases": [],
+  "modern_name": "湖北省咸宁市赤壁市一带",
+  "modern_coords": {
+    "lat": 29.72,
+    "lng": 113.93
+  },
+  "coords": {
+    "lat": 29.72,
+    "lng": 113.93
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "东汉末",
+  "regime_ids": ["wei", "shu-han", "wu"],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷三十二·蜀书·先主传",
+      "quote": "与曹公战于赤壁，大破之，焚其舟船。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B732",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "孙刘联军破曹处；具体江段学界有异说，取通行定位。"
+}

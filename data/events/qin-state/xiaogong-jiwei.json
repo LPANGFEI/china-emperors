@@ -1,0 +1,74 @@
+{
+  "id": "xiaogong-jiwei",
+  "regime_id": "qin-state",
+  "title": "即位",
+  "type": "other",
+  "date": {
+    "year_ce": -361,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "秦孝公元年（公元前 361 年）",
+    "note": "献公二十四年卒，孝公立。"
+  },
+  "end_date": null,
+  "location_ids": ["liyang-qin"],
+  "parties": {
+    "primary_party": "qin-xiaogong",
+    "participants": []
+  },
+  "summary": "献公卒，子孝公立，年二十一；时河山以东六强国并立，秦僻在雍州，不与中国诸侯会盟。",
+  "claims": [
+    {
+      "claim_text": "献公卒，子孝公立，年二十一；时河山以东六强国并立，秦僻在雍州，不与中国诸侯会盟。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷五·秦本纪",
+          "quote": "二十四年，献公卒，子孝公立，年已二十一岁矣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷五·秦本纪",
+          "quote": "孝公元年，河山以东彊国六，与齐威、楚宣、魏惠、燕悼、韩哀、赵成侯并。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷五·秦本纪",
+      "quote": "二十四年，献公卒，子孝公立，年已二十一岁矣。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷五·秦本纪",
+      "quote": "孝公元年，河山以东彊国六，与齐威、楚宣、魏惠、燕悼、韩哀、赵成侯并。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

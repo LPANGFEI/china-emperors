@@ -1,0 +1,74 @@
+{
+  "id": "gao-yang-beng",
+  "regime_id": "northern-qi",
+  "title": "文宣帝暴崩",
+  "type": "other",
+  "date": {
+    "year_ce": 559,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "天保十年（公元 559 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jinyang-bei"],
+  "parties": {
+    "primary_party": "gao-yang",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "高洋暴崩于晋阳宫德阳堂，时年三十一；葬武宁陵，谥文宣皇帝，庙号初为威宗，后改显祖。",
+  "claims": [
+    {
+      "claim_text": "高洋暴崩于晋阳宫德阳堂，时年三十一；葬武宁陵，谥文宣皇帝，庙号初为威宗，后改显祖。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "冬十月甲午，帝暴崩于晋阳宫德阳堂，时年三十一。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "乾明元年二月丙申，葬于武宁陵，谥曰文宣皇帝，庙号威宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷四·文宣帝纪",
+      "quote": "冬十月甲午，帝暴崩于晋阳宫德阳堂，时年三十一。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "北齐书",
+      "chapter": "卷四·文宣帝纪",
+      "quote": "乾明元年二月丙申，葬于武宁陵，谥曰文宣皇帝，庙号威宗。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《北齐书·文宣帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,219 @@
+{
+  "aliases": ["拓跋珪", "涉珪"],
+  "names": {
+    "family": "拓跋",
+    "given": "珪",
+    "style": null
+  },
+  "temple_name": "太祖",
+  "posthumous_name": {
+    "full": "道武皇帝",
+    "short": "道武"
+  },
+  "regnal_names": ["登国", "皇始", "天兴", "天赐"],
+  "honorific": null,
+  "tomb_name": "金陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "northern-wei",
+      "title_type": "king",
+      "title": "魏王",
+      "start": 386,
+      "end": 398,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["dengguo-northern-wei"],
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷二·太祖纪",
+          "quote": "夏四月，改称魏王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "regime_id": "northern-wei",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 398,
+      "end": 409,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["tianxing-northern-wei"],
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷二·太祖纪",
+          "quote": "十有二月己丑，帝临天文殿，太尉、司徒进玺绶，百官咸称万岁。大赦，改年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "拓跋寔（献明帝）",
+      "note": "道武帝之父，追尊献明皇帝。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷二·太祖纪",
+          "quote": "太祖道武皇帝，讳珪，昭成皇帝之嫡孙，献明皇帝之子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "拓跋嗣（北魏明元帝）",
+      "note": "道武帝长子，登国七年生。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷二·太祖纪",
+          "quote": "是岁，皇子嗣生。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["初谥宣武皇帝，泰常五年改谥道武。"],
+  "id": "daowu-di",
+  "name": "北魏道武帝",
+  "name_en": "Emperor Daowu of Northern Wei",
+  "sort_name": "北魏道武帝",
+  "regime_id": "northern-wei",
+  "birth": {
+    "date": {
+      "year_ce": 371,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "建国三十四年（公元 371 年）"
+    },
+    "place_id": "canhebei-northern-wei",
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷二·太祖纪",
+        "quote": "以建国三十四年七月七日，生太祖于参合陂北",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 409,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "天赐六年（公元 409 年）"
+    },
+    "place_id": "pingcheng-northern-wei",
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷二·太祖纪",
+        "quote": "冬十月戊辰，帝崩于天安殿，时年三十九。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "jinling-northern-wei",
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷二·太祖纪",
+        "quote": "永兴二年九月甲寅，上谥宣武皇帝，葬于盛乐金陵，庙号太祖。泰常五年，改谥曰道武。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "昭成帝嫡孙、献明帝之子，生于参合陂北；六岁昭成崩，辗转独孤部、贺兰部。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷二·太祖纪",
+          "quote": "太祖道武皇帝，讳珪，昭成皇帝之嫡孙，献明皇帝之子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷二·太祖纪",
+          "quote": "以建国三十四年七月七日，生太祖于参合陂北",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "复代国、改称魏王，参合陂破后燕，迁都平城称帝；给新民耕牛、计口受田，奠定北魏基业。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷二·太祖纪",
+          "quote": "秋七月，迁都平城，始营宫室，建宗庙，立社稷。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷二·太祖纪",
+          "quote": "诏给内徙新民耕牛，计口受田。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["daowu-fuguo", "daowu-canhebei", "daowu-pingcheng", "daowu-chengdi", "daowu-shoutian", "daowu-death"],
+  "image_note": "无同时代画像传世；后世拓跋珪像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《魏书·太祖纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

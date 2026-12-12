@@ -1,0 +1,19 @@
+{
+  "id": "yongxi-northern-wei",
+  "name": "永熙",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["xiaowu-di"],
+  "start": {
+    "year_ce": 532,
+    "month": null,
+    "day": null,
+    "display": "永熙元年（公元 532 年）"
+  },
+  "end": {
+    "year_ce": 534,
+    "month": null,
+    "day": null,
+    "display": "永熙末年（公元 534 年）"
+  },
+  "note": "北魏孝武帝年号；永熙三年帝西奔关中。"
+}

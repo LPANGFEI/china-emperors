@@ -1,0 +1,58 @@
+{
+  "id": "zhongzong-chongjun",
+  "regime_id": "tang",
+  "title": "太子重俊起兵诛武三思",
+  "type": "coup",
+  "date": {
+    "year_ce": 707,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "景龙元年（公元 707 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-zhongzong",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "皇太子重俊与羽林将军李多祚等率兵诛武三思、武崇训，引兵入肃章门；中宗登玄武楼谕之，众散，重俊为部下所杀。",
+  "claims": [
+    {
+      "claim_text": "皇太子重俊与羽林将军李多祚等率兵诛武三思、武崇训，引兵入肃章门；中宗登玄武楼谕之，众散，重俊为部下所杀。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "秋七月庚子，皇太子重俊与羽林将军李多祚等，率羽林千骑兵三百馀人，诛武三思、武崇训，遂引兵自肃章门斩关而入。帝惶遽登玄武楼，重俊引兵至下，上自临轩谕之，众遂散去，杀李多祚。重俊出奔至鄠县，为部下所杀。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷七·中宗睿宗本纪",
+      "quote": "秋七月庚子，皇太子重俊与羽林将军李多祚等，率羽林千骑兵三百馀人，诛武三思、武崇训，遂引兵自肃章门斩关而入。帝惶遽登玄武楼，重俊引兵至下，上自临轩谕之，众遂散去，杀李多祚。重俊出奔至鄠县，为部下所杀。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

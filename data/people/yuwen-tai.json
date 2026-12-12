@@ -1,0 +1,235 @@
+{
+  "aliases": ["宇文泰", "黑獭"],
+  "names": {
+    "family": "宇文",
+    "given": "泰",
+    "style": "黑獭"
+  },
+  "temple_name": "太祖",
+  "posthumous_name": {
+    "full": "文皇帝",
+    "short": "文"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": "成陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "northern-zhou",
+      "title_type": "emperor",
+      "title": "文皇帝（追尊）",
+      "start": 534,
+      "end": 556,
+      "posthumous": true,
+      "reigned": false,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷二·文帝纪下",
+          "quote": "冬十月乙亥，崩于云阳宫，还长安发丧。时年五十二。甲申，葬于成陵，谥曰文公。孝闵帝受禅，追尊为文王，庙曰太祖。武成元年，追尊为文皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷一·文帝纪上",
+          "quote": "仍加授大将军、雍州刺史，兼尚书令，进封略阳郡公",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "宇文肱（德皇帝）",
+      "note": "宇文泰之父，追尊德皇帝。",
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷一·文帝纪上",
+          "quote": "太祖，德皇帝之少子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "yuwen-yong",
+      "person_name": "北周武帝",
+      "note": "宇文邕为宇文泰第四子。",
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷五·武帝纪上",
+          "quote": "高祖武皇帝讳邕，字祢罗突，太祖第四子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "yuwen-jue",
+      "person_name": "宇文觉（北周孝闵帝）",
+      "note": "宇文泰第三子，受西魏禅建北周。",
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷三·孝闵帝纪",
+          "quote": "孝闵皇帝讳觉，字陁罗尼，太祖第三子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": [
+    "生前为西魏权臣、略阳郡公；北周追尊文王，武成元年追尊文皇帝。",
+    "追尊角色起讫取生前总揽西魏军政之任期（534 年奉帝都长安、进封略阳郡公），非在位年。"
+  ],
+  "id": "yuwen-tai",
+  "name": "北周文帝",
+  "name_en": "Yuwen Tai",
+  "sort_name": "北周文帝",
+  "regime_id": "northern-zhou",
+  "birth": {
+    "date": {
+      "year_ce": 507,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 507 年（通行系年）",
+      "note": "《周书》载卒年五十二，逆推约 505；《北史·周本纪上》作「时年五十」，强独乐文帝庙造象碑亦称「春秋五十」，逆推约 507，本志从 507。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "周书",
+        "chapter": "卷二·文帝纪下",
+        "quote": "冬十月乙亥，崩于云阳宫，还长安发丧。时年五十二。甲申，葬于成陵，谥曰文公。孝闵帝受禅，追尊为文王，庙曰太祖。武成元年，追尊为文皇帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 556,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "恭帝三年（公元 556 年）"
+    },
+    "place_id": "yunyang-beizhou",
+    "sources": [
+      {
+        "work": "周书",
+        "chapter": "卷二·文帝纪下",
+        "quote": "冬十月乙亥，崩于云阳宫，还长安发丧。时年五十二。甲申，葬于成陵，谥曰文公。孝闵帝受禅，追尊为文王，庙曰太祖。武成元年，追尊为文皇帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "chengling-beizhou",
+    "sources": [
+      {
+        "work": "周书",
+        "chapter": "卷二·文帝纪下",
+        "quote": "冬十月乙亥，崩于云阳宫，还长安发丧。时年五十二。甲申，葬于成陵，谥曰文公。孝闵帝受禅，追尊为文王，庙曰太祖。武成元年，追尊为文皇帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "代武川人，德皇帝宇文肱少子；贺拔岳被害后，被诸将推为关陇之主。",
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷一·文帝纪上",
+          "quote": "太祖文皇帝姓宇文氏，讳泰，字黑獭，代武川人也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷一·文帝纪上",
+          "quote": "太祖，德皇帝之少子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "知人善任，从谏如流，崇尚儒术；沙苑释俘用之，河桥得其死力；性朴素，不尚虚饰。",
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷二·文帝纪下",
+          "quote": "太祖知人善任使，从谏如流，崇尚儒术，明达政事",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷二·文帝纪下",
+          "quote": "性好朴素，不尚虚饰，恒以反风俗，复古始为心。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "yuwen-tai-taoyue",
+    "yuwen-tai-fengying",
+    "yuwen-tai-shayuan",
+    "yuwen-tai-heqiao",
+    "yuwen-tai-mangshan",
+    "yuwen-tai-liuguan",
+    "yuwen-tai-death"
+  ],
+  "image_note": "无同时代画像传世；后世宇文泰像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《周书·文帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

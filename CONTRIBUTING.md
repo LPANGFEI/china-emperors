@@ -14,7 +14,8 @@
 2. 填 `confidence`（high / medium / low）与 `confidence_reason`
 3. 填 `review_status`、`verified_by`、`verified_date`
 4. 找不到原文的内容只能进 `further_reading`，不许写成事实
-5. `npm run validate` 与 `npm run format:check` 必须通过
+5. 跨政权事件按 `primary_party` 存放，不复制；参与方写入 `parties.participants[]`，并在其人物 `events` 中列入该事件
+6. `npm run validate` 与 `npm run format:check` 必须通过
 
 ### 审校字段的硬规则
 
@@ -32,7 +33,7 @@ npm run format:check
 npm run build
 ```
 
-`validate` 会检查 JSON Schema、taxonomy 枚举、跨文件引用、日期精度、年号引用、图片文件哈希与尺寸，以及覆盖度（当前 26 人，每人 ≥5 条事件、100% 带引文、图片或“无可靠画像”说明）。
+`validate` 会检查 JSON Schema、taxonomy 枚举、跨文件引用、日期精度、年号引用、图片文件哈希与尺寸，以及覆盖度（所有已收录人物均须：本纪事件 ≥5 条、100% 带引文、有地点、图片或“无可靠画像”说明、出现在世系图中）。
 
 ## 图片与地图
 

@@ -1,0 +1,19 @@
+{
+  "id": "jianan",
+  "name": "建安",
+  "regime_id": "eastern-han",
+  "ruler_ids": ["han-xiandi"],
+  "start": {
+    "year_ce": 196,
+    "month": null,
+    "day": null,
+    "display": "公元 196 年"
+  },
+  "end": {
+    "year_ce": 220,
+    "month": null,
+    "day": null,
+    "display": "公元 220 年"
+  },
+  "note": "献帝年号；延康元年（220）禅魏。"
+}

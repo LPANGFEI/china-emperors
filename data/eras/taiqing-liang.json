@@ -1,0 +1,19 @@
+{
+  "id": "taiqing-liang",
+  "name": "太清",
+  "regime_id": "liang",
+  "ruler_ids": ["xiao-yan"],
+  "start": {
+    "year_ce": 547,
+    "month": null,
+    "day": null,
+    "display": "公元 547 年"
+  },
+  "end": {
+    "year_ce": 549,
+    "month": null,
+    "day": null,
+    "display": "公元 549 年"
+  },
+  "note": "梁武帝最后年号；太清三年台城陷，武帝崩。"
+}

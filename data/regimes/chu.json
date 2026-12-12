@@ -1,0 +1,25 @@
+{
+  "id": "chu",
+  "name": "楚",
+  "full_name": "楚国",
+  "sort": 4,
+  "start_year": -1042,
+  "end_year": -223,
+  "status": "active",
+  "render": true,
+  "color": "#5d6b4a",
+  "capital_ids": ["ying-chu"],
+  "person_ids": ["chu-zhuangwang"],
+  "description": "芈姓熊氏诸侯国，始都郢，春秋时庄王称霸，战国末为秦所灭。年代取通行约数。",
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十·楚世家",
+      "quote": "子文王熊赀立，始都郢。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7040",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["受封年代取周成王封熊绎通行约数（约前 1042）；部族立国另有更早异说，不取。"]
+}

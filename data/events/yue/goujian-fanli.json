@@ -1,0 +1,58 @@
+{
+  "id": "goujian-fanli",
+  "regime_id": "yue",
+  "title": "范蠡去越",
+  "type": "other",
+  "date": {
+    "year_ce": -472,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "灭吴之后（约公元前 472 年）",
+    "note": "《史记》未系年。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "yue-goujian",
+    "participants": []
+  },
+  "summary": "范蠡去越，自齐遗书文种：蜚鸟尽，良弓藏；狡兔死，走狗烹。",
+  "claims": [
+    {
+      "claim_text": "范蠡去越，自齐遗书文种：蜚鸟尽，良弓藏；狡兔死，走狗烹。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十一·越王句践世家",
+          "quote": "范蠡遂去，自齐遗大夫種书曰：“蜚鸟尽，良弓藏；狡兔死，走狗烹。越王为人长颈鸟喙，可与共患难，不可与共乐。子何不去？”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十一·越王句践世家",
+      "quote": "范蠡遂去，自齐遗大夫種书曰：“蜚鸟尽，良弓藏；狡兔死，走狗烹。越王为人长颈鸟喙，可与共患难，不可与共乐。子何不去？”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

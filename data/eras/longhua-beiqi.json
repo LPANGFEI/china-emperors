@@ -1,0 +1,19 @@
+{
+  "id": "longhua-beiqi",
+  "name": "隆化",
+  "regime_id": "northern-qi",
+  "ruler_ids": ["gao-wei"],
+  "start": {
+    "year_ce": 576,
+    "month": null,
+    "day": null,
+    "display": "隆化元年（公元 576 年）"
+  },
+  "end": {
+    "year_ce": 576,
+    "month": null,
+    "day": null,
+    "display": "隆化末年（公元 576 年）"
+  },
+  "note": "北齐后主末年号，旋即禅位幼主。"
+}

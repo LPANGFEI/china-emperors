@@ -1,0 +1,184 @@
+{
+  "id": "han-jingdi",
+  "name": "汉景帝",
+  "name_en": "Emperor Jing of Han",
+  "sort_name": "汉景帝",
+  "aliases": ["刘启"],
+  "names": {
+    "family": "刘",
+    "given": "启",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "孝景皇帝",
+    "short": "景"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": "阳陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "western-han",
+  "roles": [
+    {
+      "regime_id": "western-han",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": -157,
+      "end": -141,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷十一·孝景本纪",
+          "quote": "孝景皇帝者，孝文之中子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7011",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": -188,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元前 188 年（通行换算）",
+      "note": "《史记》未载生年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷十一·孝景本纪",
+        "quote": "孝景皇帝者，孝文之中子也。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7011",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": -141,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "景帝后三年（公元前 141 年）"
+    },
+    "place_id": "changan-han",
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷十一·孝景本纪",
+        "quote": "甲子，孝景皇帝崩。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7011",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷十一·孝景本纪",
+        "quote": "五年三月，作阳陵、渭桥。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7011",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "汉文帝中子，刘启",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷十一·孝景本纪",
+          "quote": "孝景皇帝者，孝文之中子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7011",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "削藩",
+      "value": "用晁错削藩，吴楚七国反，遣周亚夫平之",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷十一·孝景本纪",
+          "quote": "吴王濞、楚王戊、赵王遂、胶西王卬、济南王辟光、菑川王贤、胶东王雄渠反，发兵西乡。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7011",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["jingdi-jiwei", "jingdi-qiguo", "jingdi-chaocuo", "jingdi-pingluan", "jingdi-lichu", "jingdi-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "han-wendi",
+      "person_name": "汉文帝",
+      "note": "景帝为文帝中子。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷十一·孝景本纪",
+          "quote": "孝景皇帝者，孝文之中子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7011",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "han-wu-di",
+      "person_name": "汉武帝",
+      "note": "立皇子彻为胶东王，后为太子、即位。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷十一·孝景本纪",
+          "quote": "立皇子彻为胶东王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7011",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘汉景帝像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《史记》未载生年，通行作前 188 年。", "《史记》载「作阳陵」「募徙阳陵」，陵址在今咸阳渭城区。"],
+  "confidence_reason": "《史记·孝景本纪》为后世正史记载；纪年确切"
+}

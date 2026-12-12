@@ -1,0 +1,232 @@
+{
+  "aliases": ["后赵高祖", "世龙"],
+  "names": {
+    "family": "石",
+    "given": "勒",
+    "style": "世龙"
+  },
+  "temple_name": "高祖",
+  "posthumous_name": {
+    "full": "明皇帝",
+    "short": "明"
+  },
+  "regnal_names": ["太和", "建平"],
+  "honorific": null,
+  "tomb_name": "高平陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "later-zhao",
+      "title_type": "king",
+      "title": "赵王",
+      "start": 319,
+      "end": 330,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["taihe-houzhao"],
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百五·载记第五·石勒下",
+          "quote": "太兴二年，勒伪称赵王，赦殊死已下",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "regime_id": "later-zhao",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 330,
+      "end": 333,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["jianping-houzhao"],
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百五·载记第五·石勒下",
+          "quote": "勒乃僭即皇帝位，大赦境内，改元曰建平，自襄国都临漳。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "周曷朱（乞冀加）",
+      "note": "石勒之父，为部落小率。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百四·载记第四·石勒上",
+          "quote": "父周曷朱，一名乞冀加，并为部落小率。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7104",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "石弘",
+      "note": "石勒第二子，勒卒后继位，旋为石虎所废。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百五·载记第五·石勒下",
+          "quote": "勒僭位，立为太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": [
+    "生年《晋书》未载，据卒时年六十逆推为约 274 年。",
+    "《晋书》记石勒卒于「咸和七年」，与建平四年（333）不合，此处从通行系年。"
+  ],
+  "id": "shi-le",
+  "name": "石勒",
+  "name_en": "Shi Le",
+  "sort_name": "石勒",
+  "regime_id": "later-zhao",
+  "birth": {
+    "date": {
+      "year_ce": 274,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 274 年（据卒年六十逆推）",
+      "note": "《晋书》未载生年，由「时年六十」逆推。"
+    },
+    "place_id": "wuxiang-houzhao",
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百四·载记第四·石勒上",
+        "quote": "石勒字世龙，初名㔨，上党武乡羯人也。其先匈奴别部羌渠之胄。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7104",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 333,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "建平四年（公元 333 年）",
+      "note": "《晋书》原文作「咸和七年死」；建平四年为公元 333 年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百五·载记第五·石勒下",
+        "quote": "以咸和七年死，时年六十，在位十五年。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "gaopingling-houzhao",
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百五·载记第五·石勒下",
+        "quote": "夜瘗山谷，莫知其所，备文物虚葬，号高平陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "上党武乡羯人，先世为匈奴别部羌渠之胄；少时佣耕行贩，后从汲桑起兵，归刘渊。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百四·载记第四·石勒上",
+          "quote": "石勒字世龙，初名㔨，上党武乡羯人也。其先匈奴别部羌渠之胄。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7104",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百四·载记第四·石勒上",
+          "quote": "父周曷朱，一名乞冀加，并为部落小率。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7104",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "阅实人户、定租调；立太学、亲临考经；虽在军旅，常令儒生读史而听，论古帝王善恶。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百四·载记第四·石勒上",
+          "quote": "勒以幽冀渐平，始下州郡阅实人户，户赀二匹，租二斛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7104",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百五·载记第五·石勒下",
+          "quote": "勒雅好文学，虽在军旅，常令儒生读史书而听之",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "shi-le-qibing",
+    "shi-le-juxiangguo",
+    "shi-le-qinwangjun",
+    "shi-le-chengzhaowang",
+    "shi-le-qinliuyao",
+    "shi-le-chengdi",
+    "shi-le-death"
+  ],
+  "image_note": "无同时代画像传世；后世石勒像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》为后世正史记载；主要纪年可与他卷互证，生年系推算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

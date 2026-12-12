@@ -1,0 +1,74 @@
+{
+  "id": "fu-jian-mieyan",
+  "regime_id": "former-qin",
+  "title": "灭前燕，入邺",
+  "type": "battle",
+  "date": {
+    "year_ce": 370,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太和五年（公元 370 年）"
+  },
+  "end_date": null,
+  "location_ids": ["ye-qianqin"],
+  "parties": {
+    "primary_party": "fu-jian",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "王猛率杨安、张蚝等伐燕，破慕容评于潞川；苻坚亲至邺，城陷，慕容𬀩出奔高阳被执，前燕亡。",
+  "claims": [
+    {
+      "claim_text": "王猛率杨安、张蚝等伐燕，破慕容评于潞川；苻坚亲至邺，城陷，慕容𬀩出奔高阳被执，前燕亡。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十三·载记第十三·苻坚上",
+          "quote": "太和五年，又遣猛率杨安、张蚝、邓羌等十将率步骑六万伐𬀩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百十三·载记第十三·苻坚上",
+          "quote": "坚遂攻邺，陷之。慕容𬀩出奔高阳，坚将郭庆执而送之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百十三·载记第十三·苻坚上",
+      "quote": "太和五年，又遣猛率杨安、张蚝、邓羌等十将率步骑六万伐𬀩。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "晋书",
+      "chapter": "卷一百十三·载记第十三·苻坚上",
+      "quote": "坚遂攻邺，陷之。慕容𬀩出奔高阳，坚将郭庆执而送之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》为后世正史记载；纪年与通鉴互证",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

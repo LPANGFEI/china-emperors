@@ -1,0 +1,58 @@
+{
+  "id": "xiao-ze-juanfu",
+  "regime_id": "southern-qi",
+  "title": "蠲三调、和市便民",
+  "type": "reform",
+  "date": {
+    "year_ce": 487,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永明五年（公元 487 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-nanqi"],
+  "parties": {
+    "primary_party": "xiao-ze",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "齐武帝诏下贫之家蠲三调二年，京师及四方出钱亿万和市米谷丝绵。",
+  "claims": [
+    {
+      "claim_text": "齐武帝诏下贫之家蠲三调二年，京师及四方出钱亿万和市米谷丝绵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "南齐书",
+          "chapter": "卷三·武帝纪",
+          "quote": "凡下贫之家，可蠲三调二年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "南齐书",
+      "chapter": "卷三·武帝纪",
+      "quote": "凡下贫之家，可蠲三调二年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《南齐书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

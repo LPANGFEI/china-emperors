@@ -1,0 +1,90 @@
+{
+  "id": "gao-cheng-ci",
+  "regime_id": "northern-qi",
+  "title": "高澄遇刺",
+  "type": "coup",
+  "date": {
+    "year_ce": 549,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "武定七年（公元 549 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jinyang-bei"],
+  "parties": {
+    "primary_party": "gao-cheng",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "兰京等谋作乱，高澄遇盗而殂，时年二十九；齐受禅后追谥文襄皇帝，庙号世宗，葬峻成陵。",
+  "claims": [
+    {
+      "claim_text": "兰京等谋作乱，高澄遇盗而殂，时年二十九；齐受禅后追谥文襄皇帝，庙号世宗，葬峻成陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷三·文襄帝纪",
+          "quote": "七月，王还晋阳。辛卯，王遇盗而殂，时年二十九。葬于峻成陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷三·文襄帝纪",
+          "quote": "初，梁将兰钦子京为东魏所虏，王命以配厨。钦请赎之，王不许。京再诉，王使监厨苍头薛丰洛杖之，曰：“更诉当杀尔。”京与其党六人谋作乱。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷三·文襄帝纪",
+          "quote": "齐受禅，追谥为文襄皇帝，庙号世宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷三·文襄帝纪",
+      "quote": "七月，王还晋阳。辛卯，王遇盗而殂，时年二十九。葬于峻成陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "北齐书",
+      "chapter": "卷三·文襄帝纪",
+      "quote": "初，梁将兰钦子京为东魏所虏，王命以配厨。钦请赎之，王不许。京再诉，王使监厨苍头薛丰洛杖之，曰：“更诉当杀尔。”京与其党六人谋作乱。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "北齐书",
+      "chapter": "卷三·文襄帝纪",
+      "quote": "齐受禅，追谥为文襄皇帝，庙号世宗。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《北齐书·文襄帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

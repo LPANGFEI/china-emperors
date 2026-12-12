@@ -1,0 +1,199 @@
+{
+  "id": "da-yu",
+  "name": "大禹",
+  "name_en": "Yu the Great",
+  "sort_name": "大禹",
+  "aliases": ["禹", "夏禹", "伯禹", "文命"],
+  "names": {
+    "family": "姒",
+    "given": "文命",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": null,
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "king",
+  "regime_id": "xia",
+  "roles": [
+    {
+      "regime_id": "xia",
+      "title_type": "king",
+      "title": "夏后",
+      "start": null,
+      "end": null,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷二·夏本纪",
+          "quote": "禹于是遂即天子位，南面朝天下，国号曰夏后，姓姒氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "生年无考",
+      "note": "《史记·夏本纪》未载生年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷二·夏本纪",
+        "quote": "禹之父曰鲧，鲧之父曰帝颛顼，颛顼之父曰昌意，昌意之父曰黄帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "帝禹十年，东巡狩崩于会稽（公元纪年无考）",
+      "note": "夏代纪年无确切数字，仅存《史记》「十年」之文。"
+    },
+    "place_id": "kuaiji-xia",
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷二·夏本纪",
+        "quote": "十年，帝禹东巡狩，至于会稽而崩。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "kuaiji-xia",
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷二·夏本纪",
+        "quote": "或言禹会诸侯江南，计功而崩，因葬焉，命曰会稽。会稽者，会计也。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "黄帝玄孙，鲧之子，姓姒，名文命",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷二·夏本纪",
+          "quote": "夏禹，名曰文命。禹之父曰鲧，鲧之父曰帝颛顼，颛顼之父曰昌意，昌意之父曰黄帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "时代",
+      "value": "proto_historic：有后世系统追述，未获当时文字证实",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷二·夏本纪",
+          "quote": "禹者，黄帝之玄孙而帝颛顼之孙也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "治水",
+      "value": "奉舜命治水，居外十三年，过家门不敢入",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷二·夏本纪",
+          "quote": "禹乃遂与益、后稷奉帝命，命诸侯百姓兴人徒以傅土，行山表木，定高山大川。禹伤先人父鲧功之不成受诛，乃劳身焦思，居外十三年，过家门不敢入。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["dayu-flood", "dayu-thirteen", "dayu-jiuzhou", "dayu-accession", "dayu-kuaiji", "dayu-qi"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "鲧",
+      "note": "禹之父，治水无功被殛。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷二·夏本纪",
+          "quote": "禹之父曰鲧，鲧之父曰帝颛顼，颛顼之父曰昌意，昌意之父曰黄帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "启",
+      "note": "禹之子，继禹即位，是为夏后帝启。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷二·夏本纪",
+          "quote": "夏后帝启，禹之子，其母涂山氏之女也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘禹像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "low",
+  "confidence_reason": "夏属 proto_historic：仅后世系统追述与考古线索，未获当时文字证实",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "夏代绝对年代无定说；事件年份一律不换算，仅照录《史记》纪年原文。",
+    "「家天下」自启继位始，本页作为禹身后事列于事件。"
+  ]
+}

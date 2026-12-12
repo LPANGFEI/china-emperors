@@ -1,0 +1,94 @@
+{
+  "id": "dongzhou",
+  "regime_id": "dongzhou",
+  "title": "东周王室",
+  "note": "仅列幽王、平王、桓王三代，东周其余世系待补。",
+  "nodes": [
+    {
+      "id": "zhou-you-wang",
+      "name": "周幽王",
+      "title": "王",
+      "person_id": "zhou-you-wang",
+      "reign_start": -781,
+      "reign_end": -771,
+      "note": null
+    },
+    {
+      "id": "zhou-ping-wang",
+      "name": "周平王",
+      "title": "王",
+      "person_id": "zhou-ping-wang",
+      "reign_start": -770,
+      "reign_end": -720,
+      "note": null
+    },
+    {
+      "id": "xie-fu",
+      "name": "泄父",
+      "title": null,
+      "person_id": null,
+      "reign_start": null,
+      "reign_end": null,
+      "note": "平王太子，早死，未即位。"
+    },
+    {
+      "id": "zhou-huan-wang",
+      "name": "周桓王",
+      "title": "王",
+      "person_id": null,
+      "reign_start": -719,
+      "reign_end": -697,
+      "note": "平王之孙，泄父之子。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "zhou-you-wang",
+      "to": "zhou-ping-wang",
+      "type": "father",
+      "note": "父子（平王为幽王太子）",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "于是诸侯乃即申侯而共立故幽王太子宜臼，是为平王，以奉周祀。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhou-ping-wang",
+      "to": "xie-fu",
+      "type": "father",
+      "note": "父子（泄父为平王太子）",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "五十一年，平王崩，太子泄父早死，立其子林，是为桓王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "xie-fu",
+      "to": "zhou-huan-wang",
+      "type": "father",
+      "note": "父子（桓王为泄父之子）",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "五十一年，平王崩，太子泄父早死，立其子林，是为桓王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "pingwang-death",
+  "regime_id": "dongzhou",
+  "title": "崩",
+  "type": "other",
+  "date": {
+    "year_ce": -720,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "周平王五十一年（公元前 720 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhou-ping-wang",
+    "participants": []
+  },
+  "summary": "平王崩，太子泄父早死，立其孙林，是为桓王。",
+  "claims": [
+    {
+      "claim_text": "平王崩，太子泄父早死，立其孙林，是为桓王。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "五十一年，平王崩，太子泄父早死，立其子林，是为桓王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "五十一年，平王崩，太子泄父早死，立其子林，是为桓王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

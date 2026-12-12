@@ -1,0 +1,19 @@
+{
+  "id": "jingming-northern-wei",
+  "name": "景明",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["xuanwu-di"],
+  "start": {
+    "year_ce": 500,
+    "month": null,
+    "day": null,
+    "display": "公元 500 年"
+  },
+  "end": {
+    "year_ce": 503,
+    "month": null,
+    "day": null,
+    "display": "公元 503 年"
+  },
+  "note": "宣武帝年号。"
+}

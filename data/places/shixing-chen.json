@@ -1,0 +1,30 @@
+{
+  "id": "shixing-chen",
+  "name": "始兴",
+  "aliases": [],
+  "modern_name": "广东省韶关市一带",
+  "modern_coords": {
+    "lat": 24.81,
+    "lng": 113.6
+  },
+  "coords": {
+    "lat": 24.81,
+    "lng": 113.6
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南朝·梁",
+  "regime_ids": ["chen"],
+  "sources": [
+    {
+      "work": "陈书",
+      "chapter": "卷一·高祖纪上",
+      "quote": "大宝元年正月，高祖发自始兴，次大庾岭。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "陈霸先自始兴起兵，越岭北进。"
+}

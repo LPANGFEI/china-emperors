@@ -1,0 +1,57 @@
+{
+  "id": "youwang-quanrong",
+  "regime_id": "zhou",
+  "title": "犬戎杀幽王",
+  "type": "battle",
+  "date": {
+    "year_ce": -771,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "周幽王十一年（公元前 771 年）"
+  },
+  "end_date": null,
+  "location_ids": ["lishan-zhou"],
+  "parties": {
+    "primary_party": "zhou-you-wang",
+    "participants": []
+  },
+  "summary": "申侯与缯、西夷犬戎攻幽王；幽王举烽火征兵而兵莫至，被杀于骊山下，西周亡。",
+  "claims": [
+    {
+      "claim_text": "申侯与缯、西夷犬戎攻幽王；幽王举烽火征兵而兵莫至，被杀于骊山下，西周亡。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "幽王以虢石父为卿，用事，国人皆怨。石父为人佞巧善谀好利，王用之。又废申后，去太子也。申侯怒，与缯、西夷犬戎攻幽王。幽王举烽火征兵，兵莫至。遂杀幽王骊山下，虏褒姒，尽取周赂而去。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "幽王以虢石父为卿，用事，国人皆怨。石父为人佞巧善谀好利，王用之。又废申后，去太子也。申侯怒，与缯、西夷犬戎攻幽王。幽王举烽火征兵，兵莫至。遂杀幽王骊山下，虏褒姒，尽取周赂而去。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

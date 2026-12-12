@@ -1,0 +1,30 @@
+{
+  "id": "xianling-tang",
+  "name": "献陵",
+  "aliases": [],
+  "modern_name": "陕西省咸阳市三原县一带",
+  "modern_coords": {
+    "lat": 34.75,
+    "lng": 109.05
+  },
+  "coords": {
+    "lat": 34.75,
+    "lng": 109.05
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷一·高祖本纪",
+      "quote": "十月庚寅，葬于献陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "唐高祖陵。"
+}

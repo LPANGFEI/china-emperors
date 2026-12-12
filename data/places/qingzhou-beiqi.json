@@ -1,0 +1,30 @@
+{
+  "id": "qingzhou-beiqi",
+  "name": "青州",
+  "aliases": [],
+  "modern_name": "山东省青州市一带",
+  "modern_coords": {
+    "lat": 36.68,
+    "lng": 118.48
+  },
+  "coords": {
+    "lat": 36.68,
+    "lng": 118.48
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "北齐",
+  "regime_ids": ["northern-qi"],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷八·后主纪",
+      "quote": "为周将尉迟纲所获。送邺，周武帝与抗宾主礼，并太后、幼主、诸王俱送长安，封帝温国公。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "北齐后主被周将尉迟纲执获处。"
+}

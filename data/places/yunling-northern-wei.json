@@ -1,0 +1,30 @@
+{
+  "id": "yunling-northern-wei",
+  "name": "云陵",
+  "aliases": [],
+  "modern_name": "陕西省富平县一带（具体地望待考）",
+  "modern_coords": {
+    "lat": 34.75,
+    "lng": 109.18
+  },
+  "coords": {
+    "lat": 34.75,
+    "lng": 109.18
+  },
+  "precision": "unknown",
+  "kind": "tomb",
+  "period": "北魏",
+  "regime_ids": ["northern-wei"],
+  "sources": [
+    {
+      "work": "北史",
+      "chapter": "卷五·孝武帝纪",
+      "quote": "殡于草堂佛寺。十馀年乃葬云陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "北魏孝武帝陵；《北史》云殡草堂佛寺，后葬云陵。"
+}

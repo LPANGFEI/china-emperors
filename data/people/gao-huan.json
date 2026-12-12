@@ -1,0 +1,275 @@
+{
+  "aliases": ["高欢", "贺六浑"],
+  "names": {
+    "family": "高",
+    "given": "欢",
+    "style": "贺六浑"
+  },
+  "temple_name": "高祖",
+  "posthumous_name": {
+    "full": "神武皇帝",
+    "short": "神武"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": "义平陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "northern-wei",
+      "title_type": "king",
+      "title": "渤海王",
+      "start": 531,
+      "end": 534,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷一·神武帝纪上",
+          "quote": "三月，乃白节闵帝，封神武为渤海王，征使入觐。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "regime_id": "eastern-wei",
+      "title_type": "king",
+      "title": "渤海王",
+      "start": 534,
+      "end": 547,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷一·神武帝纪上",
+          "quote": "三月，乃白节闵帝，封神武为渤海王，征使入觐。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷二·神武帝纪下",
+          "quote": "七月，魏帝躬率大众屯河桥。神武至河北十馀里，再遣口申诚款，魏帝不报。神武乃引军渡河。魏帝问计于群臣，或云南依贺拔胜，或云西就关中，或云守洛口死战。未决。而元斌之与斛斯椿争权不睦，斌之弃椿径还，绐帝云：“神武兵至。”即日，魏帝逊于长安。己酉，神武入洛阳，停于永宁寺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "regime_id": "northern-qi",
+      "title_type": "emperor",
+      "title": "神武皇帝（追尊）",
+      "start": 531,
+      "end": 547,
+      "posthumous": true,
+      "reigned": false,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷二·神武帝纪下",
+          "quote": "天保初，追崇为献武帝，庙号太祖，陵曰义平。天统元年，改谥神武皇帝，庙号高祖。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "高树",
+      "note": "高欢之父。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷一·神武帝纪上",
+          "quote": "谧生皇考树，性通率，不事家业。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "gao-cheng",
+      "person_name": "北齐文襄帝",
+      "note": "高澄为高欢长子。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷三·文襄帝纪",
+          "quote": "世宗文襄皇帝，讳澄，字子惠，神武长子也，母曰娄太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "gao-yang",
+      "person_name": "北齐文宣帝",
+      "note": "高洋为高欢第二子。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "显祖文宣皇帝讳洋，字子进，高祖第二子，世宗之母弟。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": [
+    "高欢生前为东魏渤海王，北齐追尊神武皇帝。",
+    "531 年北魏节闵帝封渤海王，534 年东魏建立后仍之；追尊角色起讫取渤海王任期。"
+  ],
+  "id": "gao-huan",
+  "name": "北齐神武帝",
+  "name_en": "Gao Huan",
+  "sort_name": "北齐神武帝",
+  "regime_id": "northern-qi",
+  "birth": {
+    "date": {
+      "year_ce": 496,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 496 年（据卒年五十二逆推）",
+      "note": "《北齐书》未载生年，由「时年五十二」逆推。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "北齐书",
+        "chapter": "卷二·神武帝纪下",
+        "quote": "是日，崩于晋阳，时年五十二，秘不发丧。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 547,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "武定五年（公元 547 年）"
+    },
+    "place_id": "jinyang-bei",
+    "sources": [
+      {
+        "work": "北齐书",
+        "chapter": "卷二·神武帝纪下",
+        "quote": "是日，崩于晋阳，时年五十二，秘不发丧。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yipingling-beiqi",
+    "sources": [
+      {
+        "work": "北齐书",
+        "chapter": "卷二·神武帝纪下",
+        "quote": "天保初，追崇为献武帝，庙号太祖，陵曰义平。天统元年，改谥神武皇帝，庙号高祖。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "渤海蓚人，世居北边；父高树，高谧之子。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷一·神武帝纪上",
+          "quote": "齐高祖神武皇帝，姓高名欢，字贺六浑，渤海蓚人也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷一·神武帝纪上",
+          "quote": "谧生皇考树，性通率，不事家业。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "起兵信都讨尔朱氏，韩陵大捷；入洛立东魏，专朝政十六年。性深密，统军严整，知人好士。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷一·神武帝纪上",
+          "quote": "乃合战，大败之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷二·神武帝纪下",
+          "quote": "神武性深密高岸，终日俨然，人不能测。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "gao-huan-xindu",
+    "gao-huan-hanling",
+    "gao-huan-ruluo",
+    "gao-huan-shayuan",
+    "gao-huan-mangshan",
+    "gao-huan-yubi",
+    "gao-huan-beng"
+  ],
+  "image_note": "无同时代画像传世；后世高欢像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《北齐书·神武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

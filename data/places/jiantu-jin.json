@@ -1,0 +1,38 @@
+{
+  "id": "jiantu-jin",
+  "name": "践土",
+  "aliases": [],
+  "modern_name": "河南省新乡市原阳县一带",
+  "modern_coords": {
+    "lat": 35.05,
+    "lng": 113.94
+  },
+  "coords": {
+    "lat": 35.05,
+    "lng": 113.94
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "春秋",
+  "regime_ids": ["jin-state"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三十九·晋世家",
+      "quote": "甲午，晋师还至衡雍，作王宫于践土。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷三十九·晋世家",
+      "quote": "壬申，遂率诸侯朝王于践土。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "晋文公献楚俘、会盟诸侯处，今地取通行定位。"
+}

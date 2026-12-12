@@ -1,0 +1,58 @@
+{
+  "id": "yuwen-tai-taoyue",
+  "regime_id": "northern-zhou",
+  "title": "讨侯莫陈悦，定关陇",
+  "type": "battle",
+  "date": {
+    "year_ce": 534,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永熙三年（公元 534 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "yuwen-tai",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "贺拔岳被害，宇文泰被推为主；以侯莫陈悦枉害忠良、不应诏命，命诸军戒严讨之。",
+  "claims": [
+    {
+      "claim_text": "贺拔岳被害，宇文泰被推为主；以侯莫陈悦枉害忠良、不应诏命，命诸军戒严讨之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷一·文帝纪上",
+          "quote": "太祖谓诸将曰：“侯莫陈悦枉害忠良，复不应诏命，此国之大贼，岂可容之！”乃命诸军戒严，将以讨悦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷一·文帝纪上",
+      "quote": "太祖谓诸将曰：“侯莫陈悦枉害忠良，复不应诏命，此国之大贼，岂可容之！”乃命诸军戒严，将以讨悦。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《周书·文帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

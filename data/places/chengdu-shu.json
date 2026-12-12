@@ -1,0 +1,30 @@
+{
+  "id": "chengdu-shu",
+  "name": "成都",
+  "aliases": ["锦官城"],
+  "modern_name": "四川省成都市",
+  "modern_coords": {
+    "lat": 30.66,
+    "lng": 104.06
+  },
+  "coords": {
+    "lat": 30.66,
+    "lng": 104.06
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "三国·蜀汉",
+  "regime_ids": ["shu-han"],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷三十二·蜀书·先主传",
+      "quote": "即皇帝位于成都武担之南。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B732",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "蜀汉都城；武担山在成都郭中。"
+}

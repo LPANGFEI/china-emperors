@@ -1,0 +1,58 @@
+{
+  "id": "xiao-daocheng-jinshe",
+  "regime_id": "southern-qi",
+  "title": "辅政禁奢华",
+  "type": "reform",
+  "date": {
+    "year_ce": 478,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "升明二年（公元 478 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-nanqi"],
+  "parties": {
+    "primary_party": "xiao-daocheng",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "萧道成辅政，罢御府、省二尚方饰玩，并上表禁民间金银锦绣等华伪杂物十七条。",
+  "claims": [
+    {
+      "claim_text": "萧道成辅政，罢御府、省二尚方饰玩，并上表禁民间金银锦绣等华伪杂物十七条。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "南齐书",
+          "chapter": "卷一·高帝纪上",
+          "quote": "太祖辅政，罢御府，省二尚方诸饰玩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "南齐书",
+      "chapter": "卷一·高帝纪上",
+      "quote": "太祖辅政，罢御府，省二尚方诸饰玩。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《南齐书·高帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

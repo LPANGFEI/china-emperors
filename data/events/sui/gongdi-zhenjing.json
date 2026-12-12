@@ -1,0 +1,58 @@
+{
+  "id": "gongdi-zhenjing",
+  "regime_id": "sui",
+  "title": "总留京师，拜太原太守",
+  "type": "other",
+  "date": {
+    "year_ce": 615,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大业十一年（公元 615 年）"
+  },
+  "end_date": null,
+  "location_ids": ["daxing-sui", "jinyang-bei"],
+  "parties": {
+    "primary_party": "yang-you",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "炀帝亲征辽东，令杨侑于京师总留事；大业十一年从幸晋阳，拜太原太守，寻镇京师。",
+  "claims": [
+    {
+      "claim_text": "炀帝亲征辽东，令杨侑于京师总留事；大业十一年从幸晋阳，拜太原太守，寻镇京师。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷五·恭帝纪",
+          "quote": "及炀帝亲征辽东，令于京师总留事。十一年，从幸晋阳，拜太原太守。寻镇京师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷五·恭帝纪",
+      "quote": "及炀帝亲征辽东，令于京师总留事。十一年，从幸晋阳，拜太原太守。寻镇京师。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["总留事在炀帝亲征辽东时，非必大业十一年。"]
+}

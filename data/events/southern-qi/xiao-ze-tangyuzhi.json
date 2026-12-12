@@ -1,0 +1,58 @@
+{
+  "id": "xiao-ze-tangyuzhi",
+  "regime_id": "southern-qi",
+  "title": "唐寓之起义",
+  "type": "battle",
+  "date": {
+    "year_ce": 486,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永明四年（公元 486 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "xiao-ze",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "富阳人唐寓之聚众桐庐，破富阳、钱塘等县，杀东阳太守萧崇之；齐廷遣宿卫兵讨平之。",
+  "claims": [
+    {
+      "claim_text": "富阳人唐寓之聚众桐庐，破富阳、钱塘等县，杀东阳太守萧崇之；齐廷遣宿卫兵讨平之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "南齐书",
+          "chapter": "卷三·武帝纪",
+          "quote": "富阳人唐㝢之反，聚众桐庐，破富阳、钱塘等县，害东阳太守萧崇之。遣宿卫兵出讨，伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "南齐书",
+      "chapter": "卷三·武帝纪",
+      "quote": "富阳人唐㝢之反，聚众桐庐，破富阳、钱塘等县，害东阳太守萧崇之。遣宿卫兵出讨，伏诛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《南齐书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

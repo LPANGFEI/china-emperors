@@ -1,0 +1,30 @@
+{
+  "id": "canhebei-northern-wei",
+  "name": "参合陂",
+  "aliases": [],
+  "modern_name": "内蒙古凉城县一带",
+  "modern_coords": {
+    "lat": 40.53,
+    "lng": 112.5
+  },
+  "coords": {
+    "lat": 40.53,
+    "lng": 112.5
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "北魏",
+  "regime_ids": ["northern-wei"],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷二·太祖纪",
+      "quote": "冬十月辛未，宝烧船夜遁。\n十一月己卯，帝进军济河。乙酉夕，至参合陂。丙戌，大破之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "道武帝生于此地附近；登国十年破后燕慕容宝于此。"
+}

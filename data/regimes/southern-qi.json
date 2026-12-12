@@ -1,0 +1,25 @@
+{
+  "id": "southern-qi",
+  "name": "齐",
+  "full_name": "南齐",
+  "sort": 23,
+  "start_year": 479,
+  "end_year": 502,
+  "status": "active",
+  "render": true,
+  "color": "#5f9a6a",
+  "capital_ids": ["jiankang-nanqi"],
+  "person_ids": ["xiao-daocheng", "xiao-ze"],
+  "description": "萧道成所建，都建康；高帝、武帝两代号称粗安，永明以后宗室内乱，502 年为梁所代。",
+  "sources": [
+    {
+      "work": "南齐书",
+      "chapter": "卷二·高帝纪下",
+      "quote": "建元元年夏四月甲午，上即皇帝位于南郊",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["萧道成受宋禅建齐。", "502 年萧衍受禅，齐亡。"]
+}

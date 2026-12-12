@@ -1,0 +1,73 @@
+{
+  "id": "ershi-suicide",
+  "regime_id": "qin",
+  "title": "望夷宫自杀",
+  "type": "coup",
+  "date": {
+    "year_ce": -207,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "秦二世三年（公元前 207 年）"
+  },
+  "end_date": null,
+  "location_ids": ["wangyi-qin"],
+  "parties": {
+    "primary_party": "qin-er-shi",
+    "participants": []
+  },
+  "summary": "阎乐将吏卒入望夷宫，数二世之罪；二世请为王、为侯皆不许，遂自杀。",
+  "claims": [
+    {
+      "claim_text": "阎乐将吏卒入望夷宫，数二世之罪；二世请为王、为侯皆不许，遂自杀。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "阎乐前即二世数曰：“足下骄恣，诛杀无道，天下共畔足下，足下其自为计。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "二世自杀。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷六·秦始皇本纪",
+      "quote": "阎乐前即二世数曰：“足下骄恣，诛杀无道，天下共畔足下，足下其自为计。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷六·秦始皇本纪",
+      "quote": "二世自杀。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

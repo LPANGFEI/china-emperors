@@ -2,14 +2,14 @@
   "id": "qin",
   "name": "秦",
   "full_name": "秦朝",
-  "sort": 3,
+  "sort": 11,
   "start_year": -221,
   "end_year": -207,
   "status": "active",
   "render": true,
   "color": "#3f3a34",
   "capital_ids": ["xianyang-qin"],
-  "person_ids": ["qin-shi-huang"],
+  "person_ids": ["qin-shi-huang", "qin-er-shi"],
   "description": "中国第一个中央集权的统一王朝，都咸阳。",
   "sources": [
     {

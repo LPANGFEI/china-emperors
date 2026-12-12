@@ -1,0 +1,19 @@
+{
+  "id": "dacheng-beizhou",
+  "name": "大成",
+  "regime_id": "northern-zhou",
+  "ruler_ids": ["yuwen-yun"],
+  "start": {
+    "year_ce": 579,
+    "month": null,
+    "day": null,
+    "display": "大成元年（公元 579 年）"
+  },
+  "end": {
+    "year_ce": 579,
+    "month": null,
+    "day": null,
+    "display": "大成末年（公元 579 年）"
+  },
+  "note": "北周宣帝年号。"
+}

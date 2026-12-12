@@ -1,0 +1,58 @@
+{
+  "id": "gao-cheng-houjing",
+  "regime_id": "northern-qi",
+  "title": "侯景据河南反",
+  "type": "battle",
+  "date": {
+    "year_ce": 547,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "武定五年（公元 547 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "gao-cheng",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "高欢卒后，侯景据河南反，高澄遣司空韩轨率众讨之。",
+  "claims": [
+    {
+      "claim_text": "高欢卒后，侯景据河南反，高澄遣司空韩轨率众讨之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷三·文襄帝纪",
+          "quote": "辛亥，司徒侯景据河南反，颍州刺史司马世云以城应之。景诱执豫州刺史高元成、襄州刺史李密、广州刺史暴显等。遣司空韩轨率众讨之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷三·文襄帝纪",
+      "quote": "辛亥，司徒侯景据河南反，颍州刺史司马世云以城应之。景诱执豫州刺史高元成、襄州刺史李密、广州刺史暴显等。遣司空韩轨率众讨之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《北齐书·文襄帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["侯景据河南，颍州刺史应之；高澄在邺遣韩轨讨景，事不系于邺。"]
+}

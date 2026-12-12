@@ -1,0 +1,58 @@
+{
+  "id": "xiaowu-jieyan",
+  "regime_id": "northern-wei",
+  "title": "内图高欢，下诏戒严",
+  "type": "other",
+  "date": {
+    "year_ce": 534,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永熙三年（公元 534 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-northern-wei"],
+  "parties": {
+    "primary_party": "xiaowu-di",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "孝武帝以斛斯椿等为心膂，军谋朝政咸决于椿；下诏戒严，声言伐梁，实谋北讨高欢。",
+  "claims": [
+    {
+      "claim_text": "孝武帝以斛斯椿等为心膂，军谋朝政咸决于椿；下诏戒严，声言伐梁，实谋北讨高欢。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "北史",
+          "chapter": "卷五·孝武帝纪",
+          "quote": "帝内图高欢，乃以斛斯椿为领军，使与王思政等统之，以为心膂。军谋朝政，咸决于椿。分置督将及河南、关西诸刺史。辛卯，下诏戒严，杨声伐梁，实谋北讨。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "北史",
+      "chapter": "卷五·孝武帝纪",
+      "quote": "帝内图高欢，乃以斛斯椿为领军，使与王思政等统之，以为心膂。军谋朝政，咸决于椿。分置督将及河南、关西诸刺史。辛卯，下诏戒严，杨声伐梁，实谋北讨。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

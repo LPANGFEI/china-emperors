@@ -1,0 +1,18 @@
+{
+  "id": "wu",
+  "regime_id": "wu",
+  "title": "东吴",
+  "note": "本页仅收录孙权一人，世系待补。",
+  "nodes": [
+    {
+      "id": "sun-quan",
+      "name": "孙权",
+      "title": "吴大帝",
+      "person_id": "sun-quan",
+      "reign_start": 229,
+      "reign_end": 252,
+      "note": null
+    }
+  ],
+  "edges": []
+}

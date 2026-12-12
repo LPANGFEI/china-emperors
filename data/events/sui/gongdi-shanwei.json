@@ -1,0 +1,58 @@
+{
+  "id": "gongdi-shanwei",
+  "regime_id": "sui",
+  "title": "禅位大唐",
+  "type": "other",
+  "date": {
+    "year_ce": 618,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "义宁二年（公元 618 年）"
+  },
+  "end_date": null,
+  "location_ids": ["daxing-sui"],
+  "parties": {
+    "primary_party": "yang-you",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "恭帝逊位于大唐，降为酅国公。",
+  "claims": [
+    {
+      "claim_text": "恭帝逊位于大唐，降为酅国公。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷五·恭帝纪",
+          "quote": "是日，上逊位于大唐，以为酅国公。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷五·恭帝纪",
+      "quote": "是日，上逊位于大唐，以为酅国公。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

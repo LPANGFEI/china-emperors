@@ -1,0 +1,19 @@
+{
+  "id": "yanchang-northern-wei",
+  "name": "延昌",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["xuanwu-di"],
+  "start": {
+    "year_ce": 512,
+    "month": null,
+    "day": null,
+    "display": "公元 512 年"
+  },
+  "end": {
+    "year_ce": 515,
+    "month": null,
+    "day": null,
+    "display": "公元 515 年"
+  },
+  "note": "宣武帝最后年号；延昌四年宣武帝崩。"
+}

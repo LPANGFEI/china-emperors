@@ -1,0 +1,73 @@
+{
+  "id": "wendi-jiwei",
+  "regime_id": "western-han",
+  "title": "代王入继",
+  "type": "coup",
+  "date": {
+    "year_ce": -180,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "高后八年（公元前 180 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-han"],
+  "parties": {
+    "primary_party": "han-wendi",
+    "participants": []
+  },
+  "summary": "诸吕欲为乱，大臣共诛之，谋召立代王刘恒；代王西乡让者三，南乡让者再，遂即天子位。",
+  "claims": [
+    {
+      "claim_text": "诸吕欲为乱，大臣共诛之，谋召立代王刘恒；代王西乡让者三，南乡让者再，遂即天子位。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷十·孝文本纪",
+          "quote": "九月，诸吕吕产等欲为乱，以危刘氏，大臣共诛之，谋召立代王，事在吕后语中。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7010",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷十·孝文本纪",
+          "quote": "代王西乡让者三，南乡让者再。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7010",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷十·孝文本纪",
+      "quote": "九月，诸吕吕产等欲为乱，以危刘氏，大臣共诛之，谋召立代王，事在吕后语中。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7010",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷十·孝文本纪",
+      "quote": "代王西乡让者三，南乡让者再。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7010",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

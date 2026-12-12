@@ -1,0 +1,58 @@
+{
+  "id": "tang-gaozong-jiwei",
+  "regime_id": "tang",
+  "title": "即位",
+  "type": "other",
+  "date": {
+    "year_ce": 649,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "贞观二十三年（公元 649 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-gaozong",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "太宗崩，皇太子李治即皇帝位，时年二十二。",
+  "claims": [
+    {
+      "claim_text": "太宗崩，皇太子李治即皇帝位，时年二十二。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷四·高宗本纪上",
+          "quote": "六月甲戌朔，皇太子即皇帝位，时年二十二。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷四·高宗本纪上",
+      "quote": "六月甲戌朔，皇太子即皇帝位，时年二十二。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

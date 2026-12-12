@@ -1,0 +1,58 @@
+{
+  "id": "rui-jieting",
+  "regime_id": "wei",
+  "title": "街亭破蜀军",
+  "type": "battle",
+  "date": {
+    "year_ce": 228,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "taihe-caowei",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "太和二年（公元 228 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jieting-wei"],
+  "parties": {
+    "primary_party": "cao-rui",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "诸葛亮北伐，右将军张郃击之于街亭，大破之。",
+  "claims": [
+    {
+      "claim_text": "诸葛亮北伐，右将军张郃击之于街亭，大破之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷三·魏书·明帝纪",
+          "quote": "右将军张郃击亮于街亭，大破之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷三·魏书·明帝纪",
+      "quote": "右将军张郃击亮于街亭，大破之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B703",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

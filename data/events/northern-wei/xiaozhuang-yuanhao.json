@@ -1,0 +1,58 @@
+{
+  "id": "xiaozhuang-yuanhao",
+  "regime_id": "northern-wei",
+  "title": "元颢入洛，帝北巡",
+  "type": "battle",
+  "date": {
+    "year_ce": 529,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永安二年（公元 529 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-northern-wei"],
+  "parties": {
+    "primary_party": "xiaozhuang-di",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "梁所立魏主元颢入洛，孝庄帝北巡河内，尔朱荣率军南下。",
+  "claims": [
+    {
+      "claim_text": "梁所立魏主元颢入洛，孝庄帝北巡河内，尔朱荣率军南下。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷十·孝庄纪",
+          "quote": "甲戌，车驾北巡，乙亥，幸河内。丙子，元颢入洛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷十·孝庄纪",
+      "quote": "甲戌，车驾北巡，乙亥，幸河内。丙子，元颢入洛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书·孝庄纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

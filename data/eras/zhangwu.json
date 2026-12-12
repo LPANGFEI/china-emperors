@@ -1,0 +1,19 @@
+{
+  "id": "zhangwu",
+  "name": "章武",
+  "regime_id": "shu-han",
+  "ruler_ids": ["liu-bei"],
+  "start": {
+    "year_ce": 221,
+    "month": null,
+    "day": null,
+    "display": "公元 221 年"
+  },
+  "end": {
+    "year_ce": 223,
+    "month": null,
+    "day": null,
+    "display": "公元 223 年"
+  },
+  "note": "先主称帝改元；起讫按通行纪年。"
+}

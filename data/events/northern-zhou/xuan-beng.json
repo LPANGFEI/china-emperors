@@ -1,0 +1,74 @@
+{
+  "id": "xuan-beng",
+  "regime_id": "northern-zhou",
+  "title": "崩，葬定陵",
+  "type": "other",
+  "date": {
+    "year_ce": 580,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大象二年（公元 580 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-beizhou"],
+  "parties": {
+    "primary_party": "yuwen-yun",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "宣帝崩于天德殿，时年二十二，谥宣皇帝；七月葬定陵。",
+  "claims": [
+    {
+      "claim_text": "宣帝崩于天德殿，时年二十二，谥宣皇帝；七月葬定陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷七·宣帝纪",
+          "quote": "是日，帝崩于天德殿。时年二十二，谥曰宣皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷七·宣帝纪",
+          "quote": "七月丙申，葬定陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷七·宣帝纪",
+      "quote": "是日，帝崩于天德殿。时年二十二，谥曰宣皇帝。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "周书",
+      "chapter": "卷七·宣帝纪",
+      "quote": "七月丙申，葬定陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

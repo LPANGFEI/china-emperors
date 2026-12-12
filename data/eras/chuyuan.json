@@ -1,0 +1,19 @@
+{
+  "id": "chuyuan",
+  "name": "初元",
+  "regime_id": "western-han",
+  "ruler_ids": ["han-yuandi"],
+  "start": {
+    "year_ce": -48,
+    "month": null,
+    "day": null,
+    "display": "公元前 48 年"
+  },
+  "end": {
+    "year_ce": -44,
+    "month": null,
+    "day": null,
+    "display": "公元前 44 年"
+  },
+  "note": "元帝年号；起讫按通行纪年。"
+}

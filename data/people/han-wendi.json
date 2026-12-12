@@ -1,0 +1,184 @@
+{
+  "id": "han-wendi",
+  "name": "汉文帝",
+  "name_en": "Emperor Wen of Han",
+  "sort_name": "汉文帝",
+  "aliases": ["刘恒", "代王"],
+  "names": {
+    "family": "刘",
+    "given": "恒",
+    "style": null
+  },
+  "temple_name": "太宗",
+  "posthumous_name": {
+    "full": "孝文皇帝",
+    "short": "文"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": "霸陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "western-han",
+  "roles": [
+    {
+      "regime_id": "western-han",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": -180,
+      "end": -157,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷十·孝文本纪",
+          "quote": "九月，诸吕吕产等欲为乱，以危刘氏，大臣共诛之，谋召立代王，事在吕后语中。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7010",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": -203,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元前 203 年（通行换算）",
+      "note": "《史记》未载生年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷十·孝文本纪",
+        "quote": "孝文皇帝，高祖中子也。高祖十一年春，已破陈豨军，定代地，立为代王，都中都。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7010",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": -157,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "文帝后七年六月（公元前 157 年）"
+    },
+    "place_id": "changan-han",
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷十·孝文本纪",
+        "quote": "后七年六月己亥，帝崩于未央宫。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7010",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷十·孝文本纪",
+        "quote": "治霸陵皆以瓦器，不得以金银铜锡为饰，不治坟，欲为省，毋烦民。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7010",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "汉高祖中子，初封代王，大臣诛诸吕后迎立",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷十·孝文本纪",
+          "quote": "孝文皇帝，高祖中子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7010",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "除肉刑、开籍田，遗诏薄葬，与民休息",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷十·孝文本纪",
+          "quote": "其除肉刑。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7010",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["wendi-jiwei", "wendi-nongben", "wendi-routi", "wendi-yizhao", "wendi-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "han-gaozu",
+      "person_name": "汉高祖",
+      "note": "文帝为高祖中子。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷十·孝文本纪",
+          "quote": "孝文皇帝，高祖中子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7010",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "han-jingdi",
+      "person_name": "汉景帝",
+      "note": "景帝为文帝中子。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷十一·孝景本纪",
+          "quote": "孝景皇帝者，孝文之中子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7011",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘汉文帝像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《史记》未载生年，通行作前 203 年。", "《史记》载「治霸陵皆以瓦器」，陵址在今西安白鹿原。"],
+  "confidence_reason": "《史记·孝文本纪》为后世正史记载；纪年确切"
+}

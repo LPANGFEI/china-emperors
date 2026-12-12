@@ -1,0 +1,44 @@
+{
+  "id": "former-qin",
+  "regime_id": "former-qin",
+  "title": "前秦",
+  "note": "仅列苻生、苻坚两代；苻健、苻丕等帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "fu-sheng",
+      "name": "苻生",
+      "title": "越厉王",
+      "person_id": null,
+      "reign_start": 355,
+      "reign_end": 357,
+      "note": "苻健第三子，为苻坚所弑。"
+    },
+    {
+      "id": "fu-jian",
+      "name": "苻坚",
+      "title": "大秦天王",
+      "person_id": "fu-jian",
+      "reign_start": 357,
+      "reign_end": 385,
+      "note": "杀苻生即位；死后方追谥宣昭皇帝。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "fu-sheng",
+      "to": "fu-jian",
+      "type": "usurped",
+      "note": "苻坚弑苻生而即位。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十三·载记第十三·苻坚上",
+          "quote": "坚遂弑生，以伪位让其兄法。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

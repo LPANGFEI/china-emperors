@@ -1,0 +1,58 @@
+{
+  "id": "song-wendi-xingxue",
+  "regime_id": "liu-song",
+  "title": "幸国子学，策试诸生",
+  "type": "reform",
+  "date": {
+    "year_ce": 446,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "元嘉二十三年（公元 446 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-song"],
+  "parties": {
+    "primary_party": "song-wendi",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "文帝幸国子学，策试诸生五十九人，答问多可采，教授之官并加颁赉。",
+  "claims": [
+    {
+      "claim_text": "文帝幸国子学，策试诸生五十九人，答问多可采，教授之官并加颁赉。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷五·文帝纪",
+          "quote": "九月己卯，车驾幸国子学，策试诸生，答问凡五十九人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷五·文帝纪",
+      "quote": "九月己卯，车驾幸国子学，策试诸生，答问凡五十九人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《宋书·文帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

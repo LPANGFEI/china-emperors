@@ -1,0 +1,94 @@
+{
+  "id": "northern-zhou",
+  "regime_id": "northern-zhou",
+  "title": "北周",
+  "note": "列宇文泰（追尊）、孝闵帝、武帝、宣帝；明帝、静帝待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "yuwen-tai",
+      "name": "宇文泰",
+      "title": "北周文帝（追尊）",
+      "person_id": "yuwen-tai",
+      "reign_start": null,
+      "reign_end": null,
+      "note": "西魏权臣，北周追尊。"
+    },
+    {
+      "id": "yuwen-jue",
+      "name": "宇文觉",
+      "title": "北周孝闵帝",
+      "person_id": "yuwen-jue",
+      "reign_start": 557,
+      "reign_end": 557,
+      "note": "宇文泰第三子。"
+    },
+    {
+      "id": "yuwen-yong",
+      "name": "宇文邕",
+      "title": "北周武帝",
+      "person_id": "yuwen-yong",
+      "reign_start": 560,
+      "reign_end": 578,
+      "note": "宇文泰第四子。"
+    },
+    {
+      "id": "yuwen-yun",
+      "name": "宇文赟",
+      "title": "北周宣帝",
+      "person_id": "yuwen-yun",
+      "reign_start": 578,
+      "reign_end": 579,
+      "note": "武帝长子。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "yuwen-tai",
+      "to": "yuwen-jue",
+      "type": "father",
+      "note": "父子。",
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷三·孝闵帝纪",
+          "quote": "孝闵皇帝讳觉，字陁罗尼，太祖第三子也。母曰元皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "yuwen-tai",
+      "to": "yuwen-yong",
+      "type": "father",
+      "note": "父子。",
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷五·武帝纪上",
+          "quote": "高祖武皇帝讳邕，字祢罗突，太祖第四子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "yuwen-yong",
+      "to": "yuwen-yun",
+      "type": "father",
+      "note": "父子。",
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷七·宣帝纪",
+          "quote": "宣皇帝讳赟，字干伯，高祖长子也。母曰李太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

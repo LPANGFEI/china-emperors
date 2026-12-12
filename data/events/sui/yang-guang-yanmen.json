@@ -1,0 +1,74 @@
+{
+  "id": "yang-guang-yanmen",
+  "regime_id": "sui",
+  "title": "雁门之围",
+  "type": "battle",
+  "date": {
+    "year_ce": 615,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大业十一年（公元 615 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yanmen-sui"],
+  "parties": {
+    "primary_party": "yang-guang",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "突厥始毕可汗率骑数十万谋袭乘舆，炀帝驰幸雁门，突厥围城，官军频战不利；九月解围而去。",
+  "claims": [
+    {
+      "claim_text": "突厥始毕可汗率骑数十万谋袭乘舆，炀帝驰幸雁门，突厥围城，官军频战不利；九月解围而去。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷四·炀帝纪下",
+          "quote": "癸酉，突厥围城，官军频战不利。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "隋书",
+          "chapter": "卷四·炀帝纪下",
+          "quote": "九月甲辰，突厥解围而去。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷四·炀帝纪下",
+      "quote": "癸酉，突厥围城，官军频战不利。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "隋书",
+      "chapter": "卷四·炀帝纪下",
+      "quote": "九月甲辰，突厥解围而去。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《隋书·炀帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

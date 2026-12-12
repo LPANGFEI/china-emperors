@@ -1,0 +1,19 @@
+{
+  "id": "xianheng-tang",
+  "name": "咸亨",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-gaozong"],
+  "start": {
+    "year_ce": 670,
+    "month": null,
+    "day": null,
+    "display": "咸亨元年（公元 670 年）"
+  },
+  "end": {
+    "year_ce": 674,
+    "month": null,
+    "day": null,
+    "display": "咸亨末年（公元 674 年）"
+  },
+  "note": "唐高宗年号。"
+}

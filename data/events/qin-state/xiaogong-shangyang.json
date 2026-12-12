@@ -1,0 +1,73 @@
+{
+  "id": "xiaogong-shangyang",
+  "regime_id": "qin-state",
+  "title": "用卫鞅变法",
+  "type": "reform",
+  "date": {
+    "year_ce": -359,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "秦孝公三年（公元前 359 年）"
+  },
+  "end_date": null,
+  "location_ids": ["liyang-qin"],
+  "parties": {
+    "primary_party": "qin-xiaogong",
+    "participants": []
+  },
+  "summary": "卫鞅闻求贤令入秦；三年，说孝公变法修刑、内务耕稼、外劝战死之赏罚，孝公用其法。",
+  "claims": [
+    {
+      "claim_text": "卫鞅闻求贤令入秦；三年，说孝公变法修刑、内务耕稼、外劝战死之赏罚，孝公用其法。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷五·秦本纪",
+          "quote": "卫鞅闻是令下，西入秦，因景监求见孝公。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷五·秦本纪",
+          "quote": "三年，卫鞅说孝公变法修刑，内务耕稼，外劝战死之赏罚，孝公善之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷五·秦本纪",
+      "quote": "卫鞅闻是令下，西入秦，因景监求见孝公。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷五·秦本纪",
+      "quote": "三年，卫鞅说孝公变法修刑，内务耕稼，外劝战死之赏罚，孝公善之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

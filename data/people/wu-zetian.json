@@ -182,7 +182,7 @@
   "relations": [
     {
       "type": "spouse",
-      "person_id": null,
+      "person_id": "tang-gaozong",
       "person_name": "唐高宗",
       "note": "武则天为高宗皇后，高宗崩后临朝称制。",
       "sources": [
@@ -198,7 +198,7 @@
     },
     {
       "type": "child",
-      "person_id": null,
+      "person_id": "tang-zhongzong",
       "person_name": "唐中宗",
       "note": "中宗为武后所生，光宅元年被废为庐陵王。",
       "sources": [
@@ -207,6 +207,22 @@
           "chapter": "卷六·则天皇后本纪",
           "quote": "帝自显庆已后，多苦风疾，百司表奏，皆委天后详决。自此内辅国政数十年，威势与帝无异，当时称为“二圣”。",
           "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "tang-ruizong",
+      "person_name": "唐睿宗",
+      "note": "李旦为武则天所生。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "睿宗玄真大圣大兴孝皇帝，讳旦，高宗第八子，中宗母弟。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }

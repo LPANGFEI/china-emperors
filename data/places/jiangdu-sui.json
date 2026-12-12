@@ -1,0 +1,30 @@
+{
+  "id": "jiangdu-sui",
+  "name": "江都",
+  "aliases": [],
+  "modern_name": "江苏省扬州市",
+  "modern_coords": {
+    "lat": 32.39,
+    "lng": 119.42
+  },
+  "coords": {
+    "lat": 32.39,
+    "lng": 119.42
+  },
+  "precision": "approx",
+  "kind": "death",
+  "period": "隋",
+  "regime_ids": ["sui"],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷四·炀帝纪下",
+      "quote": "上崩于温室，时年五十。萧后令宫人撤床箦为棺以埋之。化及发后，右御卫将军陈棱奉梓宫于成象殿，葬吴公台下。发敛之始，容貌若生，众咸异之。大唐平江南之后，改葬雷塘。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "炀帝幸江都，宇文化及等作乱，帝崩于温室。"
+}

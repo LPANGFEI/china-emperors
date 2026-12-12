@@ -1,0 +1,19 @@
+{
+  "id": "taihe-caowei",
+  "name": "太和",
+  "regime_id": "wei",
+  "ruler_ids": ["cao-rui"],
+  "start": {
+    "year_ce": 227,
+    "month": null,
+    "day": null,
+    "display": "公元 227 年"
+  },
+  "end": {
+    "year_ce": 233,
+    "month": null,
+    "day": null,
+    "display": "公元 233 年"
+  },
+  "note": "明帝年号；与北魏太和同名，按政权分条。"
+}

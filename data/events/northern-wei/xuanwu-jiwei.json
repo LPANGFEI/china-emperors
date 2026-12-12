@@ -1,0 +1,58 @@
+{
+  "id": "xuanwu-jiwei",
+  "regime_id": "northern-wei",
+  "title": "即位",
+  "type": "other",
+  "date": {
+    "year_ce": 499,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太和二十三年（公元 499 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luyang-northern-wei"],
+  "parties": {
+    "primary_party": "xuanwu-di",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "孝文帝崩，元恪于鲁阳即皇帝位，大赦天下，居谅暗，委政宰辅。",
+  "claims": [
+    {
+      "claim_text": "孝文帝崩，元恪于鲁阳即皇帝位，大赦天下，居谅暗，委政宰辅。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷八·世宗纪",
+          "quote": "二十三年夏四月丁巳，即皇帝位于鲁阳，大赦天下。帝居谅暗，委政宰辅。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷八·世宗纪",
+      "quote": "二十三年夏四月丁巳，即皇帝位于鲁阳，大赦天下。帝居谅暗，委政宰辅。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书·世宗纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

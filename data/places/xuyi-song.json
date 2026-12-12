@@ -1,0 +1,30 @@
+{
+  "id": "xuyi-song",
+  "name": "盱眙",
+  "aliases": [],
+  "modern_name": "江苏省盱眙县",
+  "modern_coords": {
+    "lat": 33.01,
+    "lng": 118.54
+  },
+  "coords": {
+    "lat": 33.01,
+    "lng": 118.54
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南朝·宋",
+  "regime_ids": ["liu-song"],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷五·文帝纪",
+      "quote": "十二月戊午，内外纂严。乙丑，冗从仆射胡崇之、太子积弩将军臧澄之、建威将军毛熙祚于盱眙与虏战败，并见杀。庚午，虏伪主率大众至瓜步。壬午，内外戒严。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "元嘉二十七年魏军南下，盱眙为攻守要地。"
+}

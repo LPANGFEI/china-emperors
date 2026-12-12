@@ -1,0 +1,91 @@
+{
+  "id": "fu-jian-wangmeng",
+  "regime_id": "former-qin",
+  "title": "王猛整肃豪强",
+  "type": "reform",
+  "date": {
+    "year_ce": 359,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "约公元 359 年（甘露初）",
+    "note": "《晋书》系于甘露改元之后，约当公元 359 年。"
+  },
+  "end_date": null,
+  "location_ids": ["changan-qianqin"],
+  "parties": {
+    "primary_party": "fu-jian",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "王猛为京兆尹，诛强德、斩樊世，数十日间贵戚豪强诛死者二十馀人，百僚震肃，路不拾遗。",
+  "claims": [
+    {
+      "claim_text": "王猛为京兆尹，诛强德、斩樊世，数十日间贵戚豪强诛死者二十馀人，百僚震肃，路不拾遗。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十三·载记第十三·苻坚上",
+          "quote": "猛捕而杀之，陈尸于市。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百十三·载记第十三·苻坚上",
+          "quote": "坚由此发怒，命斩之于西厩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百十三·载记第十三·苻坚上",
+          "quote": "于是百僚震肃，豪右屏气，路不拾遗，风化大行。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百十三·载记第十三·苻坚上",
+      "quote": "猛捕而杀之，陈尸于市。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "晋书",
+      "chapter": "卷一百十三·载记第十三·苻坚上",
+      "quote": "坚由此发怒，命斩之于西厩。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "晋书",
+      "chapter": "卷一百十三·载记第十三·苻坚上",
+      "quote": "于是百僚震肃，豪右屏气，路不拾遗，风化大行。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》为后世正史记载；纪年与通鉴互证",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["樊世事《资治通鉴》系于升平二年（358），强德在甘露初；本事件合叙，年份从《晋书》叙述次第。"]
+}

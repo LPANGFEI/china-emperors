@@ -1,0 +1,30 @@
+{
+  "id": "jinganling-nanqi",
+  "name": "景安陵",
+  "aliases": [],
+  "modern_name": "江苏省丹阳市一带",
+  "modern_coords": {
+    "lat": 32,
+    "lng": 119.65
+  },
+  "coords": {
+    "lat": 32,
+    "lng": 119.65
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "南朝·齐",
+  "regime_ids": ["southern-qi"],
+  "sources": [
+    {
+      "work": "南齐书",
+      "chapter": "卷三·武帝纪",
+      "quote": "九月丙寅，葬景安陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "齐武帝陵。"
+}

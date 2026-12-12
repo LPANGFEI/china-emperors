@@ -1,0 +1,191 @@
+{
+  "aliases": ["刘义隆", "车儿", "元嘉"],
+  "names": {
+    "family": "刘",
+    "given": "义隆",
+    "style": null
+  },
+  "temple_name": "太祖",
+  "posthumous_name": {
+    "full": "文皇帝",
+    "short": "文"
+  },
+  "regnal_names": ["元嘉"],
+  "honorific": null,
+  "tomb_name": "长宁陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "liu-song",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 424,
+      "end": 453,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["yuanjia"],
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷五·文帝纪",
+          "quote": "丁酉，谒初宁陵，还于中堂即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "song-wudi",
+      "person_name": "宋武帝",
+      "note": "刘义隆为刘裕第三子。",
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷五·文帝纪",
+          "quote": "太祖文皇帝讳义隆，小字车儿，武帝第三子也。晋安帝义熙三年，生于京口。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "刘劭",
+      "note": "文帝太子，后弑父自立，旋即败亡。",
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷五·文帝纪",
+          "quote": "三月丁巳，立皇子劭为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["《宋书》本纪所载「景皇帝、中宗」为刘劭所谥；孝武帝践阼后追改谥文皇帝、庙太祖。"],
+  "id": "song-wendi",
+  "name": "宋文帝",
+  "name_en": "Emperor Wen of Liu Song",
+  "sort_name": "宋文帝",
+  "regime_id": "liu-song",
+  "birth": {
+    "date": {
+      "year_ce": 407,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "义熙三年（公元 407 年）"
+    },
+    "place_id": "jingkou-song",
+    "sources": [
+      {
+        "work": "宋书",
+        "chapter": "卷五·文帝纪",
+        "quote": "太祖文皇帝讳义隆，小字车儿，武帝第三子也。晋安帝义熙三年，生于京口。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 453,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "元嘉三十年（公元 453 年）"
+    },
+    "place_id": "jiankang-song",
+    "sources": [
+      {
+        "work": "宋书",
+        "chapter": "卷五·文帝纪",
+        "quote": "甲子，上崩于含章殿。时年四十七。谥曰景皇帝，庙曰中宗。三月癸巳，葬长宁陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "changningling-song",
+    "sources": [
+      {
+        "work": "宋书",
+        "chapter": "卷五·文帝纪",
+        "quote": "甲子，上崩于含章殿。时年四十七。谥曰景皇帝，庙曰中宗。三月癸巳，葬长宁陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "武帝第三子，义熙三年生于京口；永初元年封宜都王，博涉经史，善隶书。",
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷五·文帝纪",
+          "quote": "太祖文皇帝讳义隆，小字车儿，武帝第三子也。晋安帝义熙三年，生于京口。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "纲维备举，条禁明密，罚有恒科，爵无滥品；内清外晏，四海谧如，后世称元嘉之治。",
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷五·文帝纪",
+          "quote": "史臣曰：太祖幼年特秀，顾无保傅之严，而天授和敏之姿，自禀君人之德。及正位南面，历年长久，纲维备举，条禁明密，罚有恒科，爵无滥品。故能内清外晏，四海谧如也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "song-wendi-jiwei",
+    "song-wendi-zhuxu",
+    "song-wendi-beifa",
+    "song-wendi-xingxue",
+    "song-wendi-beifa27",
+    "song-wendi-beng",
+    "taiwu-guabu"
+  ],
+  "image_note": "无同时代画像传世；后世刘义隆像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《宋书·文帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

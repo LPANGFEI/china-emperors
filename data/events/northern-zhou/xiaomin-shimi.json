@@ -1,0 +1,58 @@
+{
+  "id": "xiaomin-shimi",
+  "regime_id": "northern-zhou",
+  "title": "追谥孝闵皇帝，葬静陵",
+  "type": "other",
+  "date": {
+    "year_ce": 572,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "建德元年（公元 572 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jingling-beizhou"],
+  "parties": {
+    "primary_party": "yuwen-jue",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "武帝诛宇文护后，追尊宇文觉为孝闵皇帝，陵曰静陵。",
+  "claims": [
+    {
+      "claim_text": "武帝诛宇文护后，追尊宇文觉为孝闵皇帝，陵曰静陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷三·孝闵帝纪",
+          "quote": "遣太师、蜀国公〈（过）〉〔迥〕于南郊上谥曰孝闵皇帝，陵曰静陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷三·孝闵帝纪",
+      "quote": "遣太师、蜀国公〈（过）〉〔迥〕于南郊上谥曰孝闵皇帝，陵曰静陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["追谥在武帝诛宇文护之后，系于建德元年。"]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "taian-gong-tang",
+  "name": "太安宫",
+  "aliases": ["弘义宫"],
+  "modern_name": "陕西省西安市唐长安城一带",
+  "modern_coords": {
+    "lat": 34.27,
+    "lng": 108.95
+  },
+  "coords": {
+    "lat": 34.27,
+    "lng": 108.95
+  },
+  "precision": "approx",
+  "kind": "death",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷一·高祖本纪",
+      "quote": "九年五月庚子，高祖大渐，下诏：“既殡之后，皇帝宜于别所视军国大事。其服轻重，悉从汉制，以日易月。园陵制度，务从俭约。”是日，崩于太安宫之垂拱前殿，年七十。群臣上谥曰大武皇帝，庙号高祖。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "唐高祖退位后所居，崩于垂拱前殿。"
+}

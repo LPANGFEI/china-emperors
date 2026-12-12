@@ -1,0 +1,19 @@
+{
+  "id": "baoding-beizhou",
+  "name": "保定",
+  "regime_id": "northern-zhou",
+  "ruler_ids": ["yuwen-yong"],
+  "start": {
+    "year_ce": 561,
+    "month": null,
+    "day": null,
+    "display": "公元 561 年"
+  },
+  "end": {
+    "year_ce": 565,
+    "month": null,
+    "day": null,
+    "display": "公元 565 年"
+  },
+  "note": "北周武帝年号，继以天和。"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "wudi-mieyan",
+  "regime_id": "liu-song",
+  "title": "灭南燕",
+  "type": "battle",
+  "date": {
+    "year_ce": 410,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "义熙六年（公元 410 年）"
+  },
+  "end_date": null,
+  "location_ids": ["guanggu-song"],
+  "parties": {
+    "primary_party": "song-wudi",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "刘裕北伐南燕，破广固，慕容超逾城走而被获，送建康斩之。",
+  "claims": [
+    {
+      "claim_text": "刘裕北伐南燕，破广固，慕容超逾城走而被获，送建康斩之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷一·武帝纪上",
+          "quote": "六年二月丁亥，屠广固。超逾城走，征虏贼曹乔胥获之，杀其王公以下，纳口万馀，马二千匹，送超京师，斩于建康市。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷一·武帝纪上",
+      "quote": "六年二月丁亥，屠广固。超逾城走，征虏贼曹乔胥获之，杀其王公以下，纳口万馀，马二千匹，送超京师，斩于建康市。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《宋书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

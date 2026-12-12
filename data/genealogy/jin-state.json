@@ -1,0 +1,44 @@
+{
+  "id": "jin-state",
+  "regime_id": "jin-state",
+  "title": "晋国",
+  "note": "仅列献公、文公两代，晋国其余世系待补。",
+  "nodes": [
+    {
+      "id": "jin-xian-gong",
+      "name": "晋献公",
+      "title": "公",
+      "person_id": null,
+      "reign_start": -676,
+      "reign_end": -651,
+      "note": "文公之父。"
+    },
+    {
+      "id": "jin-wengong",
+      "name": "晋文公",
+      "title": "公",
+      "person_id": "jin-wengong",
+      "reign_start": -636,
+      "reign_end": -628,
+      "note": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "jin-xian-gong",
+      "to": "jin-wengong",
+      "type": "father",
+      "note": "父子",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "晋文公重耳，晋献公之子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

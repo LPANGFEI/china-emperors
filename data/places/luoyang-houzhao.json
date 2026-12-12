@@ -1,0 +1,30 @@
+{
+  "id": "luoyang-houzhao",
+  "name": "洛阳",
+  "aliases": [],
+  "modern_name": "河南省洛阳市东郊汉魏故城遗址",
+  "modern_coords": {
+    "lat": 34.72,
+    "lng": 112.62
+  },
+  "coords": {
+    "lat": 34.72,
+    "lng": 112.62
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "十六国·后赵",
+  "regime_ids": ["later-zhao"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百五·载记第五·石勒下",
+      "quote": "勒躬贯甲胄，出自阊阖，夹击之。曜军大溃，石堪执曜，送之以徇于军",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "石勒救洛阳、擒刘曜之战在此。"
+}

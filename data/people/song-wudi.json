@@ -1,0 +1,199 @@
+{
+  "aliases": ["刘裕", "寄奴", "德舆"],
+  "names": {
+    "family": "刘",
+    "given": "裕",
+    "style": "德舆"
+  },
+  "temple_name": "高祖",
+  "posthumous_name": {
+    "full": "武皇帝",
+    "short": "武"
+  },
+  "regnal_names": ["永初"],
+  "honorific": null,
+  "tomb_name": "初宁陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "liu-song",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 420,
+      "end": 422,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["yongchu-song"],
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷三·武帝纪下",
+          "quote": "永初元年夏六月丁卯，设坛于南郊，即皇帝位，柴燎告天。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "刘翘",
+      "note": "刘裕之父，郡功曹。",
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷一·武帝纪上",
+          "quote": "靖生郡功曹翘，是为皇考。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "song-wendi",
+      "person_name": "宋文帝",
+      "note": "刘义隆为刘裕第三子。",
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷二·武帝纪中",
+          "quote": "封公第三子义隆为北彭城县公。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": [],
+  "id": "song-wudi",
+  "name": "宋武帝",
+  "name_en": "Emperor Wu of Liu Song",
+  "sort_name": "宋武帝",
+  "regime_id": "liu-song",
+  "birth": {
+    "date": {
+      "year_ce": 363,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "兴宁元年（公元 363 年）"
+    },
+    "place_id": "jingkou-song",
+    "sources": [
+      {
+        "work": "宋书",
+        "chapter": "卷一·武帝纪上",
+        "quote": "高祖以晋哀帝兴宁元年岁次癸亥三月壬寅夜生。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B71",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 422,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "永初三年（公元 422 年）"
+    },
+    "place_id": "jiankang-song",
+    "sources": [
+      {
+        "work": "宋书",
+        "chapter": "卷三·武帝纪下",
+        "quote": "癸亥，上崩于西殿，时年六十。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B73",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "chuningling-song",
+    "sources": [
+      {
+        "work": "宋书",
+        "chapter": "卷三·武帝纪下",
+        "quote": "秋七月己酉，葬丹阳建康县蒋山初宁陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B73",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "彭城绥舆里人，汉楚元王交之后；曾祖混始过江，居晋陵丹徒京口里。",
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷一·武帝纪上",
+          "quote": "高祖武皇帝讳裕，字德舆，小名寄奴，彭城县绥舆里人，汉高帝弟楚元王交之后也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋书",
+          "chapter": "卷一·武帝纪上",
+          "quote": "居晋陵郡丹徒县之京口里",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "清简寡欲，严整有法度，财帛皆在外府；行土断、抑豪强，平南燕、后秦。",
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷三·武帝纪下",
+          "quote": "上清简寡欲，严整有法度，未尝视珠玉舆马之饰，后庭无纨绮丝竹之音。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋书",
+          "chapter": "卷二·武帝纪中",
+          "quote": "于是依界土断，唯徐、兖、青三州居晋陵者，不在断例。诸流寓郡县，多被并省。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["wudi-qibing", "wudi-mieyan", "wudi-tuduan", "wudi-hejin", "wudi-mieqin", "wudi-shouchan", "wudi-death"],
+  "image_note": "无同时代画像传世；后世刘裕像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《宋书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

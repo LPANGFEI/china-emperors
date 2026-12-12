@@ -1,0 +1,30 @@
+{
+  "id": "ying-chu",
+  "name": "郢",
+  "aliases": ["纪南城"],
+  "modern_name": "湖北省荆州市荆州区纪南城一带",
+  "modern_coords": {
+    "lat": 30.33,
+    "lng": 112.19
+  },
+  "coords": {
+    "lat": 30.33,
+    "lng": 112.19
+  },
+  "precision": "exact",
+  "kind": "capital",
+  "period": "春秋·楚",
+  "regime_ids": ["chu"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十·楚世家",
+      "quote": "子文王熊赀立，始都郢。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7040",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "楚都郢，纪南城遗址考古确认。"
+}

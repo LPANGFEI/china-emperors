@@ -1,0 +1,30 @@
+{
+  "id": "liaodong-sui",
+  "name": "辽东",
+  "aliases": [],
+  "modern_name": "辽宁省辽阳市一带",
+  "modern_coords": {
+    "lat": 41.27,
+    "lng": 123.17
+  },
+  "coords": {
+    "lat": 41.27,
+    "lng": 123.17
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "隋",
+  "regime_ids": ["sui"],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷四·炀帝纪下",
+      "quote": "甲午，车驾渡辽。大战于东岸，击贼破之，进围辽东。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "隋炀帝亲征高丽，渡辽水围辽东城。"
+}

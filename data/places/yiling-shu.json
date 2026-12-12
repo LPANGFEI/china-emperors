@@ -1,0 +1,30 @@
+{
+  "id": "yiling-shu",
+  "name": "夷陵",
+  "aliases": [],
+  "modern_name": "湖北省宜昌市一带",
+  "modern_coords": {
+    "lat": 30.7,
+    "lng": 111.29
+  },
+  "coords": {
+    "lat": 30.7,
+    "lng": 111.29
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "三国·蜀汉",
+  "regime_ids": ["shu-han"],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷三十二·蜀书·先主传",
+      "quote": "二年春正月，先主军还秭归，将军吴班、陈式水军屯夷陵，夹江东西岸。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B732",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "刘备伐吴驻军处，后为陆逊所破。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "chu",
+  "regime_id": "chu",
+  "title": "楚国",
+  "note": "本页仅收录庄王一人，世系待补。",
+  "nodes": [
+    {
+      "id": "chu-zhuangwang",
+      "name": "楚庄王",
+      "title": "王",
+      "person_id": "chu-zhuangwang",
+      "reign_start": -613,
+      "reign_end": -591,
+      "note": null
+    }
+  ],
+  "edges": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ye-houzhao",
+  "name": "邺",
+  "aliases": ["临漳"],
+  "modern_name": "河北省临漳县西南邺城遗址",
+  "modern_coords": {
+    "lat": 36.32,
+    "lng": 114.62
+  },
+  "coords": {
+    "lat": 36.32,
+    "lng": 114.62
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "十六国·后赵",
+  "regime_ids": ["later-zhao"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百五·载记第五·石勒下",
+      "quote": "勒乃僭即皇帝位，大赦境内，改元曰建平，自襄国都临漳。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "石勒称帝后自襄国徙都临漳，即邺城。"
+}

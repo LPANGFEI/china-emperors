@@ -1,0 +1,30 @@
+{
+  "id": "xinwuting-nanqi",
+  "name": "新亭",
+  "aliases": [],
+  "modern_name": "江苏省南京市南",
+  "modern_coords": {
+    "lat": 32.02,
+    "lng": 118.76
+  },
+  "coords": {
+    "lat": 32.02,
+    "lng": 118.76
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南朝·宋—齐",
+  "regime_ids": ["southern-qi"],
+  "sources": [
+    {
+      "work": "南齐书",
+      "chapter": "卷一·高帝纪上",
+      "quote": "治新亭城垒未毕，贼前军已至，太祖方解衣高卧，以安众心。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "萧道成拒桂阳王休范于此，为宋末名战。"
+}

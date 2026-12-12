@@ -1,0 +1,19 @@
+{
+  "id": "yongming-nanqi",
+  "name": "永明",
+  "regime_id": "southern-qi",
+  "ruler_ids": ["xiao-ze"],
+  "start": {
+    "year_ce": 483,
+    "month": null,
+    "day": null,
+    "display": "公元 483 年"
+  },
+  "end": {
+    "year_ce": 493,
+    "month": null,
+    "day": null,
+    "display": "公元 493 年"
+  },
+  "note": "齐武帝年号，凡十一年；永明十一年武帝崩。"
+}

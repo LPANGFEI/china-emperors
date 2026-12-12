@@ -1,0 +1,58 @@
+{
+  "id": "yuwen-yong-jiwei",
+  "regime_id": "northern-zhou",
+  "title": "即位",
+  "type": "other",
+  "date": {
+    "year_ce": 560,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "武成二年（公元 560 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-beizhou"],
+  "parties": {
+    "primary_party": "yuwen-yong",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "周世宗崩，遗诏传位于宇文邕；宇文邕固让，百官劝进，乃即皇帝位，大赦天下。",
+  "claims": [
+    {
+      "claim_text": "周世宗崩，遗诏传位于宇文邕；宇文邕固让，百官劝进，乃即皇帝位，大赦天下。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷五·武帝纪上",
+          "quote": "武成二年夏四月，世宗崩，遗诏传帝位于高祖。高祖固让，百官劝进，乃从之。壬寅，即皇帝位，大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷五·武帝纪上",
+      "quote": "武成二年夏四月，世宗崩，遗诏传帝位于高祖。高祖固让，百官劝进，乃从之。壬寅，即皇帝位，大赦天下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《周书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

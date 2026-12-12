@@ -1,0 +1,84 @@
+{
+  "id": "xiao-daocheng-pingyuan",
+  "regime_id": "southern-qi",
+  "title": "平袁粲、沈攸之",
+  "type": "battle",
+  "date": {
+    "year_ce": 477,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "升明元年（公元 477 年）"
+  },
+  "end_date": {
+    "year_ce": 478,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "升明二年（公元 478 年）"
+  },
+  "location_ids": ["jiankang-nanqi"],
+  "parties": {
+    "primary_party": "xiao-daocheng",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "袁粲、刘秉据石头举兵，萧道成遣军攻斩之；荆州沈攸之举兵东下，攻郢城不克，众溃自杀。",
+  "claims": [
+    {
+      "claim_text": "袁粲、刘秉据石头举兵，萧道成遣军攻斩之；荆州沈攸之举兵东下，攻郢城不克，众溃自杀。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "南齐书",
+          "chapter": "卷一·高帝纪上",
+          "quote": "众军攻石头，斩粲，刘秉走雒檐湖，蕴逃斗场，并禽斩之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "南齐书",
+          "chapter": "卷一·高帝纪上",
+          "quote": "沈攸之攻郢城不克，众溃，自经死，传首京邑。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "南齐书",
+      "chapter": "卷一·高帝纪上",
+      "quote": "众军攻石头，斩粲，刘秉走雒檐湖，蕴逃斗场，并禽斩之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "南齐书",
+      "chapter": "卷一·高帝纪上",
+      "quote": "沈攸之攻郢城不克，众溃，自经死，传首京邑。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《南齐书·高帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["袁粲、刘秉之役在建康，事在升明元年十二月；沈攸之攻郢城败死在二年正月，故系止于 478 年。"]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "yang-guang-tongji",
+  "regime_id": "sui",
+  "title": "开通济渠",
+  "type": "reform",
+  "date": {
+    "year_ce": 605,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大业元年（公元 605 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "yang-guang",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "发河南诸郡男女百馀万开通济渠，自西苑引谷、洛水达河，自板渚引河通淮。",
+  "claims": [
+    {
+      "claim_text": "发河南诸郡男女百馀万开通济渠，自西苑引谷、洛水达河，自板渚引河通淮。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷三·炀帝纪上",
+          "quote": "辛亥，发河南诸郡男女百馀万，开通济渠，自西苑引谷、洛水达于河，自板渚引河通于淮。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷三·炀帝纪上",
+      "quote": "辛亥，发河南诸郡男女百馀万，开通济渠，自西苑引谷、洛水达于河，自板渚引河通于淮。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《隋书·炀帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

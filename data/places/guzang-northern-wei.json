@@ -1,0 +1,30 @@
+{
+  "id": "guzang-northern-wei",
+  "name": "姑臧",
+  "aliases": [],
+  "modern_name": "甘肃省武威市",
+  "modern_coords": {
+    "lat": 37.93,
+    "lng": 102.63
+  },
+  "coords": {
+    "lat": 37.93,
+    "lng": 102.63
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "十六国—北魏",
+  "regime_ids": ["northern-wei"],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷四上·世祖纪上",
+      "quote": "九月丙戌，牧犍兄子万年率麾下来降。是日，牧犍与左右文武五千人面缚军门，帝解其缚，待以藩臣之礼。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "北凉都城；沮渠牧犍面缚出降，北凉亡。"
+}

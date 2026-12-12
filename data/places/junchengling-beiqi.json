@@ -1,0 +1,30 @@
+{
+  "id": "junchengling-beiqi",
+  "name": "峻成陵",
+  "aliases": [],
+  "modern_name": "河北省临漳县一带",
+  "modern_coords": {
+    "lat": 36.3,
+    "lng": 114.6
+  },
+  "coords": {
+    "lat": 36.3,
+    "lng": 114.6
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "北齐",
+  "regime_ids": ["northern-qi"],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷三·文襄帝纪",
+      "quote": "七月，王还晋阳。辛卯，王遇盗而殂，时年二十九。葬于峻成陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "高澄陵。"
+}

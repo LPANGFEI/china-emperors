@@ -44,6 +44,10 @@
         "participants": { "type": "array", "items": { "type": "string" } }
       }
     },
+    "world_event": {
+      "type": "boolean",
+      "description": "是否进入全局“天下大事”轨（决策第 29、30 条）；缺省视为 false"
+    },
     "summary": { "type": "string", "minLength": 1 },
     "claims": {
       "type": "array",

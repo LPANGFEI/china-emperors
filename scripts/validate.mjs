@@ -293,9 +293,14 @@ for (const { file, doc } of people) {
   }
   for (const id of listed) {
     const event = eventById.get(id);
-    if (!event) fail(file, `events 引用了不存在的事件：${id}`);
-    else if (event.doc.parties.primary_party !== doc.id) {
-      fail(file, `事件 ${id} 的 primary_party 不是 ${doc.id}`);
+    if (!event) {
+      fail(file, `events 引用了不存在的事件：${id}`);
+      continue;
+    }
+    const isPrimary = event.doc.parties.primary_party === doc.id;
+    const isParticipant = event.doc.parties.participants.includes(doc.id);
+    if (!isPrimary && !isParticipant) {
+      fail(file, `事件 ${id} 既不以 ${doc.id} 为主方，也未将其列为参与方`);
     }
   }
   if (doc.events.length !== new Set(doc.events).size) fail(file, "events 有重复 id");
@@ -318,8 +323,21 @@ for (const { file, regimeDir, doc } of events) {
   if (!personById.has(doc.parties.primary_party)) {
     fail(file, `primary_party 不是已知人物：${doc.parties.primary_party}`);
   }
+  if (doc.parties.participants.includes(doc.parties.primary_party)) {
+    fail(file, `participants 不应重复包含 primary_party：${doc.parties.primary_party}`);
+  }
+  if (doc.parties.participants.length !== new Set(doc.parties.participants).size) {
+    fail(file, "participants 有重复 id");
+  }
   for (const id of doc.parties.participants) {
-    if (!personById.has(id)) warn(file, `participants 中 ${id} 不是已收录人物`);
+    const participant = personById.get(id);
+    if (!participant) {
+      warn(file, `participants 中 ${id} 不是已收录人物`);
+      continue;
+    }
+    if (!participant.doc.events.includes(doc.id)) {
+      fail(file, `参与方 ${id} 的 events 未列出事件 ${doc.id}`);
+    }
   }
   checkCitations(doc.sources, file);
   for (const [index, claim] of doc.claims.entries()) {
@@ -460,72 +478,41 @@ for (const { file, doc } of images) {
 }
 
 // ---------------------------------------------------------------- coverage
-const REQUIRED_PEOPLE = [
-  "huang-di",
-  "qin-shi-huang",
-  "han-wu-di",
-  "tang-taizong",
-  "wu-zetian",
-  "song-taizu",
-  "genghis-khan",
-  "zhu-yuanzhang",
-  "kangxi",
-  "qianlong",
-  "shang-tang",
-  "zhou-wu-wang",
-  "cao-cao",
-  "yeli-abaoji",
-  "han-gaozu",
-  "guangwu-di",
-  "jin-wudi",
-  "sui-wendi",
-  "xiaowen-di",
-  "tang-xuanzong",
-  "zhou-shizong",
-  "song-gaozong",
-  "jin-taizu",
-  "yuan-shizu",
-  "ming-shenzong",
-  "wang-mang",
-];
+// 覆盖度只约束单条下限，不设人数上限（决策第 42 条 v0.3 修订）：
+// 所有已收录人物都须达到同一标准。
 let citedEvents = 0;
 let totalEventSources = 0;
 const genealogyPersonIds = new Set(
   genealogies.flatMap(({ doc }) => doc.nodes.map((node) => node.person_id).filter(Boolean))
 );
-for (const id of REQUIRED_PEOPLE) {
-  if (!genealogyPersonIds.has(id)) fail("coverage", `世系图缺少人物：${id}`);
+for (const { file, doc } of people) {
+  if (!genealogyPersonIds.has(doc.id)) fail(file, "世系图缺少该人物节点");
 }
 const REQUIRED_TERRITORIES = ["qin", "western-han", "tang"];
 for (const id of REQUIRED_TERRITORIES) {
   if (!territories.some(({ doc }) => doc.regime_id === id)) fail("coverage", `缺少疆域示意：${id}`);
 }
-for (const id of REQUIRED_PEOPLE) {
-  const person = personById.get(id);
-  if (!person) {
-    fail("coverage", `缺少 v0.1 人物：${id}`);
-    continue;
-  }
-  const ownEvents = (person.doc.events ?? []).map((eventId) => eventById.get(eventId)).filter(Boolean);
-  if (ownEvents.length < 5) fail(`coverage ${id}`, `事件不足 5 条：${ownEvents.length}`);
+for (const { file, doc } of people) {
+  const ownEvents = eventsByPrimary.get(doc.id) ?? [];
+  if (ownEvents.length < 5) fail(file, `本纪事件不足 5 条：${ownEvents.length}`);
   const withSources = ownEvents.filter((event) => {
-    const claimOk = event.doc.claims.every((claim) => claim.sources.length > 0);
-    return event.doc.sources.length > 0 && claimOk;
+    const claimOk = event.claims.every((claim) => claim.sources.length > 0);
+    return event.sources.length > 0 && claimOk;
   });
   if (withSources.length !== ownEvents.length) {
-    fail(`coverage ${id}`, `${ownEvents.length - withSources.length} 条事件缺少引文`);
+    fail(file, `${ownEvents.length - withSources.length} 条事件缺少引文`);
   }
-  if (person.doc.images.length === 0 && !person.doc.image_note.trim()) {
-    fail(`coverage ${id}`, "既无图片，也无“无可靠画像”说明");
+  if (doc.images.length === 0 && !doc.image_note.trim()) {
+    fail(file, "既无图片，也无“无可靠画像”说明");
   }
   const hasPlace =
-    Boolean(person.doc.birth.place_id) ||
-    Boolean(person.doc.death.place_id) ||
-    Boolean(person.doc.burial.place_id) ||
-    ownEvents.some((event) => event.doc.location_ids.length > 0);
-  if (!hasPlace) fail(`coverage ${id}`, "没有任何地点信息");
+    Boolean(doc.birth.place_id) ||
+    Boolean(doc.death.place_id) ||
+    Boolean(doc.burial.place_id) ||
+    ownEvents.some((event) => event.location_ids.length > 0);
+  if (!hasPlace) fail(file, "没有任何地点信息");
   citedEvents += withSources.length;
-  totalEventSources += ownEvents.reduce((sum, event) => sum + event.doc.sources.length, 0);
+  totalEventSources += ownEvents.reduce((sum, event) => sum + event.sources.length, 0);
 }
 
 // 所有事件都应有归属人物，且被该人物 events 收录。
@@ -552,7 +539,7 @@ const counts = {
 console.log(
   `数据：${counts.people} 人 / ${counts.events} 事件 / ${counts.regimes} 政权 / ${counts.places} 地点 / ${counts.eras} 年号 / ${counts.images} 图 / ${counts.genealogies} 世系图 / ${counts.annotations} 弹注 / ${counts.territories} 疆域示意`
 );
-console.log(`覆盖：${REQUIRED_PEOPLE.length} 位人物共 ${citedEvents} 条带引文事件（${totalEventSources} 条引文）`);
+console.log(`覆盖：${people.length} 位人物共 ${citedEvents} 条带引文事件（${totalEventSources} 条引文）`);
 
 if (warnings.length > 0) {
   console.log(`\n警告 ${warnings.length} 条：`);

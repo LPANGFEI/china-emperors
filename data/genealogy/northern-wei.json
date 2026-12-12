@@ -2,8 +2,26 @@
   "id": "northern-wei",
   "regime_id": "northern-wei",
   "title": "北魏",
-  "note": "本朝仅收录孝文帝一人；其余帝系待补，非完整世系。",
+  "note": "列道武至孝武七帝；中间帝系与元勰一支待补，非完整世系。",
   "nodes": [
+    {
+      "id": "daowu-di",
+      "name": "拓跋珪",
+      "title": "道武帝",
+      "person_id": "daowu-di",
+      "reign_start": 386,
+      "reign_end": 409,
+      "note": "386 年称代王，398 年称帝。"
+    },
+    {
+      "id": "taiwu-di",
+      "name": "拓跋焘",
+      "title": "太武帝",
+      "person_id": "taiwu-di",
+      "reign_start": 423,
+      "reign_end": 452,
+      "note": "明元帝长子。"
+    },
     {
       "id": "xiaowen-di",
       "name": "北魏孝文帝",
@@ -11,8 +29,77 @@
       "person_id": "xiaowen-di",
       "reign_start": 471,
       "reign_end": 499,
-      "note": null
+      "note": "太武帝玄孙。"
+    },
+    {
+      "id": "xuanwu-di",
+      "name": "元恪",
+      "title": "宣武帝",
+      "person_id": "xuanwu-di",
+      "reign_start": 499,
+      "reign_end": 515,
+      "note": "孝文帝第二子。"
+    },
+    {
+      "id": "xiaoming-di",
+      "name": "元诩",
+      "title": "孝明帝",
+      "person_id": "xiaoming-di",
+      "reign_start": 515,
+      "reign_end": 528,
+      "note": "宣武帝第二子。"
+    },
+    {
+      "id": "xiaozhuang-di",
+      "name": "元子攸",
+      "title": "孝庄帝",
+      "person_id": "xiaozhuang-di",
+      "reign_start": 528,
+      "reign_end": 530,
+      "note": "献文帝之孙、彭城王勰第三子。"
+    },
+    {
+      "id": "xiaowu-di",
+      "name": "元修",
+      "title": "孝武帝",
+      "person_id": "xiaowu-di",
+      "reign_start": 532,
+      "reign_end": 534,
+      "note": "孝文帝之孙、广平王元怀第三子；西奔关中遇害。"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "xiaowen-di",
+      "to": "xuanwu-di",
+      "type": "father",
+      "note": "父子。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷八·世宗纪",
+          "quote": "世宗宣武皇帝，讳恪，高祖孝文皇帝第二子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "xuanwu-di",
+      "to": "xiaoming-di",
+      "type": "father",
+      "note": "父子。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷九·肃宗纪",
+          "quote": "肃宗孝明皇帝，讳诩，世宗宣武皇帝之第二子，母曰胡充华。永平三年三月丙戌，帝生于宣光殿之东北",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
 }

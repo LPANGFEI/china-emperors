@@ -1,0 +1,58 @@
+{
+  "id": "taiwu-mieliang",
+  "regime_id": "northern-wei",
+  "title": "灭北凉",
+  "type": "battle",
+  "date": {
+    "year_ce": 439,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太延五年（公元 439 年）"
+  },
+  "end_date": null,
+  "location_ids": ["guzang-northern-wei"],
+  "parties": {
+    "primary_party": "taiwu-di",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "太武帝西讨沮渠牧犍，至姑臧，牧犍与文武五千人面缚军门出降，北凉亡，北方一统。",
+  "claims": [
+    {
+      "claim_text": "太武帝西讨沮渠牧犍，至姑臧，牧犍与文武五千人面缚军门出降，北凉亡，北方一统。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷四上·世祖纪上",
+          "quote": "九月丙戌，牧犍兄子万年率麾下来降。是日，牧犍与左右文武五千人面缚军门，帝解其缚，待以藩臣之礼。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷四上·世祖纪上",
+      "quote": "九月丙戌，牧犍兄子万年率麾下来降。是日，牧犍与左右文武五千人面缚军门，帝解其缚，待以藩臣之礼。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书·世祖纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

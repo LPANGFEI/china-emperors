@@ -1,0 +1,18 @@
+{
+  "id": "yue",
+  "regime_id": "yue",
+  "title": "越国",
+  "note": "本页仅收录勾践一人，世系待补。",
+  "nodes": [
+    {
+      "id": "yue-goujian",
+      "name": "越王勾践",
+      "title": "王",
+      "person_id": "yue-goujian",
+      "reign_start": -496,
+      "reign_end": -465,
+      "note": null
+    }
+  ],
+  "edges": []
+}

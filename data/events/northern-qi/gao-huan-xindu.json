@@ -1,0 +1,74 @@
+{
+  "id": "gao-huan-xindu",
+  "regime_id": "northern-qi",
+  "title": "信都起兵讨尔朱氏",
+  "type": "battle",
+  "date": {
+    "year_ce": 531,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "普泰元年（公元 531 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "gao-huan",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "高欢于信都建义，尚不显背尔朱氏；及殷州事起，乃抗表罪状尔朱氏。",
+  "claims": [
+    {
+      "claim_text": "高欢于信都建义，尚不显背尔朱氏；及殷州事起，乃抗表罪状尔朱氏。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷一·神武帝纪上",
+          "quote": "六月庚子，建义于信都，尚未显背尔朱氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷一·神武帝纪上",
+          "quote": "乃抗表罪状尔朱氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷一·神武帝纪上",
+      "quote": "六月庚子，建义于信都，尚未显背尔朱氏。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "北齐书",
+      "chapter": "卷一·神武帝纪上",
+      "quote": "乃抗表罪状尔朱氏。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《北齐书·神武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

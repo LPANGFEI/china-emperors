@@ -1,0 +1,57 @@
+{
+  "id": "rui-jiwei",
+  "regime_id": "wei",
+  "title": "即位",
+  "type": "other",
+  "date": {
+    "year_ce": 226,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "黄初七年（公元 226 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "cao-rui",
+    "participants": []
+  },
+  "summary": "文帝太子曹叡即位，是为明帝。",
+  "claims": [
+    {
+      "claim_text": "文帝太子曹叡即位，是为明帝。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷三·魏书·明帝纪",
+          "quote": "明皇帝讳叡，字元仲，文帝太子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷三·魏书·明帝纪",
+      "quote": "明皇帝讳叡，字元仲，文帝太子也。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B703",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

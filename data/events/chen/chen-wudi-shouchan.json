@@ -1,0 +1,74 @@
+{
+  "id": "chen-wudi-shouchan",
+  "regime_id": "chen",
+  "title": "受梁禅，建陈",
+  "type": "other",
+  "date": {
+    "year_ce": 557,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永定元年（公元 557 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-chen"],
+  "parties": {
+    "primary_party": "chen-wudi",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "梁帝禅位，陈霸先于南郊即皇帝位，改梁太平二年为永定元年。",
+  "claims": [
+    {
+      "claim_text": "梁帝禅位，陈霸先于南郊即皇帝位，改梁太平二年为永定元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "陈书",
+          "chapter": "卷二·高祖纪下",
+          "quote": "永定元年冬十月乙亥，高祖即皇帝位于南郊",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "陈书",
+          "chapter": "卷二·高祖纪下",
+          "quote": "可大赦天下，改梁太平二年为永定元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "陈书",
+      "chapter": "卷二·高祖纪下",
+      "quote": "永定元年冬十月乙亥，高祖即皇帝位于南郊",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "陈书",
+      "chapter": "卷二·高祖纪下",
+      "quote": "可大赦天下，改梁太平二年为永定元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《陈书·高祖纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

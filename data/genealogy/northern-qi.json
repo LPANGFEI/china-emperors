@@ -1,0 +1,94 @@
+{
+  "id": "northern-qi",
+  "regime_id": "northern-qi",
+  "title": "北齐",
+  "note": "列高欢、高澄（追尊）、文宣帝、后主；废帝、孝昭、武成、幼主待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "gao-huan",
+      "name": "高欢",
+      "title": "北齐神武帝（追尊）",
+      "person_id": "gao-huan",
+      "reign_start": null,
+      "reign_end": null,
+      "note": "东魏渤海王，北齐追尊。"
+    },
+    {
+      "id": "gao-cheng",
+      "name": "高澄",
+      "title": "北齐文襄帝（追尊）",
+      "person_id": "gao-cheng",
+      "reign_start": null,
+      "reign_end": null,
+      "note": "高欢长子。"
+    },
+    {
+      "id": "gao-yang",
+      "name": "高洋",
+      "title": "北齐文宣帝",
+      "person_id": "gao-yang",
+      "reign_start": 550,
+      "reign_end": 559,
+      "note": "高欢第二子。"
+    },
+    {
+      "id": "gao-wei",
+      "name": "高纬",
+      "title": "北齐后主",
+      "person_id": "gao-wei",
+      "reign_start": 565,
+      "reign_end": 577,
+      "note": "高欢之孙、武成帝高湛长子。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "gao-huan",
+      "to": "gao-cheng",
+      "type": "father",
+      "note": "父子。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷三·文襄帝纪",
+          "quote": "世宗文襄皇帝，讳澄，字子惠，神武长子也，母曰娄太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "gao-huan",
+      "to": "gao-yang",
+      "type": "father",
+      "note": "父子。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "显祖文宣皇帝讳洋，字子进，高祖第二子，世宗之母弟。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "gao-cheng",
+      "to": "gao-yang",
+      "type": "sibling",
+      "note": "同母兄弟。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "显祖文宣皇帝讳洋，字子进，高祖第二子，世宗之母弟。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

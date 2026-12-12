@@ -1,0 +1,192 @@
+{
+  "aliases": ["宇文觉", "陁罗尼", "周公"],
+  "names": {
+    "family": "宇文",
+    "given": "觉",
+    "style": "陁罗尼"
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "孝闵皇帝",
+    "short": "孝闵"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": "静陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "northern-zhou",
+      "title_type": "emperor",
+      "title": "天王",
+      "start": 557,
+      "end": 557,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷三·孝闵帝纪",
+          "quote": "元年春正月辛丑，即天王位。柴燎告天，朝百官于路门。追尊皇考文公为文王，皇妣为文后。大赦天下。封魏帝为宋公。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "yuwen-tai",
+      "person_name": "宇文泰（北周文帝）",
+      "note": "孝闵帝为宇文泰第三子。",
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷三·孝闵帝纪",
+          "quote": "孝闵皇帝讳觉，字陁罗尼，太祖第三子也。母曰元皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["即位称天王，未称皇帝；武帝时追谥孝闵皇帝。"],
+  "id": "yuwen-jue",
+  "name": "北周孝闵帝",
+  "name_en": "Emperor Xiaomin of Northern Zhou",
+  "sort_name": "北周孝闵帝",
+  "regime_id": "northern-zhou",
+  "birth": {
+    "date": {
+      "year_ce": 542,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "大统八年（公元 542 年）"
+    },
+    "place_id": "tongzhou-beizhou",
+    "sources": [
+      {
+        "work": "周书",
+        "chapter": "卷三·孝闵帝纪",
+        "quote": "大统八年，生于同州官舍。九岁，封略阳郡公。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 557,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "周孝闵帝元年（公元 557 年）"
+    },
+    "place_id": "changan-beizhou",
+    "sources": [
+      {
+        "work": "周书",
+        "chapter": "卷三·孝闵帝纪",
+        "quote": "帝性刚果，见晋公护执政，深忌之。司会李植、军司马孙恒以先朝佐命，入侍左右，亦疾护之专，乃与宫伯乙弗凤、贺拔提等潜谋，请帝诛护。帝然之。又引宫伯张光洛同谋。光洛密白护，护乃出植为梁州刺史，恒为潼州刺史。凤等遂不自安，更奏帝，将召群公入，因此诛护。光洛又白之。时小司马尉迟纲总统宿卫兵，护乃召纲共谋废立。令纲入殿中，诈呼凤等论事。既至，以次执送护第，并诛之。纲仍罢散禁兵，帝方悟，无左右，独在内殿，令宫人持兵自守。护又遣大司马贺兰祥逼帝逊位。遂幽于旧邸，月馀日，以弑崩，时年十六。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "jingling-beizhou",
+    "sources": [
+      {
+        "work": "周书",
+        "chapter": "卷三·孝闵帝纪",
+        "quote": "遣太师、蜀国公〈（过）〉〔迥〕于南郊上谥曰孝闵皇帝，陵曰静陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "宇文泰第三子，母元皇后；大统八年生于同州官舍。",
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷三·孝闵帝纪",
+          "quote": "孝闵皇帝讳觉，字陁罗尼，太祖第三子也。母曰元皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷三·孝闵帝纪",
+          "quote": "大统八年，生于同州官舍。九岁，封略阳郡公。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "受西魏禅，即天王位，追尊父为文王；因谋诛宇文护事泄，被废遇弑，时年十六。",
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷三·孝闵帝纪",
+          "quote": "元年春正月辛丑，即天王位。柴燎告天，朝百官于路门。追尊皇考文公为文王，皇妣为文后。大赦天下。封魏帝为宋公。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷三·孝闵帝纪",
+          "quote": "帝性刚果，见晋公护执政，深忌之。司会李植、军司马孙恒以先朝佐命，入侍左右，亦疾护之专，乃与宫伯乙弗凤、贺拔提等潜谋，请帝诛护。帝然之。又引宫伯张光洛同谋。光洛密白护，护乃出植为梁州刺史，恒为潼州刺史。凤等遂不自安，更奏帝，将召群公入，因此诛护。光洛又白之。时小司马尉迟纲总统宿卫兵，护乃召纲共谋废立。令纲入殿中，诈呼凤等论事。既至，以次执送护第，并诛之。纲仍罢散禁兵，帝方悟，无左右，独在内殿，令宫人持兵自守。护又遣大司马贺兰祥逼帝逊位。遂幽于旧邸，月馀日，以弑崩，时年十六。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "xiaomin-fenggong",
+    "xiaomin-shizi",
+    "xiaomin-sijue",
+    "xiaomin-shouchan",
+    "xiaomin-jitianwang",
+    "xiaomin-zhaogui",
+    "xiaomin-feishi",
+    "xiaomin-shimi"
+  ],
+  "image_note": "无同时代画像传世；后世宇文觉像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《周书·孝闵帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

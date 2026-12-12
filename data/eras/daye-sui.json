@@ -1,0 +1,19 @@
+{
+  "id": "daye-sui",
+  "name": "大业",
+  "regime_id": "sui",
+  "ruler_ids": ["yang-guang"],
+  "start": {
+    "year_ce": 605,
+    "month": null,
+    "day": null,
+    "display": "公元 605 年"
+  },
+  "end": {
+    "year_ce": 618,
+    "month": null,
+    "day": null,
+    "display": "公元 618 年"
+  },
+  "note": "隋炀帝年号；大业十四年炀帝遇弑，隋亡。"
+}

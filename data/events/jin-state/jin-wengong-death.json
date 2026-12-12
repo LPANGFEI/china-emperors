@@ -1,0 +1,57 @@
+{
+  "id": "jin-wengong-death",
+  "regime_id": "jin-state",
+  "title": "卒",
+  "type": "other",
+  "date": {
+    "year_ce": -628,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "晋文公九年冬（公元前 628 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "jin-wengong",
+    "participants": []
+  },
+  "summary": "文公卒，子襄公欢立。",
+  "claims": [
+    {
+      "claim_text": "文公卒，子襄公欢立。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "九年冬，晋文公卒，子襄公欢立。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三十九·晋世家",
+      "quote": "九年冬，晋文公卒，子襄公欢立。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

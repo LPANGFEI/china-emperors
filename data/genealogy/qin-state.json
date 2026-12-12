@@ -1,0 +1,44 @@
+{
+  "id": "qin-state",
+  "regime_id": "qin-state",
+  "title": "秦国（诸侯）",
+  "note": "仅列献公、孝公两代，诸侯秦其余世系待补。",
+  "nodes": [
+    {
+      "id": "qin-xian-gong",
+      "name": "秦献公",
+      "title": "公",
+      "person_id": null,
+      "reign_start": -384,
+      "reign_end": -362,
+      "note": "孝公之父。"
+    },
+    {
+      "id": "qin-xiaogong",
+      "name": "秦孝公",
+      "title": "公",
+      "person_id": "qin-xiaogong",
+      "reign_start": -361,
+      "reign_end": -338,
+      "note": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "qin-xian-gong",
+      "to": "qin-xiaogong",
+      "type": "father",
+      "note": "父子",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷五·秦本纪",
+          "quote": "二十四年，献公卒，子孝公立，年已二十一岁矣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

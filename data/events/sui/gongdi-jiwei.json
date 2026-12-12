@@ -1,0 +1,58 @@
+{
+  "id": "gongdi-jiwei",
+  "regime_id": "sui",
+  "title": "李渊立为帝，改元义宁",
+  "type": "other",
+  "date": {
+    "year_ce": 617,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "义宁元年（公元 617 年）"
+  },
+  "end_date": null,
+  "location_ids": ["daxing-sui"],
+  "parties": {
+    "primary_party": "yang-you",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "义兵入长安，尊炀帝为太上皇，奉杨侑纂业；十一月即皇帝位于大兴殿，改大业十三年为义宁元年。",
+  "claims": [
+    {
+      "claim_text": "义兵入长安，尊炀帝为太上皇，奉杨侑纂业；十一月即皇帝位于大兴殿，改大业十三年为义宁元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷五·恭帝纪",
+          "quote": "义宁元年十一月壬戌，上即皇帝位于大兴殿。诏曰：“王道丧乱，天步不康，古往今来，代有其事，属之于朕，逢此百罹，彼苍者天，胡宁斯忍！襁褓之岁，夙遭悯凶，孺子之辰，太上播越，兴言感动，实疚于怀。太尉唐公，膺期作宰，时称舟楫，大拯横流，纠合义兵，翼戴皇室，与国休戚，再匡区夏，爰奉明诏，弼予幼冲，显命光临，天威咫尺，对扬尊号，悼心失图。一人在远，三让不遂，僶俛南面，厝身无所，苟利社稷，莫敢或违，俯从群议，奉遵圣旨。可大赦天下，改大业十三年为义宁元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷五·恭帝纪",
+      "quote": "义宁元年十一月壬戌，上即皇帝位于大兴殿。诏曰：“王道丧乱，天步不康，古往今来，代有其事，属之于朕，逢此百罹，彼苍者天，胡宁斯忍！襁褓之岁，夙遭悯凶，孺子之辰，太上播越，兴言感动，实疚于怀。太尉唐公，膺期作宰，时称舟楫，大拯横流，纠合义兵，翼戴皇室，与国休戚，再匡区夏，爰奉明诏，弼予幼冲，显命光临，天威咫尺，对扬尊号，悼心失图。一人在远，三让不遂，僶俛南面，厝身无所，苟利社稷，莫敢或违，俯从群议，奉遵圣旨。可大赦天下，改大业十三年为义宁元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,61 @@
+{
+  "id": "song-wendi-beng",
+  "regime_id": "liu-song",
+  "title": "文帝崩于含章殿",
+  "type": "other",
+  "date": {
+    "year_ce": 453,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "元嘉三十年（公元 453 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-song"],
+  "parties": {
+    "primary_party": "song-wendi",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "元嘉三十年二月，文帝崩于含章殿，时年四十七；葬长宁陵。",
+  "claims": [
+    {
+      "claim_text": "元嘉三十年二月，文帝崩于含章殿，时年四十七；葬长宁陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷五·文帝纪",
+          "quote": "甲子，上崩于含章殿。时年四十七。谥曰景皇帝，庙曰中宗。三月癸巳，葬长宁陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷五·文帝纪",
+      "quote": "甲子，上崩于含章殿。时年四十七。谥曰景皇帝，庙曰中宗。三月癸巳，葬长宁陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《宋书·文帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "《宋书》本纪只书「上崩于含章殿」；太子劭弑逆事详《宋书·二凶传》。",
+    "本纪所载「景皇帝、中宗」为刘劭所谥；孝武帝后追改谥文皇帝、庙太祖。"
+  ]
+}

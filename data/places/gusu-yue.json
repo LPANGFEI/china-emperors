@@ -1,0 +1,30 @@
+{
+  "id": "gusu-yue",
+  "name": "姑苏",
+  "aliases": ["姑苏之山", "姑苏台"],
+  "modern_name": "江苏省苏州市一带",
+  "modern_coords": {
+    "lat": 31.3,
+    "lng": 120.62
+  },
+  "coords": {
+    "lat": 31.3,
+    "lng": 120.62
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "春秋",
+  "regime_ids": ["yue"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十一·越王句践世家",
+      "quote": "而越大破吴，因而留围之三年，吴师败，越遂復栖吴王於姑苏之山。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "吴都姑苏，越围吴王处，今地取通行定位。"
+}

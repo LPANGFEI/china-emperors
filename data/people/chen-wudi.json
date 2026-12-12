@@ -1,0 +1,194 @@
+{
+  "aliases": ["陈霸先", "兴国", "法生"],
+  "names": {
+    "family": "陈",
+    "given": "霸先",
+    "style": "兴国"
+  },
+  "temple_name": "高祖",
+  "posthumous_name": {
+    "full": "武皇帝",
+    "short": "武"
+  },
+  "regnal_names": ["永定"],
+  "honorific": null,
+  "tomb_name": "万安陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "chen",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 557,
+      "end": 559,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["yongding-chen"],
+      "sources": [
+        {
+          "work": "陈书",
+          "chapter": "卷二·高祖纪下",
+          "quote": "永定元年冬十月乙亥，高祖即皇帝位于南郊",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "陈文赞",
+      "note": "陈霸先之父，追尊景皇帝。",
+      "sources": [
+        {
+          "work": "陈书",
+          "chapter": "卷一·高祖纪上",
+          "quote": "道巨生皇考文赞。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": [
+    "《陈书》避唐讳，\"景午\"即丙午、\"景申\"即丙申。",
+    "平李贲年份，《陈书·高祖纪》作太清元年（547），《梁书·武帝纪》系于太清二年（548）三月，本志从《梁书》。"
+  ],
+  "id": "chen-wudi",
+  "name": "陈武帝",
+  "name_en": "Emperor Wu of Chen",
+  "sort_name": "陈武帝",
+  "regime_id": "chen",
+  "birth": {
+    "date": {
+      "year_ce": 503,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "梁天监二年（公元 503 年）"
+    },
+    "place_id": "wuxing-chen",
+    "sources": [
+      {
+        "work": "陈书",
+        "chapter": "卷一·高祖纪上",
+        "quote": "高祖以梁天监二年癸未岁生。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 559,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "永定三年（公元 559 年）"
+    },
+    "place_id": "jiankang-chen",
+    "sources": [
+      {
+        "work": "陈书",
+        "chapter": "卷二·高祖纪下",
+        "quote": "景午，崩于璿玑殿，时年五十七。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "wananling-chen",
+    "sources": [
+      {
+        "work": "陈书",
+        "chapter": "卷二·高祖纪下",
+        "quote": "景申，葬万安陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "吴兴长城下若里人，汉太丘长陈寔之后；梁天监二年生。",
+      "sources": [
+        {
+          "work": "陈书",
+          "chapter": "卷一·高祖纪上",
+          "quote": "高祖武皇帝讳霸先，字兴国，小字法生，吴兴长城下若里人，汉太丘长陈寔之后也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "陈书",
+          "chapter": "卷一·高祖纪上",
+          "quote": "高祖以梁天监二年癸未岁生。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "智以绥物，武以宁乱，征伐四克；俭素自率，常膳不过数品，私宴皆瓦器蚌盘。",
+      "sources": [
+        {
+          "work": "陈书",
+          "chapter": "卷二·高祖纪下",
+          "quote": "高祖智以绥物，武以宁乱，英谋独运，人皆莫及，故能征伐四克，静难夷凶。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "陈书",
+          "chapter": "卷二·高祖纪下",
+          "quote": "加以俭素自率，常膳不过数品，私飨曲宴，皆瓦器蚌盘",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "chen-wudi-liben",
+    "chen-wudi-qibing",
+    "chen-wudi-houjing",
+    "chen-wudi-sengbian",
+    "chen-wudi-poqi",
+    "chen-wudi-shouchan",
+    "chen-wudi-death"
+  ],
+  "image_note": "无同时代画像传世；后世陈霸先像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《陈书·高祖纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

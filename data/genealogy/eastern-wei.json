@@ -1,0 +1,18 @@
+{
+  "id": "eastern-wei",
+  "regime_id": "eastern-wei",
+  "title": "东魏",
+  "note": "东魏仅孝静帝一帝；高欢、高澄以权臣柄政，后追尊于北齐，不在本图。",
+  "nodes": [
+    {
+      "id": "yuan-shanjian",
+      "name": "元善见",
+      "title": "东魏孝静帝",
+      "person_id": "yuan-shanjian",
+      "reign_start": 534,
+      "reign_end": 550,
+      "note": null
+    }
+  ],
+  "edges": []
+}

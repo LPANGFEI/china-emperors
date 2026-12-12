@@ -1,0 +1,74 @@
+{
+  "id": "yuwen-tai-mangshan",
+  "regime_id": "northern-zhou",
+  "title": "邙山之战",
+  "type": "battle",
+  "date": {
+    "year_ce": 543,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大统九年（公元 543 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-northern-wei"],
+  "parties": {
+    "primary_party": "yuwen-tai",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "宇文泰夜登邙山袭高欢，初战获捷；左军不利，东魏军复合，泰又不利，夜引还关中。",
+  "claims": [
+    {
+      "claim_text": "宇文泰夜登邙山袭高欢，初战获捷；左军不利，东魏军复合，泰又不利，夜引还关中。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷二·文帝纪下",
+          "quote": "太祖留辎重于𤄊曲，士皆衔枚，夜登邙山。未明，击之，齐神武单骑为贺拔胜所逐，仅而获免。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷二·文帝纪下",
+          "quote": "太祖率右军若干惠等大破齐神武军，悉虏其步卒。赵贵等五将军居左，战不利。齐神武军复合，太祖又不利，夜乃引还。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷二·文帝纪下",
+      "quote": "太祖留辎重于𤄊曲，士皆衔枚，夜登邙山。未明，击之，齐神武单骑为贺拔胜所逐，仅而获免。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "周书",
+      "chapter": "卷二·文帝纪下",
+      "quote": "太祖率右军若干惠等大破齐神武军，悉虏其步卒。赵贵等五将军居左，战不利。齐神武军复合，太祖又不利，夜乃引还。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《周书·文帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

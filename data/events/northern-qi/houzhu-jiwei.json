@@ -1,0 +1,58 @@
+{
+  "id": "houzhu-jiwei",
+  "regime_id": "northern-qi",
+  "title": "即位晋阳宫",
+  "type": "other",
+  "date": {
+    "year_ce": 565,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "天统元年（公元 565 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jinyang-bei"],
+  "parties": {
+    "primary_party": "gao-wei",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "武成帝禅位，高纬即皇帝位于晋阳宫，大赦，改河清四年为天统。",
+  "claims": [
+    {
+      "claim_text": "武成帝禅位，高纬即皇帝位于晋阳宫，大赦，改河清四年为天统。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷八·后主纪",
+          "quote": "天统元年夏四月丙子，皇帝即位于晋阳宫，大赦，改河清四年为天统。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷八·后主纪",
+      "quote": "天统元年夏四月丙子，皇帝即位于晋阳宫，大赦，改河清四年为天统。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

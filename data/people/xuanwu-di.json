@@ -1,0 +1,199 @@
+{
+  "aliases": ["元恪"],
+  "names": {
+    "family": "元",
+    "given": "恪",
+    "style": null
+  },
+  "temple_name": "世宗",
+  "posthumous_name": {
+    "full": "宣武皇帝",
+    "short": "宣武"
+  },
+  "regnal_names": ["景明", "正始", "永平", "延昌"],
+  "honorific": null,
+  "tomb_name": "景陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "northern-wei",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 499,
+      "end": 515,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["jingming-northern-wei", "yanchang-northern-wei"],
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷八·世宗纪",
+          "quote": "二十三年夏四月丁巳，即皇帝位于鲁阳，大赦天下。帝居谅暗，委政宰辅。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "xiaowen-di",
+      "person_name": "北魏孝文帝",
+      "note": "元恪为孝文帝第二子。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷八·世宗纪",
+          "quote": "世宗宣武皇帝，讳恪，高祖孝文皇帝第二子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "xiaoming-di",
+      "person_name": "北魏孝明帝",
+      "note": "元诩为宣武帝第二子。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷九·肃宗纪",
+          "quote": "肃宗孝明皇帝，讳诩，世宗宣武皇帝之第二子，母曰胡充华。永平三年三月丙戌，帝生于宣光殿之东北",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": [],
+  "id": "xuanwu-di",
+  "name": "北魏宣武帝",
+  "name_en": "Emperor Xuanwu of Northern Wei",
+  "sort_name": "北魏宣武帝",
+  "regime_id": "northern-wei",
+  "birth": {
+    "date": {
+      "year_ce": 483,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "太和七年（公元 483 年）"
+    },
+    "place_id": "pingcheng-northern-wei",
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷八·世宗纪",
+        "quote": "太和七年闰四月，生帝于平城宫。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B78",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 515,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "延昌四年（公元 515 年）"
+    },
+    "place_id": "luoyang-northern-wei",
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷八·世宗纪",
+        "quote": "四年春正月甲寅，帝不豫，丁巳，崩于式干殿，时年三十三。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B78",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "jingling-northern-wei",
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷八·世宗纪",
+        "quote": "甲午，葬景陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B78",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "孝文帝第二子，太和七年生于平城宫；太和二十一年立为皇太子。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷八·世宗纪",
+          "quote": "世宗宣武皇帝，讳恪，高祖孝文皇帝第二子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷八·世宗纪",
+          "quote": "太和七年闰四月，生帝于平城宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "即位初委政宰辅，景明二年亲政；蠲罢妨民之调，崇佛讲经，晚年有钟离之败。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷八·世宗纪",
+          "quote": "正调之外，诸妨害损民一时蠲罢。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷八·世宗纪",
+          "quote": "己丑，帝于式干殿为诸僧、朝臣讲维摩诘经。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["xuanwu-jiwei", "xuanwu-qinzheng", "xuanwu-zhongli", "xuanwu-jiangjing", "xuanwu-litaizi", "xuanwu-death"],
+  "image_note": "无同时代画像传世；后世元恪像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《魏书·世宗纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

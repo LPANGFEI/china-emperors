@@ -1,0 +1,73 @@
+{
+  "id": "xuandi-yingli",
+  "regime_id": "western-han",
+  "title": "霍光迎立",
+  "type": "coup",
+  "date": {
+    "year_ce": -74,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "元平元年（公元前 74 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "han-xuandi",
+    "participants": []
+  },
+  "summary": "昭帝崩无嗣，大将军霍光请皇后征昌邑王，后更立皇曾孙刘询，是为宣帝。",
+  "claims": [
+    {
+      "claim_text": "昭帝崩无嗣，大将军霍光请皇后征昌邑王，后更立皇曾孙刘询，是为宣帝。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷八·宣帝纪",
+          "quote": "元平元年四月，昭帝崩，毋嗣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "汉书",
+          "chapter": "卷八·宣帝纪",
+          "quote": "大将军霍光请皇后征昌邑王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷八·宣帝纪",
+      "quote": "元平元年四月，昭帝崩，毋嗣。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "汉书",
+      "chapter": "卷八·宣帝纪",
+      "quote": "大将军霍光请皇后征昌邑王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "luoyang-sui",
+  "name": "东都",
+  "aliases": ["洛阳", "东京"],
+  "modern_name": "河南省洛阳市",
+  "modern_coords": {
+    "lat": 34.62,
+    "lng": 112.45
+  },
+  "coords": {
+    "lat": 34.62,
+    "lng": 112.45
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "隋",
+  "regime_ids": ["sui"],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷三·炀帝纪上",
+      "quote": "三月丁未，诏尚书令杨素、纳言杨达、将作大匠宇文恺营建东京，徙豫州郭下居人以实之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "隋炀帝营建东京，大业五年改称东都。"
+}

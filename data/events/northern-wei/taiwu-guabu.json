@@ -1,0 +1,74 @@
+{
+  "id": "taiwu-guabu",
+  "regime_id": "northern-wei",
+  "title": "南征至瓜步",
+  "type": "battle",
+  "date": {
+    "year_ce": 450,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太平真君十一年（公元 450 年）"
+  },
+  "end_date": null,
+  "location_ids": ["guabu-northern-wei"],
+  "parties": {
+    "primary_party": "taiwu-di",
+    "participants": ["song-wendi"]
+  },
+  "world_event": true,
+  "summary": "太武帝大举南伐，自枋头济河，长驱至瓜步山，临江起行宫；刘义隆遣使献百牢求和。",
+  "claims": [
+    {
+      "claim_text": "太武帝大举南伐，自枋头济河，长驱至瓜步山，临江起行宫；刘义隆遣使献百牢求和。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷四下·世祖纪下",
+          "quote": "冬十月癸亥，车驾止枋头。诏殿中尚书长孙真率骑五千自石济渡，备玄谟遁走。乙丑，车驾济河，玄谟大惧，弃军而走，众各溃散，追蹑斩首万馀级，器械山积。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷四下·世祖纪下",
+          "quote": "癸未，车驾临江，起行宫于瓜步山。永昌王仁自历阳至于江西，高凉王那自山阳至于广陵，诸军皆同日临江，所过城邑，莫不望尘奔溃，其降者不可胜数。甲申，义隆使献百牢，贡其方物，又请进女于皇孙以求和好。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷四下·世祖纪下",
+      "quote": "冬十月癸亥，车驾止枋头。诏殿中尚书长孙真率骑五千自石济渡，备玄谟遁走。乙丑，车驾济河，玄谟大惧，弃军而走，众各溃散，追蹑斩首万馀级，器械山积。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "魏书",
+      "chapter": "卷四下·世祖纪下",
+      "quote": "癸未，车驾临江，起行宫于瓜步山。永昌王仁自历阳至于江西，高凉王那自山阳至于广陵，诸军皆同日临江，所过城邑，莫不望尘奔溃，其降者不可胜数。甲申，义隆使献百牢，贡其方物，又请进女于皇孙以求和好。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书·世祖纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

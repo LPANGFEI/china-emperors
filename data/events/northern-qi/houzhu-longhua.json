@@ -1,0 +1,58 @@
+{
+  "id": "houzhu-longhua",
+  "regime_id": "northern-qi",
+  "title": "改元隆化，夜走邺城",
+  "type": "other",
+  "date": {
+    "year_ce": 576,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "隆化元年（公元 576 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jinyang-bei", "ye-beiqi"],
+  "parties": {
+    "primary_party": "gao-wei",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "后主改武平七年为隆化元年，夜斩五龙门而出欲奔突厥，从官多散，乃还邺。",
+  "claims": [
+    {
+      "claim_text": "后主改武平七年为隆化元年，夜斩五龙门而出欲奔突厥，从官多散，乃还邺。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷八·后主纪",
+          "quote": "丁巳，大赦，改武平七年为隆化元年。其日，穆提婆降周。诏除安德王延宗为相国，委以备御，延宗流涕受命。帝乃夜斩五龙门而出，欲走突厥，从官多散。领军梅胜郎叩马谏，乃回之邺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷八·后主纪",
+      "quote": "丁巳，大赦，改武平七年为隆化元年。其日，穆提婆降周。诏除安德王延宗为相国，委以备御，延宗流涕受命。帝乃夜斩五龙门而出，欲走突厥，从官多散。领军梅胜郎叩马谏，乃回之邺。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,167 @@
+{
+  "id": "han-xiandi",
+  "name": "汉献帝",
+  "name_en": "Emperor Xian of Han",
+  "sort_name": "汉献帝",
+  "aliases": ["刘协", "陈留王"],
+  "names": {
+    "family": "刘",
+    "given": "协",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "孝献皇帝",
+    "short": "献"
+  },
+  "regnal_names": ["初平", "兴平", "建安", "延康"],
+  "honorific": null,
+  "tomb_name": "禅陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "eastern-han",
+  "roles": [
+    {
+      "regime_id": "eastern-han",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 189,
+      "end": 220,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["jianan"],
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷九·孝献帝纪",
+          "quote": "中平六年四月，少帝即位，封帝为勃海王，徙封陈留王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 181,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 181 年（通行换算）",
+      "note": "《后汉书》未直书生年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "后汉书",
+        "chapter": "卷九·孝献帝纪",
+        "quote": "中平六年四月，少帝即位，封帝为勃海王，徙封陈留王。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 234,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "魏青龙二年（公元 234 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "后汉书",
+        "chapter": "卷九·孝献帝纪",
+        "quote": "八月壬申，以汉天子礼仪葬于禅陵",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      },
+      {
+        "work": "后汉书",
+        "chapter": "卷九·孝献帝纪",
+        "quote": "置园邑令丞。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "chanling-han",
+    "sources": [
+      {
+        "work": "后汉书",
+        "chapter": "卷九·孝献帝纪",
+        "quote": "八月壬申，以汉天子礼仪葬于禅陵",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      },
+      {
+        "work": "后汉书",
+        "chapter": "卷九·孝献帝纪",
+        "quote": "置园邑令丞。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "即位",
+      "value": "灵帝中子，董卓废少帝后立为帝",
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷九·孝献帝纪",
+          "quote": "中平六年四月，少帝即位，封帝为勃海王，徙封陈留王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "播迁",
+      "value": "初平元年迁都长安，建安元年迁都许",
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷九·孝献帝纪",
+          "quote": "庚申，迁都许。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["xiandi-jiwei", "xiandi-dongdou", "xiandi-xudu", "xiandi-yidaizhao", "pi-shouchan", "xiandi-burials"],
+  "relations": [],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘汉献帝像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["即位年岁《后汉书》未载，生年取通行换算。", "逊位后为山阳公，魏青龙二年崩。"],
+  "confidence_reason": "《后汉书·孝献帝纪》为后世正史记载；纪年确切"
+}

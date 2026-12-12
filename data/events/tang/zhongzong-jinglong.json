@@ -1,0 +1,58 @@
+{
+  "id": "zhongzong-jinglong",
+  "regime_id": "tang",
+  "title": "上尊号，改元景龙",
+  "type": "other",
+  "date": {
+    "year_ce": 707,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "景龙元年（公元 707 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-zhongzong",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "中宗上尊号应天神龙，皇后尊号顺天翊圣，大赦天下，改元景龙。",
+  "claims": [
+    {
+      "claim_text": "中宗上尊号应天神龙，皇后尊号顺天翊圣，大赦天下，改元景龙。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "庚子，上皇帝尊号曰应天神龙，皇后尊号曰顺天翊圣，大赦天下，改元为景龙。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷七·中宗睿宗本纪",
+      "quote": "庚子，上皇帝尊号曰应天神龙，皇后尊号曰顺天翊圣，大赦天下，改元为景龙。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

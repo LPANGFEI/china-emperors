@@ -1,0 +1,195 @@
+{
+  "id": "qin-er-shi",
+  "name": "秦二世",
+  "name_en": "Qin Er Shi",
+  "sort_name": "秦二世",
+  "aliases": ["胡亥", "二世皇帝"],
+  "names": {
+    "family": "嬴",
+    "given": "胡亥",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": null,
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "qin",
+  "roles": [
+    {
+      "regime_id": "qin",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": -210,
+      "end": -207,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "太子胡亥袭位，为二世皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": -230,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元前 230 年（据二世元年年二十一推算）",
+      "note": "由「二世皇帝元年，年二十一」推算。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷六·秦始皇本纪",
+        "quote": "二世皇帝元年，年二十一。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": -207,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "秦二世三年（公元前 207 年）"
+    },
+    "place_id": "wangyi-qin",
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷六·秦始皇本纪",
+        "quote": "二世自杀。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yichunyuan-qin",
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷六·秦始皇本纪",
+        "quote": "以黔首葬二世杜南宜春苑中。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "即位",
+      "value": "始皇崩于沙丘，赵高、李斯矫诏立胡亥为太子，袭位为二世皇帝",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "七月丙寅，始皇崩于沙丘平台。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "太子胡亥袭位，为二世皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "诛大臣及诸公子，六公子戮死于杜",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "乃行诛大臣及诸公子，以罪过连逮少近官三郎，无得立者，而六公子戮死于杜。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "结局",
+      "value": "关东兵起，赵高遣阎乐逼弑于望夷宫，以黔首礼葬",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "二世自杀。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "以黔首葬二世杜南宜春苑中。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["ershi-xiji", "ershi-xunxing", "ershi-zhusha", "ershi-chensheng", "ershi-zhilu", "ershi-suicide"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "qin-shi-huang",
+      "person_name": "秦始皇",
+      "note": "二世为始皇少子，始皇东巡时请从，崩后袭位。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "少子胡亥爱慕请从，上许之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘二世像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "confidence_reason": "《史记·秦始皇本纪》为后世正史记载，纪年清楚",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["二世元年（前 209）为即位次年；纪年据《秦始皇本纪》。", "《史记》以「黔首」之礼葬二世于杜南宜春苑。"]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "guzang-qianqin",
+  "name": "姑臧",
+  "aliases": [],
+  "modern_name": "甘肃省武威市",
+  "modern_coords": {
+    "lat": 37.93,
+    "lng": 102.63
+  },
+  "coords": {
+    "lat": 37.93,
+    "lng": 102.63
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "十六国·前秦",
+  "regime_ids": ["former-qin"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百十三·载记第十三·苻坚上",
+      "quote": "苌至姑臧，天锡乘素车白马，面缚舆榇，降于军门。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "前凉都城；张天锡于此出降苻坚。"
+}

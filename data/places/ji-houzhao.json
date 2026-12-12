@@ -1,0 +1,30 @@
+{
+  "id": "ji-houzhao",
+  "name": "蓟",
+  "aliases": [],
+  "modern_name": "北京市城区西南一带",
+  "modern_coords": {
+    "lat": 39.9,
+    "lng": 116.4
+  },
+  "coords": {
+    "lat": 39.9,
+    "lng": 116.4
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "十六国·后赵",
+  "regime_ids": ["later-zhao"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百四·载记第四·石勒上",
+      "quote": "勒晨至蓟，叱门者开门。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7104",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "王浚据蓟；石勒轻骑袭之，执浚。"
+}

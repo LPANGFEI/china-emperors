@@ -1,0 +1,30 @@
+{
+  "id": "ye-dongwei",
+  "name": "邺",
+  "aliases": ["邺城"],
+  "modern_name": "河北省临漳县西南邺城遗址",
+  "modern_coords": {
+    "lat": 36.32,
+    "lng": 114.62
+  },
+  "coords": {
+    "lat": 36.32,
+    "lng": 114.62
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "东魏",
+  "regime_ids": ["eastern-wei"],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷十二·孝静纪",
+      "quote": "丙子，车驾北迁于邺。诏齐献武王留后部分。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B712",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "东魏都城；孝静帝自洛阳北迁于此。"
+}

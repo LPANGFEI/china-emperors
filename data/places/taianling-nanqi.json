@@ -1,0 +1,30 @@
+{
+  "id": "taianling-nanqi",
+  "name": "泰安陵",
+  "aliases": [],
+  "modern_name": "江苏省常州市武进区一带",
+  "modern_coords": {
+    "lat": 31.7,
+    "lng": 119.94
+  },
+  "coords": {
+    "lat": 31.7,
+    "lng": 119.94
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "南朝·齐",
+  "regime_ids": ["southern-qi"],
+  "sources": [
+    {
+      "work": "南齐书",
+      "chapter": "卷二·高帝纪下",
+      "quote": "丙午，窆武进泰安陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "齐高帝陵。"
+}

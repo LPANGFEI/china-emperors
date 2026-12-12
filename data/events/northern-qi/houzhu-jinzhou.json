@@ -1,0 +1,74 @@
+{
+  "id": "houzhu-jinzhou",
+  "regime_id": "northern-qi",
+  "title": "晋州之败",
+  "type": "battle",
+  "date": {
+    "year_ce": 576,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "武平七年（公元 576 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jinzhou-beizhou", "jinyang-bei"],
+  "parties": {
+    "primary_party": "gao-wei",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "周师攻晋州，后主列阵至夜不战，周师敛阵而退；十二月周武帝来救，齐军大败于城南，后主弃军先还晋阳。",
+  "claims": [
+    {
+      "claim_text": "周师攻晋州，后主列阵至夜不战，周师敛阵而退；十二月周武帝来救，齐军大败于城南，后主弃军先还晋阳。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷八·后主纪",
+          "quote": "冬十月丙辰，帝大狩于祁连池。周师攻晋州。癸亥，帝还晋阳。甲子，出兵，大集晋祠。庚午，帝发晋阳。癸酉，帝列阵而行，上鸡栖原，与周齐王宪相对，至夜不战，周师敛阵而退。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷八·后主纪",
+          "quote": "十二月戊申，周武帝来救晋州，庚戌，战于城南，我军大败。帝弃军先还。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷八·后主纪",
+      "quote": "冬十月丙辰，帝大狩于祁连池。周师攻晋州。癸亥，帝还晋阳。甲子，出兵，大集晋祠。庚午，帝发晋阳。癸酉，帝列阵而行，上鸡栖原，与周齐王宪相对，至夜不战，周师敛阵而退。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "北齐书",
+      "chapter": "卷八·后主纪",
+      "quote": "十二月戊申，周武帝来救晋州，庚戌，战于城南，我军大败。帝弃军先还。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

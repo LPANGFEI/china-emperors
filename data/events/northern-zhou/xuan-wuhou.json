@@ -1,0 +1,100 @@
+{
+  "id": "xuan-wuhou",
+  "regime_id": "northern-zhou",
+  "title": "立五皇后",
+  "type": "other",
+  "date": {
+    "year_ce": 579,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大象元年（公元 579 年）"
+  },
+  "end_date": {
+    "year_ce": 580,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大象二年（公元 580 年）"
+  },
+  "location_ids": ["changan-beizhou"],
+  "parties": {
+    "primary_party": "yuwen-yun",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "大象元年，改天元帝后朱氏为天皇后，立元氏为天右皇后、陈氏为天左皇后；次年立杨氏为天元大皇后，改朱氏为天大皇后、元氏为天右大皇后、陈氏为天左大皇后，又置天中大皇后，以陈氏为之，尉迟氏为天左大皇后。",
+  "claims": [
+    {
+      "claim_text": "大象元年，改天元帝后朱氏为天皇后，立元氏为天右皇后、陈氏为天左皇后；次年立杨氏为天元大皇后，改朱氏为天大皇后、元氏为天右大皇后、陈氏为天左大皇后，又置天中大皇后，以陈氏为之，尉迟氏为天左大皇后。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷七·宣帝纪",
+          "quote": "壬子，改天元帝后朱氏为天皇后。立妃元氏为天右皇后，妃陈氏为天左皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷七·宣帝纪",
+          "quote": "癸未，立天元皇后杨氏为天元大皇后，天皇后朱氏为天大皇后，天右皇后元氏为天右大皇后，天左皇后陈氏为天左大皇后。正阳宫皇后直称皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷七·宣帝纪",
+          "quote": "甲辰，初置天中大皇后。立天左大皇后陈氏为天中大皇后，立妃尉迟氏为天左大皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷七·宣帝纪",
+      "quote": "壬子，改天元帝后朱氏为天皇后。立妃元氏为天右皇后，妃陈氏为天左皇后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "周书",
+      "chapter": "卷七·宣帝纪",
+      "quote": "癸未，立天元皇后杨氏为天元大皇后，天皇后朱氏为天大皇后，天右皇后元氏为天右大皇后，天左皇后陈氏为天左大皇后。正阳宫皇后直称皇后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "周书",
+      "chapter": "卷七·宣帝纪",
+      "quote": "甲辰，初置天中大皇后。立天左大皇后陈氏为天中大皇后，立妃尉迟氏为天左大皇后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B707",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,89 @@
+{
+  "id": "goujian-fujiao",
+  "regime_id": "yue",
+  "title": "夫椒之败",
+  "type": "battle",
+  "date": {
+    "year_ce": -494,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "越王勾践三年（公元前 494 年）"
+  },
+  "end_date": null,
+  "location_ids": ["kuaiji-yue"],
+  "parties": {
+    "primary_party": "yue-goujian",
+    "participants": []
+  },
+  "summary": "勾践闻吴王夫差日夜勒兵，欲先伐吴，战败困于会稽；令大夫种行成于吴。",
+  "claims": [
+    {
+      "claim_text": "勾践闻吴王夫差日夜勒兵，欲先伐吴，战败困于会稽；令大夫种行成于吴。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十一·越王句践世家",
+          "quote": "三年，句践闻吴王夫差日夜勒兵，且以报越，越欲先吴未發往伐之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷四十一·越王句践世家",
+          "quote": "越王谓范蠡曰：“以不聽子故至於此，为之奈何？”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷四十一·越王句践世家",
+          "quote": "乃令大夫種行成於吴，膝行顿首曰：“君王亡臣句践使陪臣種敢告下执事：句践请为臣，妻为妾。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十一·越王句践世家",
+      "quote": "三年，句践闻吴王夫差日夜勒兵，且以报越，越欲先吴未發往伐之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷四十一·越王句践世家",
+      "quote": "越王谓范蠡曰：“以不聽子故至於此，为之奈何？”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷四十一·越王句践世家",
+      "quote": "乃令大夫種行成於吴，膝行顿首曰：“君王亡臣句践使陪臣種敢告下执事：句践请为臣，妻为妾。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

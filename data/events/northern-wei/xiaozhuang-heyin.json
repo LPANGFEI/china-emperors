@@ -1,0 +1,58 @@
+{
+  "id": "xiaozhuang-heyin",
+  "regime_id": "northern-wei",
+  "title": "河阴之变",
+  "type": "coup",
+  "date": {
+    "year_ce": 528,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "武泰元年（公元 528 年）"
+  },
+  "end_date": null,
+  "location_ids": ["heyang-northern-wei"],
+  "parties": {
+    "primary_party": "xiaozhuang-di",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "尔朱荣以兵权在己，遂有异志，害灵太后、幼主及王公卿士二千馀人。",
+  "claims": [
+    {
+      "claim_text": "尔朱荣以兵权在己，遂有异志，害灵太后、幼主及王公卿士二千馀人。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷十·孝庄纪",
+          "quote": "荣以兵权在己，遂有异志，乃害灵太后及幼主，次害无上王劭、始平王子正，又害丞相高阳王雍、司空公元钦、仪同三司元恒芝、仪同三司东平王略、广平王悌、常山王巶、北平王超、任城王彝、赵郡王毓、中山王叔仁、齐郡王温，公卿已下二千馀人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷十·孝庄纪",
+      "quote": "荣以兵权在己，遂有异志，乃害灵太后及幼主，次害无上王劭、始平王子正，又害丞相高阳王雍、司空公元钦、仪同三司元恒芝、仪同三司东平王略、广平王悌、常山王巶、北平王超、任城王彝、赵郡王毓、中山王叔仁、齐郡王温，公卿已下二千馀人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书·孝庄纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -2,14 +2,14 @@
   "id": "western-han",
   "name": "西汉",
   "full_name": "西汉",
-  "sort": 4,
+  "sort": 12,
   "start_year": -202,
   "end_year": 8,
   "status": "active",
   "render": true,
   "color": "#8c3b2e",
   "capital_ids": ["changan-han"],
-  "person_ids": ["han-wu-di", "han-gaozu"],
+  "person_ids": ["han-wu-di", "han-gaozu", "han-wendi", "han-jingdi", "han-xuandi", "han-yuandi"],
   "description": "刘邦建立的王朝，都长安；汉武帝在位期间疆域与制度影响深远。",
   "sources": [
     {

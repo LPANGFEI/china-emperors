@@ -1,0 +1,207 @@
+{
+  "aliases": ["萧衍", "叔达", "练儿"],
+  "names": {
+    "family": "萧",
+    "given": "衍",
+    "style": "叔达"
+  },
+  "temple_name": "高祖",
+  "posthumous_name": {
+    "full": "武皇帝",
+    "short": "武"
+  },
+  "regnal_names": ["天监", "普通", "大通", "中大通", "大同", "中大同", "太清"],
+  "honorific": null,
+  "tomb_name": "修陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "liang",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 502,
+      "end": 549,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["tianjian-liang", "taiqing-liang"],
+      "sources": [
+        {
+          "work": "梁书",
+          "chapter": "卷二·武帝纪中",
+          "quote": "天监元年夏四月丙寅，高祖即皇帝位于南郊。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "萧顺之",
+      "note": "梁武帝之父，齐高帝族弟，封临湘县侯。",
+      "sources": [
+        {
+          "work": "梁书",
+          "chapter": "卷一·武帝纪上",
+          "quote": "道赐生皇考讳顺之，齐高帝族弟也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "萧统（昭明太子）",
+      "note": "萧衍长子，天监元年立为皇太子，中大通三年先卒。",
+      "sources": [
+        {
+          "work": "梁书",
+          "chapter": "卷二·武帝纪中",
+          "quote": "甲子，立皇子统为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["梁武帝在位四十八年，为南朝在位最久之君。"],
+  "id": "xiao-yan",
+  "name": "梁武帝",
+  "name_en": "Emperor Wu of Liang",
+  "sort_name": "梁武帝",
+  "regime_id": "liang",
+  "birth": {
+    "date": {
+      "year_ce": 464,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "宋孝武大明八年（公元 464 年）"
+    },
+    "place_id": "jiankang-liang",
+    "sources": [
+      {
+        "work": "梁书",
+        "chapter": "卷一·武帝纪上",
+        "quote": "高祖以宋孝武大明八年甲辰岁生于秣陵县同夏里三桥宅。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B71",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 549,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "太清三年（公元 549 年）"
+    },
+    "place_id": "jiankang-liang",
+    "sources": [
+      {
+        "work": "梁书",
+        "chapter": "卷三·武帝纪下",
+        "quote": "五月丙辰，高祖崩于净居殿，时年八十六。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B73",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "xiuling-liang",
+    "sources": [
+      {
+        "work": "梁书",
+        "chapter": "卷三·武帝纪下",
+        "quote": "乙卯，葬于修陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B73",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "南兰陵中都里人，汉相国萧何之后；父顺之为齐高帝族弟。",
+      "sources": [
+        {
+          "work": "梁书",
+          "chapter": "卷一·武帝纪上",
+          "quote": "高祖武皇帝，讳衍，字叔达，小字练儿，南兰陵中都里人，汉相国何之后也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "梁书",
+          "chapter": "卷一·武帝纪上",
+          "quote": "道赐生皇考讳顺之，齐高帝族弟也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "博学多通，笃学不辍；修饰国学、立五馆；三四十年间号称盛治，晚年委事群幸，遂有侯景之乱。",
+      "sources": [
+        {
+          "work": "梁书",
+          "chapter": "卷三·武帝纪下",
+          "quote": "虽万机多务，犹卷不辍手，燃烛侧光，常至戊夜。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "梁书",
+          "chapter": "卷三·武帝纪下",
+          "quote": "三四十年，斯为盛矣。自魏、晋以降，未或有焉。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "xiao-yan-qibing",
+    "xiao-yan-shouchan",
+    "xiao-yan-kongmiao",
+    "xiao-yan-zhongli",
+    "xiao-yan-shenshen",
+    "xiao-yan-houjing",
+    "xiao-yan-taichen"
+  ],
+  "image_note": "无同时代画像传世；后世梁武帝像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《梁书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

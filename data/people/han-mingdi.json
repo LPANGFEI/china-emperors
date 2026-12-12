@@ -1,0 +1,176 @@
+{
+  "id": "han-mingdi",
+  "name": "汉明帝",
+  "name_en": "Emperor Ming of Han",
+  "sort_name": "汉明帝",
+  "aliases": ["刘庄"],
+  "names": {
+    "family": "刘",
+    "given": "庄",
+    "style": null
+  },
+  "temple_name": "显宗",
+  "posthumous_name": {
+    "full": "孝明皇帝",
+    "short": "明"
+  },
+  "regnal_names": ["永平"],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "eastern-han",
+  "roles": [
+    {
+      "regime_id": "eastern-han",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 57,
+      "end": 75,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["yongping"],
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷二·显宗孝明帝纪",
+          "quote": "中元二年二月戊戌，即皇帝位，年三十。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 28,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 28 年（据即位时年三十推算）",
+      "note": "由「即皇帝位，年三十」逆推。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "后汉书",
+        "chapter": "卷二·显宗孝明帝纪",
+        "quote": "中元二年二月戊戌，即皇帝位，年三十。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 75,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "永平十八年（公元 75 年）"
+    },
+    "place_id": "luoyang-eastern-han",
+    "sources": [
+      {
+        "work": "后汉书",
+        "chapter": "卷二·显宗孝明帝纪",
+        "quote": "秋八月壬子，帝崩于东宫前殿。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "后汉书",
+        "chapter": "卷二·显宗孝明帝纪",
+        "quote": "秋八月壬子，帝崩于东宫前殿。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "光武帝第四子，刘庄",
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷二·显宗孝明帝纪",
+          "quote": "显宗孝明皇帝讳庄",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "后汉书",
+          "chapter": "卷二·显宗孝明帝纪",
+          "quote": "光武第四子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "修汴渠、屯凉州备边，吏治严明",
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷二·显宗孝明帝纪",
+          "quote": "乙酉，诏曰：“自汴渠决败，六十馀岁",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["mingdi-jiwei", "mingdi-chuwang", "mingdi-bianqu", "mingdi-dougu", "mingdi-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "guangwu-di",
+      "person_name": "光武帝",
+      "note": "明帝为光武第四子。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷二·显宗孝明帝纪",
+          "quote": "光武第四子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘汉明帝像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["生年由即位年岁逆推。", "《后汉书》未载葬地；后世称显节陵。"],
+  "confidence_reason": "《后汉书·显宗孝明帝纪》为后世正史记载；纪年确切"
+}

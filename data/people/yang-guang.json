@@ -1,0 +1,224 @@
+{
+  "aliases": ["杨广", "杨英", "阿𡡉"],
+  "names": {
+    "family": "杨",
+    "given": "广",
+    "style": null
+  },
+  "temple_name": "世祖",
+  "posthumous_name": {
+    "full": "炀皇帝",
+    "short": "炀"
+  },
+  "regnal_names": ["大业"],
+  "honorific": null,
+  "tomb_name": "雷塘",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "sui",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 604,
+      "end": 618,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["daye-sui"],
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷三·炀帝纪上",
+          "quote": "四年七月，高祖崩，上即皇帝位于仁寿宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "sui-wendi",
+      "person_name": "隋文帝",
+      "note": "杨广为文帝第二子。",
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷三·炀帝纪上",
+          "quote": "炀皇帝讳广，一名英，小字阿𡡉，高祖第二子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": null,
+      "person_name": "杨勇",
+      "note": "文帝长子，原太子，被废。",
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷三·炀帝纪上",
+          "quote": "及太子勇废，立上为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "杨昭",
+      "note": "炀帝长子，大业元年立为皇太子，二年薨。",
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷三·炀帝纪上",
+          "quote": "丙申，立晋王昭为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["炀帝庙号世祖，「炀」为唐所上谥号。"],
+  "id": "yang-guang",
+  "name": "隋炀帝",
+  "name_en": "Emperor Yang of Sui",
+  "sort_name": "隋炀帝",
+  "regime_id": "sui",
+  "birth": {
+    "date": {
+      "year_ce": 569,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 569 年（据卒年五十逆推）",
+      "note": "《隋书》未载生年，由「时年五十」逆推。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "隋书",
+        "chapter": "卷四·炀帝纪下",
+        "quote": "上崩于温室，时年五十。萧后令宫人撤床箦为棺以埋之。化及发后，右御卫将军陈棱奉梓宫于成象殿，葬吴公台下。发敛之始，容貌若生，众咸异之。大唐平江南之后，改葬雷塘。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B74",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 618,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "大业十四年（公元 618 年）"
+    },
+    "place_id": "jiangdu-sui",
+    "sources": [
+      {
+        "work": "隋书",
+        "chapter": "卷四·炀帝纪下",
+        "quote": "上崩于温室，时年五十。萧后令宫人撤床箦为棺以埋之。化及发后，右御卫将军陈棱奉梓宫于成象殿，葬吴公台下。发敛之始，容貌若生，众咸异之。大唐平江南之后，改葬雷塘。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B74",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "leitang-sui",
+    "sources": [
+      {
+        "work": "隋书",
+        "chapter": "卷四·炀帝纪下",
+        "quote": "上崩于温室，时年五十。萧后令宫人撤床箦为棺以埋之。化及发后，右御卫将军陈棱奉梓宫于成象殿，葬吴公台下。发敛之始，容貌若生，众咸异之。大唐平江南之后，改葬雷塘。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B74",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "文帝第二子，母文献独孤皇后；开皇元年封晋王，平陈有功，太子勇废后立为皇太子。",
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷三·炀帝纪上",
+          "quote": "炀皇帝讳广，一名英，小字阿𡡉，高祖第二子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "隋书",
+          "chapter": "卷三·炀帝纪上",
+          "quote": "及太子勇废，立上为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "少敏慧、善属文；平陈封府库，天下称贤。即位后营东都、开运河、三征辽东，骄怒之兵屡动，天下大乱。",
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷三·炀帝纪上",
+          "quote": "上好学，善属文，沉深严重，朝野属望。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "隋书",
+          "chapter": "卷四·炀帝纪下",
+          "quote": "负其富强之资，思逞无厌之欲，狭殷、周之制度，尚秦、汉之规摹。恃才矜己，傲狠明德，内怀险躁，外示凝简，盛冠服以饰其奸，除谏官以掩其过。淫荒无度，法令滋章，教绝四维，刑参五虐，锄诛骨肉，屠剿忠良，受赏者莫见其功，为戮者不知其罪。骄怒之兵屡动，土木之功不息，频出朔方，三驾辽左，旌旗万里，征税百端，猾吏侵渔，人不堪命。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "yang-guang-jiwei",
+    "yang-guang-dongjing",
+    "yang-guang-tongji",
+    "yang-guang-yongji",
+    "yang-guang-liaodong",
+    "yang-guang-yanmen",
+    "yang-guang-jiangdu"
+  ],
+  "image_note": "无同时代画像传世；后世隋炀帝像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《隋书·炀帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

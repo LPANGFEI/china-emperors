@@ -1,0 +1,30 @@
+{
+  "id": "changan-liu-song",
+  "name": "长安",
+  "aliases": [],
+  "modern_name": "陕西省西安市西北汉长安城遗址一带",
+  "modern_coords": {
+    "lat": 34.3,
+    "lng": 108.86
+  },
+  "coords": {
+    "lat": 34.3,
+    "lng": 108.86
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南朝·宋",
+  "regime_ids": ["liu-song"],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷二·武帝纪中",
+      "quote": "八月，扶风太守沈田子大破姚泓于蓝田。王镇恶克长安，生擒泓。九月，公至长安。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "刘裕灭后秦，入长安。"
+}

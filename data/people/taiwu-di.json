@@ -1,0 +1,208 @@
+{
+  "aliases": ["拓跋焘", "佛狸", "世祖"],
+  "names": {
+    "family": "拓跋",
+    "given": "焘",
+    "style": null
+  },
+  "temple_name": "世祖",
+  "posthumous_name": {
+    "full": "太武皇帝",
+    "short": "太武"
+  },
+  "regnal_names": ["始光", "神䴥", "延和", "太延", "太平真君", "正平"],
+  "honorific": null,
+  "tomb_name": "金陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "northern-wei",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 423,
+      "end": 452,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["shiguang", "taiping-zhenjun"],
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷四上·世祖纪上",
+          "quote": "八年十一月壬申，即皇帝位，大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "北魏明元帝（拓跋嗣）",
+      "note": "太武帝之父。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷四上·世祖纪上",
+          "quote": "世祖太武皇帝，讳焘，太宗明元皇帝之长子也，母曰杜贵嫔。天赐五年生于东宫，体貌瓌异，太祖奇而悦之，曰：“成吾业者，必此子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "拓跋晃（景穆太子）",
+      "note": "太武帝长子，先于太武帝卒，追尊景穆皇帝。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷四下·世祖纪下",
+          "quote": "恭宗景穆皇帝讳晃，太武皇帝之长子也",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["太武帝小字佛狸，宋人亦称之为「佛狸」。"],
+  "id": "taiwu-di",
+  "name": "北魏太武帝",
+  "name_en": "Emperor Taiwu of Northern Wei",
+  "sort_name": "北魏太武帝",
+  "regime_id": "northern-wei",
+  "birth": {
+    "date": {
+      "year_ce": 408,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "天赐五年（公元 408 年）",
+      "note": "生于东宫；卒年四十五。"
+    },
+    "place_id": "pingcheng-northern-wei",
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷四上·世祖纪上",
+        "quote": "世祖太武皇帝，讳焘，太宗明元皇帝之长子也，母曰杜贵嫔。天赐五年生于东宫，体貌瓌异，太祖奇而悦之，曰：“成吾业者，必此子也。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8A",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 452,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "正平二年（公元 452 年）"
+    },
+    "place_id": "pingcheng-northern-wei",
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷四下·世祖纪下",
+        "quote": "三月甲寅，帝崩于永安宫，时年四十五。秘不发丧，中常侍宗爱矫皇后令，杀东平王翰，迎南安王余入而立之",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "jinling-northern-wei",
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷四下·世祖纪下",
+        "quote": "三月辛卯，上尊谥曰太武皇帝，葬于云中金陵，庙号世祖。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "明元帝长子，天赐五年生于东宫；泰常八年即位。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷四上·世祖纪上",
+          "quote": "世祖太武皇帝，讳焘，太宗明元皇帝之长子也，母曰杜贵嫔。天赐五年生于东宫，体貌瓌异，太祖奇而悦之，曰：“成吾业者，必此子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷四上·世祖纪上",
+          "quote": "八年十一月壬申，即皇帝位，大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "清俭率素，赏赐只及死事勋绩；临敌与士卒同矢石。扫统万、平秦陇、灭北凉，统一北方；晚年诛崔浩。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷四下·世祖纪下",
+          "quote": "性清俭率素，服御饮膳，取给而已，不好珍丽，食不二味，所幸昭仪、贵人，衣无兼彩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷四下·世祖纪下",
+          "quote": "史臣曰：世祖聪明雄断，威灵杰立，藉二世之资，奋征伐之气，遂戎轩四出，周旋险夷。扫统万，平秦陇，翦辽海，荡河源，南夷荷担，北蠕削迹，廓定四表，混一戎华，其为功也大矣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "taiwu-jiwei",
+    "taiwu-tongwan",
+    "taiwu-mieliang",
+    "taiwu-miefo",
+    "taiwu-zhucuihao",
+    "taiwu-guabu",
+    "taiwu-death"
+  ],
+  "image_note": "无同时代画像传世；后世拓跋焘像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《魏书·世祖纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

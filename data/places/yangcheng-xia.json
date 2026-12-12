@@ -1,0 +1,30 @@
+{
+  "id": "yangcheng-xia",
+  "name": "阳城",
+  "aliases": ["禹都阳城"],
+  "modern_name": "河南省郑州市登封市告成镇一带",
+  "modern_coords": {
+    "lat": 34.46,
+    "lng": 113.04
+  },
+  "coords": {
+    "lat": 34.46,
+    "lng": 113.04
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "夏",
+  "regime_ids": ["xia"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷二·夏本纪",
+      "quote": "三年丧毕，禹辞辟舜之子商均于阳城。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "禹避商均处；后世有禹都阳城之说，今地取通行定位。"
+}

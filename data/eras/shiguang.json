@@ -1,0 +1,19 @@
+{
+  "id": "shiguang",
+  "name": "始光",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["taiwu-di"],
+  "start": {
+    "year_ce": 424,
+    "month": null,
+    "day": null,
+    "display": "公元 424 年"
+  },
+  "end": {
+    "year_ce": 428,
+    "month": null,
+    "day": null,
+    "display": "公元 428 年"
+  },
+  "note": "太武帝年号；始光五年改元神䴥。"
+}

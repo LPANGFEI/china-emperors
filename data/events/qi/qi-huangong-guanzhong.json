@@ -1,0 +1,57 @@
+{
+  "id": "qi-huangong-guanzhong",
+  "regime_id": "qi",
+  "title": "任管仲修齐政",
+  "type": "reform",
+  "date": {
+    "year_ce": -685,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "齐桓公元年（公元前 685 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linzi-qi"],
+  "parties": {
+    "primary_party": "qi-huangong",
+    "participants": []
+  },
+  "summary": "桓公得管仲，与鲍叔、隰朋、高傒修齐国政，设轻重鱼盐之利，禄贤能，齐人皆说。",
+  "claims": [
+    {
+      "claim_text": "桓公得管仲，与鲍叔、隰朋、高傒修齐国政，设轻重鱼盐之利，禄贤能，齐人皆说。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十二·齐太公世家",
+          "quote": "桓公既得管仲，与鲍叔、隰朋、高傒修齐国政，连五家之兵，设轻重鱼盐之利，以赡贫穷，禄贤能，齐人皆说。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三十二·齐太公世家",
+      "quote": "桓公既得管仲，与鲍叔、隰朋、高傒修齐国政，连五家之兵，设轻重鱼盐之利，以赡贫穷，禄贤能，齐人皆说。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

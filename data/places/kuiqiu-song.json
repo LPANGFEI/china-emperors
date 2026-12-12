@@ -1,0 +1,30 @@
+{
+  "id": "kuiqiu-song",
+  "name": "葵丘",
+  "aliases": [],
+  "modern_name": "河南省商丘市民权县一带",
+  "modern_coords": {
+    "lat": 34.65,
+    "lng": 115.15
+  },
+  "coords": {
+    "lat": 34.65,
+    "lng": 115.15
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "春秋",
+  "regime_ids": ["qi"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三十二·齐太公世家",
+      "quote": "三十五年夏，会诸侯于葵丘。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "齐桓公会诸侯处，今地取通行定位。"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "zhongzong-beng",
+  "regime_id": "tang",
+  "title": "遇毒崩，葬定陵",
+  "type": "other",
+  "date": {
+    "year_ce": 710,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "景龙四年（公元 710 年）"
+  },
+  "end_date": null,
+  "location_ids": ["shenlongdian-tang"],
+  "parties": {
+    "primary_party": "tang-zhongzong",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "景龙四年六月，中宗遇毒，崩于神龙殿，年五十五；十一月葬定陵。",
+  "claims": [
+    {
+      "claim_text": "景龙四年六月，中宗遇毒，崩于神龙殿，年五十五；十一月葬定陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "六月壬午，帝遇毒，崩于神龙殿，年五十五。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "十一月己酉，葬于定陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷七·中宗睿宗本纪",
+      "quote": "六月壬午，帝遇毒，崩于神龙殿，年五十五。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷七·中宗睿宗本纪",
+      "quote": "十一月己酉，葬于定陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

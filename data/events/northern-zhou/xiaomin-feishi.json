@@ -1,0 +1,58 @@
+{
+  "id": "xiaomin-feishi",
+  "regime_id": "northern-zhou",
+  "title": "谋诛宇文护，被废遇弑",
+  "type": "coup",
+  "date": {
+    "year_ce": 557,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "周孝闵帝元年（公元 557 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-beizhou"],
+  "parties": {
+    "primary_party": "yuwen-jue",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "孝闵帝忌晋公宇文护执政，与李植、孙恒等谋诛之；事泄，护逼帝逊位，幽于旧邸月馀，以弑崩，时年十六。",
+  "claims": [
+    {
+      "claim_text": "孝闵帝忌晋公宇文护执政，与李植、孙恒等谋诛之；事泄，护逼帝逊位，幽于旧邸月馀，以弑崩，时年十六。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷三·孝闵帝纪",
+          "quote": "帝性刚果，见晋公护执政，深忌之。司会李植、军司马孙恒以先朝佐命，入侍左右，亦疾护之专，乃与宫伯乙弗凤、贺拔提等潜谋，请帝诛护。帝然之。又引宫伯张光洛同谋。光洛密白护，护乃出植为梁州刺史，恒为潼州刺史。凤等遂不自安，更奏帝，将召群公入，因此诛护。光洛又白之。时小司马尉迟纲总统宿卫兵，护乃召纲共谋废立。令纲入殿中，诈呼凤等论事。既至，以次执送护第，并诛之。纲仍罢散禁兵，帝方悟，无左右，独在内殿，令宫人持兵自守。护又遣大司马贺兰祥逼帝逊位。遂幽于旧邸，月馀日，以弑崩，时年十六。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷三·孝闵帝纪",
+      "quote": "帝性刚果，见晋公护执政，深忌之。司会李植、军司马孙恒以先朝佐命，入侍左右，亦疾护之专，乃与宫伯乙弗凤、贺拔提等潜谋，请帝诛护。帝然之。又引宫伯张光洛同谋。光洛密白护，护乃出植为梁州刺史，恒为潼州刺史。凤等遂不自安，更奏帝，将召群公入，因此诛护。光洛又白之。时小司马尉迟纲总统宿卫兵，护乃召纲共谋废立。令纲入殿中，诈呼凤等论事。既至，以次执送护第，并诛之。纲仍罢散禁兵，帝方悟，无左右，独在内殿，令宫人持兵自守。护又遣大司马贺兰祥逼帝逊位。遂幽于旧邸，月馀日，以弑崩，时年十六。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

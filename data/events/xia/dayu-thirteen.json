@@ -1,0 +1,57 @@
+{
+  "id": "dayu-thirteen",
+  "regime_id": "xia",
+  "title": "居外十三年",
+  "type": "other",
+  "date": {
+    "year_ce": null,
+    "month": null,
+    "day": null,
+    "precision": "unknown",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "治水期间，公元纪年无考"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "da-yu",
+    "participants": []
+  },
+  "summary": "禹奉帝命治水，命诸侯百姓兴人徒、行山表木；劳身焦思，居外十三年，过家门不敢入。",
+  "claims": [
+    {
+      "claim_text": "禹奉帝命治水，命诸侯百姓兴人徒、行山表木；劳身焦思，居外十三年，过家门不敢入。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷二·夏本纪",
+          "quote": "禹乃遂与益、后稷奉帝命，命诸侯百姓兴人徒以傅土，行山表木，定高山大川。禹伤先人父鲧功之不成受诛，乃劳身焦思，居外十三年，过家门不敢入。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷二·夏本纪",
+      "quote": "禹乃遂与益、后稷奉帝命，命诸侯百姓兴人徒以傅土，行山表木，定高山大川。禹伤先人父鲧功之不成受诛，乃劳身焦思，居外十三年，过家门不敢入。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "low",
+  "confidence_reason": "夏代纪年无考，仅后世追述（《史记·夏本纪》）",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

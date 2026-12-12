@@ -1,0 +1,30 @@
+{
+  "id": "linzi-qi",
+  "name": "临菑",
+  "aliases": ["临淄", "营丘"],
+  "modern_name": "山东省淄博市临淄区",
+  "modern_coords": {
+    "lat": 36.86,
+    "lng": 118.31
+  },
+  "coords": {
+    "lat": 36.86,
+    "lng": 118.31
+  },
+  "precision": "exact",
+  "kind": "capital",
+  "period": "春秋·齐",
+  "regime_ids": ["qi"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三十二·齐太公世家",
+      "quote": "献公元年，尽逐胡公子，因徙薄姑都，治临菑。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "齐国故城遗址，考古确认；先都营丘，献公徙临菑。"
+}

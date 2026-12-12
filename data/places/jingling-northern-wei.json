@@ -1,0 +1,30 @@
+{
+  "id": "jingling-northern-wei",
+  "name": "景陵",
+  "aliases": [],
+  "modern_name": "河南省洛阳市北邙山一带",
+  "modern_coords": {
+    "lat": 34.72,
+    "lng": 112.4
+  },
+  "coords": {
+    "lat": 34.72,
+    "lng": 112.4
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "北魏",
+  "regime_ids": ["northern-wei"],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷八·世宗纪",
+      "quote": "甲午，葬景陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "北魏宣武帝陵。"
+}

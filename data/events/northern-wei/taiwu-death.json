@@ -1,0 +1,74 @@
+{
+  "id": "taiwu-death",
+  "regime_id": "northern-wei",
+  "title": "太武帝崩，宗爱之变",
+  "type": "coup",
+  "date": {
+    "year_ce": 452,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "正平二年（公元 452 年）"
+  },
+  "end_date": null,
+  "location_ids": ["pingcheng-northern-wei"],
+  "parties": {
+    "primary_party": "taiwu-di",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "太武帝崩于永安宫，年四十五；中常侍宗爱秘不发丧，矫皇后令杀东平王翰，迎南安王余立之。",
+  "claims": [
+    {
+      "claim_text": "太武帝崩于永安宫，年四十五；中常侍宗爱秘不发丧，矫皇后令杀东平王翰，迎南安王余立之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷四下·世祖纪下",
+          "quote": "三月甲寅，帝崩于永安宫，时年四十五。秘不发丧，中常侍宗爱矫皇后令，杀东平王翰，迎南安王余入而立之",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷四下·世祖纪下",
+          "quote": "三月辛卯，上尊谥曰太武皇帝，葬于云中金陵，庙号世祖。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷四下·世祖纪下",
+      "quote": "三月甲寅，帝崩于永安宫，时年四十五。秘不发丧，中常侍宗爱矫皇后令，杀东平王翰，迎南安王余入而立之",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "魏书",
+      "chapter": "卷四下·世祖纪下",
+      "quote": "三月辛卯，上尊谥曰太武皇帝，葬于云中金陵，庙号世祖。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书·世祖纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["景穆太子拓跋晃先于太武帝卒（正平元年，451）。"]
+}

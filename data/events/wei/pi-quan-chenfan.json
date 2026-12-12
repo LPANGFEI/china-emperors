@@ -1,0 +1,57 @@
+{
+  "id": "pi-quan-chenfan",
+  "regime_id": "wei",
+  "title": "孙权称藩",
+  "type": "treaty",
+  "date": {
+    "year_ce": 221,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "黄初二年（公元 221 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "cao-pi",
+    "participants": ["sun-quan"]
+  },
+  "summary": "魏文帝即位后，孙权遣使称藩，送还于禁等。",
+  "claims": [
+    {
+      "claim_text": "魏文帝即位后，孙权遣使称藩，送还于禁等。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷四十七·吴书·吴主传",
+          "quote": "自魏文帝践阼，权使命称藩，及遣于禁等还。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B747",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷四十七·吴书·吴主传",
+      "quote": "自魏文帝践阼，权使命称藩，及遣于禁等还。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B747",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

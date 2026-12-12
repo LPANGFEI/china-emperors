@@ -1,0 +1,30 @@
+{
+  "id": "jianye-wu",
+  "name": "建业",
+  "aliases": ["秣陵", "金陵"],
+  "modern_name": "江苏省南京市",
+  "modern_coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "三国·吴",
+  "regime_ids": ["wu"],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷四十七·吴书·吴主传",
+      "quote": "秋九月，权迁都建业，因固府不改馆，徵上大将军陆逊辅太子登，掌武昌留事。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B747",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "孙权自武昌迁都建业，今南京。"
+}

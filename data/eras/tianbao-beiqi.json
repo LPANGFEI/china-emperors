@@ -1,0 +1,19 @@
+{
+  "id": "tianbao-beiqi",
+  "name": "天保",
+  "regime_id": "northern-qi",
+  "ruler_ids": ["gao-yang"],
+  "start": {
+    "year_ce": 550,
+    "month": null,
+    "day": null,
+    "display": "公元 550 年"
+  },
+  "end": {
+    "year_ce": 559,
+    "month": null,
+    "day": null,
+    "display": "公元 559 年"
+  },
+  "note": "北齐文宣帝年号，凡十年。"
+}

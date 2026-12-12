@@ -1,0 +1,30 @@
+{
+  "id": "ye-beiqi",
+  "name": "邺",
+  "aliases": ["邺城"],
+  "modern_name": "河北省临漳县西南邺城遗址",
+  "modern_coords": {
+    "lat": 36.32,
+    "lng": 114.62
+  },
+  "coords": {
+    "lat": 36.32,
+    "lng": 114.62
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "北朝·北齐",
+  "regime_ids": ["northern-qi"],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷四·文宣帝纪",
+      "quote": "戊午，乃即皇帝位于南郊",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "北齐都城；高洋即位于邺南郊。"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "goujian-changdan",
+  "regime_id": "yue",
+  "title": "尝胆自励",
+  "type": "other",
+  "date": {
+    "year_ce": -493,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "勾践返国后（约公元前 493 年）",
+    "note": "《史记》未系年。"
+  },
+  "end_date": null,
+  "location_ids": ["kuaiji-yue"],
+  "parties": {
+    "primary_party": "yue-goujian",
+    "participants": []
+  },
+  "summary": "吴赦越，勾践返国，苦身焦思，置胆于坐，饮食尝胆以自励。",
+  "claims": [
+    {
+      "claim_text": "吴赦越，勾践返国，苦身焦思，置胆于坐，饮食尝胆以自励。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十一·越王句践世家",
+          "quote": "吴既赦越，越王句践反国，乃苦身焦思，置胆於坐，坐卧即仰胆，饮食亦尝胆也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十一·越王句践世家",
+      "quote": "吴既赦越，越王句践反国，乃苦身焦思，置胆於坐，坐卧即仰胆，饮食亦尝胆也。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

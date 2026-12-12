@@ -1,0 +1,184 @@
+{
+  "aliases": ["元修", "出帝", "平阳王"],
+  "names": {
+    "family": "元",
+    "given": "修",
+    "style": "孝则"
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "孝武皇帝",
+    "short": "孝武"
+  },
+  "regnal_names": ["太昌", "永兴", "永熙"],
+  "honorific": null,
+  "tomb_name": "云陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "northern-wei",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 532,
+      "end": 534,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["taichang-northern-wei", "yongxing-northern-wei", "yongxi-northern-wei"],
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷十一·出帝纪",
+          "quote": "戊子，即帝位于东郭之外，入自东阳、云龙门，御太极前殿，群臣朝贺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "元怀（广平武穆王）",
+      "note": "孝武帝之父，孝文帝之子。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷十一·出帝纪",
+          "quote": "出帝，讳修，字孝则，广平武穆王怀之第三子也，母李氏。性沉厚少言，好武事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["《魏书》称出帝，《北史》谥孝武皇帝。", "在位期间北魏分裂为东、西魏。"],
+  "id": "xiaowu-di",
+  "name": "北魏孝武帝",
+  "name_en": "Emperor Xiaowu of Northern Wei",
+  "sort_name": "北魏孝武帝",
+  "regime_id": "northern-wei",
+  "birth": {
+    "date": {
+      "year_ce": 510,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 510 年（据卒年二十五逆推）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷十一·出帝纪",
+        "quote": "闰十二月癸巳，帝为宇文黑獭所害，时年二十五。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B711",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 534,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "永熙三年闰十二月（公元 534 年）",
+      "note": "闰十二月，公历已入 535 年初。"
+    },
+    "place_id": "changan-beizhou",
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷十一·出帝纪",
+        "quote": "闰十二月癸巳，帝为宇文黑獭所害，时年二十五。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B711",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yunling-northern-wei",
+    "sources": [
+      {
+        "work": "北史",
+        "chapter": "卷五·孝武帝纪",
+        "quote": "殡于草堂佛寺。十馀年乃葬云陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E5%8F%B2/%E5%8D%B7005",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "孝文帝之孙，广平武穆王元怀第三子，母李氏。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷十一·出帝纪",
+          "quote": "出帝，讳修，字孝则，广平武穆王怀之第三子也，母李氏。性沉厚少言，好武事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "即位后与高欢相图，亲总六军次河桥，为斛斯椿等迫胁西奔长安，终为宇文泰所害。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷十一·出帝纪",
+          "quote": "己丑，帝亲总六军十馀万众次于河桥。以斛斯椿为前军大都督，寻诏椿镇虎牢。又诏荆州刺史贺拔胜赴于行所。胜率所部次于汝水。庚子，以使持节、征西将军、岐州刺史越肱特为仪同三司。丁未，帝为椿等迫胁，遂出于长安。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷十一·出帝纪",
+          "quote": "闰十二月癸巳，帝为宇文黑獭所害，时年二十五。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "xiaowu-jiwei",
+    "xiaowu-gaiyuan",
+    "xiaowu-zhuizun",
+    "xiaowu-jieyan",
+    "xiaowu-heqiao",
+    "xiaowu-ruquan",
+    "xiaowu-yuhai"
+  ],
+  "image_note": "无同时代画像传世；后世元修像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《魏书·出帝纪》《北史·魏本纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

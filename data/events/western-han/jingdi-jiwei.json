@@ -1,0 +1,57 @@
+{
+  "id": "jingdi-jiwei",
+  "regime_id": "western-han",
+  "title": "即位",
+  "type": "other",
+  "date": {
+    "year_ce": -157,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "文帝后七年（公元前 157 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "han-jingdi",
+    "participants": []
+  },
+  "summary": "文帝中子刘启继位，是为景帝。",
+  "claims": [
+    {
+      "claim_text": "文帝中子刘启继位，是为景帝。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷十一·孝景本纪",
+          "quote": "孝景皇帝者，孝文之中子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7011",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷十一·孝景本纪",
+      "quote": "孝景皇帝者，孝文之中子也。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7011",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

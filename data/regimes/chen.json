@@ -1,0 +1,25 @@
+{
+  "id": "chen",
+  "name": "陈",
+  "full_name": "陈",
+  "sort": 28,
+  "start_year": 557,
+  "end_year": 589,
+  "status": "active",
+  "render": true,
+  "color": "#8a7a3f",
+  "capital_ids": ["jiankang-chen"],
+  "person_ids": ["chen-wudi"],
+  "description": "陈霸先所建，都建康；据江南一隅，为南朝最后一朝，589 年为隋所灭。",
+  "sources": [
+    {
+      "work": "陈书",
+      "chapter": "卷二·高祖纪下",
+      "quote": "永定元年冬十月乙亥，高祖即皇帝位于南郊",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["陈霸先受梁禅建陈。", "589 年隋灭陈，南北复归一统。"]
+}

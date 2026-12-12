@@ -1,0 +1,83 @@
+{
+  "id": "jin-wengong-liuwang",
+  "regime_id": "jin-state",
+  "title": "出亡",
+  "type": "exile",
+  "date": {
+    "year_ce": -655,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "晋献公二十二年（公元前 655 年）"
+  },
+  "end_date": {
+    "year_ce": -636,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "晋文公元年归国（公元前 636 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "jin-wengong",
+    "participants": []
+  },
+  "summary": "骊姬之乱中，重耳出奔狄；后过卫，卫文公不礼。",
+  "claims": [
+    {
+      "claim_text": "骊姬之乱中，重耳出奔狄；后过卫，卫文公不礼。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "重耳遂奔狄。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "过卫，卫文公不礼。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三十九·晋世家",
+      "quote": "重耳遂奔狄。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷三十九·晋世家",
+      "quote": "过卫，卫文公不礼。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

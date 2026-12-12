@@ -1,0 +1,30 @@
+{
+  "id": "feishui-qianqin",
+  "name": "淝水",
+  "aliases": ["肥水"],
+  "modern_name": "安徽省寿县东南一带",
+  "modern_coords": {
+    "lat": 32.55,
+    "lng": 116.78
+  },
+  "coords": {
+    "lat": 32.55,
+    "lng": 116.78
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "十六国·前秦",
+  "regime_ids": ["former-qin"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百十四·载记第十四·苻坚下",
+      "quote": "军遂奔退，制之不可止。融驰骑略阵，马倒被杀，军遂大败。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7114",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "淝水之战战场，在今寿县附近。"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "kuaiji-xia",
+  "name": "会稽",
+  "aliases": ["会稽山", "大禹陵"],
+  "modern_name": "浙江省绍兴市会稽山一带",
+  "modern_coords": {
+    "lat": 29.97,
+    "lng": 120.58
+  },
+  "coords": {
+    "lat": 29.97,
+    "lng": 120.58
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "夏",
+  "regime_ids": ["xia"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷二·夏本纪",
+      "quote": "十年，帝禹东巡狩，至于会稽而崩。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷二·夏本纪",
+      "quote": "或言禹会诸侯江南，计功而崩，因葬焉，命曰会稽。会稽者，会计也。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "禹葬会稽为《史记》所载说法，今地取通行定位；陵址传说成分另见条目说明。"
+}

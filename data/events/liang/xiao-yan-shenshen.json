@@ -1,0 +1,58 @@
+{
+  "id": "xiao-yan-shenshen",
+  "regime_id": "liang",
+  "title": "舍身同泰寺",
+  "type": "other",
+  "date": {
+    "year_ce": 529,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "中大通元年（公元 529 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-liang"],
+  "parties": {
+    "primary_party": "xiao-yan",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "梁武帝幸同泰寺设四部无遮大会，舍身入寺，公卿以下以钱一亿万奉赎。",
+  "claims": [
+    {
+      "claim_text": "梁武帝幸同泰寺设四部无遮大会，舍身入寺，公卿以下以钱一亿万奉赎。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "梁书",
+          "chapter": "卷三·武帝纪下",
+          "quote": "癸巳，舆驾幸同泰寺，设四部无遮大会，因舍身，公卿以下，以钱一亿万奉赎。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "梁书",
+      "chapter": "卷三·武帝纪下",
+      "quote": "癸巳，舆驾幸同泰寺，设四部无遮大会，因舍身，公卿以下，以钱一亿万奉赎。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《梁书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

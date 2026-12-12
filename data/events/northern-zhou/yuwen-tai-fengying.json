@@ -1,0 +1,58 @@
+{
+  "id": "yuwen-tai-fengying",
+  "regime_id": "northern-zhou",
+  "title": "奉孝武帝西迁长安",
+  "type": "other",
+  "date": {
+    "year_ce": 534,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永熙三年（公元 534 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-beizhou"],
+  "parties": {
+    "primary_party": "yuwen-tai",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "魏孝武帝自洛阳入关，宇文泰备仪卫奉迎，奉帝都长安，军国之政咸取决焉。",
+  "claims": [
+    {
+      "claim_text": "魏孝武帝自洛阳入关，宇文泰备仪卫奉迎，奉帝都长安，军国之政咸取决焉。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷一·文帝纪上",
+          "quote": "乃奉帝都长安。披草莱，立朝廷，军国之政，咸取太祖决焉。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B701",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷一·文帝纪上",
+      "quote": "乃奉帝都长安。披草莱，立朝廷，军国之政，咸取太祖决焉。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《周书·文帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

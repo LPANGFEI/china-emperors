@@ -1,0 +1,58 @@
+{
+  "id": "xiao-yan-zhongli",
+  "regime_id": "liang",
+  "title": "钟离之战",
+  "type": "battle",
+  "date": {
+    "year_ce": 507,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "天监六年（公元 507 年）"
+  },
+  "end_date": null,
+  "location_ids": ["zhongli-liang"],
+  "parties": {
+    "primary_party": "xiao-yan",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "曹景宗、韦叡等破魏军于邵阳洲，斩获万计，钟离之围遂解。",
+  "claims": [
+    {
+      "claim_text": "曹景宗、韦叡等破魏军于邵阳洲，斩获万计，钟离之围遂解。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "梁书",
+          "chapter": "卷二·武帝纪中",
+          "quote": "癸巳，曹景宗、韦叡等破魏军于邵阳洲，斩获万计。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "梁书",
+      "chapter": "卷二·武帝纪中",
+      "quote": "癸巳，曹景宗、韦叡等破魏军于邵阳洲，斩获万计。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《梁书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

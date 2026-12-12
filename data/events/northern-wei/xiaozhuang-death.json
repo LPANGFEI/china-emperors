@@ -1,0 +1,74 @@
+{
+  "id": "xiaozhuang-death",
+  "regime_id": "northern-wei",
+  "title": "孝庄帝崩",
+  "type": "other",
+  "date": {
+    "year_ce": 530,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永安三年（公元 530 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jinyang-bei"],
+  "parties": {
+    "primary_party": "xiaozhuang-di",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "尔朱兆迁帝于晋阳，帝崩于城内三级佛寺，时年二十四；后谥孝庄皇帝，葬静陵。",
+  "claims": [
+    {
+      "claim_text": "尔朱兆迁帝于晋阳，帝崩于城内三级佛寺，时年二十四；后谥孝庄皇帝，葬静陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷十·孝庄纪",
+          "quote": "甲寅，尔朱兆迁帝于晋阳；甲子，崩于城内三级佛寺，时年二十四。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷十·孝庄纪",
+          "quote": "太昌元年又谥孝庄皇帝，庙号敬宗。十一月，葬于静陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷十·孝庄纪",
+      "quote": "甲寅，尔朱兆迁帝于晋阳；甲子，崩于城内三级佛寺，时年二十四。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "魏书",
+      "chapter": "卷十·孝庄纪",
+      "quote": "太昌元年又谥孝庄皇帝，庙号敬宗。十一月，葬于静陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书·孝庄纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["十二月甲子崩，公历已入 531 年初；静陵葬于太昌元年（532）。"]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "qin-state",
+  "name": "秦（诸侯）",
+  "full_name": "秦国",
+  "sort": 9,
+  "start_year": -770,
+  "end_year": -221,
+  "status": "active",
+  "render": true,
+  "color": "#5f5a4e",
+  "capital_ids": ["liyang-qin", "xianyang-qin"],
+  "person_ids": ["qin-xiaogong"],
+  "description": "周平王所封诸侯秦，孝公时变法图强、徙都咸阳；至秦王政始并天下称帝。",
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷五·秦本纪",
+      "quote": "平王封襄公为诸侯，赐之岐以西之地。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["本条目为诸侯秦国（前 770—前 221），帝国秦另见 qin。"]
+}

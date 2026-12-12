@@ -1,0 +1,30 @@
+{
+  "id": "shengle-northern-wei",
+  "name": "盛乐",
+  "aliases": ["盛乐宫"],
+  "modern_name": "内蒙古和林格尔县一带",
+  "modern_coords": {
+    "lat": 40.38,
+    "lng": 111.82
+  },
+  "coords": {
+    "lat": 40.38,
+    "lng": 111.82
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "北魏",
+  "regime_ids": ["northern-wei"],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷二·太祖纪",
+      "quote": "二月，幸定襄之盛乐。息众课农。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "道武帝复国初都盛乐，后迁平城。"
+}

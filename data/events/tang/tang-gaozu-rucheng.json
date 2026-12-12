@@ -1,0 +1,58 @@
+{
+  "id": "tang-gaozu-rucheng",
+  "regime_id": "tang",
+  "title": "攻拔长安，立代王侑",
+  "type": "battle",
+  "date": {
+    "year_ce": 617,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大业十三年（公元 617 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-gaozu",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "李渊攻拔京城，立代王杨侑为天子，遥尊炀帝为太上皇，大赦改元义宁。",
+  "claims": [
+    {
+      "claim_text": "李渊攻拔京城，立代王杨侑为天子，遥尊炀帝为太上皇，大赦改元义宁。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷一·高祖本纪",
+          "quote": "十一月丙辰，攻拔京城。卫文升先已病死，以阴世师、滑仪等拒义兵，并斩之。癸亥，率百僚，备法驾，立代王侑为天子，遥尊炀帝为太上皇，大赦，改元为义宁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷一·高祖本纪",
+      "quote": "十一月丙辰，攻拔京城。卫文升先已病死，以阴世师、滑仪等拒义兵，并斩之。癸亥，率百僚，备法驾，立代王侑为天子，遥尊炀帝为太上皇，大赦，改元为义宁。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

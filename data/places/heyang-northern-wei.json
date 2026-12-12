@@ -1,0 +1,30 @@
+{
+  "id": "heyang-northern-wei",
+  "name": "河阳",
+  "aliases": ["河阴"],
+  "modern_name": "河南省孟津县一带",
+  "modern_coords": {
+    "lat": 34.83,
+    "lng": 112.44
+  },
+  "coords": {
+    "lat": 34.83,
+    "lng": 112.44
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "北魏",
+  "regime_ids": ["northern-wei"],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷十·孝庄纪",
+      "quote": "夏四月丙申，帝与兄弟夜北渡河；丁酉，会荣于河阳。戊戌，南济河，即帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "孝庄帝即位于此；河阴之变亦在其地。"
+}

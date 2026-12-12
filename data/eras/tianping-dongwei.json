@@ -1,0 +1,19 @@
+{
+  "id": "tianping-dongwei",
+  "name": "天平",
+  "regime_id": "eastern-wei",
+  "ruler_ids": ["yuan-shanjian"],
+  "start": {
+    "year_ce": 534,
+    "month": null,
+    "day": null,
+    "display": "公元 534 年"
+  },
+  "end": {
+    "year_ce": 537,
+    "month": null,
+    "day": null,
+    "display": "公元 537 年"
+  },
+  "note": "东魏孝静帝年号。"
+}

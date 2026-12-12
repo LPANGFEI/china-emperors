@@ -1,0 +1,208 @@
+{
+  "aliases": ["苻永固", "文玉", "前秦宣昭帝"],
+  "names": {
+    "family": "苻",
+    "given": "坚",
+    "style": "永固"
+  },
+  "temple_name": "世祖",
+  "posthumous_name": {
+    "full": "宣昭皇帝",
+    "short": "宣昭"
+  },
+  "regnal_names": ["永兴", "甘露", "建元"],
+  "honorific": "大秦天王",
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "former-qin",
+      "title_type": "king",
+      "title": "大秦天王",
+      "start": 357,
+      "end": 385,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["jianyuan-qianqin"],
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十三·载记第十三·苻坚上",
+          "quote": "以升平元年僭称大秦天王，诛生幸臣董龙、赵韶等二十馀人，赦其境内，改元曰永兴。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "苻雄",
+      "note": "苻坚之父，苻健之弟。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十三·载记第十三·苻坚上",
+          "quote": "苻坚，字永固，一名文玉，雄之子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "苻宏",
+      "note": "苻坚太子，长安陷落时出奔。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十三·载记第十三·苻坚上",
+          "quote": "子宏为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["苻坚称大秦天王，未称皇帝；「宣昭皇帝」为苻丕追谥。", "生年据卒时年四十八逆推。"],
+  "id": "fu-jian",
+  "name": "苻坚",
+  "name_en": "Fu Jian",
+  "sort_name": "苻坚",
+  "regime_id": "former-qin",
+  "birth": {
+    "date": {
+      "year_ce": 338,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 338 年（据卒年四十八逆推）",
+      "note": "《晋书》未载生年，由「时年四十八」逆推。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百十四·载记第十四·苻坚下",
+        "quote": "坚既不许苌以禅代，骂而求死，苌乃缢坚于新平佛寺中，时年四十八。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7114",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 385,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "太元十年（公元 385 年）"
+    },
+    "place_id": "xinping-qianqin",
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百十四·载记第十四·苻坚下",
+        "quote": "坚既不许苌以禅代，骂而求死，苌乃缢坚于新平佛寺中，时年四十八。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7114",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百十四·载记第十四·苻坚下",
+        "quote": "丕僭号，伪追谥坚曰世祖宣昭皇帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7114",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "略阳氐人，苻雄之子、苻健之侄；杀苻生自立，称大秦天王。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十三·载记第十三·苻坚上",
+          "quote": "苻坚，字永固，一名文玉，雄之子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百十三·载记第十三·苻坚上",
+          "quote": "坚遂弑生，以伪位让其兄法。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "委政王猛，整肃豪强，劝课农桑、兴立学校；灭前燕、平凉州、取代地，一时统一北方。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十四·载记第十四·苻坚下",
+          "quote": "猛宰政公平，流放尸素，拔幽滞，显贤才，外修兵革，内综儒学，劝课农桑，教以廉耻，无罪而不刑，无才而不任，庶绩咸熙，百揆时叙。于是兵强国富，垂及升平，猛之力也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7114",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百十三·载记第十三·苻坚上",
+          "quote": "坚遂攻邺，陷之。慕容𬀩出奔高阳，坚将郭庆执而送之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "fu-jian-jiwei",
+    "fu-jian-wangmeng",
+    "fu-jian-mieyan",
+    "fu-jian-liangzhou",
+    "fu-jian-toubian",
+    "fu-jian-feishui",
+    "fu-jian-death"
+  ],
+  "image_note": "无同时代画像传世；后世苻坚像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》为后世正史记载；纪年可与他卷互证",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

@@ -1,0 +1,58 @@
+{
+  "id": "yuandi-zhaojun",
+  "regime_id": "western-han",
+  "title": "赐单于王樯",
+  "type": "treaty",
+  "date": {
+    "year_ce": -33,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "jingning",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "竟宁元年（公元前 33 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "han-yuandi",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "元帝改元竟宁，赐匈奴单于待诏掖庭王樯为阏氏。",
+  "claims": [
+    {
+      "claim_text": "元帝改元竟宁，赐匈奴单于待诏掖庭王樯为阏氏。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷九·元帝纪",
+          "quote": "其改元为竟宁，赐单于待诏掖庭王樯为阏氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷九·元帝纪",
+      "quote": "其改元为竟宁，赐单于待诏掖庭王樯为阏氏。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

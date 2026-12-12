@@ -4,9 +4,16 @@
   "name_en": "Emperor Wen of Sui",
   "sort_name": "隋文帝",
   "aliases": ["杨坚", "隋文帝"],
-  "names": { "family": "杨", "given": "坚", "style": null },
+  "names": {
+    "family": "杨",
+    "given": "坚",
+    "style": null
+  },
   "temple_name": "高祖",
-  "posthumous_name": { "full": "文皇帝", "short": "隋文帝" },
+  "posthumous_name": {
+    "full": "文皇帝",
+    "short": "隋文帝"
+  },
   "regnal_names": [],
   "honorific": null,
   "tomb_name": "太陵（泰陵）",
@@ -158,7 +165,7 @@
   "relations": [
     {
       "type": "child",
-      "person_id": null,
+      "person_id": "yang-guang",
       "person_name": "杨广（隋炀帝）",
       "note": "文帝遗诏称皇太子广“地居上嗣”。",
       "sources": [

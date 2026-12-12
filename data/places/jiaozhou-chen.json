@@ -1,0 +1,30 @@
+{
+  "id": "jiaozhou-chen",
+  "name": "交州",
+  "aliases": [],
+  "modern_name": "今越南北部一带",
+  "modern_coords": {
+    "lat": 21.03,
+    "lng": 105.85
+  },
+  "coords": {
+    "lat": 21.03,
+    "lng": 105.85
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南朝·梁—陈",
+  "regime_ids": ["chen"],
+  "sources": [
+    {
+      "work": "陈书",
+      "chapter": "卷一·高祖纪上",
+      "quote": "高祖勒所部兵，乘流先进，众军鼓噪俱前，贼众大溃，贲窜入屈獠洞中，屈獠斩贲，传首京师。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "陈霸先讨李贲于交州；李贲败死。"
+}

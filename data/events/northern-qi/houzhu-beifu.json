@@ -1,0 +1,58 @@
+{
+  "id": "houzhu-beifu",
+  "regime_id": "northern-qi",
+  "title": "青州被执，送长安",
+  "type": "other",
+  "date": {
+    "year_ce": 577,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "承光元年（公元 577 年）"
+  },
+  "end_date": null,
+  "location_ids": ["qingzhou-beiqi", "changan-beizhou"],
+  "parties": {
+    "primary_party": "gao-wei",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "后主自青州欲逃入陈，为周将尉迟纲所获，送长安，封温国公。",
+  "claims": [
+    {
+      "claim_text": "后主自青州欲逃入陈，为周将尉迟纲所获，送长安，封温国公。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷八·后主纪",
+          "quote": "为周将尉迟纲所获。送邺，周武帝与抗宾主礼，并太后、幼主、诸王俱送长安，封帝温国公。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷八·后主纪",
+      "quote": "为周将尉迟纲所获。送邺，周武帝与抗宾主礼，并太后、幼主、诸王俱送长安，封帝温国公。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

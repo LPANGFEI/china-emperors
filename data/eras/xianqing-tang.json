@@ -1,0 +1,19 @@
+{
+  "id": "xianqing-tang",
+  "name": "显庆",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-gaozong"],
+  "start": {
+    "year_ce": 656,
+    "month": null,
+    "day": null,
+    "display": "显庆元年（公元 656 年）"
+  },
+  "end": {
+    "year_ce": 661,
+    "month": null,
+    "day": null,
+    "display": "显庆末年（公元 661 年）"
+  },
+  "note": "唐高宗年号。"
+}

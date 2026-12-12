@@ -1,0 +1,208 @@
+{
+  "aliases": ["宇文邕", "祢罗突"],
+  "names": {
+    "family": "宇文",
+    "given": "邕",
+    "style": "祢罗突"
+  },
+  "temple_name": "高祖",
+  "posthumous_name": {
+    "full": "武皇帝",
+    "short": "武"
+  },
+  "regnal_names": ["保定", "天和", "建德", "宣政"],
+  "honorific": null,
+  "tomb_name": "孝陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "northern-zhou",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 560,
+      "end": 578,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["baoding-beizhou", "jiande-beizhou"],
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷五·武帝纪上",
+          "quote": "武成二年夏四月，世宗崩，遗诏传帝位于高祖。高祖固让，百官劝进，乃从之。壬寅，即皇帝位，大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "yuwen-tai",
+      "person_name": "宇文泰（北周文帝）",
+      "note": "西魏权臣，北周奠基者。",
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷五·武帝纪上",
+          "quote": "高祖武皇帝讳邕，字祢罗突，太祖第四子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "yuwen-yun",
+      "person_name": "宇文赟（北周宣帝）",
+      "note": "武帝太子，建德元年立。",
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷五·武帝纪上",
+          "quote": "癸巳，立鲁国公赟为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": [],
+  "id": "yuwen-yong",
+  "name": "北周武帝",
+  "name_en": "Emperor Wu of Northern Zhou",
+  "sort_name": "北周武帝",
+  "regime_id": "northern-zhou",
+  "birth": {
+    "date": {
+      "year_ce": 543,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "大统九年（公元 543 年）"
+    },
+    "place_id": "tongzhou-beizhou",
+    "sources": [
+      {
+        "work": "周书",
+        "chapter": "卷五·武帝纪上",
+        "quote": "大统九年，生于同州",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B75",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 578,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "宣政元年（公元 578 年）",
+      "note": "《周书》云「还京。其夜，崩于乘舆」，崩于还京乘舆，地点史无确载。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "周书",
+        "chapter": "卷六·武帝纪下",
+        "quote": "六月丁酉，帝疾甚，还京。其夜，崩于乘舆。时年三十六。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B76",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "xiaoling-beizhou",
+    "sources": [
+      {
+        "work": "周书",
+        "chapter": "卷六·武帝纪下",
+        "quote": "己未，葬于孝陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B76",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "宇文泰第四子，大统九年生于同州；武成二年受遗诏即位。",
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷五·武帝纪上",
+          "quote": "高祖武皇帝讳邕，字祢罗突，太祖第四子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷五·武帝纪上",
+          "quote": "大统九年，生于同州",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "沉毅有智谋，诛宇文护后亲览万机；身衣布袍、寝布被，撤毁华绮宫殿；禁佛道，平北齐。",
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷六·武帝纪下",
+          "quote": "帝沉毅有智谋。初以晋公护专权，常自晦迹，人莫测其深浅。及诛护之后，始亲万机。克己励精，听览不怠。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷六·武帝纪下",
+          "quote": "身衣布袍，寝布被，无金宝之饰，诸宫殿华绮者，皆撤毁之",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "yuwen-yong-jiwei",
+    "yuwen-yong-zhuhu",
+    "yuwen-yong-jinfo",
+    "yuwen-yong-jinzhou",
+    "yuwen-yong-mieqi",
+    "yuwen-yong-shufang",
+    "yuwen-yong-beng"
+  ],
+  "image_note": "无同时代画像传世；后世宇文邕像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《周书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

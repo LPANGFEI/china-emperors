@@ -13,9 +13,17 @@
   },
   "precision": "exact",
   "kind": "capital",
-  "period": "秦",
-  "regime_ids": ["qin"],
+  "period": "战国秦—秦",
+  "regime_ids": ["qin-state", "qin"],
   "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷五·秦本纪",
+      "quote": "十二年，作为咸阳，筑冀阙，秦徙都之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
     {
       "work": "史记",
       "chapter": "卷六·秦始皇本纪",
@@ -26,5 +34,5 @@
     }
   ],
   "alternate_sites": [],
-  "note": "秦都咸阳故城遗址。"
+  "note": "秦都咸阳故城遗址；秦孝公十二年自栎阳徙都于此，至秦亡。"
 }

@@ -1,0 +1,74 @@
+{
+  "id": "xiaowu-heqiao",
+  "regime_id": "northern-wei",
+  "title": "亲总六军次河桥，出奔长安",
+  "type": "battle",
+  "date": {
+    "year_ce": 534,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永熙三年（公元 534 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-northern-wei", "changan-beizhou"],
+  "parties": {
+    "primary_party": "xiaowu-di",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "孝武帝亲总六军十馀万次于河桥，为斛斯椿等迫胁，遂西出长安；高欢入洛阳。",
+  "claims": [
+    {
+      "claim_text": "孝武帝亲总六军十馀万次于河桥，为斛斯椿等迫胁，遂西出长安；高欢入洛阳。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷十一·出帝纪",
+          "quote": "己丑，帝亲总六军十馀万众次于河桥。以斛斯椿为前军大都督，寻诏椿镇虎牢。又诏荆州刺史贺拔胜赴于行所。胜率所部次于汝水。庚子，以使持节、征西将军、岐州刺史越肱特为仪同三司。丁未，帝为椿等迫胁，遂出于长安。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷十一·出帝纪",
+          "quote": "己酉，齐献武王入洛，贺拔胜走还荆州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷十一·出帝纪",
+      "quote": "己丑，帝亲总六军十馀万众次于河桥。以斛斯椿为前军大都督，寻诏椿镇虎牢。又诏荆州刺史贺拔胜赴于行所。胜率所部次于汝水。庚子，以使持节、征西将军、岐州刺史越肱特为仪同三司。丁未，帝为椿等迫胁，遂出于长安。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B711",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "魏书",
+      "chapter": "卷十一·出帝纪",
+      "quote": "己酉，齐献武王入洛，贺拔胜走还荆州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B711",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

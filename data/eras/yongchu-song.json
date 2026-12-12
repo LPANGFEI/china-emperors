@@ -1,0 +1,19 @@
+{
+  "id": "yongchu-song",
+  "name": "永初",
+  "regime_id": "liu-song",
+  "ruler_ids": ["song-wudi"],
+  "start": {
+    "year_ce": 420,
+    "month": null,
+    "day": null,
+    "display": "公元 420 年"
+  },
+  "end": {
+    "year_ce": 422,
+    "month": null,
+    "day": null,
+    "display": "公元 422 年"
+  },
+  "note": "宋武帝年号。"
+}

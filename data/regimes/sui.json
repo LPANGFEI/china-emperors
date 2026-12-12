@@ -2,14 +2,14 @@
   "id": "sui",
   "name": "隋",
   "full_name": "隋朝",
-  "sort": 10,
+  "sort": 30,
   "start_year": 581,
   "end_year": 618,
   "status": "active",
   "render": true,
   "color": "#6d6a52",
-  "capital_ids": ["daxing-sui"],
-  "person_ids": ["sui-wendi"],
+  "capital_ids": ["daxing-sui", "luoyang-sui"],
+  "person_ids": ["sui-wendi", "yang-guang", "yang-you"],
   "description": "杨坚受周禅建隋，营大兴城，开皇九年平陈统一。",
   "sources": [
     {

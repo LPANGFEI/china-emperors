@@ -1,0 +1,73 @@
+{
+  "id": "xiandi-xudu",
+  "regime_id": "eastern-han",
+  "title": "迁都许",
+  "type": "other",
+  "date": {
+    "year_ce": 196,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "jianan",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "建安元年（公元 196 年）"
+  },
+  "end_date": null,
+  "location_ids": ["xu-wei"],
+  "parties": {
+    "primary_party": "han-xiandi",
+    "participants": ["cao-cao"]
+  },
+  "summary": "建安元年，车驾迁都许；献帝幸曹操营。",
+  "claims": [
+    {
+      "claim_text": "建安元年，车驾迁都许；献帝幸曹操营。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷九·孝献帝纪",
+          "quote": "庚申，迁都许。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "后汉书",
+          "chapter": "卷九·孝献帝纪",
+          "quote": "己巳，幸曹操营。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷九·孝献帝纪",
+      "quote": "庚申，迁都许。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "后汉书",
+      "chapter": "卷九·孝献帝纪",
+      "quote": "己巳，幸曹操营。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

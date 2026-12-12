@@ -1,0 +1,74 @@
+{
+  "id": "xiaozhuang-beiqian",
+  "regime_id": "northern-wei",
+  "title": "尔朱兆入洛，帝被迁晋阳",
+  "type": "coup",
+  "date": {
+    "year_ce": 530,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永安三年（公元 530 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-northern-wei"],
+  "parties": {
+    "primary_party": "xiaozhuang-di",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "尔朱兆等涉渡富平津袭京城，禁卫不守，帝出云龙门；兆逼帝幸永宁佛寺，杀皇子。",
+  "claims": [
+    {
+      "claim_text": "尔朱兆等涉渡富平津袭京城，禁卫不守，帝出云龙门；兆逼帝幸永宁佛寺，杀皇子。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷十·孝庄纪",
+          "quote": "甲辰，尔朱兆、尔朱度律自富平津上，率骑涉渡，以袭京城。事出仓卒，禁卫不守。帝出云龙门。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷十·孝庄纪",
+          "quote": "兆逼帝幸永宁佛寺，杀皇子",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷十·孝庄纪",
+      "quote": "甲辰，尔朱兆、尔朱度律自富平津上，率骑涉渡，以袭京城。事出仓卒，禁卫不守。帝出云龙门。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "魏书",
+      "chapter": "卷十·孝庄纪",
+      "quote": "兆逼帝幸永宁佛寺，杀皇子",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书·孝庄纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

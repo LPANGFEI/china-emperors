@@ -1,0 +1,18 @@
+{
+  "id": "later-zhao",
+  "regime_id": "later-zhao",
+  "title": "后赵",
+  "note": "本朝仅收录石勒一人；石弘、石虎等帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "shi-le",
+      "name": "石勒",
+      "title": "后赵高祖",
+      "person_id": "shi-le",
+      "reign_start": 319,
+      "reign_end": 333,
+      "note": "先称赵王，330 年称帝。"
+    }
+  ],
+  "edges": []
+}

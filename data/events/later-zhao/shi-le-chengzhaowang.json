@@ -1,0 +1,74 @@
+{
+  "id": "shi-le-chengzhaowang",
+  "regime_id": "later-zhao",
+  "title": "称赵王，建赵国",
+  "type": "other",
+  "date": {
+    "year_ce": 319,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太兴二年（公元 319 年）"
+  },
+  "end_date": null,
+  "location_ids": ["xiangguo-houzhao"],
+  "parties": {
+    "primary_party": "shi-le",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "石勒称赵王，依春秋列国、汉初侯王故事改称赵王元年，始建社稷、立宗庙、营东西宫。",
+  "claims": [
+    {
+      "claim_text": "石勒称赵王，依春秋列国、汉初侯王故事改称赵王元年，始建社稷、立宗庙、营东西宫。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百五·载记第五·石勒下",
+          "quote": "太兴二年，勒伪称赵王，赦殊死已下",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百五·载记第五·石勒下",
+          "quote": "改称赵王元年。始建社稷，立宗庙，营东西宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百五·载记第五·石勒下",
+      "quote": "太兴二年，勒伪称赵王，赦殊死已下",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "晋书",
+      "chapter": "卷一百五·载记第五·石勒下",
+      "quote": "改称赵王元年。始建社稷，立宗庙，营东西宫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》为后世正史记载；纪年与通鉴互证",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

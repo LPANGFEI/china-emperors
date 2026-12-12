@@ -1,0 +1,75 @@
+{
+  "id": "jin-wengong-chengpu",
+  "regime_id": "jin-state",
+  "title": "城濮败楚",
+  "type": "battle",
+  "date": {
+    "year_ce": -632,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": "戊辰",
+    "display": "晋文公五年四月（公元前 632 年）",
+    "note": "《史记》记「四月戊辰」，日干支不换算。"
+  },
+  "end_date": null,
+  "location_ids": ["chengpu-wei"],
+  "parties": {
+    "primary_party": "jin-wengong",
+    "participants": []
+  },
+  "summary": "晋、楚战于城濮，楚兵败，得臣收余兵而去。",
+  "claims": [
+    {
+      "claim_text": "晋、楚战于城濮，楚兵败，得臣收余兵而去。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "四月戊辰，宋公、齐将、秦将与晋侯次城濮。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "己巳，与楚兵合战，楚兵败，得臣收馀兵去。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三十九·晋世家",
+      "quote": "四月戊辰，宋公、齐将、秦将与晋侯次城濮。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷三十九·晋世家",
+      "quote": "己巳，与楚兵合战，楚兵败，得臣收馀兵去。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [],
+  "world_event": true
+}

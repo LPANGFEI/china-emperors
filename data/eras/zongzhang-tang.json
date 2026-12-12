@@ -1,0 +1,19 @@
+{
+  "id": "zongzhang-tang",
+  "name": "总章",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-gaozong"],
+  "start": {
+    "year_ce": 668,
+    "month": null,
+    "day": null,
+    "display": "总章元年（公元 668 年）"
+  },
+  "end": {
+    "year_ce": 670,
+    "month": null,
+    "day": null,
+    "display": "总章末年（公元 670 年）"
+  },
+  "note": "唐高宗年号。"
+}

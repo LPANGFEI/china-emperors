@@ -1,0 +1,19 @@
+{
+  "id": "jianyuan-qianqin",
+  "name": "建元",
+  "regime_id": "former-qin",
+  "ruler_ids": ["fu-jian"],
+  "start": {
+    "year_ce": 365,
+    "month": null,
+    "day": null,
+    "display": "公元 365 年"
+  },
+  "end": {
+    "year_ce": 385,
+    "month": null,
+    "day": null,
+    "display": "公元 385 年"
+  },
+  "note": "苻坚年号，起兴宁三年改元；建元二十一年（385）苻坚死。"
+}

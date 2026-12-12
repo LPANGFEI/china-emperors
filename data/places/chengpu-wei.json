@@ -1,0 +1,30 @@
+{
+  "id": "chengpu-wei",
+  "name": "城濮",
+  "aliases": [],
+  "modern_name": "山东省菏泽市鄄城县一带",
+  "modern_coords": {
+    "lat": 35.56,
+    "lng": 115.51
+  },
+  "coords": {
+    "lat": 35.56,
+    "lng": 115.51
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "春秋",
+  "regime_ids": ["jin-state"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三十九·晋世家",
+      "quote": "四月戊辰，宋公、齐将、秦将与晋侯次城濮。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "晋楚城濮之战处，时属卫地，今地取通行定位。"
+}

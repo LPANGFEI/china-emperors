@@ -1,0 +1,189 @@
+{
+  "id": "jin-wengong",
+  "name": "晋文公",
+  "name_en": "Duke Wen of Jin",
+  "sort_name": "晋文公",
+  "aliases": ["重耳", "文公"],
+  "names": {
+    "family": "姬",
+    "given": "重耳",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "晋文公",
+    "short": "文"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "duke",
+  "regime_id": "jin-state",
+  "roles": [
+    {
+      "regime_id": "jin-state",
+      "title_type": "duke",
+      "title": "公",
+      "start": -636,
+      "end": -628,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "文公元年春，秦送重耳至河。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": -697,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元前 697 年（据归国时年六十二推算）",
+      "note": "《晋世家》载文公归国时年六十二，据此逆推；非原文明载生年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷三十九·晋世家",
+        "quote": "时年六十二矣，晋人多附焉。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": -628,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "晋文公九年冬（公元前 628 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷三十九·晋世家",
+        "quote": "九年冬，晋文公卒，子襄公欢立。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷三十九·晋世家",
+        "quote": "九年冬，晋文公卒，子襄公欢立。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "晋献公之子，姬姓，名重耳",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "晋文公重耳，晋献公之子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "出亡",
+      "value": "遭骊姬之乱出奔，历狄、卫、齐、曹、宋、郑、楚、秦等国",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "重耳遂奔狄。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "霸业",
+      "value": "城濮败楚，践土会盟，天子命为伯",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "天子使王子虎命晋侯为伯，赐大辂，彤弓矢百，玈弓矢千，秬鬯一卣，珪瓒，虎贲三百人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "jin-wengong-liuwang",
+    "jin-wengong-guiguo",
+    "jin-wengong-chengpu",
+    "jin-wengong-jiantu",
+    "jin-wengong-jiezi",
+    "jin-wengong-death"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "晋献公",
+      "note": "文公为献公之子。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "晋文公重耳，晋献公之子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘文公像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "confidence_reason": "《史记·晋世家》为后世正史记载；春秋纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["文公出亡十九年，归国即位；纪年按通行换算。", "《史记》未载文公葬地，burial 留空。"]
+}

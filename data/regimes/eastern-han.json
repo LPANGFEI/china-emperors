@@ -2,14 +2,14 @@
   "id": "eastern-han",
   "name": "汉",
   "full_name": "东汉",
-  "sort": 6,
+  "sort": 14,
   "start_year": 25,
   "end_year": 220,
   "status": "active",
   "render": true,
   "color": "#7a3f35",
-  "capital_ids": ["luoyang-eastern-han"],
-  "person_ids": ["guangwu-di"],
+  "capital_ids": ["luoyang-eastern-han", "xu-wei"],
+  "person_ids": ["guangwu-di", "han-mingdi", "han-xiandi"],
   "description": "光武帝刘秀中兴汉室，都洛阳，史称东汉。",
   "sources": [
     {

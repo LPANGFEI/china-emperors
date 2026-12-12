@@ -1,0 +1,74 @@
+{
+  "id": "dayu-kuaiji",
+  "regime_id": "xia",
+  "title": "东巡狩崩于会稽",
+  "type": "tour",
+  "date": {
+    "year_ce": null,
+    "month": null,
+    "day": null,
+    "precision": "unknown",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "帝禹十年（公元纪年无考）",
+    "note": "夏代纪年无确切数字，仅存《史记》「十年」之文。"
+  },
+  "end_date": null,
+  "location_ids": ["kuaiji-xia"],
+  "parties": {
+    "primary_party": "da-yu",
+    "participants": []
+  },
+  "summary": "帝禹十年东巡狩，至会稽而崩；或言禹会诸侯江南，计功而崩，因葬会稽。",
+  "claims": [
+    {
+      "claim_text": "帝禹十年东巡狩，至会稽而崩；或言禹会诸侯江南，计功而崩，因葬会稽。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷二·夏本纪",
+          "quote": "十年，帝禹东巡狩，至于会稽而崩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷二·夏本纪",
+          "quote": "或言禹会诸侯江南，计功而崩，因葬焉，命曰会稽。会稽者，会计也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷二·夏本纪",
+      "quote": "十年，帝禹东巡狩，至于会稽而崩。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷二·夏本纪",
+      "quote": "或言禹会诸侯江南，计功而崩，因葬焉，命曰会稽。会稽者，会计也。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "low",
+  "confidence_reason": "夏代纪年无考，仅后世追述（《史记·夏本纪》）",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,255 @@
+{
+  "aliases": ["李治", "天皇大帝"],
+  "names": {
+    "family": "李",
+    "given": "治",
+    "style": null
+  },
+  "temple_name": "高宗",
+  "posthumous_name": {
+    "full": "天皇大圣大弘孝皇帝",
+    "short": "天皇"
+  },
+  "regnal_names": [
+    "永徽",
+    "显庆",
+    "龙朔",
+    "麟德",
+    "乾封",
+    "总章",
+    "咸亨",
+    "上元",
+    "仪凤",
+    "调露",
+    "永隆",
+    "开耀",
+    "永淳",
+    "弘道"
+  ],
+  "honorific": null,
+  "tomb_name": "乾陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "tang",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 649,
+      "end": 683,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["yonghui-tang", "xianqing-tang", "linde-tang", "qianfeng-tang", "zongzhang-tang", "xianheng-tang"],
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷四·高宗本纪上",
+          "quote": "六月甲戌朔，皇太子即皇帝位，时年二十二。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "tang-taizong",
+      "person_name": "唐太宗",
+      "note": "高宗为太宗第九子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷四·高宗本纪上",
+          "quote": "高宗天皇大圣大弘孝皇帝，讳治，太宗第九子也，母曰文德顺圣长孙皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "spouse",
+      "person_id": "wu-zetian",
+      "person_name": "武则天",
+      "note": "永徽六年立为皇后，后称天后。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷四·高宗本纪上",
+          "quote": "冬十月己酉，废皇后王氏为庶人，立昭仪武氏为皇后，大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "tang-zhongzong",
+      "person_name": "唐中宗",
+      "note": "李显为高宗第七子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "中宗大和圣昭孝皇帝讳显，高宗第七子，母曰则天顺圣皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "tang-ruizong",
+      "person_name": "唐睿宗",
+      "note": "李旦为高宗第八子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "睿宗玄真大圣大兴孝皇帝，讳旦，高宗第八子，中宗母弟。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["乾陵与武则天合葬。", "年号实体仅列永徽至咸亨六号，余号见 regnal_names。"],
+  "id": "tang-gaozong",
+  "name": "唐高宗",
+  "name_en": "Emperor Gaozong of Tang",
+  "sort_name": "唐高宗",
+  "regime_id": "tang",
+  "birth": {
+    "date": {
+      "year_ce": 628,
+      "month": 6,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "贞观二年六月（公元 628 年）"
+    },
+    "place_id": "changan-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷四·高宗本纪上",
+        "quote": "高宗天皇大圣大弘孝皇帝，讳治，太宗第九子也，母曰文德顺圣长孙皇后。以贞观二年六月，生于东宫之丽正殿。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B74",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 683,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "弘道元年（公元 683 年）"
+    },
+    "place_id": "luoyang-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷五·高宗本纪下",
+        "quote": "是夕，帝崩于真观殿，时年五十六。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B75",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "qianling-wu-zhou",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷五·高宗本纪下",
+        "quote": "文明元年八月庚寅，葬于乾陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B75",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "太宗第九子，母文德顺圣长孙皇后。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷四·高宗本纪上",
+          "quote": "高宗天皇大圣大弘孝皇帝，讳治，太宗第九子也，母曰文德顺圣长孙皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "永徽六年立武氏为后；麟德三年（666）封禅泰山，礼成改元乾封；总章元年破高丽置安东都护府；晚年武后预政，内外称二圣。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷四·高宗本纪上",
+          "quote": "冬十月己酉，废皇后王氏为庶人，立昭仪武氏为皇后，大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷五·高宗本纪下",
+          "quote": "麟德三年春正月戊辰朔，车驾至泰山顿。是日亲祀昊天上帝于封祀坛，以高祖、太宗配飨。己巳，帝升山行封禅之礼。庚午，禅于社首，祭皇地祇，以太穆太皇太后、文德皇太后配飨；皇后为亚献，越国太妃燕氏为终献。辛未，御降禅坛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷五·高宗本纪下",
+          "quote": "时帝风疹不能听朝，政事皆决于天后。自诛上官仪后，上每视朝，天后垂帘于御座后，政事大小皆预闻之，内外称为“二圣”。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "tang-gaozong-jiwei",
+    "tang-gaozong-liwu",
+    "tang-gaozong-baiji",
+    "tang-gaozong-fengshan",
+    "tang-gaozong-gaoli",
+    "tang-gaozong-tianhuang",
+    "tang-gaozong-erheng",
+    "tang-gaozong-beng"
+  ],
+  "image_note": "无同时代画像传世；后世李治像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《旧唐书·高宗本纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

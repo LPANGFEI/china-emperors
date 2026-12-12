@@ -1,0 +1,30 @@
+{
+  "id": "huatai-song",
+  "name": "滑台",
+  "aliases": [],
+  "modern_name": "河南省滑县",
+  "modern_coords": {
+    "lat": 35.58,
+    "lng": 114.52
+  },
+  "coords": {
+    "lat": 35.58,
+    "lng": 114.52
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南朝·宋",
+  "regime_ids": ["liu-song"],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷五·文帝纪",
+      "quote": "三月戊子，遣右将军到彦之北伐，水军入河。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "元嘉北伐争战要地；王玄谟攻滑台不克。"
+}

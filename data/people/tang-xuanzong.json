@@ -4,9 +4,16 @@
   "name_en": "Emperor Xuanzong of Tang",
   "sort_name": "唐玄宗",
   "aliases": ["李隆基", "唐明皇", "玄宗"],
-  "names": { "family": "李", "given": "隆基", "style": null },
+  "names": {
+    "family": "李",
+    "given": "隆基",
+    "style": null
+  },
   "temple_name": "玄宗",
-  "posthumous_name": { "full": "至道大圣大明孝皇帝", "short": "唐玄宗" },
+  "posthumous_name": {
+    "full": "至道大圣大明孝皇帝",
+    "short": "唐玄宗"
+  },
   "regnal_names": [],
   "honorific": null,
   "tomb_name": "泰陵",
@@ -166,7 +173,7 @@
   "relations": [
     {
       "type": "father",
-      "person_id": null,
+      "person_id": "tang-ruizong",
       "person_name": "李旦（唐睿宗）",
       "note": "《旧唐书》称玄宗为睿宗第三子。",
       "sources": [

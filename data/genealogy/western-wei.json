@@ -1,0 +1,18 @@
+{
+  "id": "western-wei",
+  "regime_id": "western-wei",
+  "title": "西魏",
+  "note": "西魏仅文帝元宝炬一见录；废帝、恭帝待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "yuan-baoju",
+      "name": "元宝炬",
+      "title": "西魏文帝",
+      "person_id": "yuan-baoju",
+      "reign_start": 535,
+      "reign_end": 551,
+      "note": "孝文帝之孙，京兆王元愉之子。"
+    }
+  ],
+  "edges": []
+}

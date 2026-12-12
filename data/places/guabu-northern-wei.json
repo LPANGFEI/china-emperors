@@ -1,0 +1,30 @@
+{
+  "id": "guabu-northern-wei",
+  "name": "瓜步",
+  "aliases": ["瓜步山"],
+  "modern_name": "江苏省南京市六合区东南瓜埠山",
+  "modern_coords": {
+    "lat": 32.28,
+    "lng": 118.94
+  },
+  "coords": {
+    "lat": 32.28,
+    "lng": 118.94
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "北魏",
+  "regime_ids": ["northern-wei"],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷四下·世祖纪下",
+      "quote": "癸未，车驾临江，起行宫于瓜步山。永昌王仁自历阳至于江西，高凉王那自山阳至于广陵，诸军皆同日临江，所过城邑，莫不望尘奔溃，其降者不可胜数。甲申，义隆使献百牢，贡其方物，又请进女于皇孙以求和好。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "太武帝南征临江处；刘义隆遣使求和。"
+}

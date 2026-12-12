@@ -1,0 +1,30 @@
+{
+  "id": "jinling-northern-wei",
+  "name": "金陵",
+  "aliases": ["云中金陵"],
+  "modern_name": "内蒙古和林格尔一带（位置有争议）",
+  "modern_coords": {
+    "lat": 40.38,
+    "lng": 111.82
+  },
+  "coords": {
+    "lat": 40.38,
+    "lng": 111.82
+  },
+  "precision": "unknown",
+  "kind": "tomb",
+  "period": "北魏",
+  "regime_ids": ["northern-wei"],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷四下·世祖纪下",
+      "quote": "三月辛卯，上尊谥曰太武皇帝，葬于云中金陵，庙号世祖。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "北魏云中金陵，太武帝及景穆太子葬此；确切位置学界有争议。"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "duling-han",
+  "name": "杜陵",
+  "aliases": [],
+  "modern_name": "陕西省西安市雁塔区三兆村南",
+  "modern_coords": {
+    "lat": 34.2,
+    "lng": 109.02
+  },
+  "coords": {
+    "lat": 34.2,
+    "lng": 109.02
+  },
+  "precision": "exact",
+  "kind": "tomb",
+  "period": "西汉",
+  "regime_ids": ["western-han"],
+  "sources": [
+    {
+      "work": "汉书",
+      "chapter": "卷九·元帝纪",
+      "quote": "初元元年春正月辛丑，孝宣皇帝葬杜陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "汉宣帝陵，考古确认。"
+}

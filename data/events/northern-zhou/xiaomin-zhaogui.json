@@ -1,0 +1,90 @@
+{
+  "id": "xiaomin-zhaogui",
+  "regime_id": "northern-zhou",
+  "title": "赵贵谋反，独孤信赐死",
+  "type": "coup",
+  "date": {
+    "year_ce": 557,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "周孝闵帝元年（公元 557 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-beizhou"],
+  "parties": {
+    "primary_party": "yuwen-jue",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "楚国公赵贵谋反伏诛；太保独孤信有罪免，旋赐死。",
+  "claims": [
+    {
+      "claim_text": "楚国公赵贵谋反伏诛；太保独孤信有罪免，旋赐死。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷三·孝闵帝纪",
+          "quote": "丁亥，楚国公赵贵谋反，伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷三·孝闵帝纪",
+          "quote": "太保独孤信有罪免。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷三·孝闵帝纪",
+          "quote": "己酉，柱国、卫国公独孤信赐死。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷三·孝闵帝纪",
+      "quote": "丁亥，楚国公赵贵谋反，伏诛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "周书",
+      "chapter": "卷三·孝闵帝纪",
+      "quote": "太保独孤信有罪免。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "周书",
+      "chapter": "卷三·孝闵帝纪",
+      "quote": "己酉，柱国、卫国公独孤信赐死。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

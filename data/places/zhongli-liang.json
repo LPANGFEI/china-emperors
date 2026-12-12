@@ -1,0 +1,30 @@
+{
+  "id": "zhongli-liang",
+  "name": "钟离",
+  "aliases": ["邵阳洲"],
+  "modern_name": "安徽省凤阳县东北一带",
+  "modern_coords": {
+    "lat": 32.87,
+    "lng": 117.55
+  },
+  "coords": {
+    "lat": 32.87,
+    "lng": 117.55
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南朝·梁",
+  "regime_ids": ["liang"],
+  "sources": [
+    {
+      "work": "梁书",
+      "chapter": "卷二·武帝纪中",
+      "quote": "癸巳，曹景宗、韦叡等破魏军于邵阳洲，斩获万计。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "天监六年梁军于邵阳洲大破魏军。"
+}

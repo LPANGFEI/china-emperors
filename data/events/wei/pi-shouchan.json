@@ -1,0 +1,74 @@
+{
+  "id": "pi-shouchan",
+  "regime_id": "wei",
+  "title": "受禅称帝",
+  "type": "other",
+  "date": {
+    "year_ce": 220,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "huangchu",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "黄初元年（公元 220 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "cao-pi",
+    "participants": ["han-xiandi"]
+  },
+  "world_event": true,
+  "summary": "汉帝遣张音奉玺绶禅位；庚午，曹丕升坛即阼，改延康为黄初。",
+  "claims": [
+    {
+      "claim_text": "汉帝遣张音奉玺绶禅位；庚午，曹丕升坛即阼，改延康为黄初。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷二·魏书·文帝纪",
+          "quote": "使兼御史大夫张音持节奉玺绶禅位",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "三国志",
+          "chapter": "卷二·魏书·文帝纪",
+          "quote": "庚午，王升坛即阼，百官陪位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷二·魏书·文帝纪",
+      "quote": "使兼御史大夫张音持节奉玺绶禅位",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "三国志",
+      "chapter": "卷二·魏书·文帝纪",
+      "quote": "庚午，王升坛即阼，百官陪位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,74 @@
+{
+  "id": "ershi-xiji",
+  "regime_id": "qin",
+  "title": "沙丘即位",
+  "type": "coup",
+  "date": {
+    "year_ce": -210,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "秦始皇三十七年（公元前 210 年）",
+    "note": "始皇崩于沙丘，胡亥袭位。"
+  },
+  "end_date": null,
+  "location_ids": ["shaqiu-qin", "xianyang-qin"],
+  "parties": {
+    "primary_party": "qin-er-shi",
+    "participants": []
+  },
+  "summary": "始皇崩于沙丘平台，赵高与胡亥、李斯矫诏立胡亥为太子；至咸阳发丧，胡亥袭位为二世皇帝。",
+  "claims": [
+    {
+      "claim_text": "始皇崩于沙丘平台，赵高与胡亥、李斯矫诏立胡亥为太子；至咸阳发丧，胡亥袭位为二世皇帝。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "七月丙寅，始皇崩于沙丘平台。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "太子胡亥袭位，为二世皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷六·秦始皇本纪",
+      "quote": "七月丙寅，始皇崩于沙丘平台。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷六·秦始皇本纪",
+      "quote": "太子胡亥袭位，为二世皇帝。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["矫诏立储事详见《史记·李斯列传》。"]
+}

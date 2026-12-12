@@ -1,0 +1,58 @@
+{
+  "id": "yang-guang-yongji",
+  "regime_id": "sui",
+  "title": "开永济渠",
+  "type": "reform",
+  "date": {
+    "year_ce": 608,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大业四年（公元 608 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "yang-guang",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "诏发河北诸郡男女百馀万开永济渠，引沁水南达于河，北通涿郡。",
+  "claims": [
+    {
+      "claim_text": "诏发河北诸郡男女百馀万开永济渠，引沁水南达于河，北通涿郡。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷三·炀帝纪上",
+          "quote": "春正月乙巳，诏发河北诸郡男女百馀万开永济渠，引沁水南达于河，北通涿郡。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷三·炀帝纪上",
+      "quote": "春正月乙巳，诏发河北诸郡男女百馀万开永济渠，引沁水南达于河，北通涿郡。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《隋书·炀帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

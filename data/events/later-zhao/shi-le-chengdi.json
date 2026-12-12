@@ -1,0 +1,58 @@
+{
+  "id": "shi-le-chengdi",
+  "regime_id": "later-zhao",
+  "title": "即皇帝位，改元建平",
+  "type": "other",
+  "date": {
+    "year_ce": 330,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "建平元年（公元 330 年）"
+  },
+  "end_date": null,
+  "location_ids": ["xiangguo-houzhao", "ye-houzhao"],
+  "parties": {
+    "primary_party": "shi-le",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "群臣固请，石勒即皇帝位，大赦境内，改元建平，自襄国徙都临漳。",
+  "claims": [
+    {
+      "claim_text": "群臣固请，石勒即皇帝位，大赦境内，改元建平，自襄国徙都临漳。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百五·载记第五·石勒下",
+          "quote": "勒乃僭即皇帝位，大赦境内，改元曰建平，自襄国都临漳。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百五·载记第五·石勒下",
+      "quote": "勒乃僭即皇帝位，大赦境内，改元曰建平，自襄国都临漳。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》为后世正史记载；纪年与通鉴互证",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

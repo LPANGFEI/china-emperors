@@ -1,0 +1,30 @@
+{
+  "id": "jiankang-liang",
+  "name": "建康",
+  "aliases": [],
+  "modern_name": "江苏省南京市",
+  "modern_coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "南朝·梁",
+  "regime_ids": ["liang"],
+  "sources": [
+    {
+      "work": "梁书",
+      "chapter": "卷二·武帝纪中",
+      "quote": "天监元年夏四月丙寅，高祖即皇帝位于南郊。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "梁都建康；台城在宫城内。"
+}

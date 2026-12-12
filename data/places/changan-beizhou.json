@@ -1,0 +1,30 @@
+{
+  "id": "changan-beizhou",
+  "name": "长安",
+  "aliases": [],
+  "modern_name": "陕西省西安市",
+  "modern_coords": {
+    "lat": 34.27,
+    "lng": 108.95
+  },
+  "coords": {
+    "lat": 34.27,
+    "lng": 108.95
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "北魏—西魏—北周",
+  "regime_ids": ["northern-wei", "western-wei", "northern-zhou"],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷五·武帝纪上",
+      "quote": "武成二年夏四月，世宗崩，遗诏传帝位于高祖。高祖固让，百官劝进，乃从之。壬寅，即皇帝位，大赦天下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "北魏孝武帝西奔、西魏与北周都城。"
+}

@@ -1,0 +1,90 @@
+{
+  "id": "song-wendi-jiwei",
+  "regime_id": "liu-song",
+  "title": "即位",
+  "type": "other",
+  "date": {
+    "year_ce": 424,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "元嘉元年（公元 424 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-song"],
+  "parties": {
+    "primary_party": "song-wendi",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "少帝废，百官奉迎刘义隆入奉皇统；八月至建康，谒初宁陵，即皇帝位，改景平二年为元嘉元年。",
+  "claims": [
+    {
+      "claim_text": "少帝废，百官奉迎刘义隆入奉皇统；八月至建康，谒初宁陵，即皇帝位，改景平二年为元嘉元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷五·文帝纪",
+          "quote": "景平二年七月中，少帝废。百官备法驾奉迎，入奉皇统。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋书",
+          "chapter": "卷五·文帝纪",
+          "quote": "丁酉，谒初宁陵，还于中堂即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋书",
+          "chapter": "卷五·文帝纪",
+          "quote": "改景平二年为元嘉元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷五·文帝纪",
+      "quote": "景平二年七月中，少帝废。百官备法驾奉迎，入奉皇统。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋书",
+      "chapter": "卷五·文帝纪",
+      "quote": "丁酉，谒初宁陵，还于中堂即皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋书",
+      "chapter": "卷五·文帝纪",
+      "quote": "改景平二年为元嘉元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《宋书·文帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

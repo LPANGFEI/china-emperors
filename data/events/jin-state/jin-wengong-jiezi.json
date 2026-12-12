@@ -1,0 +1,74 @@
+{
+  "id": "jin-wengong-jiezi",
+  "regime_id": "jin-state",
+  "title": "赏从亡与介子推",
+  "type": "other",
+  "date": {
+    "year_ce": -636,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "晋文公元年（公元前 636 年）",
+    "note": "介子推事系于文公初定之时。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "jin-wengong",
+    "participants": []
+  },
+  "summary": "文公修政，赏从亡者及功臣；介子推不言禄，其从者悬书宫门，文公求之不得。",
+  "claims": [
+    {
+      "claim_text": "文公修政，赏从亡者及功臣；介子推不言禄，其从者悬书宫门，文公求之不得。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "文公修政，施惠百姓。赏从亡者及功臣，大者封邑，小者尊爵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷三十九·晋世家",
+          "quote": "介子推从者怜之，乃悬书宫门曰：“龙欲上天，五蛇为辅。龙已升云，四蛇各入其宇，一蛇独怨，终不见处所。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三十九·晋世家",
+      "quote": "文公修政，施惠百姓。赏从亡者及功臣，大者封邑，小者尊爵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷三十九·晋世家",
+      "quote": "介子推从者怜之，乃悬书宫门曰：“龙欲上天，五蛇为辅。龙已升云，四蛇各入其宇，一蛇独怨，终不见处所。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "lishan-zhou",
+  "name": "骊山",
+  "aliases": [],
+  "modern_name": "陕西省西安市临潼区骊山一带",
+  "modern_coords": {
+    "lat": 34.36,
+    "lng": 109.22
+  },
+  "coords": {
+    "lat": 34.36,
+    "lng": 109.22
+  },
+  "precision": "approx",
+  "kind": "death",
+  "period": "西周",
+  "regime_ids": ["zhou"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "遂杀幽王骊山下，虏褒姒，尽取周赂而去。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "幽王被杀处，今地取通行定位。"
+}

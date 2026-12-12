@@ -1,0 +1,74 @@
+{
+  "id": "chen-wudi-death",
+  "regime_id": "chen",
+  "title": "陈武帝崩",
+  "type": "other",
+  "date": {
+    "year_ce": 559,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永定三年（公元 559 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-chen"],
+  "parties": {
+    "primary_party": "chen-wudi",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "陈霸先崩于璿玑殿，时年五十七；遗诏追临川王陈蒨入纂，葬万安陵。",
+  "claims": [
+    {
+      "claim_text": "陈霸先崩于璿玑殿，时年五十七；遗诏追临川王陈蒨入纂，葬万安陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "陈书",
+          "chapter": "卷二·高祖纪下",
+          "quote": "景午，崩于璿玑殿，时年五十七。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "陈书",
+          "chapter": "卷二·高祖纪下",
+          "quote": "景申，葬万安陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "陈书",
+      "chapter": "卷二·高祖纪下",
+      "quote": "景午，崩于璿玑殿，时年五十七。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "陈书",
+      "chapter": "卷二·高祖纪下",
+      "quote": "景申，葬万安陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《陈书·高祖纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,106 @@
+{
+  "id": "xiao-daocheng-xinting",
+  "regime_id": "southern-qi",
+  "title": "新亭拒桂阳王休范",
+  "type": "battle",
+  "date": {
+    "year_ce": 474,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "元徽二年（公元 474 年）"
+  },
+  "end_date": null,
+  "location_ids": ["xinwuting-nanqi"],
+  "parties": {
+    "primary_party": "xiao-daocheng",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "桂阳王休范举兵寻阳，直逼建康；萧道成守新亭，解衣高卧以安众心，张敬儿斩休范首，京师遂安。",
+  "claims": [
+    {
+      "claim_text": "桂阳王休范举兵寻阳，直逼建康；萧道成守新亭，解衣高卧以安众心，张敬儿斩休范首，京师遂安。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "南齐书",
+          "chapter": "卷一·高帝纪上",
+          "quote": "元徽二年五月，举兵于寻阳，收略官民，数日便办，众二万人，骑五百匹。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "南齐书",
+          "chapter": "卷一·高帝纪上",
+          "quote": "治新亭城垒未毕，贼前军已至，太祖方解衣高卧，以安众心。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "南齐书",
+          "chapter": "卷一·高帝纪上",
+          "quote": "未时，张敬儿斩休范首。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "南齐书",
+          "chapter": "卷一·高帝纪上",
+          "quote": "太祖振旅凯入，百姓缘道聚观，曰：“全国家者此公也。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "南齐书",
+      "chapter": "卷一·高帝纪上",
+      "quote": "元徽二年五月，举兵于寻阳，收略官民，数日便办，众二万人，骑五百匹。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "南齐书",
+      "chapter": "卷一·高帝纪上",
+      "quote": "治新亭城垒未毕，贼前军已至，太祖方解衣高卧，以安众心。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "南齐书",
+      "chapter": "卷一·高帝纪上",
+      "quote": "未时，张敬儿斩休范首。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "南齐书",
+      "chapter": "卷一·高帝纪上",
+      "quote": "太祖振旅凯入，百姓缘道聚观，曰：“全国家者此公也。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《南齐书·高帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

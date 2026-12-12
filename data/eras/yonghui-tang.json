@@ -1,0 +1,19 @@
+{
+  "id": "yonghui-tang",
+  "name": "永徽",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-gaozong"],
+  "start": {
+    "year_ce": 650,
+    "month": null,
+    "day": null,
+    "display": "永徽元年（公元 650 年）"
+  },
+  "end": {
+    "year_ce": 655,
+    "month": null,
+    "day": null,
+    "display": "永徽末年（公元 655 年）"
+  },
+  "note": "唐高宗年号。"
+}

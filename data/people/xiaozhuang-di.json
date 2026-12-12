@@ -1,0 +1,183 @@
+{
+  "aliases": ["元子攸"],
+  "names": {
+    "family": "元",
+    "given": "子攸",
+    "style": null
+  },
+  "temple_name": "敬宗",
+  "posthumous_name": {
+    "full": "孝庄皇帝",
+    "short": "孝庄"
+  },
+  "regnal_names": ["建义", "永安"],
+  "honorific": null,
+  "tomb_name": "静陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "northern-wei",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 528,
+      "end": 530,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["yongan-northern-wei"],
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷十·孝庄纪",
+          "quote": "夏四月丙申，帝与兄弟夜北渡河；丁酉，会荣于河阳。戊戌，南济河，即帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "元勰（彭城王）",
+      "note": "孝庄帝之父，献文帝之子。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷十·孝庄纪",
+          "quote": "孝庄皇帝讳子攸，彭城王勰之第三子，母曰李妃。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["初谥武怀皇帝，太昌元年改谥孝庄。"],
+  "id": "xiaozhuang-di",
+  "name": "北魏孝庄帝",
+  "name_en": "Emperor Xiaozhuang of Northern Wei",
+  "sort_name": "北魏孝庄帝",
+  "regime_id": "northern-wei",
+  "birth": {
+    "date": {
+      "year_ce": 507,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 507 年（据卒年二十四逆推）",
+      "note": "《魏书》未载生年，由「时年二十四」逆推。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷十·孝庄纪",
+        "quote": "甲寅，尔朱兆迁帝于晋阳；甲子，崩于城内三级佛寺，时年二十四。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 530,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "永安三年（公元 530 年）"
+    },
+    "place_id": "jinyang-bei",
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷十·孝庄纪",
+        "quote": "甲寅，尔朱兆迁帝于晋阳；甲子，崩于城内三级佛寺，时年二十四。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "jingling-xiaozhuang",
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷十·孝庄纪",
+        "quote": "太昌元年又谥孝庄皇帝，庙号敬宗。十一月，葬于静陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "献文帝之孙、彭城王元勰第三子；肃宗时为长乐王。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷十·孝庄纪",
+          "quote": "孝庄皇帝讳子攸，彭城王勰之第三子，母曰李妃。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "尔朱荣立之于河阳，旋有河阴之变；永安三年诛尔朱荣，不久为尔朱兆所执，崩于晋阳。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷十·孝庄纪",
+          "quote": "九月辛卯，天柱大将军尔朱荣、上党王天穆自晋阳来朝。戊戌，帝杀荣、天穆于明光殿，及荣子仪同三司菩提。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷十·孝庄纪",
+          "quote": "甲寅，尔朱兆迁帝于晋阳；甲子，崩于城内三级佛寺，时年二十四。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "xiaozhuang-jiwei",
+    "xiaozhuang-heyin",
+    "xiaozhuang-yuanhao",
+    "xiaozhuang-zhurong",
+    "xiaozhuang-beiqian",
+    "xiaozhuang-death"
+  ],
+  "image_note": "无同时代画像传世；后世元子攸像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《魏书·孝庄纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

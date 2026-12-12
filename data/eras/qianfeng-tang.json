@@ -1,0 +1,19 @@
+{
+  "id": "qianfeng-tang",
+  "name": "乾封",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-gaozong"],
+  "start": {
+    "year_ce": 666,
+    "month": null,
+    "day": null,
+    "display": "乾封元年（公元 666 年）"
+  },
+  "end": {
+    "year_ce": 668,
+    "month": null,
+    "day": null,
+    "display": "乾封末年（公元 668 年）"
+  },
+  "note": "唐高宗年号；封禅在麟德三年正月，礼成后改元乾封。"
+}

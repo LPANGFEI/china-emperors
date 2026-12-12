@@ -1,0 +1,74 @@
+{
+  "id": "gao-yang-jicheng",
+  "regime_id": "northern-qi",
+  "title": "继总庶政",
+  "type": "other",
+  "date": {
+    "year_ce": 549,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "武定七年（公元 549 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jinyang-bei"],
+  "parties": {
+    "primary_party": "gao-yang",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "高澄遇害，内外震骇，高洋神色不变，指麾部分，斩群贼而漆其头，赴晋阳亲总庶政。",
+  "claims": [
+    {
+      "claim_text": "高澄遇害，内外震骇，高洋神色不变，指麾部分，斩群贼而漆其头，赴晋阳亲总庶政。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "武定七年八月，世宗遇害",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "帝神色不变，指麾部分，自脔斩群贼而漆其头，徐宣言曰：“奴反，大将军被伤，无大苦也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷四·文宣帝纪",
+      "quote": "武定七年八月，世宗遇害",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "北齐书",
+      "chapter": "卷四·文宣帝纪",
+      "quote": "帝神色不变，指麾部分，自脔斩群贼而漆其头，徐宣言曰：“奴反，大将军被伤，无大苦也。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《北齐书·文宣帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "gaopingling-wei",
+  "name": "高平陵",
+  "aliases": [],
+  "modern_name": "河南省洛阳市东南一带（具体地望有异说）",
+  "modern_coords": {
+    "lat": 34.1,
+    "lng": 112.6
+  },
+  "coords": {
+    "lat": 34.1,
+    "lng": 112.6
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "三国·魏",
+  "regime_ids": ["wei"],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷三·魏书·明帝纪",
+      "quote": "癸丑，葬高平陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B703",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "魏明帝陵；高平陵之变即发生于此，具体地望学界有异说。"
+}

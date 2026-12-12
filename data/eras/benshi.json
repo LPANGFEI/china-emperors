@@ -1,0 +1,19 @@
+{
+  "id": "benshi",
+  "name": "本始",
+  "regime_id": "western-han",
+  "ruler_ids": ["han-xuandi"],
+  "start": {
+    "year_ce": -73,
+    "month": null,
+    "day": null,
+    "display": "公元前 73 年"
+  },
+  "end": {
+    "year_ce": -70,
+    "month": null,
+    "day": null,
+    "display": "公元前 70 年"
+  },
+  "note": "宣帝年号；起讫按通行纪年。"
+}

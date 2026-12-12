@@ -1,0 +1,57 @@
+{
+  "id": "bei-hanzhong",
+  "regime_id": "shu-han",
+  "title": "称汉中王",
+  "type": "other",
+  "date": {
+    "year_ce": 219,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "建安二十四年（公元 219 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "liu-bei",
+    "participants": []
+  },
+  "summary": "群下上刘备为汉中王，拜大司马。",
+  "claims": [
+    {
+      "claim_text": "群下上刘备为汉中王，拜大司马。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷三十二·蜀书·先主传",
+          "quote": "臣等辄依旧典，封备汉中王，拜大司马，董齐六军，纠合同盟，扫灭凶逆。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B732",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "三国志",
+      "chapter": "卷三十二·蜀书·先主传",
+      "quote": "臣等辄依旧典，封备汉中王，拜大司马，董齐六军，纠合同盟，扫灭凶逆。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B732",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,58 @@
+{
+  "id": "gongdi-beng",
+  "regime_id": "sui",
+  "title": "崩",
+  "type": "other",
+  "date": {
+    "year_ce": 619,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "武德二年（公元 619 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "yang-you",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "武德二年五月，酅国公杨侑崩，时年十五。",
+  "claims": [
+    {
+      "claim_text": "武德二年五月，酅国公杨侑崩，时年十五。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷五·恭帝纪",
+          "quote": "武德二年夏五月崩，时年十五。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷五·恭帝纪",
+      "quote": "武德二年夏五月崩，时年十五。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

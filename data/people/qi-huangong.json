@@ -1,0 +1,176 @@
+{
+  "id": "qi-huangong",
+  "name": "齐桓公",
+  "name_en": "Duke Huan of Qi",
+  "sort_name": "齐桓公",
+  "aliases": ["小白", "桓公"],
+  "names": {
+    "family": "姜",
+    "given": "小白",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "齐桓公",
+    "short": "桓"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "duke",
+  "regime_id": "qi",
+  "roles": [
+    {
+      "regime_id": "qi",
+      "title_type": "duke",
+      "title": "公",
+      "start": -685,
+      "end": -643,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十二·齐太公世家",
+          "quote": "桓公之中钩，详死以误管仲，已而载温车中驰行，亦有高、国内应，故得先入立，发兵距鲁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "生年无考",
+      "note": "《史记·齐太公世家》未载生年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷三十二·齐太公世家",
+        "quote": "桓公元年春，齐君无知游于雍林。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": -643,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "齐桓公四十三年（公元前 643 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷三十二·齐太公世家",
+        "quote": "桓公病，五公子各树党争立。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷三十二·齐太公世家",
+        "quote": "桓公尸在床上六十七日，尸虫出于户。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "即位",
+      "value": "襄公乱后自莒先入，立为齐君",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十二·齐太公世家",
+          "quote": "桓公之中钩，详死以误管仲，已而载温车中驰行，亦有高、国内应，故得先入立，发兵距鲁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "任管仲修齐政，通鱼盐之利，齐人皆说",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十二·齐太公世家",
+          "quote": "桓公既得管仲，与鲍叔、隰朋、高傒修齐国政，连五家之兵，设轻重鱼盐之利，以赡贫穷，禄贤能，齐人皆说。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "霸业",
+      "value": "救燕、伐楚、会诸侯于葵丘",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十二·齐太公世家",
+          "quote": "三十五年夏，会诸侯于葵丘。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "qi-huangong-jiwei",
+    "qi-huangong-guanzhong",
+    "qi-huangong-jiuyan",
+    "qi-huangong-fachu",
+    "qi-huangong-kuaiqiu",
+    "qi-huangong-death"
+  ],
+  "relations": [],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘桓公像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "confidence_reason": "《史记·齐太公世家》为后世正史记载；纪年按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "桓公在位四十三年，「桓公元年」按通行换算为前 685 年。",
+    "《史记》未载桓公葬地，burial 留空。",
+    "《史记》未载生年。"
+  ]
+}

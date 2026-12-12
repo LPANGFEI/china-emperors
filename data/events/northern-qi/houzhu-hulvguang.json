@@ -1,0 +1,58 @@
+{
+  "id": "houzhu-hulvguang",
+  "regime_id": "northern-qi",
+  "title": "诛斛律光",
+  "type": "coup",
+  "date": {
+    "year_ce": 572,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "武平三年（公元 572 年）"
+  },
+  "end_date": null,
+  "location_ids": ["ye-beiqi"],
+  "parties": {
+    "primary_party": "gao-wei",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "后主诛左丞相、咸阳王斛律光及其弟斛律丰乐。",
+  "claims": [
+    {
+      "claim_text": "后主诛左丞相、咸阳王斛律光及其弟斛律丰乐。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷八·后主纪",
+          "quote": "秋七月戊辰，诛左丞相、咸阳王斛律光及其弟幽州行台、荆山公丰乐。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷八·后主纪",
+      "quote": "秋七月戊辰，诛左丞相、咸阳王斛律光及其弟幽州行台、荆山公丰乐。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

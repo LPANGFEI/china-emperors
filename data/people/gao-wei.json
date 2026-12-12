@@ -1,0 +1,196 @@
+{
+  "aliases": ["高纬", "无愁天子", "温国公"],
+  "names": {
+    "family": "高",
+    "given": "纬",
+    "style": "仁纲"
+  },
+  "temple_name": null,
+  "posthumous_name": null,
+  "regnal_names": ["天统", "武平", "隆化"],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "northern-qi",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 565,
+      "end": 577,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["tiantong-beiqi", "wuping-beiqi", "longhua-beiqi"],
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷八·后主纪",
+          "quote": "天统元年夏四月丙子，皇帝即位于晋阳宫，大赦，改河清四年为天统。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "高湛（北齐武成帝）",
+      "note": "后主之父，高欢第九子。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷八·后主纪",
+          "quote": "后主讳纬，字仁纲，武成皇帝之长子也。母曰胡皇后，梦于海上坐玉盆，日入裙下，遂有娠。天保七年五月五日，生帝于并州邸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["北齐后主无陵号，赐死后收葬长安北原洪渎川。"],
+  "id": "gao-wei",
+  "name": "北齐后主",
+  "name_en": "Gao Wei",
+  "sort_name": "北齐后主",
+  "regime_id": "northern-qi",
+  "birth": {
+    "date": {
+      "year_ce": 556,
+      "month": 5,
+      "day": 5,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "天保七年五月五日（公元 556 年）"
+    },
+    "place_id": "jinyang-bei",
+    "sources": [
+      {
+        "work": "北齐书",
+        "chapter": "卷八·后主纪",
+        "quote": "后主讳纬，字仁纲，武成皇帝之长子也。母曰胡皇后，梦于海上坐玉盆，日入裙下，遂有娠。天保七年五月五日，生帝于并州邸。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 578,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "建德七年（公元 578 年）",
+      "note": "《北齐书》未载赐死时年。"
+    },
+    "place_id": "changan-beizhou",
+    "sources": [
+      {
+        "work": "北齐书",
+        "chapter": "卷八·后主纪",
+        "quote": "至建德七年，诬与宜州刺史穆提婆谋反，及延宗等数十人无少长咸赐死",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "hongduchuan-beiqi",
+    "sources": [
+      {
+        "work": "北齐书",
+        "chapter": "卷八·后主纪",
+        "quote": "葬长安北原洪渎川。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "武成帝高湛长子，母胡皇后；天保七年生于并州邸。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷八·后主纪",
+          "quote": "后主讳纬，字仁纲，武成皇帝之长子也。母曰胡皇后，梦于海上坐玉盆，日入裙下，遂有娠。天保七年五月五日，生帝于并州邸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "诛名将斛律光；晋州之败后弃军先还，改元隆化，禅位幼主；终为周所俘，赐死长安。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷八·后主纪",
+          "quote": "秋七月戊辰，诛左丞相、咸阳王斛律光及其弟幽州行台、荆山公丰乐。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷八·后主纪",
+          "quote": "至建德七年，诬与宜州刺史穆提婆谋反，及延宗等数十人无少长咸赐死",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "史评",
+      "value": "盛为无愁之曲，自弹胡琵琶而唱之，侍和者以百数，人间谓之无愁天子。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷八·后主纪",
+          "quote": "盛为无愁之曲，帝自弹胡琵琶而唱之，侍和之者以百数。人间谓之无愁天子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "houzhu-jiwei",
+    "houzhu-taihuang",
+    "houzhu-hulvguang",
+    "houzhu-jinzhou",
+    "houzhu-longhua",
+    "houzhu-shanwei",
+    "houzhu-beifu",
+    "houzhu-cisi"
+  ],
+  "image_note": "无同时代画像传世；后世高纬像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《北齐书·后主纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

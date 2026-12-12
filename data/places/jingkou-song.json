@@ -1,0 +1,30 @@
+{
+  "id": "jingkou-song",
+  "name": "京口",
+  "aliases": [],
+  "modern_name": "江苏省镇江市",
+  "modern_coords": {
+    "lat": 32.19,
+    "lng": 119.42
+  },
+  "coords": {
+    "lat": 32.19,
+    "lng": 119.42
+  },
+  "precision": "approx",
+  "kind": "birth",
+  "period": "南朝·宋",
+  "regime_ids": ["liu-song"],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷一·武帝纪上",
+      "quote": "居晋陵郡丹徒县之京口里",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "刘裕生于京口里；起兵亦在此。"
+}

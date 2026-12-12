@@ -1,0 +1,74 @@
+{
+  "id": "song-wendi-zhuxu",
+  "regime_id": "liu-song",
+  "title": "诛徐羡之等，亲览政事",
+  "type": "coup",
+  "date": {
+    "year_ce": 426,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "元嘉三年（公元 426 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-song"],
+  "parties": {
+    "primary_party": "song-wendi",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "元嘉三年正月，徐羡之、傅亮以罪伏诛，文帝亲率六师西征，到彦之等大破谢晦于隐矶，擒晦伏诛。",
+  "claims": [
+    {
+      "claim_text": "元嘉三年正月，徐羡之、傅亮以罪伏诛，文帝亲率六师西征，到彦之等大破谢晦于隐矶，擒晦伏诛。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷五·文帝纪",
+          "quote": "三年春正月丙寅，司徒、录尚书事、扬州刺史徐羡之，尚书令、护军将军、左光禄大夫傅亮，有罪伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋书",
+          "chapter": "卷五·文帝纪",
+          "quote": "戊辰，到彦之、檀道济大破谢晦于隐矶。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷五·文帝纪",
+      "quote": "三年春正月丙寅，司徒、录尚书事、扬州刺史徐羡之，尚书令、护军将军、左光禄大夫傅亮，有罪伏诛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋书",
+      "chapter": "卷五·文帝纪",
+      "quote": "戊辰，到彦之、檀道济大破谢晦于隐矶。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《宋书·文帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

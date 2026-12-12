@@ -1,0 +1,90 @@
+{
+  "id": "fu-jian-feishui",
+  "regime_id": "former-qin",
+  "title": "淝水之战",
+  "type": "battle",
+  "date": {
+    "year_ce": 383,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太元八年（公元 383 年）"
+  },
+  "end_date": null,
+  "location_ids": ["feishui-qianqin"],
+  "parties": {
+    "primary_party": "fu-jian",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "苻坚发兵南下，与晋军战于淝水；秦军后撤失序，苻融马倒被杀，全军大溃，坚中流矢单骑遁还。",
+  "claims": [
+    {
+      "claim_text": "苻坚发兵南下，与晋军战于淝水；秦军后撤失序，苻融马倒被杀，全军大溃，坚中流矢单骑遁还。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十四·载记第十四·苻坚下",
+          "quote": "坚发长安，戎卒六十馀万，骑二十七万，前后千里，旗鼓相望。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7114",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百十四·载记第十四·苻坚下",
+          "quote": "军遂奔退，制之不可止。融驰骑略阵，马倒被杀，军遂大败。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7114",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百十四·载记第十四·苻坚下",
+          "quote": "闻风声鹤唳，皆谓晋师之至。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7114",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百十四·载记第十四·苻坚下",
+      "quote": "坚发长安，戎卒六十馀万，骑二十七万，前后千里，旗鼓相望。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7114",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "晋书",
+      "chapter": "卷一百十四·载记第十四·苻坚下",
+      "quote": "军遂奔退，制之不可止。融驰骑略阵，马倒被杀，军遂大败。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7114",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "晋书",
+      "chapter": "卷一百十四·载记第十四·苻坚下",
+      "quote": "闻风声鹤唳，皆谓晋师之至。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7114",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》为后世正史记载；纪年与通鉴互证",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

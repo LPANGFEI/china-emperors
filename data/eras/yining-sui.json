@@ -1,0 +1,19 @@
+{
+  "id": "yining-sui",
+  "name": "义宁",
+  "regime_id": "sui",
+  "ruler_ids": ["yang-you"],
+  "start": {
+    "year_ce": 617,
+    "month": null,
+    "day": null,
+    "display": "义宁元年（公元 617 年）"
+  },
+  "end": {
+    "year_ce": 618,
+    "month": null,
+    "day": null,
+    "display": "义宁末年（公元 618 年）"
+  },
+  "note": "隋恭帝年号，李渊拥立后改元。"
+}

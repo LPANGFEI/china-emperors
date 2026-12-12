@@ -1,0 +1,30 @@
+{
+  "id": "xiaoling-beizhou",
+  "name": "孝陵",
+  "aliases": [],
+  "modern_name": "陕西省咸阳市渭城区一带",
+  "modern_coords": {
+    "lat": 34.4,
+    "lng": 108.75
+  },
+  "coords": {
+    "lat": 34.4,
+    "lng": 108.75
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "北朝·北周",
+  "regime_ids": ["northern-zhou"],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷六·武帝纪下",
+      "quote": "己未，葬于孝陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "北周武帝陵。"
+}

@@ -1,0 +1,251 @@
+{
+  "aliases": ["李显", "李哲", "孝和皇帝"],
+  "names": {
+    "family": "李",
+    "given": "显",
+    "style": null
+  },
+  "temple_name": "中宗",
+  "posthumous_name": {
+    "full": "大和大圣大昭孝皇帝",
+    "short": "孝和"
+  },
+  "regnal_names": ["嗣圣", "神龙", "景龙"],
+  "honorific": null,
+  "tomb_name": "定陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "tang",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 683,
+      "end": 684,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["sisheng-tang"],
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "弘道元年十二月，高宗崩，遗诏皇太子柩前即帝位。皇太后临朝称制，改元嗣圣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "regime_id": "tang",
+      "title_type": "emperor",
+      "title": "皇帝（复位）",
+      "start": 705,
+      "end": 710,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["shenlong-tang", "jinglong-tang"],
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "乙巳，则天传位于皇太子。丙午，即皇帝位于通天宫，大赦天下",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "tang-gaozong",
+      "person_name": "唐高宗",
+      "note": "中宗为高宗第七子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "中宗大和圣昭孝皇帝讳显，高宗第七子，母曰则天顺圣皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": "wu-zetian",
+      "person_name": "武则天",
+      "note": "中宗生母。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "中宗大和圣昭孝皇帝讳显，高宗第七子，母曰则天顺圣皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": "tang-ruizong",
+      "person_name": "唐睿宗",
+      "note": "李旦为中宗母弟。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "睿宗玄真大圣大兴孝皇帝，讳旦，高宗第八子，中宗母弟。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "spouse",
+      "person_id": null,
+      "person_name": "韦皇后",
+      "note": "中宗皇后，中宗崩后临朝。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "六月壬午，帝遇毒，崩于神龙殿，年五十五。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["两度在位：684 年及 705—710 年。"],
+  "id": "tang-zhongzong",
+  "name": "唐中宗",
+  "name_en": "Emperor Zhongzong of Tang",
+  "sort_name": "唐中宗",
+  "regime_id": "tang",
+  "birth": {
+    "date": {
+      "year_ce": 656,
+      "month": 11,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": "乙丑",
+      "display": "显庆元年十一月乙丑（公元 656 年）"
+    },
+    "place_id": "changan-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷七·中宗睿宗本纪",
+        "quote": "中宗大和圣昭孝皇帝讳显，高宗第七子，母曰则天顺圣皇后。显庆元年十一月乙丑，生于长安。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 710,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "景龙四年（公元 710 年）"
+    },
+    "place_id": "shenlongdian-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷七·中宗睿宗本纪",
+        "quote": "六月壬午，帝遇毒，崩于神龙殿，年五十五。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "dingling-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷七·中宗睿宗本纪",
+        "quote": "十一月己酉，葬于定陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "高宗第七子，母则天顺圣皇后。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "中宗大和圣昭孝皇帝讳显，高宗第七子，母曰则天顺圣皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "嗣圣元年被废为庐陵王；神龙元年张柬之等诛二张，中宗复位，复国号为唐；景龙四年遇毒崩。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "神龙元年正月，凤阁侍郎张柬之、鸾台侍郎崔玄𬀩、左羽林将军敬晖、右羽林将军桓彦范、司刑少卿袁恕己等定策率羽林兵诛易之、昌宗，迎皇太子监国，总司庶政。大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "六月壬午，帝遇毒，崩于神龙殿，年五十五。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "zhongzong-jiwei",
+    "zhongzong-feidi",
+    "zhongzong-shenlong",
+    "zhongzong-fuguohao",
+    "zhongzong-chongjun",
+    "zhongzong-jinglong",
+    "zhongzong-beng"
+  ],
+  "image_note": "无同时代画像传世；后世李显像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《旧唐书·中宗睿宗本纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

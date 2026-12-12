@@ -1,0 +1,59 @@
+{
+  "id": "shi-le-juxiangguo",
+  "regime_id": "later-zhao",
+  "title": "进据襄国",
+  "type": "other",
+  "date": {
+    "year_ce": 312,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永嘉六年（公元 312 年）",
+    "note": "《晋书》未系年，据《资治通鉴》系于永嘉六年。"
+  },
+  "end_date": null,
+  "location_ids": ["xiangguo-houzhao"],
+  "parties": {
+    "primary_party": "shi-le",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "张宾以邯郸、襄国为赵之旧都、形胜之地，劝石勒择一而都；石勒遂进据襄国，为后赵立国之基。",
+  "claims": [
+    {
+      "claim_text": "张宾以邯郸、襄国为赵之旧都、形胜之地，劝石勒择一而都；石勒遂进据襄国，为后赵立国之基。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百四·载记第四·石勒上",
+          "quote": "邯郸、襄国，赵之旧都，依山凭险，形胜之国，可择此二邑而都之",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7104",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百四·载记第四·石勒上",
+      "quote": "邯郸、襄国，赵之旧都，依山凭险，形胜之国，可择此二邑而都之",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7104",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》为后世正史记载；纪年与通鉴互证",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["张宾原议为邯郸、襄国二邑择一，石勒取襄国。"]
+}

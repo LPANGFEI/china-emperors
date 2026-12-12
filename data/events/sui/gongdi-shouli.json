@@ -1,0 +1,58 @@
+{
+  "id": "gongdi-shouli",
+  "regime_id": "sui",
+  "title": "授李渊丞相、唐王",
+  "type": "other",
+  "date": {
+    "year_ce": 617,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "义宁元年（公元 617 年）"
+  },
+  "end_date": null,
+  "location_ids": ["daxing-sui"],
+  "parties": {
+    "primary_party": "yang-you",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "恭帝以唐公李渊为假黄钺、使持节、大都督内外诸军事、尚书令、大丞相，进封唐王。",
+  "claims": [
+    {
+      "claim_text": "恭帝以唐公李渊为假黄钺、使持节、大都督内外诸军事、尚书令、大丞相，进封唐王。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷五·恭帝纪",
+          "quote": "甲子，以光禄大夫、大将军、太尉唐公为假黄钺、使持节、大都督内外诸军事、尚书令、大丞相，进封唐王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷五·恭帝纪",
+      "quote": "甲子，以光禄大夫、大将军、太尉唐公为假黄钺、使持节、大都督内外诸军事、尚书令、大丞相，进封唐王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

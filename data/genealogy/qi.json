@@ -1,0 +1,18 @@
+{
+  "id": "qi",
+  "regime_id": "qi",
+  "title": "齐国",
+  "note": "本页仅收录桓公一人，世系待补。",
+  "nodes": [
+    {
+      "id": "qi-huangong",
+      "name": "齐桓公",
+      "title": "公",
+      "person_id": "qi-huangong",
+      "reign_start": -685,
+      "reign_end": -643,
+      "note": null
+    }
+  ],
+  "edges": []
+}

@@ -2,7 +2,7 @@
   "id": "wei",
   "regime_id": "wei",
   "title": "曹魏",
-  "note": "本朝仅收录曹操一人；其余帝系待补，非完整世系。",
+  "note": "仅列曹操、曹丕、曹叡三代，其余帝系待补。",
   "nodes": [
     {
       "id": "cao-cao",
@@ -12,7 +12,58 @@
       "reign_start": 216,
       "reign_end": 220,
       "note": "受封魏王，身后追尊魏武帝。"
+    },
+    {
+      "id": "cao-pi",
+      "name": "曹丕",
+      "title": "魏文帝",
+      "person_id": "cao-pi",
+      "reign_start": 220,
+      "reign_end": 226,
+      "note": null
+    },
+    {
+      "id": "cao-rui",
+      "name": "曹叡",
+      "title": "魏明帝",
+      "person_id": "cao-rui",
+      "reign_start": 226,
+      "reign_end": 239,
+      "note": null
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "cao-cao",
+      "to": "cao-pi",
+      "type": "father",
+      "note": "父子（丕为武帝太子）",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷二·魏书·文帝纪",
+          "quote": "文皇帝讳丕，字子桓，武帝太子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "cao-pi",
+      "to": "cao-rui",
+      "type": "father",
+      "note": "父子（叡为文帝太子）",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷三·魏书·明帝纪",
+          "quote": "明皇帝讳叡，字元仲，文帝太子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
 }

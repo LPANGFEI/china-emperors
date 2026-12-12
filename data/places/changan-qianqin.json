@@ -1,0 +1,30 @@
+{
+  "id": "changan-qianqin",
+  "name": "长安",
+  "aliases": [],
+  "modern_name": "陕西省西安市西北汉长安城遗址一带",
+  "modern_coords": {
+    "lat": 34.3,
+    "lng": 108.86
+  },
+  "coords": {
+    "lat": 34.3,
+    "lng": 108.86
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "十六国·前秦",
+  "regime_ids": ["former-qin"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百十四·载记第十四·苻坚下",
+      "quote": "坚发长安，戎卒六十馀万，骑二十七万，前后千里，旗鼓相望。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7114",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "前秦都城；苻坚自长安发兵南下。"
+}

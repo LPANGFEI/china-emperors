@@ -1,0 +1,74 @@
+{
+  "id": "xiaoming-linchao",
+  "regime_id": "northern-wei",
+  "title": "胡太后临朝称制",
+  "type": "other",
+  "date": {
+    "year_ce": 515,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "延昌四年（公元 515 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-northern-wei"],
+  "parties": {
+    "primary_party": "xiaoming-di",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "群臣奏请皇太后临朝称制，胡太后亲览万机。",
+  "claims": [
+    {
+      "claim_text": "群臣奏请皇太后临朝称制，胡太后亲览万机。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷九·肃宗纪",
+          "quote": "群臣奏请皇太后临朝称制。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷九·肃宗纪",
+          "quote": "皇太后亲览万机",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷九·肃宗纪",
+      "quote": "群臣奏请皇太后临朝称制。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "魏书",
+      "chapter": "卷九·肃宗纪",
+      "quote": "皇太后亲览万机",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书·肃宗纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

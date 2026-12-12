@@ -1,0 +1,30 @@
+{
+  "id": "xiangyang-liang",
+  "name": "襄阳",
+  "aliases": [],
+  "modern_name": "湖北省襄阳市",
+  "modern_coords": {
+    "lat": 32.03,
+    "lng": 112.14
+  },
+  "coords": {
+    "lat": 32.03,
+    "lng": 112.14
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南朝·梁",
+  "regime_ids": ["liang"],
+  "sources": [
+    {
+      "work": "梁书",
+      "chapter": "卷一·武帝纪上",
+      "quote": "是日建牙。于是收集得甲士万馀人，马千馀匹，船三千艘，出檀溪竹木装舰。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%A2%81%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "萧衍为雍州刺史时镇襄阳，于此建牙起兵。"
+}

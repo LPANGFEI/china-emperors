@@ -1,0 +1,30 @@
+{
+  "id": "tongzhou-beizhou",
+  "name": "同州",
+  "aliases": [],
+  "modern_name": "陕西省大荔县",
+  "modern_coords": {
+    "lat": 34.8,
+    "lng": 109.94
+  },
+  "coords": {
+    "lat": 34.8,
+    "lng": 109.94
+  },
+  "precision": "approx",
+  "kind": "birth",
+  "period": "北朝·北周",
+  "regime_ids": ["northern-zhou"],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷五·武帝纪上",
+      "quote": "大统九年，生于同州",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宇文觉、宇文毓、宇文邕、宇文赟均生于同州。"
+}

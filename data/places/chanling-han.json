@@ -1,0 +1,38 @@
+{
+  "id": "chanling-han",
+  "name": "禅陵",
+  "aliases": [],
+  "modern_name": "河南省焦作市修武县一带",
+  "modern_coords": {
+    "lat": 35.22,
+    "lng": 113.42
+  },
+  "coords": {
+    "lat": 35.22,
+    "lng": 113.42
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "东汉",
+  "regime_ids": ["eastern-han"],
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷九·孝献帝纪",
+      "quote": "八月壬申，以汉天子礼仪葬于禅陵",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "后汉书",
+      "chapter": "卷九·孝献帝纪",
+      "quote": "置园邑令丞。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "汉献帝陵，今地取通行定位。"
+}

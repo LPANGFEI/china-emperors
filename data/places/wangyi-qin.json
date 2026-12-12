@@ -1,0 +1,30 @@
+{
+  "id": "wangyi-qin",
+  "name": "望夷宫",
+  "aliases": [],
+  "modern_name": "陕西省咸阳市泾阳县一带",
+  "modern_coords": {
+    "lat": 34.53,
+    "lng": 108.84
+  },
+  "coords": {
+    "lat": 34.53,
+    "lng": 108.84
+  },
+  "precision": "approx",
+  "kind": "death",
+  "period": "秦",
+  "regime_ids": ["qin"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷六·秦始皇本纪",
+      "quote": "二世乃斋于望夷宫，欲祠泾，沈四白马。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "二世自杀处，今地取通行定位。"
+}

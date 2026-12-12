@@ -1,0 +1,190 @@
+{
+  "aliases": ["萧道成", "绍伯", "斗将"],
+  "names": {
+    "family": "萧",
+    "given": "道成",
+    "style": "绍伯"
+  },
+  "temple_name": "太祖",
+  "posthumous_name": {
+    "full": "高皇帝",
+    "short": "高"
+  },
+  "regnal_names": ["建元"],
+  "honorific": null,
+  "tomb_name": "泰安陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "southern-qi",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 479,
+      "end": 482,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["jianyuan-nanqi"],
+      "sources": [
+        {
+          "work": "南齐书",
+          "chapter": "卷二·高帝纪下",
+          "quote": "建元元年夏四月甲午，上即皇帝位于南郊",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "child",
+      "person_id": "xiao-ze",
+      "person_name": "齐武帝",
+      "note": "萧赜为萧道成长子。",
+      "sources": [
+        {
+          "work": "南齐书",
+          "chapter": "卷三·武帝纪",
+          "quote": "世祖武皇帝讳赜，字宣远，太祖长子也。小讳龙儿。生于建康青溪宅",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": [],
+  "id": "xiao-daocheng",
+  "name": "齐高帝",
+  "name_en": "Emperor Gao of Southern Qi",
+  "sort_name": "齐高帝",
+  "regime_id": "southern-qi",
+  "birth": {
+    "date": {
+      "year_ce": 427,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "元嘉四年（公元 427 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "南齐书",
+        "chapter": "卷一·高帝纪上",
+        "quote": "太祖以元嘉四年丁卯岁生。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 482,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "建元四年（公元 482 年）"
+    },
+    "place_id": "jiankang-nanqi",
+    "sources": [
+      {
+        "work": "南齐书",
+        "chapter": "卷二·高帝纪下",
+        "quote": "壬戌，上崩于临光殿，年五十六。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "taianling-nanqi",
+    "sources": [
+      {
+        "work": "南齐书",
+        "chapter": "卷二·高帝纪下",
+        "quote": "丙午，窆武进泰安陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "南兰陵人，汉相国萧何二十四世孙；元嘉四年生。",
+      "sources": [
+        {
+          "work": "南齐书",
+          "chapter": "卷一·高帝纪上",
+          "quote": "太祖高皇帝讳道成，字绍伯，姓萧氏，小讳斗将，汉相国萧何二十四世孙也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "南齐书",
+          "chapter": "卷一·高帝纪上",
+          "quote": "太祖以元嘉四年丁卯岁生。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "辅政时罢御府、省尚方饰玩，禁民间华伪；即位后躬行节俭，欲以身率天下。",
+      "sources": [
+        {
+          "work": "南齐书",
+          "chapter": "卷一·高帝纪上",
+          "quote": "太祖辅政，罢御府，省二尚方诸饰玩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "南齐书",
+          "chapter": "卷二·高帝纪下",
+          "quote": "即位后，身不御精细之物",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "xiao-daocheng-xinting",
+    "xiao-daocheng-feidi",
+    "xiao-daocheng-pingyuan",
+    "xiao-daocheng-jinshe",
+    "xiao-daocheng-shouchan",
+    "xiao-daocheng-beng"
+  ],
+  "image_note": "无同时代画像传世；后世萧道成像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《南齐书·高帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

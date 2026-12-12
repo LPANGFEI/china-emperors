@@ -33,7 +33,7 @@ const noPortrait = db.people.filter((person) => !person.image);
       >：书名、卷篇、逐字引文、原文链接、底本。引文可用“……”省略，但省略之外必须逐字一致；找不到原文的内容只能放进延伸阅读，不能写成事实。
     </p>
     <p>
-      v0.1 的 {db.events.length} 条事件均附逐字引文，全部来自《史记》《汉书》《旧唐书》《宋史》《元史》《明史》《清史稿》等正史，底本为维基文库简体标点本。录入后已用脚本与线上文本逐字比对；<strong
+      当前收录的 {db.events.length} 条事件均附逐字引文，全部来自《史记》《汉书》《旧唐书》《宋史》《元史》《明史》《清史稿》等正史，底本为维基文库简体标点本。录入后已用脚本与线上文本逐字比对；<strong
         >这不等于人工复核</strong
       >，因此当前条目的 <code>review_status</code> 均为 <code>pending</code>。
     </p>
@@ -47,7 +47,7 @@ const noPortrait = db.people.filter((person) => !person.image);
             >至少一人回查原文并逐字核对，填写 verified_by / verified_date。</td
           ></tr
         >
-        <tr><td><code>review_status: pending</code></td><td>已录入，尚未人工回查。v0.1 全部条目处于此状态。</td></tr>
+        <tr><td><code>review_status: pending</code></td><td>已录入，尚未人工回查。当前全部条目处于此状态。</td></tr>
         <tr><td><code>review_status: disputed</code></td><td>存在未解决的争议，相关说法并列呈现。</td></tr>
         <tr><td><code>confidence: high</code></td><td>同时代或近同时代一手史料直接记载，且无矛盾。</td></tr>
         <tr><td><code>confidence: medium</code></td><td>仅后世正史记载，或记载有小出入。</td></tr>

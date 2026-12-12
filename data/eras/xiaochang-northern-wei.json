@@ -1,0 +1,19 @@
+{
+  "id": "xiaochang-northern-wei",
+  "name": "孝昌",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["xiaoming-di"],
+  "start": {
+    "year_ce": 525,
+    "month": null,
+    "day": null,
+    "display": "公元 525 年"
+  },
+  "end": {
+    "year_ce": 527,
+    "month": null,
+    "day": null,
+    "display": "公元 527 年"
+  },
+  "note": "孝明帝年号；杜洛周、葛荣等起兵。"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "dayu-jiuzhou",
+  "regime_id": "xia",
+  "title": "九州攸同",
+  "type": "reform",
+  "date": {
+    "year_ce": null,
+    "month": null,
+    "day": null,
+    "precision": "unknown",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "治水功成，公元纪年无考"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "da-yu",
+    "participants": []
+  },
+  "summary": "禹开九州、通九道、陂九泽、度九山；九州攸同，四海会同。帝赐禹玄圭，以告成功于天下。",
+  "claims": [
+    {
+      "claim_text": "禹开九州、通九道、陂九泽、度九山；九州攸同，四海会同。帝赐禹玄圭，以告成功于天下。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷二·夏本纪",
+          "quote": "于是九州攸同，四奥既居，九山栞旅，九川涤原，九泽既陂，四海会同。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷二·夏本纪",
+          "quote": "东渐于海，西被于流沙，朔、南暨：声教讫于四海。于是帝锡禹玄圭，以告成功于天下。天下于是大平治。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷二·夏本纪",
+      "quote": "于是九州攸同，四奥既居，九山栞旅，九川涤原，九泽既陂，四海会同。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷二·夏本纪",
+      "quote": "东渐于海，西被于流沙，朔、南暨：声教讫于四海。于是帝锡禹玄圭，以告成功于天下。天下于是大平治。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "low",
+  "confidence_reason": "夏代纪年无考，仅后世追述（《史记·夏本纪》）",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

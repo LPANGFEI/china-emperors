@@ -1,0 +1,19 @@
+{
+  "id": "zhengguang-northern-wei",
+  "name": "正光",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["xiaoming-di"],
+  "start": {
+    "year_ce": 520,
+    "month": null,
+    "day": null,
+    "display": "公元 520 年"
+  },
+  "end": {
+    "year_ce": 524,
+    "month": null,
+    "day": null,
+    "display": "公元 524 年"
+  },
+  "note": "孝明帝年号；正光末六镇起义。"
+}

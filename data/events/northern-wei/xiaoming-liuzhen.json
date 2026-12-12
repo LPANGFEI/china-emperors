@@ -1,0 +1,58 @@
+{
+  "id": "xiaoming-liuzhen",
+  "regime_id": "northern-wei",
+  "title": "六镇起义",
+  "type": "battle",
+  "date": {
+    "year_ce": 524,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "正光五年（公元 524 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "xiaoming-di",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "沃野镇人破落汗拔陵聚众反魏，杀镇将，号真王元年，六镇之乱自此大起。",
+  "claims": [
+    {
+      "claim_text": "沃野镇人破落汗拔陵聚众反魏，杀镇将，号真王元年，六镇之乱自此大起。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷九·肃宗纪",
+          "quote": "三月，沃野镇人破落汗拔陵聚众反，杀镇将，号真王元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷九·肃宗纪",
+      "quote": "三月，沃野镇人破落汗拔陵聚众反，杀镇将，号真王元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书·肃宗纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《资治通鉴考异》谓拔陵之反当在正光四年（523）冬；本志从《魏书》系年。"]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "wudi-death",
+  "regime_id": "liu-song",
+  "title": "宋武帝崩",
+  "type": "other",
+  "date": {
+    "year_ce": 422,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永初三年（公元 422 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-song"],
+  "parties": {
+    "primary_party": "song-wudi",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "刘裕崩于西殿，时年六十；葬建康蒋山初宁陵。",
+  "claims": [
+    {
+      "claim_text": "刘裕崩于西殿，时年六十；葬建康蒋山初宁陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷三·武帝纪下",
+          "quote": "癸亥，上崩于西殿，时年六十。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋书",
+          "chapter": "卷三·武帝纪下",
+          "quote": "秋七月己酉，葬丹阳建康县蒋山初宁陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷三·武帝纪下",
+      "quote": "癸亥，上崩于西殿，时年六十。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋书",
+      "chapter": "卷三·武帝纪下",
+      "quote": "秋七月己酉，葬丹阳建康县蒋山初宁陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《宋书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

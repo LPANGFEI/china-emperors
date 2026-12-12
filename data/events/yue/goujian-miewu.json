@@ -1,0 +1,59 @@
+{
+  "id": "goujian-miewu",
+  "regime_id": "yue",
+  "title": "灭吴",
+  "type": "battle",
+  "date": {
+    "year_ce": -473,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "灭吴之年（公元前 473 年）",
+    "note": "《史记》未系年，取通行换算。"
+  },
+  "end_date": null,
+  "location_ids": ["gusu-yue"],
+  "parties": {
+    "primary_party": "yue-goujian",
+    "participants": []
+  },
+  "summary": "越大破吴师，留围三年，吴师败，栖吴王于姑苏之山，吴亡。",
+  "claims": [
+    {
+      "claim_text": "越大破吴师，留围三年，吴师败，栖吴王于姑苏之山，吴亡。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十一·越王句践世家",
+          "quote": "而越大破吴，因而留围之三年，吴师败，越遂復栖吴王於姑苏之山。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十一·越王句践世家",
+      "quote": "而越大破吴，因而留围之三年，吴师败，越遂復栖吴王於姑苏之山。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [],
+  "world_event": true
+}

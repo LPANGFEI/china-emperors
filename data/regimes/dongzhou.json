@@ -1,0 +1,25 @@
+{
+  "id": "dongzhou",
+  "name": "东周",
+  "full_name": "周朝（东周）",
+  "sort": 8,
+  "start_year": -770,
+  "end_year": -256,
+  "status": "active",
+  "render": true,
+  "color": "#8a7758",
+  "capital_ids": ["luoyi-zhou"],
+  "person_ids": ["zhou-ping-wang"],
+  "description": "平王东迁雒邑后的周王室，政由方伯，至赧王时为秦所灭。",
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四·周本纪",
+      "quote": "平王立，东迁于雒邑，辟戎寇。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["东周亡于前 256 年（秦灭西周君），取通行说法。"]
+}

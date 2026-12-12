@@ -1,0 +1,30 @@
+{
+  "id": "chengling-beizhou",
+  "name": "成陵",
+  "aliases": [],
+  "modern_name": "陕西省富平县一带",
+  "modern_coords": {
+    "lat": 34.9,
+    "lng": 109.2
+  },
+  "coords": {
+    "lat": 34.9,
+    "lng": 109.2
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "北周",
+  "regime_ids": ["northern-zhou"],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷二·文帝纪下",
+      "quote": "冬十月乙亥，崩于云阳宫，还长安发丧。时年五十二。甲申，葬于成陵，谥曰文公。孝闵帝受禅，追尊为文王，庙曰太祖。武成元年，追尊为文皇帝。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宇文泰陵，谥文公，后追尊文皇帝。"
+}

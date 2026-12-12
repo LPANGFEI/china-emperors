@@ -1,0 +1,74 @@
+{
+  "id": "taiwu-miefo",
+  "regime_id": "northern-wei",
+  "title": "下诏毁佛",
+  "type": "reform",
+  "date": {
+    "year_ce": 446,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太平真君七年（公元 446 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "taiwu-di",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "太武帝先禁私养沙门、师巫，后又诏诸州坑沙门、毁佛像，北魏灭佛之祸自此大起。",
+  "claims": [
+    {
+      "claim_text": "太武帝先禁私养沙门、师巫，后又诏诸州坑沙门、毁佛像，北魏灭佛之祸自此大起。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷四下·世祖纪下",
+          "quote": "戊申，诏曰：“愚民无识，信惑妖邪，私养师巫，挟藏谶记、阴阳、图纬、方伎之书；又沙门之徒，假西戎虚诞，生致妖孽。非所以壹齐政化，布淳德于天下也。自王公已下至于庶人，有私养沙门、师巫及金银工巧之人在其家者，皆遣诣官曹，不得容匿。限今年二月十五日，过期不出，师巫、沙门身死，主人门诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷四下·世祖纪下",
+          "quote": "三月，诏诸州坑沙门，毁诸佛像。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷四下·世祖纪下",
+      "quote": "戊申，诏曰：“愚民无识，信惑妖邪，私养师巫，挟藏谶记、阴阳、图纬、方伎之书；又沙门之徒，假西戎虚诞，生致妖孽。非所以壹齐政化，布淳德于天下也。自王公已下至于庶人，有私养沙门、师巫及金银工巧之人在其家者，皆遣诣官曹，不得容匿。限今年二月十五日，过期不出，师巫、沙门身死，主人门诛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "魏书",
+      "chapter": "卷四下·世祖纪下",
+      "quote": "三月，诏诸州坑沙门，毁诸佛像。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书·世祖纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["太平真君五年（444）已诏禁私养沙门，七年（446）遂有坑沙门、毁佛像之诏。"]
+}

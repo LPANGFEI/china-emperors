@@ -1,0 +1,74 @@
+{
+  "id": "fu-jian-jiwei",
+  "regime_id": "former-qin",
+  "title": "杀苻生，称大秦天王",
+  "type": "coup",
+  "date": {
+    "year_ce": 357,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "升平元年（公元 357 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-qianqin"],
+  "parties": {
+    "primary_party": "fu-jian",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "苻生昏虐，苻坚与梁平老等发动宫变弑生，让位其兄苻法，群僚固请，乃称大秦天王，改元永兴。",
+  "claims": [
+    {
+      "claim_text": "苻生昏虐，苻坚与梁平老等发动宫变弑生，让位其兄苻法，群僚固请，乃称大秦天王，改元永兴。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十三·载记第十三·苻坚上",
+          "quote": "坚遂弑生，以伪位让其兄法。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百十三·载记第十三·苻坚上",
+          "quote": "以升平元年僭称大秦天王，诛生幸臣董龙、赵韶等二十馀人，赦其境内，改元曰永兴。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百十三·载记第十三·苻坚上",
+      "quote": "坚遂弑生，以伪位让其兄法。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "晋书",
+      "chapter": "卷一百十三·载记第十三·苻坚上",
+      "quote": "以升平元年僭称大秦天王，诛生幸臣董龙、赵韶等二十馀人，赦其境内，改元曰永兴。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》为后世正史记载；纪年与通鉴互证",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

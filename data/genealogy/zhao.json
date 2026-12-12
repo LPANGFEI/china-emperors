@@ -1,0 +1,44 @@
+{
+  "id": "zhao",
+  "regime_id": "zhao",
+  "title": "赵国",
+  "note": "仅列武灵王、惠文王两代，赵国其余世系待补。",
+  "nodes": [
+    {
+      "id": "zhao-wulingwang",
+      "name": "赵武灵王",
+      "title": "王（主父）",
+      "person_id": "zhao-wulingwang",
+      "reign_start": -325,
+      "reign_end": -299,
+      "note": "传国后自称主父。"
+    },
+    {
+      "id": "zhao-huiwenwang",
+      "name": "赵惠文王",
+      "title": "王",
+      "person_id": null,
+      "reign_start": -298,
+      "reign_end": -266,
+      "note": "武灵王之子，名何。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "zhao-wulingwang",
+      "to": "zhao-huiwenwang",
+      "type": "father",
+      "note": "父子",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十三·赵世家",
+          "quote": "二十七年五月戊申，大朝於东宫，传国，立王子何以为王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

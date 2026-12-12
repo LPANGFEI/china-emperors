@@ -1,0 +1,30 @@
+{
+  "id": "luyang-northern-wei",
+  "name": "鲁阳",
+  "aliases": ["鲁阳郡"],
+  "modern_name": "河南省鲁山县一带",
+  "modern_coords": {
+    "lat": 33.74,
+    "lng": 112.91
+  },
+  "coords": {
+    "lat": 33.74,
+    "lng": 112.91
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "北魏",
+  "regime_ids": ["northern-wei"],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷八·世宗纪",
+      "quote": "二十三年夏四月丁巳，即皇帝位于鲁阳，大赦天下。帝居谅暗，委政宰辅。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宣武帝元恪即皇帝位处。"
+}

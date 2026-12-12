@@ -1,0 +1,19 @@
+{
+  "id": "tianjian-liang",
+  "name": "天监",
+  "regime_id": "liang",
+  "ruler_ids": ["xiao-yan"],
+  "start": {
+    "year_ce": 502,
+    "month": null,
+    "day": null,
+    "display": "公元 502 年"
+  },
+  "end": {
+    "year_ce": 519,
+    "month": null,
+    "day": null,
+    "display": "公元 519 年"
+  },
+  "note": "梁武帝年号，凡十八年，继以普通。"
+}

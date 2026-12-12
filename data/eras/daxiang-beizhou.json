@@ -1,0 +1,19 @@
+{
+  "id": "daxiang-beizhou",
+  "name": "大象",
+  "regime_id": "northern-zhou",
+  "ruler_ids": ["yuwen-yun"],
+  "start": {
+    "year_ce": 579,
+    "month": null,
+    "day": null,
+    "display": "大象元年（公元 579 年）"
+  },
+  "end": {
+    "year_ce": 580,
+    "month": null,
+    "day": null,
+    "display": "大象末年（公元 580 年）"
+  },
+  "note": "北周宣帝年号，宣帝崩后静帝沿用。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "wuping-beiqi",
+  "name": "武平",
+  "regime_id": "northern-qi",
+  "ruler_ids": ["gao-wei"],
+  "start": {
+    "year_ce": 570,
+    "month": null,
+    "day": null,
+    "display": "武平元年（公元 570 年）"
+  },
+  "end": {
+    "year_ce": 576,
+    "month": null,
+    "day": null,
+    "display": "武平末年（公元 576 年）"
+  },
+  "note": "北齐后主年号。"
+}

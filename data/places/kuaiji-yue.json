@@ -1,0 +1,30 @@
+{
+  "id": "kuaiji-yue",
+  "name": "会稽",
+  "aliases": ["越都"],
+  "modern_name": "浙江省绍兴市一带",
+  "modern_coords": {
+    "lat": 29.97,
+    "lng": 120.58
+  },
+  "coords": {
+    "lat": 29.97,
+    "lng": 120.58
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "春秋·越",
+  "regime_ids": ["yue"],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十一·越王句践世家",
+      "quote": "越王句践，其先禹之苗裔，而夏后帝少康之庶子也。封於会稽，以奉守禹之祀。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "越都会稽，与禹葬之会稽山同区域，按政权分条。"
+}

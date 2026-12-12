@@ -1,0 +1,58 @@
+{
+  "id": "xiaoming-yuancha",
+  "regime_id": "northern-wei",
+  "title": "元叉、刘腾幽禁太后",
+  "type": "coup",
+  "date": {
+    "year_ce": 520,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "正光元年（公元 520 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-northern-wei"],
+  "parties": {
+    "primary_party": "xiaoming-di",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "元叉、刘腾奉帝幸前殿，矫皇太后诏，幽太后于后宫，权臣专政。",
+  "claims": [
+    {
+      "claim_text": "元叉、刘腾奉帝幸前殿，矫皇太后诏，幽太后于后宫，权臣专政。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷九·肃宗纪",
+          "quote": "刘腾奉帝幸前殿",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷九·肃宗纪",
+      "quote": "刘腾奉帝幸前殿",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书·肃宗纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《魏书》原文作「元叉、中侍中刘腾」；幽禁始末详见本卷及《魏书·皇后传》。"]
+}

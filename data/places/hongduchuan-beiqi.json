@@ -1,0 +1,30 @@
+{
+  "id": "hongduchuan-beiqi",
+  "name": "洪渎川",
+  "aliases": ["长安北原"],
+  "modern_name": "陕西省咸阳市渭城区一带",
+  "modern_coords": {
+    "lat": 34.4,
+    "lng": 108.7
+  },
+  "coords": {
+    "lat": 34.4,
+    "lng": 108.7
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "北齐",
+  "regime_ids": ["northern-qi"],
+  "sources": [
+    {
+      "work": "北齐书",
+      "chapter": "卷八·后主纪",
+      "quote": "葬长安北原洪渎川。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "北齐后主高纬赐死后收葬处，无陵号。"
+}

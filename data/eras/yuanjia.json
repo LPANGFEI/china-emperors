@@ -1,0 +1,19 @@
+{
+  "id": "yuanjia",
+  "name": "元嘉",
+  "regime_id": "liu-song",
+  "ruler_ids": ["song-wendi"],
+  "start": {
+    "year_ce": 424,
+    "month": null,
+    "day": null,
+    "display": "公元 424 年"
+  },
+  "end": {
+    "year_ce": 453,
+    "month": null,
+    "day": null,
+    "display": "公元 453 年"
+  },
+  "note": "宋文帝年号，凡三十年；元嘉三十年文帝崩。"
+}

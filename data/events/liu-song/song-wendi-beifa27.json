@@ -1,0 +1,74 @@
+{
+  "id": "song-wendi-beifa27",
+  "regime_id": "liu-song",
+  "title": "元嘉二十七年北伐",
+  "type": "battle",
+  "date": {
+    "year_ce": 450,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "元嘉二十七年（公元 450 年）"
+  },
+  "end_date": null,
+  "location_ids": ["huatai-song", "xuyi-song"],
+  "parties": {
+    "primary_party": "song-wendi",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "文帝遣王玄谟北伐，魏太武帝率众南下，至瓜步，内外戒严。",
+  "claims": [
+    {
+      "claim_text": "文帝遣王玄谟北伐，魏太武帝率众南下，至瓜步，内外戒严。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷五·文帝纪",
+          "quote": "秋七月庚午，遣宁朔将军王玄谟北伐。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋书",
+          "chapter": "卷五·文帝纪",
+          "quote": "十二月戊午，内外纂严。乙丑，冗从仆射胡崇之、太子积弩将军臧澄之、建威将军毛熙祚于盱眙与虏战败，并见杀。庚午，虏伪主率大众至瓜步。壬午，内外戒严。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷五·文帝纪",
+      "quote": "秋七月庚午，遣宁朔将军王玄谟北伐。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋书",
+      "chapter": "卷五·文帝纪",
+      "quote": "十二月戊午，内外纂严。乙丑，冗从仆射胡崇之、太子积弩将军臧澄之、建威将军毛熙祚于盱眙与虏战败，并见杀。庚午，虏伪主率大众至瓜步。壬午，内外戒严。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《宋书·文帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

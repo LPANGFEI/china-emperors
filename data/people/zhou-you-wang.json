@@ -1,0 +1,189 @@
+{
+  "id": "zhou-you-wang",
+  "name": "周幽王",
+  "name_en": "King You of Zhou",
+  "sort_name": "周幽王",
+  "aliases": ["宫湦", "幽王"],
+  "names": {
+    "family": "姬",
+    "given": "宫𣵀",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "周幽王",
+    "short": "幽"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "king",
+  "regime_id": "zhou",
+  "roles": [
+    {
+      "regime_id": "zhou",
+      "title_type": "king",
+      "title": "王",
+      "start": -781,
+      "end": -771,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "四十六年，宣王崩，子幽王宫𣵀（又作湦）立。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "生年无考",
+      "note": "《史记·周本纪》未载生年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四·周本纪",
+        "quote": "四十六年，宣王崩，子幽王宫𣵀（又作湦）立。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": -771,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "周幽王十一年（公元前 771 年）"
+    },
+    "place_id": "lishan-zhou",
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四·周本纪",
+        "quote": "遂杀幽王骊山下，虏褒姒，尽取周赂而去。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "史记",
+        "chapter": "卷四·周本纪",
+        "quote": "遂杀幽王骊山下，虏褒姒，尽取周赂而去。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "周宣王之子，姬姓",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "四十六年，宣王崩，子幽王宫𣵀（又作湦）立。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "在位",
+      "value": "前 781—前 771 年在位",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "幽王二年，西周三川皆震。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["youwang-accession", "youwang-sanquan", "youwang-feihou", "youwang-fenghuo", "youwang-quanrong"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "周宣王",
+      "note": "宣王崩，幽王继位。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "四十六年，宣王崩，子幽王宫𣵀（又作湦）立。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "zhou-ping-wang",
+      "person_name": "周平王",
+      "note": "幽王太子宜臼，幽王死后被诸侯共立。",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四·周本纪",
+          "quote": "于是诸侯乃即申侯而共立故幽王太子宜臼，是为平王，以奉周祀。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘幽王像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "confidence_reason": "《史记·周本纪》为后世正史记载；共和以后纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "纪年按共和以后确切纪年换算：前 781—前 771。",
+    "「烽火戏诸侯」事《史记》未系年，依上下文列于嬖爱褒姒之后。",
+    "「宫𣵀」为点校本用字，校记「又作湦」。",
+    "《史记》未载葬地。"
+  ]
+}

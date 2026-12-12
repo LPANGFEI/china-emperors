@@ -1,0 +1,58 @@
+{
+  "id": "wudi-mieqin",
+  "regime_id": "liu-song",
+  "title": "灭后秦，入长安",
+  "type": "battle",
+  "date": {
+    "year_ce": 417,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "义熙十三年（公元 417 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-liu-song"],
+  "parties": {
+    "primary_party": "song-wudi",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "沈田子破姚泓于蓝田，王镇恶克长安、生擒姚泓；刘裕至长安。",
+  "claims": [
+    {
+      "claim_text": "沈田子破姚泓于蓝田，王镇恶克长安、生擒姚泓；刘裕至长安。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷二·武帝纪中",
+          "quote": "八月，扶风太守沈田子大破姚泓于蓝田。王镇恶克长安，生擒泓。九月，公至长安。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷二·武帝纪中",
+      "quote": "八月，扶风太守沈田子大破姚泓于蓝田。王镇恶克长安，生擒泓。九月，公至长安。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《宋书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

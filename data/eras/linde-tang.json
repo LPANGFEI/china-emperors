@@ -1,0 +1,19 @@
+{
+  "id": "linde-tang",
+  "name": "麟德",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-gaozong"],
+  "start": {
+    "year_ce": 664,
+    "month": null,
+    "day": null,
+    "display": "麟德元年（公元 664 年）"
+  },
+  "end": {
+    "year_ce": 665,
+    "month": null,
+    "day": null,
+    "display": "麟德末年（公元 665 年）"
+  },
+  "note": "唐高宗年号；麟德三年正月封禅后改元乾封。"
+}

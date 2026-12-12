@@ -2,7 +2,7 @@
   "id": "qin",
   "regime_id": "qin",
   "title": "秦",
-  "note": "本朝仅收录秦始皇一人；其余帝系待补，非完整世系。",
+  "note": "本朝收录秦始皇、秦二世二人；其余帝系待补，非完整世系。",
   "nodes": [
     {
       "id": "qin-shi-huang",
@@ -12,7 +12,33 @@
       "reign_start": -221,
       "reign_end": -210,
       "note": "称皇帝至崩。"
+    },
+    {
+      "id": "qin-er-shi",
+      "name": "秦二世",
+      "title": "皇帝",
+      "person_id": "qin-er-shi",
+      "reign_start": -210,
+      "reign_end": -207,
+      "note": "始皇少子，沙丘之变后袭位。"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "qin-shi-huang",
+      "to": "qin-er-shi",
+      "type": "father",
+      "note": "父子（二世为始皇少子）",
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "少子胡亥爱慕请从，上许之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
 }

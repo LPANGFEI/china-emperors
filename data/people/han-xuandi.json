@@ -1,0 +1,168 @@
+{
+  "id": "han-xuandi",
+  "name": "汉宣帝",
+  "name_en": "Emperor Xuan of Han",
+  "sort_name": "汉宣帝",
+  "aliases": ["刘询", "皇曾孙", "刘病已"],
+  "names": {
+    "family": "刘",
+    "given": "询",
+    "style": null
+  },
+  "temple_name": "中宗",
+  "posthumous_name": {
+    "full": "孝宣皇帝",
+    "short": "宣"
+  },
+  "regnal_names": ["本始", "地节", "元康", "神爵", "五凤", "甘露", "黄龙"],
+  "honorific": null,
+  "tomb_name": "杜陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "western-han",
+  "roles": [
+    {
+      "regime_id": "western-han",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": -74,
+      "end": -49,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["benshi"],
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷八·宣帝纪",
+          "quote": "元平元年四月，昭帝崩，毋嗣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": -91,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元前 91 年（通行换算）",
+      "note": "《汉书》载即位前「至今年十八」，据此逆推生年约前 91 年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "汉书",
+        "chapter": "卷八·宣帝纪",
+        "quote": "孝武皇帝曾孙病已，有诏掖庭养视，至今年十八",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7008",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": -49,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "黄龙元年（公元前 49 年）"
+    },
+    "place_id": "changan-han",
+    "sources": [
+      {
+        "work": "汉书",
+        "chapter": "卷八·宣帝纪",
+        "quote": "冬十二月甲戌，帝崩于未央宫。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7008",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "duling-han",
+    "sources": [
+      {
+        "work": "汉书",
+        "chapter": "卷九·元帝纪",
+        "quote": "初元元年春正月辛丑，孝宣皇帝葬杜陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "武帝曾孙，戾太子之孙，昭帝崩后由霍光等迎立",
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷八·宣帝纪",
+          "quote": "孝宣皇帝，武帝曾孙，戾太子孙也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "霍氏谋反而诛之，匈奴遣使和亲",
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷八·宣帝纪",
+          "quote": "秋七月，大司马霍禹谋反。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["xuandi-yingli", "xuandi-huoshi", "xuandi-xiongnu", "xuandi-death", "xuandi-benshi"],
+  "relations": [
+    {
+      "type": "child",
+      "person_id": "han-yuandi",
+      "person_name": "汉元帝",
+      "note": "元帝为宣帝太子。",
+      "sources": [
+        {
+          "work": "汉书",
+          "chapter": "卷九·元帝纪",
+          "quote": "孝元皇帝，宣帝太子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘汉宣帝像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《汉书》未直书生年，通行作前 91 年。", "宣帝为戾太子之孙，世系详见相关列传。"],
+  "confidence_reason": "《汉书·宣帝纪》为后世正史记载；纪年确切"
+}

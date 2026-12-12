@@ -1,0 +1,25 @@
+{
+  "id": "xia",
+  "name": "夏",
+  "full_name": "夏后氏",
+  "sort": 1,
+  "start_year": -2070,
+  "end_year": -1600,
+  "status": "active",
+  "render": true,
+  "color": "#8a6f45",
+  "capital_ids": ["yangcheng-xia"],
+  "person_ids": ["da-yu"],
+  "description": "禹受舜禅后建立，国号曰夏后，姓姒氏。年代取通行约数，属 proto_historic，仅作时间轴定位。",
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷二·夏本纪",
+      "quote": "禹于是遂即天子位，南面朝天下，国号曰夏后，姓姒氏。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7002",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["夏代绝对年代无定说，start_year / end_year 取通行约数。", "史料主要为后世追述，未获当时文字证实。"]
+}

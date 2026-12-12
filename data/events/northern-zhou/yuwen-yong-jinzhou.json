@@ -1,0 +1,74 @@
+{
+  "id": "yuwen-yong-jinzhou",
+  "regime_id": "northern-zhou",
+  "title": "克晋州，大破齐援军",
+  "type": "battle",
+  "date": {
+    "year_ce": 576,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "建德五年（公元 576 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jinzhou-beizhou"],
+  "parties": {
+    "primary_party": "yuwen-yong",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "周武帝东伐，克晋州，擒齐海昌王尉相贵；齐主率众来援，武帝列阵二十馀里大破之，齐众溃走。",
+  "claims": [
+    {
+      "claim_text": "周武帝东伐，克晋州，擒齐海昌王尉相贵；齐主率众来援，武帝列阵二十馀里大破之，齐众溃走。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷六·武帝纪下",
+          "quote": "癸亥，帝至晋州，遣齐王宪率精骑二万守雀鼠谷，陈王纯步骑二万守千里径，郑国公达奚震步骑一万守统军川，大将军韩明步骑五千守齐子岭，〈（焉）〉〔乌〕氏公尹升步骑五千守〈（锺）〉鼓〔锺〕镇，凉城公辛韶步骑五千守蒲津关，柱国、赵王招步骑一万自华谷攻齐汾州诸城，柱国宇文盛步骑一万守汾水关。遣内史王谊监六军，攻晋州城。帝屯于汾曲。齐王宪攻洪洞、永安二城，并拔之。是夜，虹见于晋州城上，首向南，尾入紫微宫，长十馀丈。帝每日自汾曲赴城下，亲督战，城中惶窘。庚午，齐行台左丞侯子钦出降。壬申，齐晋州刺史崔景嵩守城北面，夜密遣使送款，上开府王轨率众应之。未明，登城鼓噪，齐众溃，遂克晋州，擒其城主特进、开府、海昌王尉相贵，俘甲士八千人，送关中。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷六·武帝纪下",
+          "quote": "庚戌，帝帅诸军八万人，置阵东西二十馀里。帝乘常御马，从数人巡阵处分，所至辄呼主帅姓名以慰勉之。将士感见知之恩，各思自厉。将战，有司请换马。帝曰：“朕独乘良马何所之？”齐主亦于堑北列阵。申后，齐人填堑南引。帝大喜，勒诸军击之，齐人便退。齐主与其麾下数十骑走还并州。齐众大溃，军资甲仗，数百里间，委弃山积。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷六·武帝纪下",
+      "quote": "癸亥，帝至晋州，遣齐王宪率精骑二万守雀鼠谷，陈王纯步骑二万守千里径，郑国公达奚震步骑一万守统军川，大将军韩明步骑五千守齐子岭，〈（焉）〉〔乌〕氏公尹升步骑五千守〈（锺）〉鼓〔锺〕镇，凉城公辛韶步骑五千守蒲津关，柱国、赵王招步骑一万自华谷攻齐汾州诸城，柱国宇文盛步骑一万守汾水关。遣内史王谊监六军，攻晋州城。帝屯于汾曲。齐王宪攻洪洞、永安二城，并拔之。是夜，虹见于晋州城上，首向南，尾入紫微宫，长十馀丈。帝每日自汾曲赴城下，亲督战，城中惶窘。庚午，齐行台左丞侯子钦出降。壬申，齐晋州刺史崔景嵩守城北面，夜密遣使送款，上开府王轨率众应之。未明，登城鼓噪，齐众溃，遂克晋州，擒其城主特进、开府、海昌王尉相贵，俘甲士八千人，送关中。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "周书",
+      "chapter": "卷六·武帝纪下",
+      "quote": "庚戌，帝帅诸军八万人，置阵东西二十馀里。帝乘常御马，从数人巡阵处分，所至辄呼主帅姓名以慰勉之。将士感见知之恩，各思自厉。将战，有司请换马。帝曰：“朕独乘良马何所之？”齐主亦于堑北列阵。申后，齐人填堑南引。帝大喜，勒诸军击之，齐人便退。齐主与其麾下数十骑走还并州。齐众大溃，军资甲仗，数百里间，委弃山积。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《周书·武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

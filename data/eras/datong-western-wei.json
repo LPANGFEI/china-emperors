@@ -1,0 +1,19 @@
+{
+  "id": "datong-western-wei",
+  "name": "大统",
+  "regime_id": "western-wei",
+  "ruler_ids": ["yuan-baoju"],
+  "start": {
+    "year_ce": 535,
+    "month": null,
+    "day": null,
+    "display": "大统元年（公元 535 年）"
+  },
+  "end": {
+    "year_ce": 551,
+    "month": null,
+    "day": null,
+    "display": "大统末年（公元 551 年）"
+  },
+  "note": "西魏文帝年号，用至大统十七年末；废帝沿用。"
+}

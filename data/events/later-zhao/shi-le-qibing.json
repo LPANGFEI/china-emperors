@@ -1,0 +1,59 @@
+{
+  "id": "shi-le-qibing",
+  "regime_id": "later-zhao",
+  "title": "随汲桑起兵",
+  "type": "other",
+  "date": {
+    "year_ce": 305,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "约公元 305 年（永兴二年）",
+    "note": "《晋书》叙于刘渊称汉王之后；《资治通鉴》系于永兴二年（305）。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "shi-le",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "公师籓起兵赵魏，石勒与汲桑率牧人赴之；汲桑始以「石」为姓、「勒」为名。",
+  "claims": [
+    {
+      "claim_text": "公师籓起兵赵魏，石勒与汲桑率牧人赴之；汲桑始以「石」为姓、「勒」为名。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百四·载记第四·石勒上",
+          "quote": "勒与汲桑帅牧人乘苑马数百骑以赴之。桑始命勒以石为姓，勒为名焉。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7104",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百四·载记第四·石勒上",
+      "quote": "勒与汲桑帅牧人乘苑马数百骑以赴之。桑始命勒以石为姓，勒为名焉。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7104",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史叙述；年份据上下文与《资治通鉴》推定",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "zhao",
+  "name": "赵",
+  "full_name": "赵国",
+  "sort": 10,
+  "start_year": -403,
+  "end_year": -222,
+  "status": "active",
+  "render": true,
+  "color": "#6d5b6e",
+  "capital_ids": ["handan-zhao"],
+  "person_ids": ["zhao-wulingwang"],
+  "description": "嬴姓赵氏诸侯国，三家分晋后立国，都邯郸；武灵王胡服骑射，后为秦所灭。",
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十三·赵世家",
+      "quote": "二十七年五月戊申，大朝於东宫，传国，立王子何以为王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["立国年代取三家分晋为诸侯通行年（前 403），亡国年代取前 222 年。"]
+}

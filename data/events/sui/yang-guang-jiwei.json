@@ -1,0 +1,58 @@
+{
+  "id": "yang-guang-jiwei",
+  "regime_id": "sui",
+  "title": "即位",
+  "type": "other",
+  "date": {
+    "year_ce": 604,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "仁寿四年（公元 604 年）"
+  },
+  "end_date": null,
+  "location_ids": ["renshengong-sui"],
+  "parties": {
+    "primary_party": "yang-guang",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "仁寿四年七月文帝崩，杨广即皇帝位于仁寿宫，八月奉梓宫还京师。",
+  "claims": [
+    {
+      "claim_text": "仁寿四年七月文帝崩，杨广即皇帝位于仁寿宫，八月奉梓宫还京师。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "隋书",
+          "chapter": "卷三·炀帝纪上",
+          "quote": "四年七月，高祖崩，上即皇帝位于仁寿宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷三·炀帝纪上",
+      "quote": "四年七月，高祖崩，上即皇帝位于仁寿宫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《隋书·炀帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

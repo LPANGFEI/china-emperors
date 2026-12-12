@@ -1,0 +1,30 @@
+{
+  "id": "yanmen-sui",
+  "name": "雁门",
+  "aliases": [],
+  "modern_name": "山西省代县",
+  "modern_coords": {
+    "lat": 39.07,
+    "lng": 112.96
+  },
+  "coords": {
+    "lat": 39.07,
+    "lng": 112.96
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "隋",
+  "regime_ids": ["sui"],
+  "sources": [
+    {
+      "work": "隋书",
+      "chapter": "卷四·炀帝纪下",
+      "quote": "癸酉，突厥围城，官军频战不利。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "大业十一年突厥始毕可汗围炀帝于雁门。"
+}

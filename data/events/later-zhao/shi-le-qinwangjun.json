@@ -1,0 +1,74 @@
+{
+  "id": "shi-le-qinwangjun",
+  "regime_id": "later-zhao",
+  "title": "袭蓟擒王浚",
+  "type": "battle",
+  "date": {
+    "year_ce": 314,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "建兴二年（公元 314 年）"
+  },
+  "end_date": null,
+  "location_ids": ["ji-houzhao"],
+  "parties": {
+    "primary_party": "shi-le",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "石勒用张宾之谋，卑辞推尊王浚，乘其无备轻骑袭蓟，执浚送襄国斩之。",
+  "claims": [
+    {
+      "claim_text": "石勒用张宾之谋，卑辞推尊王浚，乘其无备轻骑袭蓟，执浚送襄国斩之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百四·载记第四·石勒上",
+          "quote": "勒升其厅事，命甲士执浚，立之于前",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7104",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百四·载记第四·石勒上",
+          "quote": "使其将王洛生驿送浚襄国市斩之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7104",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百四·载记第四·石勒上",
+      "quote": "勒升其厅事，命甲士执浚，立之于前",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7104",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "晋书",
+      "chapter": "卷一百四·载记第四·石勒上",
+      "quote": "使其将王洛生驿送浚襄国市斩之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7104",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》为后世正史记载；纪年与通鉴互证",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

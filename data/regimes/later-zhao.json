@@ -1,0 +1,28 @@
+{
+  "id": "later-zhao",
+  "name": "赵",
+  "full_name": "后赵",
+  "sort": 19,
+  "start_year": 319,
+  "end_year": 351,
+  "status": "active",
+  "render": true,
+  "color": "#8a6a4f",
+  "capital_ids": ["xiangguo-houzhao", "ye-houzhao"],
+  "person_ids": ["shi-le"],
+  "description": "羯人石勒所建，初都襄国，称帝后徙邺；极盛时据有北方大部，石虎死后宗室内乱，终为冉闵所灭。",
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百五·载记第五·石勒下",
+      "quote": "太兴二年，勒伪称赵王，赦殊死已下",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": [
+    "石勒称赵王于太兴二年（319），咸和五年（330）称帝改元建平。",
+    "石勒卒后石弘继位，旋为石虎所废；351 年后赵亡。"
+  ]
+}

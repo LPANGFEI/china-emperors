@@ -1,0 +1,58 @@
+{
+  "id": "xiaowu-jiwei",
+  "regime_id": "northern-wei",
+  "title": "即位，改元太昌",
+  "type": "other",
+  "date": {
+    "year_ce": 532,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太昌元年（公元 532 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-northern-wei"],
+  "parties": {
+    "primary_party": "xiaowu-di",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "高欢与百僚奉元修即帝位于洛阳东郭之外，入太极前殿，改中兴二年为太昌元年。",
+  "claims": [
+    {
+      "claim_text": "高欢与百僚奉元修即帝位于洛阳东郭之外，入太极前殿，改中兴二年为太昌元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷十一·出帝纪",
+          "quote": "戊子，即帝位于东郭之外，入自东阳、云龙门，御太极前殿，群臣朝贺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷十一·出帝纪",
+      "quote": "戊子，即帝位于东郭之外，入自东阳、云龙门，御太极前殿，群臣朝贺。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B711",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

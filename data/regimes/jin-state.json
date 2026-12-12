@@ -1,0 +1,25 @@
+{
+  "id": "jin-state",
+  "name": "晋",
+  "full_name": "晋国",
+  "sort": 6,
+  "start_year": -1033,
+  "end_year": -376,
+  "status": "active",
+  "render": true,
+  "color": "#6b5a4a",
+  "capital_ids": ["jiang-jin"],
+  "person_ids": ["jin-wengong"],
+  "description": "姬姓诸侯国，都绛；文公时城濮败楚、践土会盟而称霸，战国初为韩赵魏所分。",
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三十九·晋世家",
+      "quote": "乃使尽杀诸公子，而城聚都之，命曰绛，始都绛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["始封与亡国年代取通行约数（约前 1033 年封唐叔虞；前 376 年晋亡）。"]
+}

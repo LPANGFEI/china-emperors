@@ -1,0 +1,74 @@
+{
+  "id": "ruizong-fuwei",
+  "regime_id": "tang",
+  "title": "唐隆政变后复位",
+  "type": "coup",
+  "date": {
+    "year_ce": 710,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "景云元年（公元 710 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-ruizong",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "庚子夜，临淄王等诛诸韦、武之党；少帝逊于别宫，相王李旦即皇帝位，御承天门楼大赦。",
+  "claims": [
+    {
+      "claim_text": "庚子夜，临淄王等诛诸韦、武之党；少帝逊于别宫，相王李旦即皇帝位，御承天门楼大赦。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "庚子夜，临淄王讳举兵诛诸韦、武，皆枭首于安福门外，韦太后为乱兵所杀。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "于是少帝逊于别宫。是日即皇帝位，御承天门楼，大赦天下",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷七·中宗睿宗本纪",
+      "quote": "庚子夜，临淄王讳举兵诛诸韦、武，皆枭首于安福门外，韦太后为乱兵所杀。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷七·中宗睿宗本纪",
+      "quote": "于是少帝逊于别宫。是日即皇帝位，御承天门楼，大赦天下",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "正史本纪记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["临淄王即李隆基。"]
+}

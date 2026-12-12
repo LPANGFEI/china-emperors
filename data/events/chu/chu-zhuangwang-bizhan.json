@@ -1,0 +1,57 @@
+{
+  "id": "chu-zhuangwang-bizhan",
+  "regime_id": "chu",
+  "title": "河上败晋",
+  "type": "battle",
+  "date": {
+    "year_ce": -597,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "楚庄王十七年夏六月（公元前 597 年）"
+  },
+  "end_date": null,
+  "location_ids": ["heshang-chu"],
+  "parties": {
+    "primary_party": "chu-zhuangwang",
+    "participants": []
+  },
+  "summary": "晋救郑，与楚战，楚大败晋师于河上，遂至衡雍而归。",
+  "claims": [
+    {
+      "claim_text": "晋救郑，与楚战，楚大败晋师于河上，遂至衡雍而归。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷四十·楚世家",
+          "quote": "夏六月，晋救郑，与楚战，大败晋师河上，遂至衡雍而归。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7040",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷四十·楚世家",
+      "quote": "夏六月，晋救郑，与楚战，大败晋师河上，遂至衡雍而归。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7040",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《左传》系此役为邲之战，地点记载互有详略。"]
+}

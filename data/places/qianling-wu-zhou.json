@@ -13,14 +13,22 @@
   },
   "precision": "exact",
   "kind": "tomb",
-  "period": "武周",
-  "regime_ids": ["wu-zhou"],
+  "period": "唐—武周",
+  "regime_ids": ["tang", "wu-zhou"],
   "sources": [
     {
       "work": "旧唐书",
       "chapter": "卷六·则天皇后本纪",
       "quote": "是日，崩于上阳宫之仙居殿，年八十三……二年五月庚申，祔葬于乾陵。",
       "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷五·高宗本纪下",
+      "quote": "文明元年八月庚寅，葬于乾陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B75",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
     }

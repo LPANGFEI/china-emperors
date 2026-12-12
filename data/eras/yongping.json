@@ -1,0 +1,19 @@
+{
+  "id": "yongping",
+  "name": "永平",
+  "regime_id": "eastern-han",
+  "ruler_ids": ["han-mingdi"],
+  "start": {
+    "year_ce": 58,
+    "month": null,
+    "day": null,
+    "display": "公元 58 年"
+  },
+  "end": {
+    "year_ce": 75,
+    "month": null,
+    "day": null,
+    "display": "公元 75 年"
+  },
+  "note": "明帝年号；起讫按通行纪年。"
+}

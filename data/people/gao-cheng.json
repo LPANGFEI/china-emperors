@@ -1,0 +1,212 @@
+{
+  "aliases": ["高澄", "子惠"],
+  "names": {
+    "family": "高",
+    "given": "澄",
+    "style": "子惠"
+  },
+  "temple_name": "世宗",
+  "posthumous_name": {
+    "full": "文襄皇帝",
+    "short": "文襄"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": "峻成陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "eastern-wei",
+      "title_type": "king",
+      "title": "渤海王",
+      "start": 547,
+      "end": 549,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷三·文襄帝纪",
+          "quote": "七月戊戌，魏帝诏以文襄为使持节、大丞相、都督中外诸军、录尚书事、大行台、渤海王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "regime_id": "northern-qi",
+      "title_type": "emperor",
+      "title": "文襄皇帝（追尊）",
+      "start": 547,
+      "end": 549,
+      "posthumous": true,
+      "reigned": false,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷三·文襄帝纪",
+          "quote": "齐受禅，追谥为文襄皇帝，庙号世宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "gao-huan",
+      "person_name": "北齐神武帝",
+      "note": "高澄为高欢长子。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷三·文襄帝纪",
+          "quote": "世宗文襄皇帝，讳澄，字子惠，神武长子也，母曰娄太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": "gao-yang",
+      "person_name": "北齐文宣帝",
+      "note": "高洋为高澄同母弟。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "显祖文宣皇帝讳洋，字子进，高祖第二子，世宗之母弟。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["高澄生前为东魏渤海王，北齐追尊文襄皇帝。", "追尊角色起讫取渤海王任期。"],
+  "id": "gao-cheng",
+  "name": "北齐文襄帝",
+  "name_en": "Gao Cheng",
+  "sort_name": "北齐文襄帝",
+  "regime_id": "northern-qi",
+  "birth": {
+    "date": {
+      "year_ce": 521,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 521 年（据卒年二十九逆推）",
+      "note": "《北齐书》未载生年，由「时年二十九」逆推。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "北齐书",
+        "chapter": "卷三·文襄帝纪",
+        "quote": "七月，王还晋阳。辛卯，王遇盗而殂，时年二十九。葬于峻成陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 549,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "武定七年（公元 549 年）"
+    },
+    "place_id": "jinyang-bei",
+    "sources": [
+      {
+        "work": "北齐书",
+        "chapter": "卷三·文襄帝纪",
+        "quote": "七月，王还晋阳。辛卯，王遇盗而殂，时年二十九。葬于峻成陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "junchengling-beiqi",
+    "sources": [
+      {
+        "work": "北齐书",
+        "chapter": "卷三·文襄帝纪",
+        "quote": "七月，王还晋阳。辛卯，王遇盗而殂，时年二十九。葬于峻成陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "高欢长子，母娄太后；魏中兴元年立为渤海王世子。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷三·文襄帝纪",
+          "quote": "世宗文襄皇帝，讳澄，字子惠，神武长子也，母曰娄太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "少年入辅，机略严明；摄吏部改革选制，纠劾权豪；高欢卒后讨侯景，旋遇刺。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "chapter": "卷三·文襄帝纪",
+          "quote": "文襄乃厘改前式，铨擢唯在得人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷三·文襄帝纪",
+          "quote": "七月，王还晋阳。辛卯，王遇盗而殂，时年二十九。葬于峻成陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["gao-cheng-rufu", "gao-cheng-lixuan", "gao-cheng-houjing", "gao-cheng-fasan", "gao-cheng-ci"],
+  "image_note": "无同时代画像传世；后世高澄像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《北齐书·文襄帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

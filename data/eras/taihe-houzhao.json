@@ -1,0 +1,19 @@
+{
+  "id": "taihe-houzhao",
+  "name": "太和",
+  "regime_id": "later-zhao",
+  "ruler_ids": ["shi-le"],
+  "start": {
+    "year_ce": 328,
+    "month": null,
+    "day": null,
+    "display": "公元 328 年"
+  },
+  "end": {
+    "year_ce": 330,
+    "month": null,
+    "day": null,
+    "display": "公元 330 年"
+  },
+  "note": "石勒于咸和三年改年曰太和；咸和五年称帝改元建平。"
+}

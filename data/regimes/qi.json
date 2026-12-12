@@ -1,0 +1,25 @@
+{
+  "id": "qi",
+  "name": "齐",
+  "full_name": "齐国",
+  "sort": 5,
+  "start_year": -1046,
+  "end_year": -221,
+  "status": "active",
+  "render": true,
+  "color": "#7d5c56",
+  "capital_ids": ["linzi-qi"],
+  "person_ids": ["qi-huangong"],
+  "description": "姜姓诸侯国，始封吕尚，都营丘、后徙临菑；桓公时九合诸侯，战国末为秦所灭。",
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三十二·齐太公世家",
+      "quote": "于是武王已平商而王天下，封师尚父于齐营丘。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["始封年代依武王克商约数；迁都临菑据《齐太公世家》齐献公时事。"]
+}

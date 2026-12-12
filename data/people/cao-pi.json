@@ -1,0 +1,187 @@
+{
+  "id": "cao-pi",
+  "name": "曹丕",
+  "name_en": "Cao Pi",
+  "sort_name": "曹丕",
+  "aliases": ["魏文帝", "子桓"],
+  "names": {
+    "family": "曹",
+    "given": "丕",
+    "style": "子桓"
+  },
+  "temple_name": "高祖",
+  "posthumous_name": {
+    "full": "文皇帝",
+    "short": "文"
+  },
+  "regnal_names": ["黄初"],
+  "honorific": null,
+  "tomb_name": "首阳陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "wei",
+  "roles": [
+    {
+      "regime_id": "wei",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 220,
+      "end": 226,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["huangchu"],
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷二·魏书·文帝纪",
+          "quote": "太祖崩，嗣位为丞相、魏王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 187,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 187 年（据崩时年四十推算）",
+      "note": "由「时年四十」逆推。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "三国志",
+        "chapter": "卷二·魏书·文帝纪",
+        "quote": "丁巳，帝崩于嘉福殿，时年四十。",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 226,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "黄初七年（公元 226 年）"
+    },
+    "place_id": "luoyang-wei",
+    "sources": [
+      {
+        "work": "三国志",
+        "chapter": "卷二·魏书·文帝纪",
+        "quote": "丁巳，帝崩于嘉福殿，时年四十。",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "shouyangling-wei",
+    "sources": [
+      {
+        "work": "三国志",
+        "chapter": "卷二·魏书·文帝纪",
+        "quote": "六月戊寅，葬首阳陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "武帝曹操太子，字子桓",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷二·魏书·文帝纪",
+          "quote": "文皇帝讳丕，字子桓，武帝太子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "受禅",
+      "value": "汉帝禅位，改延康为黄初，营洛阳宫而都之",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷二·魏书·文帝纪",
+          "quote": "改延康为黄初，大赦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["pi-siwei", "pi-shouchan", "pi-luoyang", "pi-quan-chenfan", "pi-death"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "cao-cao",
+      "person_name": "曹操",
+      "note": "曹丕为曹操太子。",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷二·魏书·文帝纪",
+          "quote": "文皇帝讳丕，字子桓，武帝太子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "cao-rui",
+      "person_name": "曹叡",
+      "note": "曹叡为文帝太子。",
+      "sources": [
+        {
+          "work": "三国志",
+          "chapter": "卷三·魏书·明帝纪",
+          "quote": "明皇帝讳叡，字元仲，文帝太子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B703",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无同时代画像传世；后世所绘曹丕像皆出想象，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "medium",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "生年由崩时年岁逆推。",
+    "《三国志·明帝纪》有司奏「文皇帝应天受命，为魏高祖」；《资治通鉴》作世祖，属异说。"
+  ],
+  "confidence_reason": "《三国志·魏书·文帝纪》为后世正史记载；纪年确切"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "qi-huangong-jiuyan",
+  "regime_id": "qi",
+  "title": "救燕伐山戎",
+  "type": "battle",
+  "date": {
+    "year_ce": -663,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "齐桓公二十三年（公元前 663 年）"
+  },
+  "end_date": null,
+  "location_ids": ["guzhu-qi"],
+  "parties": {
+    "primary_party": "qi-huangong",
+    "participants": []
+  },
+  "summary": "山戎伐燕，燕告急于齐；桓公救燕，伐山戎至孤竹而还。",
+  "claims": [
+    {
+      "claim_text": "山戎伐燕，燕告急于齐；桓公救燕，伐山戎至孤竹而还。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十二·齐太公世家",
+          "quote": "二十三年，山戎伐燕，燕告急于齐。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷三十二·齐太公世家",
+          "quote": "齐桓公救燕，遂伐山戎，至于孤竹而还。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三十二·齐太公世家",
+      "quote": "二十三年，山戎伐燕，燕告急于齐。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷三十二·齐太公世家",
+      "quote": "齐桓公救燕，遂伐山戎，至于孤竹而还。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

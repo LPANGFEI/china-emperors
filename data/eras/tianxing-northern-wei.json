@@ -1,0 +1,19 @@
+{
+  "id": "tianxing-northern-wei",
+  "name": "天兴",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["daowu-di"],
+  "start": {
+    "year_ce": 398,
+    "month": null,
+    "day": null,
+    "display": "公元 398 年"
+  },
+  "end": {
+    "year_ce": 403,
+    "month": null,
+    "day": null,
+    "display": "公元 403 年"
+  },
+  "note": "道武帝称帝改元，迁都平城。"
+}

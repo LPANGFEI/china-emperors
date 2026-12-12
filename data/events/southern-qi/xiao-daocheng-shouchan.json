@@ -1,0 +1,74 @@
+{
+  "id": "xiao-daocheng-shouchan",
+  "regime_id": "southern-qi",
+  "title": "受宋禅，建南齐",
+  "type": "other",
+  "date": {
+    "year_ce": 479,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "建元元年（公元 479 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-nanqi"],
+  "parties": {
+    "primary_party": "xiao-daocheng",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "宋帝禅位，萧道成于南郊即皇帝位，改升明三年为建元元年。",
+  "claims": [
+    {
+      "claim_text": "宋帝禅位，萧道成于南郊即皇帝位，改升明三年为建元元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "南齐书",
+          "chapter": "卷二·高帝纪下",
+          "quote": "建元元年夏四月甲午，上即皇帝位于南郊",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "南齐书",
+          "chapter": "卷二·高帝纪下",
+          "quote": "改升明三年为建元元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "南齐书",
+      "chapter": "卷二·高帝纪下",
+      "quote": "建元元年夏四月甲午，上即皇帝位于南郊",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "南齐书",
+      "chapter": "卷二·高帝纪下",
+      "quote": "改升明三年为建元元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《南齐书·高帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

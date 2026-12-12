@@ -1,0 +1,25 @@
+{
+  "id": "eastern-wei",
+  "name": "魏",
+  "full_name": "东魏",
+  "sort": 25,
+  "start_year": 534,
+  "end_year": 550,
+  "status": "active",
+  "render": true,
+  "color": "#7d7d8d",
+  "capital_ids": ["ye-dongwei"],
+  "person_ids": ["yuan-shanjian"],
+  "description": "高欢拥立元善见所建，都邺；政归高氏，550 年为北齐所代。",
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷十二·孝静纪",
+      "quote": "冬十月丙寅，即位于城东北，大赦天下，改永熙三年为天平元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B712",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["534 年孝武帝西入关中，高欢立元善见于洛阳，旋迁邺。", "550 年禅位于高洋。"]
+}

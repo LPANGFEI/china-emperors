@@ -1,0 +1,30 @@
+{
+  "id": "jingling-beizhou",
+  "name": "静陵",
+  "aliases": [],
+  "modern_name": "陕西省富平县一带",
+  "modern_coords": {
+    "lat": 34.76,
+    "lng": 109.16
+  },
+  "coords": {
+    "lat": 34.76,
+    "lng": 109.16
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "北周",
+  "regime_ids": ["northern-zhou"],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷三·孝闵帝纪",
+      "quote": "遣太师、蜀国公〈（过）〉〔迥〕于南郊上谥曰孝闵皇帝，陵曰静陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B703",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "北周孝闵帝陵。"
+}

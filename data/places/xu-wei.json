@@ -3,12 +3,18 @@
   "name": "许",
   "aliases": ["许都", "许昌"],
   "modern_name": "河南省许昌市",
-  "modern_coords": { "lat": 34.04, "lng": 113.85 },
-  "coords": { "lat": 34.04, "lng": 113.85 },
+  "modern_coords": {
+    "lat": 34.04,
+    "lng": 113.85
+  },
+  "coords": {
+    "lat": 34.04,
+    "lng": 113.85
+  },
   "precision": "approx",
   "kind": "capital",
-  "period": "东汉末",
-  "regime_ids": ["wei"],
+  "period": "东汉末至三国魏",
+  "regime_ids": ["eastern-han", "wei"],
   "sources": [
     {
       "work": "三国志",

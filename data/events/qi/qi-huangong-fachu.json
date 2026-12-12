@@ -1,0 +1,73 @@
+{
+  "id": "qi-huangong-fachu",
+  "regime_id": "qi",
+  "title": "伐蔡遂伐楚",
+  "type": "battle",
+  "date": {
+    "year_ce": -656,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "齐桓公三十年（公元前 656 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "qi-huangong",
+    "participants": []
+  },
+  "summary": "桓公率诸侯伐蔡，蔡溃，遂伐楚；楚成王兴师问齐何故涉其地。",
+  "claims": [
+    {
+      "claim_text": "桓公率诸侯伐蔡，蔡溃，遂伐楚；楚成王兴师问齐何故涉其地。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "史记",
+          "chapter": "卷三十二·齐太公世家",
+          "quote": "三十年春，齐桓公率诸侯伐蔡，蔡溃。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷三十二·齐太公世家",
+          "quote": "楚成王兴师问曰：“何故涉吾地？”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "chapter": "卷三十二·齐太公世家",
+      "quote": "三十年春，齐桓公率诸侯伐蔡，蔡溃。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷三十二·齐太公世家",
+      "quote": "楚成王兴师问曰：“何故涉吾地？”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《史记》记载；年代按通行换算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,74 @@
+{
+  "id": "yuwen-tai-liuguan",
+  "regime_id": "northern-zhou",
+  "title": "行周礼，建六官",
+  "type": "reform",
+  "date": {
+    "year_ce": 556,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "恭帝三年（公元 556 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-beizhou"],
+  "parties": {
+    "primary_party": "yuwen-tai",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "宇文泰依周制改革官制，初行周礼，建六官；此前命苏绰、卢辩草创，至是始毕行之。",
+  "claims": [
+    {
+      "claim_text": "宇文泰依周制改革官制，初行周礼，建六官；此前命苏绰、卢辩草创，至是始毕行之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "周书",
+          "chapter": "卷二·文帝纪下",
+          "quote": "三年春正月丁丑，初行周礼，建六官。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "周书",
+          "chapter": "卷二·文帝纪下",
+          "quote": "至是始毕，乃命行之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "周书",
+      "chapter": "卷二·文帝纪下",
+      "quote": "三年春正月丁丑，初行周礼，建六官。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "周书",
+      "chapter": "卷二·文帝纪下",
+      "quote": "至是始毕，乃命行之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%9B%B8/%E5%8D%B702",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《周书·文帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

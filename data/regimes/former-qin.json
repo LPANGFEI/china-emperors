@@ -1,0 +1,29 @@
+{
+  "id": "former-qin",
+  "name": "秦",
+  "full_name": "前秦",
+  "sort": 20,
+  "start_year": 351,
+  "end_year": 394,
+  "status": "active",
+  "render": true,
+  "color": "#6f7f5e",
+  "capital_ids": ["changan-qianqin"],
+  "person_ids": ["fu-jian"],
+  "description": "氐人苻氏所建，都长安；苻坚时重用王猛，统一北方，淝水之败后诸族并起，国势崩解。",
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百十三·载记第十三·苻坚上",
+      "quote": "以升平元年僭称大秦天王，诛生幸臣董龙、赵韶等二十馀人，赦其境内，改元曰永兴。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7113",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": [
+    "苻健于 351 年称天王，国号秦；苻坚于 357 年即位，385 年被姚苌缢杀。",
+    "394 年苻登败死，前秦亡。",
+    "建国年份据通行系年（351 年苻健称天王）；所附引文为苻坚即位，非建国之证。"
+  ]
+}
