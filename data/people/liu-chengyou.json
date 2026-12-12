@@ -1,0 +1,197 @@
+{
+  "id": "liu-chengyou",
+  "name": "后汉隐帝",
+  "name_en": "Emperor YinDi of Later Han",
+  "sort_name": "后汉隐帝",
+  "aliases": ["刘承祐", "周王", "隐帝"],
+  "names": {
+    "family": "刘",
+    "given": "承祐",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "隐皇帝",
+    "short": "隐"
+  },
+  "regnal_names": ["乾祐"],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "later-han",
+  "roles": [
+    {
+      "regime_id": "later-han",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 948,
+      "end": 950,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["qianyou-houhan"],
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百一·汉书·隐帝纪一",
+          "quote": "周王承祐，可于柩前即皇帝位。服纪日月，一依旧制。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7101",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 931,
+      "month": 3,
+      "day": 7,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "唐长兴二年三月七日（公元 931 年）"
+    },
+    "place_id": "yedu-wudai",
+    "sources": [
+      {
+        "work": "旧五代史",
+        "chapter": "卷一百一·汉书·隐帝纪一",
+        "quote": "以唐长兴二年，岁在辛卯，三月七日，生帝于邺都之旧第。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7101",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 950,
+      "month": 11,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "乾祐三年十一月（公元 950 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "旧五代史",
+        "chapter": "卷一百五·汉书·宗室",
+        "quote": "乾祐三年冬十一月，萧墙之乱，隐帝崩",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7105",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "旧五代史",
+        "chapter": "卷一百四·汉书·后妃传",
+        "quote": "盖隐帝在位三年，崩时年二十，故未及册立皇后也。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7104",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "高祖第二子，母李太后；生于邺都之旧第，国初授左卫大将军，乾祐元年封周王后即位。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百一·汉书·隐帝纪一",
+          "quote": "隐皇帝，讳承祐，高祖第二子也。母曰李太后",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7101",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "乾祐元年二月柩前即位；三年十一月诛杨邠、史宏肇、王章，郭威起兵邺都；刘子陂之战慕容彦超先败，诸军夺气，是月隐帝崩，年二十，在位三年。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百一·汉书·隐帝纪一",
+          "quote": "周王承祐，可于柩前即皇帝位。服纪日月，一依旧制。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7101",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百三·汉书·隐帝纪三",
+          "quote": "士数十人由广政殿出，至东庑下，害邠等于阁内，死于乱刃之下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7103",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百三·汉书·隐帝纪三",
+          "quote": "王师阵于刘子陂，与邺军相望。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7103",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百四·汉书·后妃传",
+          "quote": "盖隐帝在位三年，崩时年二十，故未及册立皇后也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7104",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "liu-chengyou-jiwei",
+    "liu-chengyou-nianhao",
+    "liu-chengyou-zhuchu",
+    "liu-chengyou-liuzhibei",
+    "liu-chengyou-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "liu-zhiyuan",
+      "person_name": "后汉高祖",
+      "note": "隐帝为高祖第二子，母李太后。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百一·汉书·隐帝纪一",
+          "quote": "隐皇帝，讳承祐，高祖第二子也。母曰李太后",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7101",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世画像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["薛史本纪此段残阙，崩处据卷一百五追述；未及册立皇后，李太后至周显德元年春薨。"],
+  "confidence": "high",
+  "confidence_reason": "《旧五代史》隐帝纪本文与宗室、后妃传互证；生年明文，崩年二十",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

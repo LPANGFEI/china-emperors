@@ -1,0 +1,19 @@
+{
+  "id": "taihe-tang",
+  "name": "太和",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-wenzong"],
+  "start": {
+    "year_ce": 827,
+    "month": null,
+    "day": null,
+    "display": "太和元年（公元 827 年）"
+  },
+  "end": {
+    "year_ce": 835,
+    "month": null,
+    "day": null,
+    "display": "太和九年（公元 835 年）"
+  },
+  "note": "文宗即位次年改元；开成元年（836）改元。史籍亦作“大和”。"
+}

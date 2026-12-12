@@ -1,0 +1,25 @@
+{
+  "id": "western-liang",
+  "name": "凉",
+  "full_name": "西凉",
+  "sort": 29,
+  "start_year": 400,
+  "end_year": 421,
+  "status": "active",
+  "render": true,
+  "color": "#8a7a52",
+  "capital_ids": ["dunhuang-xiliang", "jiuquan-xiliang"],
+  "person_ids": ["li-hao"],
+  "description": "李暠据敦煌、酒泉，称凉公；421 年为北凉所灭。",
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷八十七·凉武昭王李玄盛传",
+      "quote": "隆安四年，晋昌太守唐瑶移檄六郡，推玄盛为大都督、大将军、凉公、领秦凉二州牧、护羌校尉。玄盛乃赦其境内，建年为庚子",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

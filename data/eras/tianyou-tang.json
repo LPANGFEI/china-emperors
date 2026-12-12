@@ -1,0 +1,19 @@
+{
+  "id": "tianyou-tang",
+  "name": "天祐",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-zhaozong", "tang-aidi"],
+  "start": {
+    "year_ce": 904,
+    "month": null,
+    "day": null,
+    "display": "天祐元年（公元 904 年）"
+  },
+  "end": {
+    "year_ce": 907,
+    "month": null,
+    "day": null,
+    "display": "天祐四年（公元 907 年）"
+  },
+  "note": "天复四年（904）改元天祐，是岁八月昭宗遇弑；哀帝沿用至天祐四年（907）禅梁，五年（908）二月被害。本条区间以唐廷为断；河东晋王李存勖仍称天祐正朔至天祐二十年（923），故相关事件 era_year 有逾五年者。"
+}

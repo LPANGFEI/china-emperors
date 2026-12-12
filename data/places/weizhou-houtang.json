@@ -1,0 +1,30 @@
+{
+  "id": "weizhou-houtang",
+  "name": "卫州",
+  "aliases": [],
+  "modern_name": "河南省新乡市卫辉市",
+  "modern_coords": {
+    "lat": 35.4,
+    "lng": 114.11
+  },
+  "coords": {
+    "lat": 35.4,
+    "lng": 114.11
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "五代",
+  "regime_ids": ["later-tang"],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷四十五·唐书·闵帝纪",
+      "quote": "帝遇鸩而崩，时年二十一。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B745",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "应顺元年闰四月，潞王入洛后废闵帝为鄂王，遣王峦至卫州以鸩杀之。"
+}

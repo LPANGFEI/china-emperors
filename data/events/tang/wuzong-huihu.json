@@ -1,0 +1,57 @@
+{
+  "id": "wuzong-huihu",
+  "regime_id": "tang",
+  "title": "石雄破回鹘",
+  "type": "battle",
+  "date": {
+    "year_ce": 843,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "huichang-tang",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "会昌三年二月（公元 843 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "tang-wuzong",
+    "participants": []
+  },
+  "summary": "会昌三年，石雄袭回鹘牙帐，大败之于杀胡山，乌介可汗被创而走，太和公主迎归。",
+  "claims": [
+    {
+      "claim_text": "会昌三年，石雄袭回鹘牙帐，大败之于杀胡山，乌介可汗被创而走，太和公主迎归。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八上·武宗本纪",
+          "quote": "雄大败回鹘于杀胡山，乌介可汗被创而走。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八上·武宗本纪",
+      "quote": "雄大败回鹘于杀胡山，乌介可汗被创而走。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["杀胡山未单立地点。"]
+}

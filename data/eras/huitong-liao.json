@@ -1,0 +1,19 @@
+{
+  "id": "huitong-liao",
+  "name": "会同",
+  "regime_id": "liao",
+  "ruler_ids": ["yelu-deguang"],
+  "start": {
+    "year_ce": 938,
+    "month": null,
+    "day": null,
+    "display": "会同元年（公元 938 年）"
+  },
+  "end": {
+    "year_ce": 947,
+    "month": null,
+    "day": null,
+    "display": "会同十年（公元 947 年）"
+  },
+  "note": "天显十三年改元会同；会同十年（947）正月契丹入汴，四月改元大同。"
+}

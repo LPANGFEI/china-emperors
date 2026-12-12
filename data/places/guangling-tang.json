@@ -1,0 +1,30 @@
+{
+  "id": "guangling-tang",
+  "name": "光陵",
+  "aliases": [],
+  "modern_name": "陕西省渭南市蒲城县",
+  "modern_coords": {
+    "lat": 35.09,
+    "lng": 109.58
+  },
+  "coords": {
+    "lat": 35.09,
+    "lng": 109.58
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十六·穆宗本纪",
+      "quote": "十一月庚申，葬于光陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "穆宗陵，在尧山。"
+}

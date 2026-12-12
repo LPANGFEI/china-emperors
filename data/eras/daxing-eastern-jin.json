@@ -1,0 +1,19 @@
+{
+  "id": "daxing-eastern-jin",
+  "name": "大兴",
+  "regime_id": "eastern-jin",
+  "ruler_ids": ["jin-yuandi"],
+  "start": {
+    "year_ce": 318,
+    "month": null,
+    "day": null,
+    "display": "大兴元年（公元 318 年）"
+  },
+  "end": {
+    "year_ce": 321,
+    "month": null,
+    "day": null,
+    "display": "大兴末年（公元 321 年）"
+  },
+  "note": "晋元帝即皇帝位后年号。"
+}

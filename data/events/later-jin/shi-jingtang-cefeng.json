@@ -1,0 +1,57 @@
+{
+  "id": "shi-jingtang-cefeng",
+  "regime_id": "later-jin",
+  "title": "契丹册立为大晋皇帝",
+  "type": "other",
+  "date": {
+    "year_ce": 936,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tianfu-houjin",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "天福元年十一月（公元 936 年）"
+  },
+  "end_date": null,
+  "location_ids": ["taiyuan-wudai"],
+  "parties": {
+    "primary_party": "shi-jingtang",
+    "participants": []
+  },
+  "summary": "天福元年十一月，筑坛于晋阳城南，契丹册立石敬瑭为大晋皇帝。",
+  "claims": [
+    {
+      "claim_text": "天福元年十一月，筑坛于晋阳城南，契丹册立石敬瑭为大晋皇帝。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷七十五·晋书·高祖纪一",
+          "quote": "乃命筑坛于晋阳城南，册立为大晋皇帝",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B775",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷七十五·晋书·高祖纪一",
+      "quote": "乃命筑坛于晋阳城南，册立为大晋皇帝",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B775",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

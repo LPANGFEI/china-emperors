@@ -1,0 +1,73 @@
+{
+  "id": "suzong-beng",
+  "regime_id": "tang",
+  "title": "崩于长生殿",
+  "type": "other",
+  "date": {
+    "year_ce": 762,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "baoying-tang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "宝应元年四月（公元 762 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-suzong",
+    "participants": []
+  },
+  "summary": "宝应元年四月，肃宗崩于长生殿，年五十二；宝应二年三月葬建陵。",
+  "claims": [
+    {
+      "claim_text": "宝应元年四月，肃宗崩于长生殿，年五十二；宝应二年三月葬建陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十·肃宗本纪",
+          "quote": "是日，上崩于长生殿，年五十二。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十·肃宗本纪",
+          "quote": "宝应二年三月庚午，葬于建陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十·肃宗本纪",
+      "quote": "是日，上崩于长生殿，年五十二。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十·肃宗本纪",
+      "quote": "宝应二年三月庚午，葬于建陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

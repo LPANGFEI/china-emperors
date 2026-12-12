@@ -1,0 +1,30 @@
+{
+  "id": "jianshiling-xiliang",
+  "name": "建世陵",
+  "aliases": [],
+  "modern_name": "甘肃省酒泉市一带（具体地望待考）",
+  "modern_coords": {
+    "lat": 39.73,
+    "lng": 98.49
+  },
+  "coords": {
+    "lat": 39.73,
+    "lng": 98.49
+  },
+  "precision": "unknown",
+  "kind": "tomb",
+  "period": "西凉",
+  "regime_ids": ["western-liang"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷八十七·凉武昭王李玄盛传",
+      "quote": "十三年，薨，时年六十七。国人上谥曰武昭王，墓曰建世陵，庙号太祖。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "李暠陵。"
+}

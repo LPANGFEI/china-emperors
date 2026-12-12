@@ -1,0 +1,57 @@
+{
+  "id": "wenzong-ganlu",
+  "regime_id": "tang",
+  "title": "甘露之变",
+  "type": "coup",
+  "date": {
+    "year_ce": 835,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "taihe-tang",
+    "era_year": 9,
+    "ganzhi": null,
+    "display": "太和九年十一月（公元 835 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-wenzong",
+    "participants": []
+  },
+  "summary": "太和九年，李训、郑注诈言金吾仗舍石榴树有甘露，谋伏兵诛宦官；事泄，仇士良挟帝入内，王涯、贾餗、李训、郑注等被族诛，流血涂地。",
+  "claims": [
+    {
+      "claim_text": "太和九年，李训、郑注诈言金吾仗舍石榴树有甘露，谋伏兵诛宦官；事泄，仇士良挟帝入内，王涯、贾餗、李训、郑注等被族诛，流血涂地。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十七下·文宗本纪下",
+          "quote": "时李训、郑注谋诛内官，诈言金吾仗舍石榴树有甘露，请上观之。内官先至金吾仗，见幕下伏甲，遽扶帝辇入内，故训等败，流血涂地。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十七下·文宗本纪下",
+      "quote": "时李训、郑注谋诛内官，诈言金吾仗舍石榴树有甘露，请上观之。内官先至金吾仗，见幕下伏甲，遽扶帝辇入内，故训等败，流血涂地。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

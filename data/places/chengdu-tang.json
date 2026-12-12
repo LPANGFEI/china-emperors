@@ -1,0 +1,30 @@
+{
+  "id": "chengdu-tang",
+  "name": "成都",
+  "aliases": [],
+  "modern_name": "四川省成都市",
+  "modern_coords": {
+    "lat": 30.66,
+    "lng": 104.06
+  },
+  "coords": {
+    "lat": 30.66,
+    "lng": 104.06
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十九下·僖宗本纪",
+      "quote": "车驾幸成都府",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "黄巢入长安后，僖宗幸成都。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "baoying-tang",
+  "name": "宝应",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-suzong", "tang-daizong"],
+  "start": {
+    "year_ce": 762,
+    "month": null,
+    "day": null,
+    "display": "宝应元年（公元 762 年）"
+  },
+  "end": {
+    "year_ce": 763,
+    "month": null,
+    "day": null,
+    "display": "宝应二年（公元 763 年）"
+  },
+  "note": "肃宗末改元；肃宗崩后代宗沿用，广德元年（763）七月改元广德。"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "jin-yuandi-jinwang",
+  "regime_id": "eastern-jin",
+  "title": "称晋王，立宗庙于建康",
+  "type": "other",
+  "date": {
+    "year_ce": 317,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "建武元年（公元 317 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-eastern-jin"],
+  "parties": {
+    "primary_party": "jin-yuandi",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "愍帝诏至，群臣劝进；司马睿依魏晋故事称晋王，大赦改元，备百官，立宗庙社稷于建康。",
+  "claims": [
+    {
+      "claim_text": "愍帝诏至，群臣劝进；司马睿依魏晋故事称晋王，大赦改元，备百官，立宗庙社稷于建康。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷六·元帝纪",
+          "quote": "三月，帝素服出次，举哀三日。西阳王羕及群僚参佐州征牧守等上尊号，帝不许。羕等以死固请，至于再三。帝慨然流涕曰：“孤，罪人也，惟有蹈节死义，以雪天下之耻，庶赎𫓧钺之诛。吾本琅邪王，诸贤见逼不已！”乃呼私奴命驾，将反国。群臣乃不敢逼，请依魏晋故事为晋王，许之。辛卯，即王位，大赦，改元。其杀祖父母、父母，及刘聪、石勒，不从此令。诸参军拜奉车都尉，掾属驸马都尉。辟掾属百馀人，时人谓之“百六掾”。乃备百官，立宗庙社稷于建康。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷六·元帝纪",
+      "quote": "三月，帝素服出次，举哀三日。西阳王羕及群僚参佐州征牧守等上尊号，帝不许。羕等以死固请，至于再三。帝慨然流涕曰：“孤，罪人也，惟有蹈节死义，以雪天下之耻，庶赎𫓧钺之诛。吾本琅邪王，诸贤见逼不已！”乃呼私奴命驾，将反国。群臣乃不敢逼，请依魏晋故事为晋王，许之。辛卯，即王位，大赦，改元。其杀祖父母、父母，及刘聪、石勒，不从此令。诸参军拜奉车都尉，掾属驸马都尉。辟掾属百馀人，时人谓之“百六掾”。乃备百官，立宗庙社稷于建康。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》帝纪为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

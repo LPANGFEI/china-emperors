@@ -1,0 +1,57 @@
+{
+  "id": "jingzong-xingjiaofang",
+  "regime_id": "tang",
+  "title": "幸教坊",
+  "type": "tour",
+  "date": {
+    "year_ce": 824,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "changqing-tang",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "长庆四年（公元 824 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-jingzong",
+    "participants": []
+  },
+  "summary": "敬宗幸教坊，赐伶官绫绢三千五百匹。",
+  "claims": [
+    {
+      "claim_text": "敬宗幸教坊，赐伶官绫绢三千五百匹。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十七上·敬宗文宗本纪上",
+          "quote": "乙亥，幸教坊，赐伶官绫绢三千五百匹。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十七上·敬宗文宗本纪上",
+      "quote": "乙亥，幸教坊，赐伶官绫绢三千五百匹。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

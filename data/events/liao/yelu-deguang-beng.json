@@ -1,0 +1,73 @@
+{
+  "id": "yelu-deguang-beng",
+  "regime_id": "liao",
+  "title": "崩于栾城，葬怀陵",
+  "type": "other",
+  "date": {
+    "year_ce": 947,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "datong-liao",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "大同元年四月（公元 947 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luancheng-liao"],
+  "parties": {
+    "primary_party": "yelu-deguang",
+    "participants": []
+  },
+  "summary": "自汴北归，次高邑而又不豫，大同元年四月丁丑崩于栾城，年四十六；九月葬于凤山，陵曰怀陵，庙号太宗。",
+  "claims": [
+    {
+      "claim_text": "自汴北归，次高邑而又不豫，大同元年四月丁丑崩于栾城，年四十六；九月葬于凤山，陵曰怀陵，庙号太宗。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷四·本纪第四·太宗下",
+          "quote": "戊辰，次高邑，不豫。丁丑，崩于栾城，年四十六。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "辽史",
+          "chapter": "卷四·本纪第四·太宗下",
+          "quote": "葬于凤山，陵曰怀陵，庙号太宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷四·本纪第四·太宗下",
+      "quote": "戊辰，次高邑，不豫。丁丑，崩于栾城，年四十六。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "辽史",
+      "chapter": "卷四·本纪第四·太宗下",
+      "quote": "葬于凤山，陵曰怀陵，庙号太宗。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

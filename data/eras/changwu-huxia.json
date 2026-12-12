@@ -1,0 +1,19 @@
+{
+  "id": "changwu-huxia",
+  "name": "昌武",
+  "regime_id": "hu-xia",
+  "ruler_ids": ["helian-bobo"],
+  "start": {
+    "year_ce": 418,
+    "month": null,
+    "day": null,
+    "display": "昌武元年（公元 418 年）"
+  },
+  "end": {
+    "year_ce": 419,
+    "month": null,
+    "day": null,
+    "display": "昌武末年（公元 419 年）"
+  },
+  "note": "赫连勃勃称帝年号。"
+}

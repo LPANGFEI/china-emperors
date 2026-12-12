@@ -1,0 +1,18 @@
+{
+  "id": "hu-xia",
+  "regime_id": "hu-xia",
+  "title": "胡夏",
+  "note": "本朝仅收录赫连勃勃一人；赫连昌、赫连定待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "helian-bobo",
+      "name": "赫连勃勃",
+      "title": "胡夏世祖",
+      "person_id": "helian-bobo",
+      "reign_start": 407,
+      "reign_end": 425,
+      "note": "刘卫辰之子。"
+    }
+  ],
+  "edges": []
+}

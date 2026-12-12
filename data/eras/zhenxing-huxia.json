@@ -1,0 +1,19 @@
+{
+  "id": "zhenxing-huxia",
+  "name": "真兴",
+  "regime_id": "hu-xia",
+  "ruler_ids": ["helian-bobo"],
+  "start": {
+    "year_ce": 419,
+    "month": null,
+    "day": null,
+    "display": "真兴元年（公元 419 年）"
+  },
+  "end": {
+    "year_ce": 425,
+    "month": null,
+    "day": null,
+    "display": "真兴末年（公元 425 年）"
+  },
+  "note": "赫连勃勃年号。"
+}

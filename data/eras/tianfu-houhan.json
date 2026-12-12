@@ -1,0 +1,19 @@
+{
+  "id": "tianfu-houhan",
+  "name": "天福",
+  "regime_id": "later-han",
+  "ruler_ids": ["liu-zhiyuan"],
+  "start": {
+    "year_ce": 936,
+    "month": null,
+    "day": null,
+    "display": "天福元年（公元 936 年，后晋高祖改元）"
+  },
+  "end": {
+    "year_ce": 947,
+    "month": null,
+    "day": null,
+    "display": "天福十二年（公元 947 年）"
+  },
+  "note": "后晋天福元年（936）至九年（944）为晋历；后汉高祖天福十二年（947）系沿用晋年号，故本条自晋天福元年起算以合「天福十二年 = 947」之换算。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "qianning-tang",
+  "name": "乾宁",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-zhaozong"],
+  "start": {
+    "year_ce": 894,
+    "month": null,
+    "day": null,
+    "display": "乾宁元年（公元 894 年）"
+  },
+  "end": {
+    "year_ce": 898,
+    "month": null,
+    "day": null,
+    "display": "乾宁五年（公元 898 年）"
+  },
+  "note": "乾宁元年正月乙丑朔（894）宣制大赦改元；乾宁五年八月（898）御端门大赦改元光化。"
+}

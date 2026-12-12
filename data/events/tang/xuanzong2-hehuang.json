@@ -1,0 +1,73 @@
+{
+  "id": "xuanzong2-hehuang",
+  "regime_id": "tang",
+  "title": "收复秦原安乐三州七关",
+  "type": "other",
+  "date": {
+    "year_ce": 849,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "dazhong-tang",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "大中三年正月（公元 849 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-xuanzong-2",
+    "participants": []
+  },
+  "summary": "大中三年，吐蕃论恐热以秦、原、安乐三州及石门等七关归唐；七月，三州七关遗黎数千人见于阙下，宣宗御延喜门抚慰。",
+  "claims": [
+    {
+      "claim_text": "大中三年，吐蕃论恐热以秦、原、安乐三州及石门等七关归唐；七月，三州七关遗黎数千人见于阙下，宣宗御延喜门抚慰。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八下·宣宗本纪",
+          "quote": "泾原节度使康季荣奏，吐蕃宰相论恐热以秦、原、安乐三州及石门等七关之兵民归国。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八下·宣宗本纪",
+          "quote": "七月，三州七关军人百姓，皆河、陇遗黎，数千人见于阙下。上御延喜门抚慰，令其解辫，赐之冠带",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八下·宣宗本纪",
+      "quote": "泾原节度使康季荣奏，吐蕃宰相论恐热以秦、原、安乐三州及石门等七关之兵民归国。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八下·宣宗本纪",
+      "quote": "七月，三州七关军人百姓，皆河、陇遗黎，数千人见于阙下。上御延喜门抚慰，令其解辫，赐之冠带",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["三州七关归国在正月；六月收原州等六关，七月遗黎见阙，八月收复秦州。"]
+}

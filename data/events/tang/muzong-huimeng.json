@@ -1,0 +1,57 @@
+{
+  "id": "muzong-huimeng",
+  "regime_id": "tang",
+  "title": "许吐蕃会盟",
+  "type": "treaty",
+  "date": {
+    "year_ce": 821,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "changqing-tang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "长庆元年九月（公元 821 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-muzong",
+    "participants": []
+  },
+  "summary": "长庆元年九月，吐蕃请盟，穆宗许之；其后唐蕃行长庆会盟。",
+  "claims": [
+    {
+      "claim_text": "长庆元年九月，吐蕃请盟，穆宗许之；其后唐蕃行长庆会盟。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十六·穆宗本纪",
+          "quote": "吐蕃请盟，许之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十六·穆宗本纪",
+      "quote": "吐蕃请盟，许之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["会盟盟文见于唐蕃双方石刻，本志据《旧唐书》本纪系年。"]
+}

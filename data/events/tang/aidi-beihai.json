@@ -1,0 +1,57 @@
+{
+  "id": "aidi-beihai",
+  "regime_id": "tang",
+  "title": "被害于曹州",
+  "type": "other",
+  "date": {
+    "year_ce": 908,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tianyou-tang",
+    "era_year": 5,
+    "ganzhi": null,
+    "display": "天祐五年二月（公元 908 年）"
+  },
+  "end_date": null,
+  "location_ids": ["caozhou-tang"],
+  "parties": {
+    "primary_party": "tang-aidi",
+    "participants": []
+  },
+  "summary": "哀帝禅位后被封济阴王，迁于曹州；天祐五年二月为朱全忠所害，年十七。",
+  "claims": [
+    {
+      "claim_text": "哀帝禅位后被封济阴王，迁于曹州；天祐五年二月为朱全忠所害，年十七。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷二十下·哀帝本纪",
+          "quote": "天祐五年二月二十一日，帝为全忠所害，时年十七",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷二十下·哀帝本纪",
+      "quote": "天祐五年二月二十一日，帝为全忠所害，时年十七",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

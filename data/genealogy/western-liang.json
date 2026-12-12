@@ -1,0 +1,18 @@
+{
+  "id": "western-liang",
+  "regime_id": "western-liang",
+  "title": "西凉",
+  "note": "本朝仅收录李暠一人；李歆以下待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "li-hao",
+      "name": "李暠",
+      "title": "西凉武昭王",
+      "person_id": "li-hao",
+      "reign_start": 400,
+      "reign_end": 417,
+      "note": "陇西李氏，唐高祖自称其后。"
+    }
+  ],
+  "edges": []
+}

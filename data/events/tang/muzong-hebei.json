@@ -1,0 +1,89 @@
+{
+  "id": "muzong-hebei",
+  "regime_id": "tang",
+  "title": "河朔复叛",
+  "type": "coup",
+  "date": {
+    "year_ce": 821,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "changqing-tang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "长庆元年七月（公元 821 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "tang-muzong",
+    "participants": []
+  },
+  "summary": "长庆元年七月，幽州朱克融作乱，镇州军乱杀田弘正，推王廷凑为留后，河朔再失。",
+  "claims": [
+    {
+      "claim_text": "长庆元年七月，幽州朱克融作乱，镇州军乱杀田弘正，推王廷凑为留后，河朔再失。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十六·穆宗本纪",
+          "quote": "己巳，镇州监军宋惟澄奏：七月二十八日夜军乱，节度使田弘正并家属将佐三百馀口并遇害。军人推衙将王廷凑为留后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十六·穆宗本纪",
+          "quote": "军人取朱滔子洄为留后。”丁巳，贬张弘靖为太子宾客分司。己未，再贬弘靖为吉州刺史。朱洄自以年老，令军人立其子无融为留后。初，刘总归朝，籍其军中素难制者送归阙庭，克融在籍中。宰相崔植、杜元颖素不知兵，心无远虑，谓两河无虞，不复祸乱矣，遂奏刘总所籍大将并勒还幽州，故克融为乱，复失河北矣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十六·穆宗本纪",
+          "quote": "朱克融兵寇蔚州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十六·穆宗本纪",
+      "quote": "己巳，镇州监军宋惟澄奏：七月二十八日夜军乱，节度使田弘正并家属将佐三百馀口并遇害。军人推衙将王廷凑为留后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十六·穆宗本纪",
+      "quote": "军人取朱滔子洄为留后。”丁巳，贬张弘靖为太子宾客分司。己未，再贬弘靖为吉州刺史。朱洄自以年老，令军人立其子无融为留后。初，刘总归朝，籍其军中素难制者送归阙庭，克融在籍中。宰相崔植、杜元颖素不知兵，心无远虑，谓两河无虞，不复祸乱矣，遂奏刘总所籍大将并勒还幽州，故克融为乱，复失河北矣。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十六·穆宗本纪",
+      "quote": "朱克融兵寇蔚州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["镇州、幽州未单立地点。"]
+}

@@ -1,0 +1,231 @@
+{
+  "id": "tang-xianzong",
+  "name": "唐宪宗",
+  "name_en": "Emperor Xianzong of Tang",
+  "sort_name": "唐宪宗",
+  "aliases": ["李纯", "宪宗"],
+  "names": {
+    "family": "李",
+    "given": "纯",
+    "style": null
+  },
+  "temple_name": "宪宗",
+  "posthumous_name": {
+    "full": "圣神章武孝皇帝",
+    "short": "章武"
+  },
+  "regnal_names": ["元和"],
+  "honorific": null,
+  "tomb_name": "景陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "tang",
+  "roles": [
+    {
+      "regime_id": "tang",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 805,
+      "end": 820,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["yuanhe-tang"],
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十四·顺宗宪宗本纪上",
+          "quote": "八月丁酉朔，受内禅。乙巳，即皇帝位于宣政殿。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 778,
+      "month": 2,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "大历十三年二月（公元 778 年）"
+    },
+    "place_id": "changan-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷十四·顺宗宪宗本纪上",
+        "quote": "大历十三年二月生于长安之东内。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 820,
+      "month": 1,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "元和十五年正月（公元 820 年）"
+    },
+    "place_id": "changan-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷十五·宪宗本纪下",
+        "quote": "是夕，上崩于大明宫之中和殿，享年四十三。时以暴崩，皆言内官陈弘志弑逆，史氏讳而不书。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B715",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "jingling-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷十五·宪宗本纪下",
+        "quote": "庚申，葬于景陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B715",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "顺宗长子，母庄宪王太后。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十四·顺宗宪宗本纪上",
+          "quote": "宪宗圣神章武孝皇帝讳纯，顺宗长子也，母曰庄宪王太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "元和元年平西川刘辟，十二年平淮西吴元济；十四年迎法门寺佛骨，韩愈谏而贬；十五年暴崩，史称内官陈弘志弑逆。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十四·顺宗宪宗本纪上",
+          "quote": "辛亥，高崇文奏收成都，擒刘辟以献。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十五·宪宗本纪下",
+          "quote": "己卯、随、唐节度使李愬率师入蔡州，执吴元济以献，淮西平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十五·宪宗本纪下",
+          "quote": "迎凤翔法门寺佛骨至京师，留禁中三日，乃送诣寺",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十五·宪宗本纪下",
+          "quote": "是夕，上崩于大明宫之中和殿，享年四十三。时以暴崩，皆言内官陈弘志弑逆，史氏讳而不书。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十五·宪宗本纪下",
+          "quote": "癸巳，贬愈为潮州刺史。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["xianzong-jiwei", "xianzong-xichuan", "xianzong-huaixi", "xianzong-fogu", "xianzong-beng"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "tang-shunzong",
+      "person_name": "唐顺宗",
+      "note": "宪宗为顺宗长子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十四·顺宗宪宗本纪上",
+          "quote": "宪宗圣神章武孝皇帝讳纯，顺宗长子也，母曰庄宪王太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "tang-muzong",
+      "person_name": "唐穆宗",
+      "note": "穆宗为宪宗第三子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十六·穆宗本纪",
+          "quote": "穆宗睿圣文惠孝皇帝讳恒，宪宗第三子，母曰懿安皇后郭氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "tang-xuanzong-2",
+      "person_name": "唐宣宗",
+      "note": "宣宗为宪宗第十三子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八下·宣宗本纪",
+          "quote": "宣宗圣武献文孝皇帝讳忱，宪宗第十三子，母曰孝明皇后郑氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世画像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["《旧唐书》云“时以暴崩，皆言内官陈弘志弑逆，史氏讳而不书”。"],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

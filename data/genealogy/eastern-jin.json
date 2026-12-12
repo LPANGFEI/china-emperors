@@ -1,0 +1,27 @@
+{
+  "id": "eastern-jin",
+  "regime_id": "eastern-jin",
+  "title": "东晋",
+  "note": "列元帝、孝武二帝；中间帝系待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "jin-yuandi",
+      "name": "司马睿",
+      "title": "晋元帝",
+      "person_id": "jin-yuandi",
+      "reign_start": 317,
+      "reign_end": 322,
+      "note": "317 年称晋王，318 年称帝。"
+    },
+    {
+      "id": "jin-xiaowudi",
+      "name": "司马曜",
+      "title": "晋孝武帝",
+      "person_id": "jin-xiaowudi",
+      "reign_start": 372,
+      "reign_end": 396,
+      "note": "简文帝第三子。"
+    }
+  ],
+  "edges": []
+}

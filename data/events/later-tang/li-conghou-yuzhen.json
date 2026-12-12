@@ -1,0 +1,73 @@
+{
+  "id": "li-conghou-yuzhen",
+  "regime_id": "later-tang",
+  "title": "遇鸩于卫州",
+  "type": "other",
+  "date": {
+    "year_ce": 934,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yingshun-houtang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "应顺元年闰四月（公元 934 年）"
+  },
+  "end_date": null,
+  "location_ids": ["weizhou-houtang"],
+  "parties": {
+    "primary_party": "li-conghou",
+    "participants": []
+  },
+  "summary": "王峦至卫州，闵帝遇鸩而崩，年二十一；晋高祖即位后谥曰闵，葬于徽陵域中。",
+  "claims": [
+    {
+      "claim_text": "王峦至卫州，闵帝遇鸩而崩，年二十一；晋高祖即位后谥曰闵，葬于徽陵域中。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十五·唐书·闵帝纪",
+          "quote": "九日，峦至，帝遇鸩而崩，时年二十一。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B745",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十五·唐书·闵帝纪",
+          "quote": "晋高祖即位，谥曰闵，与秦王及末帝子重吉并葬于徽陵域中",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B745",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷四十五·唐书·闵帝纪",
+      "quote": "九日，峦至，帝遇鸩而崩，时年二十一。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B745",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷四十五·唐书·闵帝纪",
+      "quote": "晋高祖即位，谥曰闵，与秦王及末帝子重吉并葬于徽陵域中",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B745",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["遇鸩在废为鄂王之后二日，同属闰四月。"]
+}

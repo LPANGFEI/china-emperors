@@ -1,0 +1,30 @@
+{
+  "id": "liuzhibei-houhan",
+  "name": "刘子陂",
+  "aliases": [],
+  "modern_name": "河南省开封市封丘县",
+  "modern_coords": {
+    "lat": 35.04,
+    "lng": 114.41
+  },
+  "coords": {
+    "lat": 35.04,
+    "lng": 114.41
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "五代",
+  "regime_ids": ["later-han"],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百三·汉书·隐帝纪三",
+      "quote": "王师阵于刘子陂，与邺军相望。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7103",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "乾祐三年十一月，汉军与郭威邺军战于刘子陂，慕容彦超先败，诸军夺气。"
+}

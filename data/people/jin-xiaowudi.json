@@ -1,0 +1,175 @@
+{
+  "aliases": ["司马曜", "晋孝武帝"],
+  "names": {
+    "family": "司马",
+    "given": "曜",
+    "style": "昌明"
+  },
+  "temple_name": "烈宗",
+  "posthumous_name": {
+    "full": "孝武皇帝",
+    "short": "孝武"
+  },
+  "regnal_names": ["宁康", "太元"],
+  "honorific": null,
+  "tomb_name": "隆平陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "eastern-jin",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 372,
+      "end": 396,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["ningkang-eastern-jin", "taiyuan-eastern-jin"],
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷九·孝武帝纪",
+          "quote": "咸安二年秋七月己未，立为皇太子。是日，简文帝崩，太子即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "司马昱（晋简文帝）",
+      "note": "孝武帝之父。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷九·孝武帝纪",
+          "quote": "孝武皇帝讳曜，字昌明，简文帝第三子也。兴宁三年七月甲申，初封会稽王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["庙号烈宗，见《晋书》帝纪。"],
+  "id": "jin-xiaowudi",
+  "name": "晋孝武帝",
+  "name_en": "Emperor Xiaowu of Eastern Jin",
+  "sort_name": "晋孝武帝",
+  "regime_id": "eastern-jin",
+  "birth": {
+    "date": {
+      "year_ce": 362,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 362 年（据卒年三十五逆推）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷九·孝武帝纪",
+        "quote": "秋九月庚申，帝崩于清暑殿，时年三十五。葬隆平陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7009",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 396,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "太元二十一年（公元 396 年）"
+    },
+    "place_id": "jiankang-eastern-jin",
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷九·孝武帝纪",
+        "quote": "秋九月庚申，帝崩于清暑殿，时年三十五。葬隆平陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7009",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "longpingling-eastern-jin",
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷九·孝武帝纪",
+        "quote": "秋九月庚申，帝崩于清暑殿，时年三十五。葬隆平陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7009",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "简文帝第三子，字昌明；兴宁三年封会稽王。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷九·孝武帝纪",
+          "quote": "孝武皇帝讳曜，字昌明，简文帝第三子也。兴宁三年七月甲申，初封会稽王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "太元元年临朝；太元八年淝水破苻坚；晚年委政琅邪王道子，崩于清暑殿。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷九·孝武帝纪",
+          "quote": "冬十月，苻坚弟融陷寿春。乙亥，诸将及苻坚战于肥水，大破之，俘斩数万计，获坚舆辇及云母车。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷九·孝武帝纪",
+          "quote": "秋九月庚申，帝崩于清暑殿，时年三十五。葬隆平陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["jin-xiaowu-jiwei", "jin-xiaowu-yuanfu", "jin-xiaowu-feishui", "jin-xiaowu-xiean", "jin-xiaowu-beng"],
+  "image_note": "无同时代画像传世；后世司马曜像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《晋书·孝武帝纪》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

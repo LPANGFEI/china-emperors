@@ -1,0 +1,57 @@
+{
+  "id": "chai-zongxun-shanling",
+  "regime_id": "houzhou",
+  "title": "葬世宗于庆陵",
+  "type": "other",
+  "date": {
+    "year_ce": 959,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xiande",
+    "era_year": 6,
+    "ganzhi": null,
+    "display": "显德六年十一月（公元 959 年）"
+  },
+  "end_date": null,
+  "location_ids": ["qingling-houzhou"],
+  "parties": {
+    "primary_party": "chai-zongxun",
+    "participants": []
+  },
+  "summary": "显德六年十一月，葬世宗皇帝于庆陵，贞惠皇后刘氏祔焉；山陵使范质、礼仪使窦俨以下备其礼。",
+  "claims": [
+    {
+      "claim_text": "显德六年十一月，葬世宗皇帝于庆陵，贞惠皇后刘氏祔焉；山陵使范质、礼仪使窦俨以下备其礼。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百二十·周书·恭帝纪",
+          "quote": "葬世宗皇帝于庆陵，以贞惠皇后刘氏祔焉。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百二十·周书·恭帝纪",
+      "quote": "葬世宗皇帝于庆陵，以贞惠皇后刘氏祔焉。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

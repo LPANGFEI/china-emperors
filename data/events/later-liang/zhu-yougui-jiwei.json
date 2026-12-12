@@ -1,0 +1,57 @@
+{
+  "id": "zhu-yougui-jiwei",
+  "regime_id": "later-liang",
+  "title": "发丧后即位",
+  "type": "other",
+  "date": {
+    "year_ce": 912,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qianhua-houliang",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "乾化二年六月（公元 912 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-houtang"],
+  "parties": {
+    "primary_party": "zhu-yougui",
+    "participants": []
+  },
+  "summary": "丁昭溥还，友文已死，乃发丧宣遗制，友珪即皇帝位，秘不发太祖之丧。",
+  "claims": [
+    {
+      "claim_text": "丁昭溥还，友文已死，乃发丧宣遗制，友珪即皇帝位，秘不发太祖之丧。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷七·梁书·太祖纪七",
+          "quote": "辛巳，丁昭溥还，闻友文已死，乃发丧，宣遗制，友珪即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷七·梁书·太祖纪七",
+      "quote": "辛巳，丁昭溥还，闻友文已死，乃发丧，宣遗制，友珪即皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

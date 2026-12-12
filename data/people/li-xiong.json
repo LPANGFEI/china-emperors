@@ -1,0 +1,195 @@
+{
+  "aliases": ["李仲俊", "成汉武帝"],
+  "names": {
+    "family": "李",
+    "given": "雄",
+    "style": "仲俊"
+  },
+  "temple_name": "太宗",
+  "posthumous_name": {
+    "full": "武帝",
+    "short": "武"
+  },
+  "regnal_names": ["建兴", "太武", "玉衡"],
+  "honorific": null,
+  "tomb_name": "安都陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "cheng-han",
+      "title_type": "king",
+      "title": "成都王",
+      "start": 304,
+      "end": 306,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["jianxing-chenghan"],
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十一·载记第二十一·李雄",
+          "quote": "以永兴元年僭称成都王，赦其境内，建元为建兴，除晋法，约法七章。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7121",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "regime_id": "cheng-han",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 306,
+      "end": 334,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["taiwu-chenghan", "yuheng-chenghan"],
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十一·载记第二十一·李雄",
+          "quote": "长生劝雄称尊号，雄于是僭即帝位，赦其境内，改年曰太武。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7121",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "李特",
+      "note": "李雄之父，成汉追尊景帝。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十一·载记第二十一·李雄",
+          "quote": "李雄，字仲俊，特第三子也。母罗氏，梦双虹自门升天，一虹中断，既而生荡。后罗氏因汲水，忽然如寐，又梦大蛇绕其身，遂有孕，十四月而生雄。常言吾二子若有先亡，在者必大贵。荡竟前死。雄身长八尺三寸，美容貌。少以烈气闻，每周旋乡里，识达之士皆器重之。有刘化者，道术士也，每谓人曰：“关、陇之士皆当南移，李氏子中惟仲俊有奇表，终为人主。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7121",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["称成都王时建元建兴，年号实体未单列。"],
+  "id": "li-xiong",
+  "name": "李雄",
+  "name_en": "Li Xiong",
+  "sort_name": "李雄",
+  "regime_id": "cheng-han",
+  "birth": {
+    "date": {
+      "year_ce": 274,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 274 年（据卒年六十一逆推）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百二十一·载记第二十一·李雄",
+        "quote": "咸和八年，雄生疡于头，六日死，时年六十一，在位三十年。伪谥武帝，庙曰太宗，墓号安都陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7121",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 334,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "咸和八年（公元 334 年）"
+    },
+    "place_id": "chengdu-chenghan",
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百二十一·载记第二十一·李雄",
+        "quote": "咸和八年，雄生疡于头，六日死，时年六十一，在位三十年。伪谥武帝，庙曰太宗，墓号安都陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7121",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "anduling-chenghan",
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百二十一·载记第二十一·李雄",
+        "quote": "咸和八年，雄生疡于头，六日死，时年六十一，在位三十年。伪谥武帝，庙曰太宗，墓号安都陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7121",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "李特第三子，字仲俊；母罗氏。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十一·载记第二十一·李雄",
+          "quote": "李雄，字仲俊，特第三子也。母罗氏，梦双虹自门升天，一虹中断，既而生荡。后罗氏因汲水，忽然如寐，又梦大蛇绕其身，遂有孕，十四月而生雄。常言吾二子若有先亡，在者必大贵。荡竟前死。雄身长八尺三寸，美容貌。少以烈气闻，每周旋乡里，识达之士皆器重之。有刘化者，道术士也，每谓人曰：“关、陇之士皆当南移，李氏子中惟仲俊有奇表，终为人主。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7121",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "永兴元年称成都王，后称帝改元太武；拜范长生为丞相，约法七章。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十一·载记第二十一·李雄",
+          "quote": "以永兴元年僭称成都王，赦其境内，建元为建兴，除晋法，约法七章。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7121",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十一·载记第二十一·李雄",
+          "quote": "范长生自西山乘素舆诣成都，雄迎之于门，执版延坐，拜丞相，尊曰范贤。长生劝雄称尊号，雄于是僭即帝位，赦其境内，改年曰太武。追尊父特曰景帝，庙号始祖，母罗氏为太后。加范长生为天地太师，封西山侯，复其部曲不豫军征，租税一入其家。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7121",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["lixiong-chengwang", "lixiong-fan", "lixiong-chengdi", "lixiong-yuheng", "lixiong-si"],
+  "image_note": "无同时代画像传世；后世李雄像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

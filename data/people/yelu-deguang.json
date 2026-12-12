@@ -1,0 +1,226 @@
+{
+  "id": "yelu-deguang",
+  "name": "辽太宗",
+  "name_en": "Emperor Taizong of Liao",
+  "sort_name": "辽太宗",
+  "aliases": ["耶律德光", "尧骨", "德谨", "嗣圣皇帝"],
+  "names": {
+    "family": "耶律",
+    "given": "德光",
+    "style": "德谨"
+  },
+  "temple_name": "太宗",
+  "posthumous_name": {
+    "full": "孝武惠文皇帝",
+    "short": "孝武"
+  },
+  "regnal_names": ["天显", "会同", "大同"],
+  "honorific": null,
+  "tomb_name": "怀陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "liao",
+  "roles": [
+    {
+      "regime_id": "liao",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 927,
+      "end": 947,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["tianxian-liao", "huitong-liao", "datong-liao"],
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷三·本纪第三·太宗上",
+          "quote": "是日即皇帝位。癸亥，谒太祖庙。丙寅，行柴册礼。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 902,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 902 年（据崩时年四十六推算）",
+      "note": "由「年四十六」逆推；《辽史》本纪不载生年月日。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "辽史",
+        "chapter": "卷四·本纪第四·太宗下",
+        "quote": "戊辰，次高邑，不豫。丁丑，崩于栾城，年四十六。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 947,
+      "month": 4,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "大同元年四月（公元 947 年）"
+    },
+    "place_id": "luancheng-liao",
+    "sources": [
+      {
+        "work": "辽史",
+        "chapter": "卷四·本纪第四·太宗下",
+        "quote": "戊辰，次高邑，不豫。丁丑，崩于栾城，年四十六。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "huailing-liao",
+    "sources": [
+      {
+        "work": "辽史",
+        "chapter": "卷四·本纪第四·太宗下",
+        "quote": "是岁九月壬子朔，葬于凤山，陵曰怀陵，庙号太宗。统和二十六年七月，上尊谥孝武皇帝。重熙二十一年九月，增谥孝武惠文皇帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "字德谨，小字尧骨，太祖第二子，母淳钦皇后；天显二年十一月即位，行柴册礼，上尊号嗣圣皇帝。",
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷三·本纪第三·太宗上",
+          "quote": "太宗孝武惠文皇帝，讳德光，字德谨，小字尧骨。太祖第二子，母淳钦",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "辽史",
+          "chapter": "卷三·本纪第三·太宗上",
+          "quote": "壬申，御宣政殿，群臣上尊号曰嗣圣皇帝。大赦。有司请改元，不许。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "天显间继太祖之业，会同元年册晋帝石敬瑭为英武明义皇帝；会同九年受杜重威二十万之降；大同元年入汴灭晋，建国号大辽，改元大同，升镇州为中京；北归次栾城病作而崩，年四十六。",
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷四·本纪第四·太宗下",
+          "quote": "辰，遣中台省右相耶律述兰迭烈哥使晋，临海军节度使赵思温副之，册晋帝为英武明义皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "辽史",
+          "chapter": "卷四·本纪第四·太宗下",
+          "quote": "上拥数万骑，临大阜，立马以受之。授重威守太傅、邺都留守",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "辽史",
+          "chapter": "卷四·本纪第四·太宗下",
+          "quote": "二月丁巳朔，建国号大辽，大赦，改元大同。升镇州为中京。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "辽史",
+          "chapter": "卷四·本纪第四·太宗下",
+          "quote": "戊辰，次高邑，不豫。丁丑，崩于栾城，年四十六。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "yelu-deguang-jiwei",
+    "yelu-deguang-cejin",
+    "yelu-deguang-shoujiang",
+    "yelu-deguang-jianhao",
+    "yelu-deguang-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "耶律阿保机（辽太祖）",
+      "note": "太宗为太祖第二子，母淳钦皇后。",
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷三·本纪第三·太宗上",
+          "quote": "太宗孝武惠文皇帝，讳德光，字德谨，小字尧骨。太祖第二子，母淳钦",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": null,
+      "person_name": "耶律突欲（人皇王，让国皇帝）",
+      "note": "人皇王为太祖长子，太宗思之，遣惕隐祭其行宫；世宗即其长子。",
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷四·本纪第四·太宗下",
+          "quote": "丙申，上思人皇王，遣惕隐率宗室以下祭其行宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世画像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": [
+    "尊谥累加：统和二十六年上「孝武皇帝」，重熙二十一年增「孝武惠文皇帝」。",
+    "太宗尊号「嗣圣皇帝」；「天授皇帝」为世宗尊号，不可混。",
+    "太宗尊号「嗣圣皇帝」；「天授皇帝」为世宗尊号，不可混。"
+  ],
+  "confidence": "high",
+  "confidence_reason": "《辽史》太宗纪直接记载；崩年与年岁互证，生年为推算",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

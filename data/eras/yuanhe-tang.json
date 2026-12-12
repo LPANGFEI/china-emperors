@@ -1,0 +1,19 @@
+{
+  "id": "yuanhe-tang",
+  "name": "元和",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-xianzong"],
+  "start": {
+    "year_ce": 806,
+    "month": null,
+    "day": null,
+    "display": "元和元年（公元 806 年）"
+  },
+  "end": {
+    "year_ce": 820,
+    "month": null,
+    "day": null,
+    "display": "元和十五年（公元 820 年）"
+  },
+  "note": "永贞二年正月改元；穆宗即位后沿用至长庆元年（821）。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "jingfu-tang",
+  "name": "景福",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-zhaozong"],
+  "start": {
+    "year_ce": 892,
+    "month": null,
+    "day": null,
+    "display": "景福元年（公元 892 年）"
+  },
+  "end": {
+    "year_ce": 893,
+    "month": null,
+    "day": null,
+    "display": "景福二年（公元 893 年）"
+  },
+  "note": "景福元年正月（892）御武德殿大赦改元；景福二年（893）后，于乾宁元年正月（894）改元乾宁。"
+}

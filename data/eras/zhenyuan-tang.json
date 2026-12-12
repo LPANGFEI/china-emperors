@@ -1,0 +1,19 @@
+{
+  "id": "zhenyuan-tang",
+  "name": "贞元",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-dezong"],
+  "start": {
+    "year_ce": 785,
+    "month": null,
+    "day": null,
+    "display": "贞元元年（公元 785 年）"
+  },
+  "end": {
+    "year_ce": 805,
+    "month": null,
+    "day": null,
+    "display": "贞元二十一年（公元 805 年）"
+  },
+  "note": "兴元二年正月改元；顺宗即位后沿用，同年八月改元永贞。"
+}

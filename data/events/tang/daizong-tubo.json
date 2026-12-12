@@ -1,0 +1,89 @@
+{
+  "id": "daizong-tubo",
+  "regime_id": "tang",
+  "title": "吐蕃入长安，出幸陕州",
+  "type": "battle",
+  "date": {
+    "year_ce": 763,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "guangde-tang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "广德元年十月（公元 763 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-daizong",
+    "participants": []
+  },
+  "summary": "广德元年十月，吐蕃攻入长安，代宗出幸陕州，吐蕃立广武王承宏为帝；郭子仪收合散卒，旋收复京师。",
+  "claims": [
+    {
+      "claim_text": "广德元年十月，吐蕃攻入长安，代宗出幸陕州，吐蕃立广武王承宏为帝；郭子仪收合散卒，旋收复京师。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十一·代宗本纪",
+          "quote": "戊寅，吐蕃入京师，立广武王承宏为帝",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十一·代宗本纪",
+          "quote": "丙子，驾幸陜州",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十一·代宗本纪",
+          "quote": "庚寅，子仪收京城。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十一·代宗本纪",
+      "quote": "戊寅，吐蕃入京师，立广武王承宏为帝",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十一·代宗本纪",
+      "quote": "丙子，驾幸陜州",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十一·代宗本纪",
+      "quote": "庚寅，子仪收京城。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,218 @@
+{
+  "aliases": ["姚景茂", "后秦武昭帝"],
+  "names": {
+    "family": "姚",
+    "given": "苌",
+    "style": "景茂"
+  },
+  "temple_name": "太祖",
+  "posthumous_name": {
+    "full": "武昭皇帝",
+    "short": "武昭"
+  },
+  "regnal_names": ["白雀", "建初"],
+  "honorific": null,
+  "tomb_name": "原陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "later-qin",
+      "title_type": "king",
+      "title": "万年秦王",
+      "start": 384,
+      "end": 386,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["baique-houqin"],
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十六·载记第十六·姚苌",
+          "quote": "坚既败于淮南，归长安，慕容泓起兵叛坚。坚遣子叡讨之，以苌为司马。为泓所败，叡死之。苌遣龙骧长史赵都诣坚谢罪，坚怒，杀之。苌惧，奔于渭北，遂如马牧。西州豪族尹详、赵曜、王钦卢、王钦卢、牛双、狄广、张干等率五万馀家，咸推苌为盟主。苌将距之，天水尹纬说苌曰：“今百六之数既臻，秦亡之兆已见，以将军威灵命世，必能匡济时艰，故豪杰驱驰，咸同推仰。明公宜降心从议，以副群望，不可坐观沈溺而不拯救之。”苌乃从纬谋，以太元九年自称大将军、大单于、万年秦王，大赦境内，年号白雀，称制行事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "regime_id": "later-qin",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 386,
+      "end": 393,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["jianchu-houqin"],
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十六·载记第十六·姚苌",
+          "quote": "以太元十一年苌僭即皇帝位于长安，大赦，改元曰建初，国号大秦，改长安曰常安。立妻虵氏为皇后，子兴为皇太子，置百官。自谓以火德承苻氏木行，服色如汉氏承周故事。徙安定五千馀户于长安。以弟征虏绪为司隶校尉，镇长安。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "姚弋仲",
+      "note": "姚苌之父，后秦追尊始祖。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十六·载记第十六·姚苌",
+          "quote": "苌字景茂，弋仲第二十四子也。少聪哲，多权略，廓落任率，不修行业，诸兄皆奇之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "姚兴",
+      "note": "姚苌长子，后继位。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十六·载记第十六·姚苌",
+          "quote": "以太元十一年苌僭即皇帝位于长安，大赦，改元曰建初，国号大秦，改长安曰常安。立妻虵氏为皇后，子兴为皇太子，置百官。自谓以火德承苻氏木行，服色如汉氏承周故事。徙安定五千馀户于长安。以弟征虏绪为司隶校尉，镇长安。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["称帝前为万年秦王，建元白雀。"],
+  "id": "yao-chang",
+  "name": "姚苌",
+  "name_en": "Yao Chang",
+  "sort_name": "姚苌",
+  "regime_id": "later-qin",
+  "birth": {
+    "date": {
+      "year_ce": 330,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 330 年（据卒年六十四逆推）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百十六·载记第十六·姚苌",
+        "quote": "以太元十八年死，时年六十四，在位八年。伪谥武昭皇帝，庙号太祖，墓称原陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 393,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "太元十八年（公元 393 年）"
+    },
+    "place_id": "changan-houqin",
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百十六·载记第十六·姚苌",
+        "quote": "以太元十八年死，时年六十四，在位八年。伪谥武昭皇帝，庙号太祖，墓称原陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yuanling-houqin",
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百十六·载记第十六·姚苌",
+        "quote": "以太元十八年死，时年六十四，在位八年。伪谥武昭皇帝，庙号太祖，墓称原陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "姚弋仲第二十四子，字景茂，随兄姚襄征伐。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十六·载记第十六·姚苌",
+          "quote": "苌字景茂，弋仲第二十四子也。少聪哲，多权略，廓落任率，不修行业，诸兄皆奇之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "叛苻坚，缢杀苻坚于新平佛寺；称帝长安，与苻登相持多年。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷九十五·列传第八十三",
+          "quote": "姚苌乃缢坚于新平佛寺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B795",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百十六·载记第十六·姚苌",
+          "quote": "以太元十一年苌僭即皇帝位于长安，大赦，改元曰建初，国号大秦，改长安曰常安。立妻虵氏为皇后，子兴为皇太子，置百官。自谓以火德承苻氏木行，服色如汉氏承周故事。徙安定五千馀户于长安。以弟征虏绪为司隶校尉，镇长安。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "yaochang-chengwang",
+    "yaochang-pan",
+    "yaochang-yijian",
+    "yaochang-chengdi",
+    "yaochang-dajie",
+    "yaochang-si"
+  ],
+  "image_note": "无同时代画像传世；后世姚苌像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

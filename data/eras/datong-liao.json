@@ -1,0 +1,19 @@
+{
+  "id": "datong-liao",
+  "name": "大同",
+  "regime_id": "liao",
+  "ruler_ids": ["yelu-deguang"],
+  "start": {
+    "year_ce": 947,
+    "month": null,
+    "day": null,
+    "display": "大同元年（公元 947 年）"
+  },
+  "end": {
+    "year_ce": 947,
+    "month": null,
+    "day": null,
+    "display": "大同元年（公元 947 年）"
+  },
+  "note": "会同十年四月改元大同，是月太宗崩于栾城。"
+}

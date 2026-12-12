@@ -189,15 +189,15 @@
     },
     {
       "type": "child",
-      "person_id": null,
+      "person_id": "tang-suzong",
       "person_name": "唐肃宗",
-      "note": "玄宗幸蜀后，肃宗即位灵武，玄宗临轩册命。",
+      "note": "肃宗为玄宗第三子。",
       "sources": [
         {
           "work": "旧唐书",
-          "chapter": "卷九·玄宗纪下",
-          "quote": "丁酉，上用灵武册称上皇，诏称诰。己亥，上皇临轩册肃宗",
-          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
+          "chapter": "卷十·肃宗本纪",
+          "quote": "肃宗文明武德大圣大宣孝皇帝讳亨，玄宗第三子，母曰元献皇后杨氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }

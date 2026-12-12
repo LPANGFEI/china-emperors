@@ -1,0 +1,19 @@
+{
+  "id": "qingtai-houtang",
+  "name": "清泰",
+  "regime_id": "later-tang",
+  "ruler_ids": ["li-congke"],
+  "start": {
+    "year_ce": 934,
+    "month": null,
+    "day": null,
+    "display": "清泰元年（公元 934 年）"
+  },
+  "end": {
+    "year_ce": 936,
+    "month": null,
+    "day": null,
+    "display": "清泰三年（公元 936 年）"
+  },
+  "note": "潞王即位后改元清泰；清泰三年十一月末帝自焚，后唐亡。本卷批 9 补立此年号档。"
+}

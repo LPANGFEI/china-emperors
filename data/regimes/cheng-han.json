@@ -1,0 +1,25 @@
+{
+  "id": "cheng-han",
+  "name": "成",
+  "full_name": "成汉",
+  "sort": 20,
+  "start_year": 304,
+  "end_year": 347,
+  "status": "active",
+  "render": true,
+  "color": "#7a6a52",
+  "capital_ids": ["chengdu-chenghan"],
+  "person_ids": ["li-xiong"],
+  "description": "巴氐李氏所建，都成都；李雄称帝，347 年为东晋所灭。",
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百二十一·载记第二十一·李雄",
+      "quote": "以永兴元年僭称成都王，赦其境内，建元为建兴，除晋法，约法七章。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7121",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

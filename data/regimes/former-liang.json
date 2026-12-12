@@ -1,0 +1,25 @@
+{
+  "id": "former-liang",
+  "name": "凉",
+  "full_name": "前凉",
+  "sort": 19,
+  "start_year": 301,
+  "end_year": 376,
+  "status": "active",
+  "render": true,
+  "color": "#8a7452",
+  "capital_ids": ["guzang-qianliang"],
+  "person_ids": ["zhang-gui"],
+  "description": "张轨据凉州，都姑臧，保境安民；376 年为前秦所灭。",
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷八十六·张轨传",
+      "quote": "永甯初，出为护羌校尉、凉州刺史。于时鲜卑反叛，寇盗从横，轨到官，即讨破之，斩首万馀级，遂威著西州，化行河右。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7086",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

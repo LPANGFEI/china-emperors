@@ -1,0 +1,30 @@
+{
+  "id": "jiuquan-xiliang",
+  "name": "酒泉",
+  "aliases": [],
+  "modern_name": "甘肃省酒泉市",
+  "modern_coords": {
+    "lat": 39.73,
+    "lng": 98.49
+  },
+  "coords": {
+    "lat": 39.73,
+    "lng": 98.49
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "西凉",
+  "regime_ids": ["western-liang"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷八十七·凉武昭王李玄盛传",
+      "quote": "吾将迁都酒泉，渐逼寇穴，诸君以为何如？”张邈赞成其议，玄盛大悦曰：“二人同心，其利断金。张长史与孤同矣，夫复何疑！”乃以张体顺为甯远将军、建康太守，镇乐涫，征宋繇为右将军，领敦煌护军，与其子敦煌太守让镇敦煌，遂迁居于酒泉。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "西凉后期都城；李暠迁都酒泉。"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "murong-chui-fangtou",
+  "regime_id": "later-yan",
+  "title": "枋头败桓温",
+  "type": "battle",
+  "date": {
+    "year_ce": 369,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太和四年（公元 369 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "murong-chui",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "慕容垂败桓温于枋头，威名大振。",
+  "claims": [
+    {
+      "claim_text": "慕容垂败桓温于枋头，威名大振。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十三·载记第二十三·慕容垂",
+          "quote": "及败桓温于枋头，威名大振。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百二十三·载记第二十三·慕容垂",
+      "quote": "及败桓温于枋头，威名大振。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["战场在枋头，未单立地点。"]
+}

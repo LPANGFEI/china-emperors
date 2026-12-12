@@ -1,0 +1,85 @@
+{
+  "id": "later-jin",
+  "regime_id": "later-jin",
+  "title": "后晋（高祖至出帝）",
+  "note": "出帝为高祖从子，高祖以帝为子。",
+  "nodes": [
+    {
+      "id": "shi-shaoyong",
+      "name": "石绍雍",
+      "title": "追尊孝元皇帝（庙号宪祖）",
+      "person_id": null,
+      "reign_start": null,
+      "reign_end": null,
+      "note": "番字臬捩鸡，事后唐武皇及庄宗，历平、洺二州刺史。"
+    },
+    {
+      "id": "shi-jingtang",
+      "name": "石敬瑭",
+      "title": "后晋高祖",
+      "person_id": "shi-jingtang",
+      "reign_start": 936,
+      "reign_end": 942,
+      "note": "天福元年契丹册立为大晋皇帝。"
+    },
+    {
+      "id": "shi-chonggui",
+      "name": "石重贵",
+      "title": "后晋出帝",
+      "person_id": "shi-chonggui",
+      "reign_start": 942,
+      "reign_end": 947,
+      "note": "北迁黄龙府，薛史不载其卒。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "shi-shaoyong",
+      "to": "shi-jingtang",
+      "type": "father",
+      "note": "高祖皇考为绍雍。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷七十五·晋书·高祖纪一",
+          "quote": "皇考讳绍雍，番字臬捩鸡，善骑射，有经远大略，事后唐武皇及庄宗",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B775",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "shi-jingtang",
+      "to": "shi-chonggui",
+      "type": "adopted",
+      "note": "敬儒早薨，高祖以帝为子。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷八十一·晋书·少帝纪一",
+          "quote": "敬儒尝为后唐庄宗骑将，早薨，高祖以帝为子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B781",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "shi-jingtang",
+      "to": "shi-chonggui",
+      "type": "succeeded",
+      "note": "天福七年六月高祖崩，少帝承遗制即位。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷八十一·晋书·少帝纪一",
+          "quote": "是岁六月十三日乙丑，高祖崩，承遗制命柩前即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B781",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "xuanzong2-guiiyi",
+  "regime_id": "tang",
+  "title": "张义潮以十一州归唐",
+  "type": "other",
+  "date": {
+    "year_ce": 851,
+    "month": 8,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "dazhong-tang",
+    "era_year": 5,
+    "ganzhi": null,
+    "display": "大中五年八月（公元 851 年）"
+  },
+  "end_date": null,
+  "location_ids": ["shazhou-tang"],
+  "parties": {
+    "primary_party": "tang-xuanzong-2",
+    "participants": []
+  },
+  "summary": "大中五年八月，沙州刺史张义潮遣兄义泽以瓜、沙、伊、肃等十一州户口来献，唐以义潮为瓜沙伊等州节度使；十一月，沙州置归义军。",
+  "claims": [
+    {
+      "claim_text": "大中五年八月，沙州刺史张义潮遣兄义泽以瓜、沙、伊、肃等十一州户口来献，唐以义潮为瓜沙伊等州节度使；十一月，沙州置归义军。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八下·宣宗本纪",
+          "quote": "沙州刺史张义潮遣兄义泽以瓜、沙、伊、肃等十一州户口来献",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八下·宣宗本纪",
+          "quote": "自河、陇陷蕃百馀年，至是悉复陇右故地。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八下·宣宗本纪",
+          "quote": "以义潮为瓜沙伊等州节度使。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八下·宣宗本纪",
+          "quote": "沙州置归义军，以张义潮为节度使。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八下·宣宗本纪",
+      "quote": "沙州刺史张义潮遣兄义泽以瓜、沙、伊、肃等十一州户口来献",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八下·宣宗本纪",
+      "quote": "自河、陇陷蕃百馀年，至是悉复陇右故地。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八下·宣宗本纪",
+      "quote": "以义潮为瓜沙伊等州节度使。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八下·宣宗本纪",
+      "quote": "沙州置归义军，以张义潮为节度使。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["张义潮，《旧唐书》作张义潮，后世多作张议潮。"]
+}

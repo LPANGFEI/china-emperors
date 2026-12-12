@@ -1,0 +1,18 @@
+{
+  "id": "cheng-han",
+  "regime_id": "cheng-han",
+  "title": "成汉",
+  "note": "本朝仅收录李雄一人；李班、李期、李寿、李势待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "li-xiong",
+      "name": "李雄",
+      "title": "成汉武帝",
+      "person_id": "li-xiong",
+      "reign_start": 304,
+      "reign_end": 334,
+      "note": "李特第三子。"
+    }
+  ],
+  "edges": []
+}

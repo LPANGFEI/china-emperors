@@ -1,9 +1,18 @@
 {
   "id": "houzhou",
   "regime_id": "houzhou",
-  "title": "后周",
-  "note": "本朝仅收录周世宗一人；其余帝系待补，非完整世系。",
+  "title": "后周（太祖至恭帝）",
+  "note": "太祖、世宗、恭帝三朝；显德七年正月禅于宋。",
   "nodes": [
+    {
+      "id": "guo-wei",
+      "name": "郭威",
+      "title": "后周太祖",
+      "person_id": "guo-wei",
+      "reign_start": 951,
+      "reign_end": 954,
+      "note": "邢州尧山人，澶州兵变后即位。"
+    },
     {
       "id": "zhou-shizong",
       "name": "周世宗",
@@ -12,7 +21,106 @@
       "reign_start": 954,
       "reign_end": 959,
       "note": null
+    },
+    {
+      "id": "chai-shouli",
+      "name": "柴守礼",
+      "title": null,
+      "person_id": null,
+      "reign_start": null,
+      "reign_end": null,
+      "note": "太祖皇后之兄，世宗生父。"
+    },
+    {
+      "id": "chai-zongxun",
+      "name": "柴宗训",
+      "title": "后周恭帝",
+      "person_id": "chai-zongxun",
+      "reign_start": 959,
+      "reign_end": 960,
+      "note": "即位年七岁，宋封郑王，开宝六年崩于房陵。"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "chai-shouli",
+      "to": "zhou-shizong",
+      "type": "father",
+      "note": "世宗本姓柴，为守礼之子。",
+      "sources": [
+        {
+          "work": "新五代史",
+          "chapter": "卷十二·周本纪第十二",
+          "quote": "后兄守礼子荣，幼从姑长太祖家，以谨厚见爱，太祖遂以为子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "guo-wei",
+      "to": "zhou-shizong",
+      "type": "adopted",
+      "note": "太祖以兄守礼子荣为子。",
+      "sources": [
+        {
+          "work": "新五代史",
+          "chapter": "卷十二·周本纪第十二",
+          "quote": "后兄守礼子荣，幼从姑长太祖家，以谨厚见爱，太祖遂以为子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "guo-wei",
+      "to": "zhou-shizong",
+      "type": "succeeded",
+      "note": "太祖崩，遗制晋王荣于柩前即皇帝位。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百十三·周书·太祖纪四",
+          "quote": "宣遗制：“晋王荣可于柩前即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7113",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhou-shizong",
+      "to": "chai-zongxun",
+      "type": "father",
+      "note": "恭帝为世宗之子。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百二十·周书·恭帝纪",
+          "quote": "恭帝，讳宗训，世宗子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhou-shizong",
+      "to": "chai-zongxun",
+      "type": "succeeded",
+      "note": "显德六年六月世宗崩，梁王于柩前即皇帝位。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百二十·周书·恭帝纪",
+          "quote": "甲午，内出遗制，命帝柩前即皇帝位。是日，群臣奉帝即位而退。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
 }

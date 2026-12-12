@@ -1,0 +1,25 @@
+{
+  "id": "later-qin",
+  "name": "秦",
+  "full_name": "后秦",
+  "sort": 26,
+  "start_year": 384,
+  "end_year": 417,
+  "status": "active",
+  "render": true,
+  "color": "#6a7a8a",
+  "capital_ids": ["changan-houqin"],
+  "person_ids": ["yao-chang"],
+  "description": "姚苌称万年秦王，后杀苻坚，称帝长安；417 年为东晋所灭。",
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百十六·载记第十六·姚苌",
+      "quote": "以太元十一年苌僭即皇帝位于长安，大赦，改元曰建初，国号大秦，改长安曰常安。立妻虵氏为皇后，子兴为皇太子，置百官。自谓以火德承苻氏木行，服色如汉氏承周故事。徙安定五千馀户于长安。以弟征虏绪为司隶校尉，镇长安。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

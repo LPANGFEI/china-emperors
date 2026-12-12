@@ -1,0 +1,19 @@
+{
+  "id": "jianxing-chenghan",
+  "name": "建兴",
+  "regime_id": "cheng-han",
+  "ruler_ids": ["li-xiong"],
+  "start": {
+    "year_ce": 304,
+    "month": null,
+    "day": null,
+    "display": "建兴元年（公元 304 年）"
+  },
+  "end": {
+    "year_ce": 305,
+    "month": null,
+    "day": null,
+    "display": "建兴末年（公元 305 年）"
+  },
+  "note": "李雄称成都王后建元建兴；与西晋愍帝建兴同号。"
+}

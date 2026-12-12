@@ -1,0 +1,19 @@
+{
+  "id": "zhenming-houliang",
+  "name": "贞明",
+  "regime_id": "later-liang",
+  "ruler_ids": ["zhu-youzhen"],
+  "start": {
+    "year_ce": 915,
+    "month": null,
+    "day": null,
+    "display": "贞明元年（公元 915 年）"
+  },
+  "end": {
+    "year_ce": 921,
+    "month": null,
+    "day": null,
+    "display": "贞明七年（公元 921 年）"
+  },
+  "note": "乾化五年（915）末改元贞明；贞明七年（921）五月，以龙德代贞明。"
+}

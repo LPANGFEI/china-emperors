@@ -1,0 +1,58 @@
+{
+  "id": "lihao-mengxun",
+  "regime_id": "western-liang",
+  "title": "弥安败沮渠蒙逊",
+  "type": "battle",
+  "date": {
+    "year_ce": 406,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "义熙二年（公元 406 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "li-hao",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "沮渠蒙逊来侵，掠三千馀户；李暠率骑追至弥安，大败之，尽收所掠之户。",
+  "claims": [
+    {
+      "claim_text": "沮渠蒙逊来侵，掠三千馀户；李暠率骑追至弥安，大败之，尽收所掠之户。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷八十七·凉武昭王李玄盛传",
+          "quote": "玄盛大怒，率骑追之，及于弥安，大败之，尽收所掠之户。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷八十七·凉武昭王李玄盛传",
+      "quote": "玄盛大怒，率骑追之，及于弥安，大败之，尽收所掠之户。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《晋书》未系年；《读史方舆纪要》系于义熙二年（406）。"]
+}

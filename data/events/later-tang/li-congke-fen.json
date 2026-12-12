@@ -1,0 +1,73 @@
+{
+  "id": "li-congke-fen",
+  "regime_id": "later-tang",
+  "title": "元武楼自燔",
+  "type": "other",
+  "date": {
+    "year_ce": 936,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qingtai-houtang",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "清泰三年闰十一月（公元 936 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-houtang"],
+  "parties": {
+    "primary_party": "li-congke",
+    "participants": []
+  },
+  "summary": "辛巳辰时，末帝举族与皇太后曹氏自燔于元武楼；晋高祖入洛，得其烬骨于火中，来年三月诏葬于徽陵之封中，在位二年，年五十二。",
+  "claims": [
+    {
+      "claim_text": "辛巳辰时，末帝举族与皇太后曹氏自燔于元武楼；晋高祖入洛，得其烬骨于火中，来年三月诏葬于徽陵之封中，在位二年，年五十二。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十八·唐书·末帝纪三",
+          "quote": "辛巳辰时，帝举族与皇太后曹氏自燔于元武楼。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B748",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十八·唐书·末帝纪三",
+          "quote": "帝在位共二年，年五十二。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B748",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷四十八·唐书·末帝纪三",
+      "quote": "辛巳辰时，帝举族与皇太后曹氏自燔于元武楼。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B748",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷四十八·唐书·末帝纪三",
+      "quote": "帝在位共二年，年五十二。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B748",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

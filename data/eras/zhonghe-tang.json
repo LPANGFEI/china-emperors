@@ -1,0 +1,19 @@
+{
+  "id": "zhonghe-tang",
+  "name": "中和",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-xizong"],
+  "start": {
+    "year_ce": 881,
+    "month": null,
+    "day": null,
+    "display": "中和元年（公元 881 年）"
+  },
+  "end": {
+    "year_ce": 885,
+    "month": null,
+    "day": null,
+    "display": "中和五年（公元 885 年）"
+  },
+  "note": "广明二年七月改元；中和五年三月改元光启。"
+}

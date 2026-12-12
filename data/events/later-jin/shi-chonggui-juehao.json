@@ -1,0 +1,76 @@
+{
+  "id": "shi-chonggui-juehao",
+  "regime_id": "later-jin",
+  "title": "绝契丹和好",
+  "type": "other",
+  "date": {
+    "year_ce": 942,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "tianfu-houjin",
+    "era_year": 7,
+    "ganzhi": null,
+    "display": "天福七年（公元 942 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "shi-chonggui",
+    "participants": []
+  },
+  "summary": "出帝即位后，景延广答契丹使云「为邻为孙则可，奉表称臣则不可」，乔荣还具奏，辽主始有南伐之意；桑维翰数谏不从而罢政事。",
+  "claims": [
+    {
+      "claim_text": "出帝即位后，景延广答契丹使云「为邻为孙则可，奉表称臣则不可」，乔荣还具奏，辽主始有南伐之意；桑维翰数谏不从而罢政事。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷四·本纪第四·太宗下",
+          "quote": "荣还，具奏之，上始有南伐之意。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "辽史",
+          "chapter": "卷四·本纪第四·太宗下",
+          "quote": "初，重贵绝和好，维翰数谏止之，不从",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷四·本纪第四·太宗下",
+      "quote": "荣还，具奏之，上始有南伐之意。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "辽史",
+      "chapter": "卷四·本纪第四·太宗下",
+      "quote": "初，重贵绝和好，维翰数谏止之，不从",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "《辽史·太宗纪》系于会同五年（=后晋天福七年，942）；薛史《少帝纪》此段残阙，故本条以辽纪为主证。",
+    "桑维翰罢相与「绝和好」之先后，薛史本文不具，故不系月。"
+  ]
+}

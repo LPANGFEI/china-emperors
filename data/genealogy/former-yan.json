@@ -1,0 +1,52 @@
+{
+  "id": "former-yan",
+  "regime_id": "former-yan",
+  "title": "前燕",
+  "note": "列慕容皝、慕容垂父子；慕容垂另建后燕，见后燕世系。",
+  "nodes": [
+    {
+      "id": "murong-huang",
+      "name": "慕容皝",
+      "title": "前燕文明帝",
+      "person_id": "murong-huang",
+      "reign_start": 337,
+      "reign_end": 348,
+      "note": "慕容廆第三子。"
+    },
+    {
+      "id": "murong-chui",
+      "name": "慕容垂",
+      "title": "后燕成武帝",
+      "person_id": "murong-chui",
+      "reign_start": 384,
+      "reign_end": 396,
+      "note": "慕容皝第五子，另见后燕世系。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "murong-huang",
+      "to": "murong-chui",
+      "type": "father",
+      "note": "父子。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百九·载记第九·慕容皝",
+          "quote": "慕容皝，字元真，廆第三子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7109",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十三·载记第二十三·慕容垂",
+          "quote": "慕容垂，字道明，皝之第五子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

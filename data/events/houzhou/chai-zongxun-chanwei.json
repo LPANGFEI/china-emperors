@@ -1,0 +1,57 @@
+{
+  "id": "chai-zongxun-chanwei",
+  "regime_id": "houzhou",
+  "title": "禅位于宋",
+  "type": "other",
+  "date": {
+    "year_ce": 960,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xiande",
+    "era_year": 7,
+    "ganzhi": null,
+    "display": "显德七年正月（公元 960 年）"
+  },
+  "end_date": null,
+  "location_ids": ["dongjing-houzhou"],
+  "parties": {
+    "primary_party": "chai-zongxun",
+    "participants": []
+  },
+  "summary": "赵匡胤诣崇元殿受命，宋受周禅；制封周帝为郑王以奉周祀，正朔服色一如旧制，尊皇太后为周太后。",
+  "claims": [
+    {
+      "claim_text": "赵匡胤诣崇元殿受命，宋受周禅；制封周帝为郑王以奉周祀，正朔服色一如旧制，尊皇太后为周太后。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百二十·周书·恭帝纪",
+          "quote": "制封周帝为郑王，以奉周祀，正朔服色一如旧制，奉皇太后为周太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百二十·周书·恭帝纪",
+      "quote": "制封周帝为郑王，以奉周祀，正朔服色一如旧制，奉皇太后为周太后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

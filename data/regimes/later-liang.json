@@ -1,0 +1,33 @@
+{
+  "id": "later-liang",
+  "name": "梁",
+  "full_name": "后梁",
+  "sort": 42,
+  "start_year": 907,
+  "end_year": 923,
+  "status": "active",
+  "render": true,
+  "color": "#8a5a44",
+  "capital_ids": ["dongjing-houzhou"],
+  "person_ids": ["zhu-wen", "zhu-yougui", "zhu-youzhen"],
+  "description": "朱温受唐禅称帝，国号大梁，都开封；923 年为后唐所灭。",
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷三·梁书·太祖纪三",
+      "quote": "戊辰，即位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷三·梁书·太祖纪三",
+      "quote": "可改唐天祐四年为开平元年，国号大梁。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

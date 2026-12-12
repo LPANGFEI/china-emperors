@@ -1,0 +1,58 @@
+{
+  "id": "lixiong-fan",
+  "regime_id": "cheng-han",
+  "title": "拜范长生为丞相",
+  "type": "other",
+  "date": {
+    "year_ce": 304,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永兴元年（公元 304 年）"
+  },
+  "end_date": null,
+  "location_ids": ["chengdu-chenghan"],
+  "parties": {
+    "primary_party": "li-xiong",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "范长生自西山诣成都，李雄迎于门，拜为丞相，尊曰范贤。",
+  "claims": [
+    {
+      "claim_text": "范长生自西山诣成都，李雄迎于门，拜为丞相，尊曰范贤。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十一·载记第二十一·李雄",
+          "quote": "范长生自西山乘素舆诣成都，雄迎之于门，执版延坐，拜丞相，尊曰范贤。长生劝雄称尊号，雄于是僭即帝位，赦其境内，改年曰太武。追尊父特曰景帝，庙号始祖，母罗氏为太后。加范长生为天地太师，封西山侯，复其部曲不豫军征，租税一入其家。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7121",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百二十一·载记第二十一·李雄",
+      "quote": "范长生自西山乘素舆诣成都，雄迎之于门，执版延坐，拜丞相，尊曰范贤。长生劝雄称尊号，雄于是僭即帝位，赦其境内，改年曰太武。追尊父特曰景帝，庙号始祖，母罗氏为太后。加范长生为天地太师，封西山侯，复其部曲不豫军征，租税一入其家。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7121",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

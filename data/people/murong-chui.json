@@ -1,0 +1,226 @@
+{
+  "aliases": ["慕容霸", "慕容𡙇", "后燕成武帝"],
+  "names": {
+    "family": "慕容",
+    "given": "垂",
+    "style": "道明"
+  },
+  "temple_name": "世祖",
+  "posthumous_name": {
+    "full": "成武皇帝",
+    "short": "成武"
+  },
+  "regnal_names": ["燕元", "建兴"],
+  "honorific": null,
+  "tomb_name": "宣平陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "later-yan",
+      "title_type": "king",
+      "title": "燕王",
+      "start": 384,
+      "end": 386,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["yanyuan-houyan"],
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十三·载记第二十三·慕容垂",
+          "quote": "垂引兵至荥阳，乙太元八年自称大将军、大都督、燕王，承制行事，建元曰燕元。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "regime_id": "later-yan",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 386,
+      "end": 396,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["jianxing-houyan"],
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷九十五·列传第八十三",
+          "quote": "垂定都中山。登国元年，垂僭称大位，号年为建兴。建宗庙社稷于中山，尽有幽、冀、平州之地。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B795",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "murong-huang",
+      "person_name": "慕容皝",
+      "note": "慕容垂为慕容皝第五子。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十三·载记第二十三·慕容垂",
+          "quote": "慕容垂，字道明，皝之第五子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "慕容宝",
+      "note": "慕容宝为慕容垂第四子，参合陂之败主帅。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十三·载记第二十三·慕容垂",
+          "quote": "遣其太子宝及农与慕容麟等率众八万伐魏，慕容德、慕容绍以步骑一万八千为宝后继。魏闻宝将至，徙往河西。宝进师临河，惧不敢济。还次参合，忽有大风黑气，状若堤防，或高或下，临覆军上。沙门支昙猛言于宝曰：“风气暴迅，魏军将至之候，宜遣兵御之。”宝笑而不纳。昙猛固以为言，乃遣麟率骑三万为后殿，以御非常。麟以昙猛言为虚，纵骑游猎。俄而黄雾四塞，日月晦冥，是夜魏师大至，三军奔溃，宝与德等数千骑奔免，士众还者十一二",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["称燕王年，《晋书》作太元八年，通鉴系太元九年（384）。"],
+  "id": "murong-chui",
+  "name": "慕容垂",
+  "name_en": "Murong Chui",
+  "sort_name": "慕容垂",
+  "regime_id": "later-yan",
+  "birth": {
+    "date": {
+      "year_ce": 326,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 326 年（据卒年七十一逆推）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百二十三·载记第二十三·慕容垂",
+        "quote": "垂至上谷之沮阳，以太元二十一年死，时年七十一，凡在位十三年。遗令曰：“方今祸难尚殷，丧礼一从简易，朝终夕殡，事讫成服，三日之后，释服从政。强寇伺隙，秘勿发丧，至京然后举哀行服。”宝等遵行之。伪谥成武皇帝，庙号世祖，墓曰宣平陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 396,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "太元二十一年（公元 396 年）"
+    },
+    "place_id": "juyang-houyan",
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百二十三·载记第二十三·慕容垂",
+        "quote": "垂至上谷之沮阳，以太元二十一年死，时年七十一，凡在位十三年。遗令曰：“方今祸难尚殷，丧礼一从简易，朝终夕殡，事讫成服，三日之后，释服从政。强寇伺隙，秘勿发丧，至京然后举哀行服。”宝等遵行之。伪谥成武皇帝，庙号世祖，墓曰宣平陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "xuanpingling-houyan",
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百二十三·载记第二十三·慕容垂",
+        "quote": "垂至上谷之沮阳，以太元二十一年死，时年七十一，凡在位十三年。遗令曰：“方今祸难尚殷，丧礼一从简易，朝终夕殡，事讫成服，三日之后，释服从政。强寇伺隙，秘勿发丧，至京然后举哀行服。”宝等遵行之。伪谥成武皇帝，庙号世祖，墓曰宣平陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "慕容皝第五子，字道明；初名霸，后改名垂。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十三·载记第二十三·慕容垂",
+          "quote": "慕容垂，字道明，皝之第五子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "枋头败桓温，惧祸奔苻坚；淝水后复燕称王，定都中山称帝；参合陂败后惭愤发病而卒。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十三·载记第二十三·慕容垂",
+          "quote": "及败桓温于枋头，威名大振。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十三·载记第二十三·慕容垂",
+          "quote": "遣其太子宝及农与慕容麟等率众八万伐魏，慕容德、慕容绍以步骑一万八千为宝后继。魏闻宝将至，徙往河西。宝进师临河，惧不敢济。还次参合，忽有大风黑气，状若堤防，或高或下，临覆军上。沙门支昙猛言于宝曰：“风气暴迅，魏军将至之候，宜遣兵御之。”宝笑而不纳。昙猛固以为言，乃遣麟率骑三万为后殿，以御非常。麟以昙猛言为虚，纵骑游猎。俄而黄雾四塞，日月晦冥，是夜魏师大至，三军奔溃，宝与德等数千骑奔免，士众还者十一二",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十三·载记第二十三·慕容垂",
+          "quote": "垂至上谷之沮阳，以太元二十一年死，时年七十一，凡在位十三年。遗令曰：“方今祸难尚殷，丧礼一从简易，朝终夕殡，事讫成服，三日之后，释服从政。强寇伺隙，秘勿发丧，至京然后举哀行服。”宝等遵行之。伪谥成武皇帝，庙号世祖，墓曰宣平陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "murong-chui-fangtou",
+    "murong-chui-benqin",
+    "murong-chui-yanwang",
+    "murong-chui-chengdi",
+    "murong-chui-canhe",
+    "murong-chui-si"
+  ],
+  "image_note": "无同时代画像传世；后世慕容垂像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》《魏书》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

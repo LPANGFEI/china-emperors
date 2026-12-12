@@ -1,0 +1,57 @@
+{
+  "id": "zhaozong-jiwei",
+  "regime_id": "tang",
+  "title": "柩前即位",
+  "type": "other",
+  "date": {
+    "year_ce": 888,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "wende-tang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "文德元年三月（公元 888 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-zhaozong",
+    "participants": []
+  },
+  "summary": "文德元年三月，僖宗遗诏立寿王李晔为皇太弟；八日柩前即位，时年二十二。",
+  "claims": [
+    {
+      "claim_text": "文德元年三月，僖宗遗诏立寿王李晔为皇太弟；八日柩前即位，时年二十二。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷二十上·昭宗本纪",
+          "quote": "三月六日，宣遗诏立为皇太弟。八日，柩前即位，时年二十二。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷二十上·昭宗本纪",
+      "quote": "三月六日，宣遗诏立为皇太弟。八日，柩前即位，时年二十二。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

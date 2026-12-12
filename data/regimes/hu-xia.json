@@ -1,0 +1,25 @@
+{
+  "id": "hu-xia",
+  "name": "夏",
+  "full_name": "胡夏",
+  "sort": 30,
+  "start_year": 407,
+  "end_year": 431,
+  "status": "active",
+  "render": true,
+  "color": "#7a6a5a",
+  "capital_ids": ["tongwan-northern-wei"],
+  "person_ids": ["helian-bobo"],
+  "description": "赫连勃勃建夏，都统万；431 年为吐谷浑所灭。",
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百三十·载记第三十·赫连勃勃",
+      "quote": "义熙三年，僭称天王、大单于，赦其境内，建元曰龙升，署置百官。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7130",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

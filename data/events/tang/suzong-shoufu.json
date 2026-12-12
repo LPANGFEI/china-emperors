@@ -1,0 +1,73 @@
+{
+  "id": "suzong-shoufu",
+  "regime_id": "tang",
+  "title": "收复两京",
+  "type": "battle",
+  "date": {
+    "year_ce": 757,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "zhide-tang",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "至德二载九月至十月（公元 757 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang", "luoyang-tang"],
+  "parties": {
+    "primary_party": "tang-suzong",
+    "participants": []
+  },
+  "summary": "至德二载，广平王李俶统郭子仪等与回纥兵收复西京长安，随后收复东京洛阳。",
+  "claims": [
+    {
+      "claim_text": "至德二载，广平王李俶统郭子仪等与回纥兵收复西京长安，随后收复东京洛阳。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十·肃宗本纪",
+          "quote": "癸卯，广平王收西京。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十·肃宗本纪",
+          "quote": "壬戌，广平王入东京",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十·肃宗本纪",
+      "quote": "癸卯，广平王收西京。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十·肃宗本纪",
+      "quote": "壬戌，广平王入东京",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《旧唐书》系收复西京于九月癸卯，入东京于十月壬戌。"]
+}

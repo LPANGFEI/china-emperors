@@ -1,0 +1,57 @@
+{
+  "id": "ye-luruan-jiwei",
+  "regime_id": "liao",
+  "title": "镇阳即位",
+  "type": "other",
+  "date": {
+    "year_ce": 947,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "datong-liao",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "大同元年四月（公元 947 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "ye-luruan",
+    "participants": []
+  },
+  "summary": "太宗崩于栾城，梓宫次镇阳，永康王阮即皇帝位于柩前。",
+  "claims": [
+    {
+      "claim_text": "太宗崩于栾城，梓宫次镇阳，永康王阮即皇帝位于柩前。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷五·本纪第五·世宗",
+          "quote": "戊寅，梓宫次镇阳，即皇帝位于柩前。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷五·本纪第五·世宗",
+      "quote": "戊寅，梓宫次镇阳，即皇帝位于柩前。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

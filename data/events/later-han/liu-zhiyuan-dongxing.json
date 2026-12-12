@@ -1,0 +1,57 @@
+{
+  "id": "liu-zhiyuan-dongxing",
+  "regime_id": "later-han",
+  "title": "自河东幸东京",
+  "type": "tour",
+  "date": {
+    "year_ce": 947,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tianfu-houhan",
+    "era_year": 12,
+    "ganzhi": null,
+    "display": "天福十二年五月（公元 947 年）"
+  },
+  "end_date": null,
+  "location_ids": ["taiyuan-wudai", "dongjing-houzhou"],
+  "parties": {
+    "primary_party": "liu-zhiyuan",
+    "participants": []
+  },
+  "summary": "天福十二年五月，刘知远发河东，取阴地关路南幸东京。",
+  "claims": [
+    {
+      "claim_text": "天福十二年五月，刘知远发河东，取阴地关路南幸东京。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百·汉书·高祖纪下",
+          "quote": "丙申，帝发河东，取阴地关路幸东京。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7100",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百·汉书·高祖纪下",
+      "quote": "丙申，帝发河东，取阴地关路幸东京。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7100",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

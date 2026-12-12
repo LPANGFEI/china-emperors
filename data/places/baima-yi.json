@@ -1,0 +1,30 @@
+{
+  "id": "baima-yi",
+  "name": "白马驿",
+  "aliases": [],
+  "modern_name": "河南省安阳市滑县",
+  "modern_coords": {
+    "lat": 35.58,
+    "lng": 114.52
+  },
+  "coords": {
+    "lat": 35.58,
+    "lng": 114.52
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷二十下·哀帝本纪",
+      "quote": "时枢等七人已至滑州，皆并命于白马驿，全忠令投尸于河。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "天祐二年，朱全忠杀裴枢等七人于白马驿，投尸于河。"
+}

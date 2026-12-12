@@ -1,0 +1,57 @@
+{
+  "id": "shi-jingtang-qianbian",
+  "regime_id": "later-jin",
+  "title": "东巡汴州",
+  "type": "tour",
+  "date": {
+    "year_ce": 937,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tianfu-houjin",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "天福二年四月（公元 937 年）"
+  },
+  "end_date": null,
+  "location_ids": ["dongjing-houzhou"],
+  "parties": {
+    "primary_party": "shi-jingtang",
+    "participants": []
+  },
+  "summary": "天福二年四月，石敬瑭车驾入汴州，后晋政治中心东移开封。",
+  "claims": [
+    {
+      "claim_text": "天福二年四月，石敬瑭车驾入汴州，后晋政治中心东移开封。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷七十六·晋书·高祖纪二",
+          "quote": "甲申，驾入汴州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B776",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷七十六·晋书·高祖纪二",
+      "quote": "甲申，驾入汴州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B776",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

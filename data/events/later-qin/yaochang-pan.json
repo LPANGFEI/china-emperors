@@ -1,0 +1,58 @@
+{
+  "id": "yaochang-pan",
+  "regime_id": "later-qin",
+  "title": "叛苻坚，攻长安",
+  "type": "coup",
+  "date": {
+    "year_ce": 384,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太元九年（公元 384 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "yao-chang",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "姚苌叛于北地，与慕容冲连和，合攻长安。",
+  "claims": [
+    {
+      "claim_text": "姚苌叛于北地，与慕容冲连和，合攻长安。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷九十五·列传第八十三",
+          "quote": "姚苌叛于北地，与冲连和，合攻长安。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B795",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷九十五·列传第八十三",
+      "quote": "姚苌叛于北地，与冲连和，合攻长安。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B795",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

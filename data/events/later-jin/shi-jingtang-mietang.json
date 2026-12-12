@@ -1,0 +1,57 @@
+{
+  "id": "shi-jingtang-mietang",
+  "regime_id": "later-jin",
+  "title": "入洛阳，后唐亡",
+  "type": "battle",
+  "date": {
+    "year_ce": 936,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tianfu-houjin",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "天福元年闰十一月（公元 936 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-houtang"],
+  "parties": {
+    "primary_party": "shi-jingtang",
+    "participants": []
+  },
+  "summary": "天福元年十一月，后唐末帝登元武楼自焚，石敬瑭车驾入洛，后唐亡。",
+  "claims": [
+    {
+      "claim_text": "天福元年十一月，后唐末帝登元武楼自焚，石敬瑭车驾入洛，后唐亡。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷七十六·晋书·高祖纪二",
+          "quote": "辛巳，唐末帝聚其族，与亲将宋审虔等登元武楼，纵火自焚而死。至晚，车驾入洛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B776",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷七十六·晋书·高祖纪二",
+      "quote": "辛巳，唐末帝聚其族，与亲将宋审虔等登元武楼，纵火自焚而死。至晚，车驾入洛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B776",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《旧五代史》卷七十六系唐末帝自焚于闰十一月，本条月份仍记 11，闰月见于 display。"]
+}

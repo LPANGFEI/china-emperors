@@ -1,0 +1,30 @@
+{
+  "id": "ruiling-houhan",
+  "name": "睿陵",
+  "aliases": [],
+  "modern_name": "河南省许昌市禹州市",
+  "modern_coords": {
+    "lat": 34.16,
+    "lng": 113.47
+  },
+  "coords": {
+    "lat": 34.16,
+    "lng": 113.47
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "五代",
+  "regime_ids": ["later-han"],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百·汉书·高祖纪下",
+      "quote": "十一月壬申，葬于睿陵",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7100",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "后汉高祖刘知远陵。"
+}

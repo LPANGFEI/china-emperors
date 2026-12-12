@@ -1,0 +1,19 @@
+{
+  "id": "dali-tang",
+  "name": "大历",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-daizong"],
+  "start": {
+    "year_ce": 766,
+    "month": null,
+    "day": null,
+    "display": "大历元年（公元 766 年）"
+  },
+  "end": {
+    "year_ce": 779,
+    "month": null,
+    "day": null,
+    "display": "大历十四年（公元 779 年）"
+  },
+  "note": "永泰二年十一月改元；德宗即位后沿用至建中元年（780）。"
+}

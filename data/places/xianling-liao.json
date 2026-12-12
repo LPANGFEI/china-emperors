@@ -1,0 +1,30 @@
+{
+  "id": "xianling-liao",
+  "name": "显陵（辽）",
+  "aliases": [],
+  "modern_name": "辽宁省锦州市义县",
+  "modern_coords": {
+    "lat": 41.54,
+    "lng": 121.84
+  },
+  "coords": {
+    "lat": 41.54,
+    "lng": 121.84
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "五代",
+  "regime_ids": ["liao"],
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷五·本纪第五·世宗",
+      "quote": "葬于显州西山，陵曰显陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "辽世宗陵，葬显州西山；与后晋高祖显陵同名异地。"
+}

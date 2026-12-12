@@ -1,0 +1,30 @@
+{
+  "id": "yuanling-houqin",
+  "name": "原陵",
+  "aliases": [],
+  "modern_name": "陕西省西安市一带（具体地望待考）",
+  "modern_coords": {
+    "lat": 34.27,
+    "lng": 108.95
+  },
+  "coords": {
+    "lat": 34.27,
+    "lng": 108.95
+  },
+  "precision": "unknown",
+  "kind": "tomb",
+  "period": "后秦",
+  "regime_ids": ["later-qin"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百十六·载记第十六·姚苌",
+      "quote": "以太元十八年死，时年六十四，在位八年。伪谥武昭皇帝，庙号太祖，墓称原陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "姚苌陵。"
+}

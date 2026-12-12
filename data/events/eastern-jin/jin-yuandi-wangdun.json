@@ -1,0 +1,58 @@
+{
+  "id": "jin-yuandi-wangdun",
+  "regime_id": "eastern-jin",
+  "title": "王敦举兵武昌",
+  "type": "coup",
+  "date": {
+    "year_ce": 322,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永昌元年（公元 322 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "jin-yuandi",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "永昌元年正月，王敦举兵于武昌，以诛刘隗为名，沈充帅众响应。",
+  "claims": [
+    {
+      "claim_text": "永昌元年正月，王敦举兵于武昌，以诛刘隗为名，沈充帅众响应。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷六·元帝纪",
+          "quote": "永昌元年正月乙卯，大赦，改元。戊辰，大将军王敦举兵于武昌，以诛刘隗为名，龙骧将军沈充帅众应之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷六·元帝纪",
+      "quote": "永昌元年正月乙卯，大赦，改元。戊辰，大将军王敦举兵于武昌，以诛刘隗为名，龙骧将军沈充帅众应之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》帝纪为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["王敦举兵于武昌，指向建康；武昌未单立地点。"]
+}

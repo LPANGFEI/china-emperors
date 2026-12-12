@@ -1,0 +1,19 @@
+{
+  "id": "guanghua-tang",
+  "name": "光化",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-zhaozong"],
+  "start": {
+    "year_ce": 898,
+    "month": null,
+    "day": null,
+    "display": "光化元年（公元 898 年）"
+  },
+  "end": {
+    "year_ce": 901,
+    "month": null,
+    "day": null,
+    "display": "光化四年（公元 901 年）"
+  },
+  "note": "乾宁五年八月改元；光化四年四月改元天复。"
+}

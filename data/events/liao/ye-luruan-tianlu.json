@@ -1,0 +1,57 @@
+{
+  "id": "ye-luruan-tianlu",
+  "regime_id": "liao",
+  "title": "改元天禄，上尊号天授皇帝",
+  "type": "other",
+  "date": {
+    "year_ce": 947,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tianlu-liao",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "天禄元年（公元 947 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "ye-luruan",
+    "participants": []
+  },
+  "summary": "行柴册礼，群臣上尊号曰天授皇帝，大赦，改大同元年为天禄元年，追谥皇考突欲曰让国皇帝。",
+  "claims": [
+    {
+      "claim_text": "行柴册礼，群臣上尊号曰天授皇帝，大赦，改大同元年为天禄元年，追谥皇考突欲曰让国皇帝。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷五·本纪第五·世宗",
+          "quote": "丁卯，行柴册礼，群臣上尊号曰天授皇帝。大赦，改大同元年为天禄元年。追谥皇考曰让国皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷五·本纪第五·世宗",
+      "quote": "丁卯，行柴册礼，群臣上尊号曰天授皇帝。大赦，改大同元年为天禄元年。追谥皇考曰让国皇帝。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

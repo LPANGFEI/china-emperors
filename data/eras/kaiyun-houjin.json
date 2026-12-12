@@ -1,0 +1,19 @@
+{
+  "id": "kaiyun-houjin",
+  "name": "开运",
+  "regime_id": "later-jin",
+  "ruler_ids": ["shi-chonggui"],
+  "start": {
+    "year_ce": 944,
+    "month": null,
+    "day": null,
+    "display": "开运元年（公元 944 年）"
+  },
+  "end": {
+    "year_ce": 946,
+    "month": null,
+    "day": null,
+    "display": "开运三年（公元 946 年）"
+  },
+  "note": "天福九年（944）七月改元开运；开运三年（946）十二月契丹入汴，少帝北迁，后晋亡；次年刘知远改称天福十二年。"
+}

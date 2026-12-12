@@ -1,0 +1,30 @@
+{
+  "id": "caizhou-tang",
+  "name": "蔡州",
+  "aliases": [],
+  "modern_name": "河南省驻马店市汝南县",
+  "modern_coords": {
+    "lat": 33,
+    "lng": 114.36
+  },
+  "coords": {
+    "lat": 33,
+    "lng": 114.36
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十五·宪宗本纪下",
+      "quote": "己卯、随、唐节度使李愬率师入蔡州，执吴元济以献，淮西平。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B715",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "李愬入蔡州，擒吴元济，淮西平。"
+}

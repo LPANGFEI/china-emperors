@@ -1,0 +1,19 @@
+{
+  "id": "changqing-tang",
+  "name": "长庆",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-muzong"],
+  "start": {
+    "year_ce": 821,
+    "month": null,
+    "day": null,
+    "display": "长庆元年（公元 821 年）"
+  },
+  "end": {
+    "year_ce": 824,
+    "month": null,
+    "day": null,
+    "display": "长庆四年（公元 824 年）"
+  },
+  "note": "元和十六年正月改元；敬宗即位后沿用至宝历元年（825）。"
+}

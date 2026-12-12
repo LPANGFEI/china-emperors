@@ -1,0 +1,58 @@
+{
+  "id": "murong-chui-benqin",
+  "regime_id": "later-yan",
+  "title": "惧祸奔苻坚",
+  "type": "other",
+  "date": {
+    "year_ce": 369,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太和四年（公元 369 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "murong-chui",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "慕容评忌慕容垂威名，谋诛之；垂惧祸，与世子慕容全奔于苻坚。",
+  "claims": [
+    {
+      "claim_text": "慕容评忌慕容垂威名，谋诛之；垂惧祸，与世子慕容全奔于苻坚。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十三·载记第二十三·慕容垂",
+          "quote": "垂惧祸及己，与世子全奔于苻坚。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百二十三·载记第二十三·慕容垂",
+      "quote": "垂惧祸及己，与世子全奔于苻坚。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

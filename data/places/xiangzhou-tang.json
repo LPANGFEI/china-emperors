@@ -1,0 +1,30 @@
+{
+  "id": "xiangzhou-tang",
+  "name": "相州",
+  "aliases": [],
+  "modern_name": "河南省安阳市",
+  "modern_coords": {
+    "lat": 36.1,
+    "lng": 114.35
+  },
+  "coords": {
+    "lat": 36.1,
+    "lng": 114.35
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十·肃宗本纪",
+      "quote": "壬申，相州行营郭子仪等与贼史思明战，王师不利，九节度兵溃",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "乾元二年九节度之师围安庆绪于相州，为史思明所败。"
+}

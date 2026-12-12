@@ -1,0 +1,19 @@
+{
+  "id": "baique-houqin",
+  "name": "白雀",
+  "regime_id": "later-qin",
+  "ruler_ids": ["yao-chang"],
+  "start": {
+    "year_ce": 384,
+    "month": null,
+    "day": null,
+    "display": "白雀元年（公元 384 年）"
+  },
+  "end": {
+    "year_ce": 386,
+    "month": null,
+    "day": null,
+    "display": "白雀末年（公元 386 年）"
+  },
+  "note": "姚苌称万年秦王时年号。"
+}

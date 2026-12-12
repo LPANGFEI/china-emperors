@@ -1,0 +1,58 @@
+{
+  "id": "murong-huang-yuwen",
+  "regime_id": "former-yan",
+  "title": "破宇文部，开地千里",
+  "type": "battle",
+  "date": {
+    "year_ce": 344,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "约建元二年（公元 344 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "murong-huang",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "慕容皝亲伐宇文归，以慕容翰、慕容垂为前锋，斩涉奕于，宇文归远遁漠北，开地千馀里。",
+  "claims": [
+    {
+      "claim_text": "慕容皝亲伐宇文归，以慕容翰、慕容垂为前锋，斩涉奕于，宇文归远遁漠北，开地千馀里。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百九·载记第九·慕容皝",
+          "quote": "寻又率骑二万亲伐宇文归，以翰及垂为前锋。归使其骑将涉奕于尽众距翰，皝驰遣谓翰曰：“奕于雄悍，宜小避之，待虏势骄，然后取也。”翰曰：“归之精锐，尽在于此，今若克之，则归可不劳兵而灭。奕于徒有虚名，其实易与耳，不宜纵敌挫吾兵气。”于是前战，斩奕于，尽俘其众，归远遁漠北。皝开地千馀里",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7109",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百九·载记第九·慕容皝",
+      "quote": "寻又率骑二万亲伐宇文归，以翰及垂为前锋。归使其骑将涉奕于尽众距翰，皝驰遣谓翰曰：“奕于雄悍，宜小避之，待虏势骄，然后取也。”翰曰：“归之精锐，尽在于此，今若克之，则归可不劳兵而灭。奕于徒有虚名，其实易与耳，不宜纵敌挫吾兵气。”于是前战，斩奕于，尽俘其众，归远遁漠北。皝开地千馀里",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7109",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《晋书》未系年，据上下文推在迁都龙城后。"]
+}

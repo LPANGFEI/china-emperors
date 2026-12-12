@@ -1,0 +1,58 @@
+{
+  "id": "ranmin-qin",
+  "regime_id": "ran-wei",
+  "title": "魏昌被擒",
+  "type": "battle",
+  "date": {
+    "year_ce": 352,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永和八年（公元 352 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "ran-min",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "冉闵与慕容恪战于魏昌，众寡不敌，马死被擒，送于蓟，旋送龙城。",
+  "claims": [
+    {
+      "claim_text": "冉闵与慕容恪战于魏昌，众寡不敌，马死被擒，送于蓟，旋送龙城。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百七·载记第七·石季龙下",
+          "quote": "时慕容俊已克幽、蓟，略地至于冀州。闵帅骑距之，与慕容恪相遇于魏昌城。闵大将军董闰、车骑张温言于闵曰：“鲜卑乘胜气劲，不可当也，请避之以溢其气，然后济师以击之，可以捷也。”闵怒曰：“吾成师以出，将平幽州，斩慕容隽。今遇恪而避之，人将侮我矣。”乃与恪遇，十战皆败之。恪乃以铁锁连马，简善射鲜卑勇而无刚者五千，方阵而前。闵所乘赤马曰朱龙，日行千里，左杖双刃矛，右执钩戟，顺风击之，斩鲜卑三百馀级。俄而燕骑大至，围之数周。闵众寡不敌，跃马溃围东走，行二十馀里，马无故而死，为恪所擒，及董闰、张温等送之于蓟。俊立闵而问之曰：“汝奴仆下才，何自妄称天子？”闵曰：“天下大乱，尔曹夷狄，人面兽心，尚欲篡逆。我一时英雄，何为不可作帝王邪！”俊怒，鞭之三百，送于龙城，告廆、皝庙。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7107",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百七·载记第七·石季龙下",
+      "quote": "时慕容俊已克幽、蓟，略地至于冀州。闵帅骑距之，与慕容恪相遇于魏昌城。闵大将军董闰、车骑张温言于闵曰：“鲜卑乘胜气劲，不可当也，请避之以溢其气，然后济师以击之，可以捷也。”闵怒曰：“吾成师以出，将平幽州，斩慕容隽。今遇恪而避之，人将侮我矣。”乃与恪遇，十战皆败之。恪乃以铁锁连马，简善射鲜卑勇而无刚者五千，方阵而前。闵所乘赤马曰朱龙，日行千里，左杖双刃矛，右执钩戟，顺风击之，斩鲜卑三百馀级。俄而燕骑大至，围之数周。闵众寡不敌，跃马溃围东走，行二十馀里，马无故而死，为恪所擒，及董闰、张温等送之于蓟。俊立闵而问之曰：“汝奴仆下才，何自妄称天子？”闵曰：“天下大乱，尔曹夷狄，人面兽心，尚欲篡逆。我一时英雄，何为不可作帝王邪！”俊怒，鞭之三百，送于龙城，告廆、皝庙。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7107",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

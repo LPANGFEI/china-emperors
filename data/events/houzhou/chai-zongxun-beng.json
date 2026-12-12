@@ -1,0 +1,73 @@
+{
+  "id": "chai-zongxun-beng",
+  "regime_id": "houzhou",
+  "title": "崩于房陵，谥恭皇帝",
+  "type": "other",
+  "date": {
+    "year_ce": 973,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "宋开宝六年三月（公元 973 年）"
+  },
+  "end_date": null,
+  "location_ids": ["fangzhou-houzhou"],
+  "parties": {
+    "primary_party": "chai-zongxun",
+    "participants": []
+  },
+  "summary": "建隆三年周郑王出居房州；开宝六年春崩于房陵，宋太祖发哀辍朝，其年十月归葬于世宗庆陵之侧，谥曰恭皇帝，陵曰顺陵。",
+  "claims": [
+    {
+      "claim_text": "建隆三年周郑王出居房州；开宝六年春崩于房陵，宋太祖发哀辍朝，其年十月归葬于世宗庆陵之侧，谥曰恭皇帝，陵曰顺陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百二十·周书·恭帝纪",
+          "quote": "皇朝开宝六年春，崩于房陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百二十·周书·恭帝纪",
+          "quote": "诏有司定谥曰恭皇帝，陵曰顺陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百二十·周书·恭帝纪",
+      "quote": "皇朝开宝六年春，崩于房陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百二十·周书·恭帝纪",
+      "quote": "诏有司定谥曰恭皇帝，陵曰顺陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["开宝六年三月之系，据卷一百二十注引《续资治通鉴长编》「房州上言，周郑王殂」。"]
+}

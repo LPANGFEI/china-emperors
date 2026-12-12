@@ -1,0 +1,89 @@
+{
+  "id": "xizong-huangchao",
+  "regime_id": "tang",
+  "title": "黄巢入长安，僖宗幸蜀",
+  "type": "battle",
+  "date": {
+    "year_ce": 880,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "guangming-tang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "广明元年十二月（公元 880 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang", "chengdu-tang"],
+  "parties": {
+    "primary_party": "tang-xizong",
+    "participants": []
+  },
+  "summary": "广明元年十二月，黄巢入长安，僖宗自金光门出幸山南，后至成都；黄巢据大内，僭号大齐。",
+  "claims": [
+    {
+      "claim_text": "广明元年十二月，黄巢入长安，僖宗自金光门出幸山南，后至成都；黄巢据大内，僭号大齐。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九下·僖宗本纪",
+          "quote": "是日，上与诸王、妃、后数百骑，自子城由含光殿金光门出幸山南",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九下·僖宗本纪",
+          "quote": "壬辰，黄巢据大内，僭号大齐，称年号金统。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九下·僖宗本纪",
+          "quote": "车驾幸成都府",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十九下·僖宗本纪",
+      "quote": "是日，上与诸王、妃、后数百骑，自子城由含光殿金光门出幸山南",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十九下·僖宗本纪",
+      "quote": "壬辰，黄巢据大内，僭号大齐，称年号金统。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十九下·僖宗本纪",
+      "quote": "车驾幸成都府",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "zhuangling-tang",
+  "name": "庄陵",
+  "aliases": [],
+  "modern_name": "陕西省咸阳市三原县",
+  "modern_coords": {
+    "lat": 34.72,
+    "lng": 108.99
+  },
+  "coords": {
+    "lat": 34.72,
+    "lng": 108.99
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十七上·敬宗文宗本纪上",
+      "quote": "大和元年七月十三日葬于庄陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "敬宗陵。"
+}

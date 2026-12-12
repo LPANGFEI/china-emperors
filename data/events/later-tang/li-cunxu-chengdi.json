@@ -1,0 +1,73 @@
+{
+  "id": "li-cunxu-chengdi",
+  "regime_id": "later-tang",
+  "title": "称帝，改元同光",
+  "type": "other",
+  "date": {
+    "year_ce": 923,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tongguang-houtang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "同光元年四月（公元 923 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "li-cunxu",
+    "participants": []
+  },
+  "summary": "同光元年四月，李存勖于魏州升坛即皇帝位，改天祐二十年为同光元年。",
+  "claims": [
+    {
+      "claim_text": "同光元年四月，李存勖于魏州升坛即皇帝位，改天祐二十年为同光元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷二十九·唐书·庄宗纪三",
+          "quote": "帝升坛，祭告昊天上帝，遂即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B729",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷二十九·唐书·庄宗纪三",
+          "quote": "改天佑二十年为同光元年",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B729",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷二十九·唐书·庄宗纪三",
+      "quote": "帝升坛，祭告昊天上帝，遂即皇帝位",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B729",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷二十九·唐书·庄宗纪三",
+      "quote": "改天佑二十年为同光元年",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B729",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["魏州未单立地点。"]
+}

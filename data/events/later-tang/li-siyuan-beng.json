@@ -1,0 +1,92 @@
+{
+  "id": "li-siyuan-beng",
+  "regime_id": "later-tang",
+  "title": "崩于雍和殿，葬徽陵",
+  "type": "other",
+  "date": {
+    "year_ce": 933,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "changxing-houtang",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "长兴四年十一月（公元 933 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-houtang"],
+  "parties": {
+    "primary_party": "li-siyuan",
+    "participants": []
+  },
+  "summary": "长兴四年十一月，明宗崩于大内之雍和殿，寿六十七；十二月宋王从厚自邺都至，柩前即位；应顺元年闰四月二十七日葬于徽陵。",
+  "claims": [
+    {
+      "claim_text": "长兴四年十一月，明宗崩于大内之雍和殿，寿六十七；十二月宋王从厚自邺都至，柩前即位；应顺元年闰四月二十七日葬于徽陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十四·唐书·明宗纪十",
+          "quote": "戊戌，帝崩于大内之雍和殿，寿六十七。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B744",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十四·唐书·明宗纪十",
+          "quote": "明年四月，太常卿卢文纪上谥议曰圣智仁德钦孝皇帝，庙号明宗",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B744",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十四·唐书·明宗纪十",
+          "quote": "是月二十七日葬于徽陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B744",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷四十四·唐书·明宗纪十",
+      "quote": "戊戌，帝崩于大内之雍和殿，寿六十七。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B744",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷四十四·唐书·明宗纪十",
+      "quote": "明年四月，太常卿卢文纪上谥议曰圣智仁德钦孝皇帝，庙号明宗",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B744",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷四十四·唐书·明宗纪十",
+      "quote": "是月二十七日葬于徽陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B744",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "「明年四月」即应顺元年四月，是月二十七日葬于徽陵；卷四十五作闰月壬寅朔，故闰四月说亦通。",
+    "谥议初上「圣智仁德钦孝皇帝」，冯道请改为「圣德和武钦孝皇帝」。"
+  ]
+}

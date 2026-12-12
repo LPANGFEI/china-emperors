@@ -1,0 +1,19 @@
+{
+  "id": "tianfu-houjin",
+  "name": "天福",
+  "regime_id": "later-jin",
+  "ruler_ids": ["shi-jingtang", "shi-chonggui"],
+  "start": {
+    "year_ce": 936,
+    "month": null,
+    "day": null,
+    "display": "天福元年（公元 936 年）"
+  },
+  "end": {
+    "year_ce": 944,
+    "month": null,
+    "day": null,
+    "display": "天福九年（公元 944 年）"
+  },
+  "note": "石敬瑭称帝，改长兴七年为天福元年；高祖崩后出帝沿用，天福九年七月改元开运。"
+}

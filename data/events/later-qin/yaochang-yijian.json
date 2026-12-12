@@ -1,0 +1,74 @@
+{
+  "id": "yaochang-yijian",
+  "regime_id": "later-qin",
+  "title": "缢杀苻坚",
+  "type": "other",
+  "date": {
+    "year_ce": 385,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太元十年（公元 385 年）"
+  },
+  "end_date": null,
+  "location_ids": ["xinping-qianqin"],
+  "parties": {
+    "primary_party": "yao-chang",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "姚苌遣吴忠围苻坚于五将山，执坚送新平，缢于新平佛寺。",
+  "claims": [
+    {
+      "claim_text": "姚苌遣吴忠围苻坚于五将山，执坚送新平，缢于新平佛寺。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十六·载记第十六·姚苌",
+          "quote": "苌遣骁骑将军吴忠率骑围坚，苌如新平。俄而忠执坚，送之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷九十五·列传第八十三",
+          "quote": "姚苌乃缢坚于新平佛寺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B795",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百十六·载记第十六·姚苌",
+      "quote": "苌遣骁骑将军吴忠率骑围坚，苌如新平。俄而忠执坚，送之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "魏书",
+      "chapter": "卷九十五·列传第八十三",
+      "quote": "姚苌乃缢坚于新平佛寺。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B795",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《魏书》《晋书》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

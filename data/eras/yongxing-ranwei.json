@@ -1,0 +1,19 @@
+{
+  "id": "yongxing-ranwei",
+  "name": "永兴",
+  "regime_id": "ran-wei",
+  "ruler_ids": ["ran-min"],
+  "start": {
+    "year_ce": 350,
+    "month": null,
+    "day": null,
+    "display": "永兴元年（公元 350 年）"
+  },
+  "end": {
+    "year_ce": 352,
+    "month": null,
+    "day": null,
+    "display": "永兴末年（公元 352 年）"
+  },
+  "note": "冉闵称帝年号。"
+}

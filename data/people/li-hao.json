@@ -1,0 +1,183 @@
+{
+  "aliases": ["李玄盛", "凉武昭王"],
+  "names": {
+    "family": "李",
+    "given": "暠",
+    "style": "玄盛"
+  },
+  "temple_name": "太祖",
+  "posthumous_name": {
+    "full": "武昭王",
+    "short": "武昭"
+  },
+  "regnal_names": ["庚子", "建初"],
+  "honorific": null,
+  "tomb_name": "建世陵",
+  "taboo": [],
+  "title_type": "duke",
+  "roles": [
+    {
+      "regime_id": "western-liang",
+      "title_type": "duke",
+      "title": "凉公",
+      "start": 400,
+      "end": 417,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["gengzi-xiliang", "jianchu-xiliang"],
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷八十七·凉武昭王李玄盛传",
+          "quote": "隆安四年，晋昌太守唐瑶移檄六郡，推玄盛为大都督、大将军、凉公、领秦凉二州牧、护羌校尉。玄盛乃赦其境内，建年为庚子",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "李歆",
+      "note": "李暠世子，后继位为凉后主。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷八十七·凉武昭王李玄盛传",
+          "quote": "凉后主讳歆，字士业。玄盛薨时，府僚奉为大都督、大将军、凉公、领凉州牧、护羌校尉，大赦境内，改年为嘉兴。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["唐高祖李渊自称为凉武昭王暠七代孙，见《旧唐书·高祖本纪》。"],
+  "id": "li-hao",
+  "name": "李暠",
+  "name_en": "Li Gao",
+  "sort_name": "李暠",
+  "regime_id": "western-liang",
+  "birth": {
+    "date": {
+      "year_ce": 351,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 351 年（据卒年六十七逆推）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷八十七·凉武昭王李玄盛传",
+        "quote": "十三年，薨，时年六十七。国人上谥曰武昭王，墓曰建世陵，庙号太祖。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 417,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "义熙十三年（公元 417 年）"
+    },
+    "place_id": "jiuquan-xiliang",
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷八十七·凉武昭王李玄盛传",
+        "quote": "十三年，薨，时年六十七。国人上谥曰武昭王，墓曰建世陵，庙号太祖。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "jianshiling-xiliang",
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷八十七·凉武昭王李玄盛传",
+        "quote": "十三年，薨，时年六十七。国人上谥曰武昭王，墓曰建世陵，庙号太祖。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "陇西成纪人，汉前将军李广十六世孙，世为西州右姓。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷八十七·凉武昭王李玄盛传",
+          "quote": "武昭王讳暠，字玄盛，小字长生，陇西成纪人，姓李氏，汉前将军广之十六世孙也。广曾祖仲翔，汉初为将军，讨叛羌于素昌，素昌即狄道也，众寡不敌，死之。仲翔子伯考奔丧，因葬于狄道之东川，遂家焉，世为西州右姓。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "为敦煌太守，隆安四年称凉公、建元庚子；迁都酒泉，败沮渠蒙逊；义熙十三年薨。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷八十七·凉武昭王李玄盛传",
+          "quote": "隆安四年，晋昌太守唐瑶移檄六郡，推玄盛为大都督、大将军、凉公、领秦凉二州牧、护羌校尉。玄盛乃赦其境内，建年为庚子",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷八十七·凉武昭王李玄盛传",
+          "quote": "吾将迁都酒泉，渐逼寇穴，诸君以为何如？”张邈赞成其议，玄盛大悦曰：“二人同心，其利断金。张长史与孤同矣，夫复何疑！”乃以张体顺为甯远将军、建康太守，镇乐涫，征宋繇为右将军，领敦煌护军，与其子敦煌太守让镇敦煌，遂迁居于酒泉。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷八十七·凉武昭王李玄盛传",
+          "quote": "十三年，薨，时年六十七。国人上谥曰武昭王，墓曰建世陵，庙号太祖。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["lihao-dunhuang", "lihao-lianggong", "lihao-jianchu", "lihao-jiuquan", "lihao-mengxun", "lihao-si"],
+  "image_note": "无同时代画像传世；后世李暠像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《晋书·凉武昭王传》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

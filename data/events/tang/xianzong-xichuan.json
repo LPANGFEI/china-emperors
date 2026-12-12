@@ -1,0 +1,57 @@
+{
+  "id": "xianzong-xichuan",
+  "regime_id": "tang",
+  "title": "平西川刘辟",
+  "type": "battle",
+  "date": {
+    "year_ce": 806,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yuanhe-tang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "元和元年九月（公元 806 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "tang-xianzong",
+    "participants": []
+  },
+  "summary": "元和元年，高崇文收成都，擒刘辟献于京师，西川平。",
+  "claims": [
+    {
+      "claim_text": "元和元年，高崇文收成都，擒刘辟献于京师，西川平。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十四·顺宗宪宗本纪上",
+          "quote": "辛亥，高崇文奏收成都，擒刘辟以献。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十四·顺宗宪宗本纪上",
+      "quote": "辛亥，高崇文奏收成都，擒刘辟以献。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["西川治成都，未单立地点。"]
+}

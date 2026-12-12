@@ -1,0 +1,30 @@
+{
+  "id": "fengling-tang",
+  "name": "丰陵",
+  "aliases": [],
+  "modern_name": "陕西省渭南市富平县",
+  "modern_coords": {
+    "lat": 34.95,
+    "lng": 109.22
+  },
+  "coords": {
+    "lat": 34.95,
+    "lng": 109.22
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十四·顺宗宪宗本纪上",
+      "quote": "秋七月壬申，葬于丰陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "顺宗陵，在金瓮山。"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "luzhou-tang",
+  "name": "潞州",
+  "aliases": [],
+  "modern_name": "山西省长治市",
+  "modern_coords": {
+    "lat": 36.2,
+    "lng": 113.12
+  },
+  "coords": {
+    "lat": 36.2,
+    "lng": 113.12
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八上·武宗本纪",
+      "quote": "潞州大将郭谊、张谷、陈扬廷遣人至王宰军，请杀稹以自赎。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "昭义军治所；会昌四年刘稹败死，泽潞平。"
+}

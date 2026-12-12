@@ -1,0 +1,19 @@
+{
+  "id": "jianzhong-tang",
+  "name": "建中",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-dezong"],
+  "start": {
+    "year_ce": 780,
+    "month": null,
+    "day": null,
+    "display": "建中元年（公元 780 年）"
+  },
+  "end": {
+    "year_ce": 783,
+    "month": null,
+    "day": null,
+    "display": "建中四年（公元 783 年）"
+  },
+  "note": "大历十五年正月改元；兴元元年（784）正月改建中五年为兴元。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "longde-houliang",
+  "name": "龙德",
+  "regime_id": "later-liang",
+  "ruler_ids": ["zhu-youzhen"],
+  "start": {
+    "year_ce": 921,
+    "month": null,
+    "day": null,
+    "display": "龙德元年（公元 921 年）"
+  },
+  "end": {
+    "year_ce": 923,
+    "month": null,
+    "day": null,
+    "display": "龙德三年（公元 923 年）"
+  },
+  "note": "贞明七年五月改元龙德；龙德三年十月汴城陷，末帝死于建国楼，后梁亡。"
+}

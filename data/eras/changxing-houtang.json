@@ -1,0 +1,19 @@
+{
+  "id": "changxing-houtang",
+  "name": "长兴",
+  "regime_id": "later-tang",
+  "ruler_ids": ["li-siyuan", "li-conghou"],
+  "start": {
+    "year_ce": 930,
+    "month": null,
+    "day": null,
+    "display": "长兴元年（公元 930 年）"
+  },
+  "end": {
+    "year_ce": 933,
+    "month": null,
+    "day": null,
+    "display": "长兴四年（公元 933 年）"
+  },
+  "note": "天成五年二月改元长兴；长兴四年十一月明宗崩，闵帝沿用至应顺元年正月改元。"
+}

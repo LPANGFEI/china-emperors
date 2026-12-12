@@ -1,0 +1,211 @@
+{
+  "id": "li-cunxu",
+  "name": "后唐庄宗",
+  "name_en": "Emperor Zhuangzong of Later Tang",
+  "sort_name": "后唐庄宗",
+  "aliases": ["李存勗", "李存勖", "李亚子", "晋王", "庄宗"],
+  "names": {
+    "family": "李",
+    "given": "存勖",
+    "style": null
+  },
+  "temple_name": "庄宗",
+  "posthumous_name": {
+    "full": "光圣神闵孝皇帝",
+    "short": "光圣"
+  },
+  "regnal_names": ["同光"],
+  "honorific": null,
+  "tomb_name": "雍陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "later-tang",
+  "roles": [
+    {
+      "regime_id": "later-tang",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 923,
+      "end": 926,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["tongguang-houtang"],
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷二十九·唐书·庄宗纪三",
+          "quote": "帝升坛，祭告昊天上帝，遂即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B729",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 885,
+      "month": 10,
+      "day": 22,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "唐光启元年十月二十二日（公元 885 年）"
+    },
+    "place_id": "taiyuan-wudai",
+    "sources": [
+      {
+        "work": "旧五代史",
+        "chapter": "卷二十七·唐书·庄宗纪一",
+        "quote": "庄宗光圣神闵孝皇帝，讳存勗，武皇帝之长子也。母曰贞简皇后曹氏，以唐光启元年岁在乙巳，冬十月二十二日癸亥，生帝于晋阳宫。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B727",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 926,
+      "month": 4,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "同光四年四月（公元 926 年）",
+      "note": "本纪云光启元年（885）生、同光四年（926）崩时年四十三；以虚岁计当为四十二，薛史自相参差，两说并存。"
+    },
+    "place_id": "luoyang-houtang",
+    "sources": [
+      {
+        "work": "旧五代史",
+        "chapter": "卷三十四·唐书·庄宗纪八",
+        "quote": "俄而帝为流矢所中，亭午，崩于绛霄殿之庑下，时年四十三。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B734",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yongling-houtang",
+    "sources": [
+      {
+        "work": "旧五代史",
+        "chapter": "卷三十四·唐书·庄宗纪八",
+        "quote": "天成元年七月丁卯，有司上谥曰光圣神闵孝皇帝，庙号庄宗。是月丙子，葬于雍陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B734",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "武皇帝（李克用）长子，母贞简皇后曹氏，生于晋阳宫；天祐五年嗣晋王位。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷二十七·唐书·庄宗纪一",
+          "quote": "庄宗光圣神闵孝皇帝，讳存勗，武皇帝之长子也。母曰贞简皇后曹氏，以唐光启元年岁在乙巳，冬十月二十二日癸亥，生帝于晋阳宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B727",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷二十七·唐书·庄宗纪一",
+          "quote": "及武皇厌代，帝乃嗣王位于晋阳，时年二十有四。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B727",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "天祐八年柏乡之战大破梁军；同光元年筑坛于魏州称帝，改天祐二十年为同光元年；同年十月汴城降、后梁亡；同光四年兴教门之变，为流矢所中而崩。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷二十七·唐书·庄宗纪一",
+          "quote": "梁军大败，弃铠投仗之声，震动天地",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B727",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷二十九·唐书·庄宗纪三",
+          "quote": "帝升坛，祭告昊天上帝，遂即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B729",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷二十九·唐书·庄宗纪三",
+          "quote": "改天佑二十年为同光元年",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B729",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷三十·唐书·庄宗纪四",
+          "quote": "己卯迟明，前军至汴城，嗣源令左右捉生攻封丘门，梁开封尹王瓒请以城降。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B730",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷三十四·唐书·庄宗纪八",
+          "quote": "俄而帝为流矢所中，亭午，崩于绛霄殿之庑下，时年四十三。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B734",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["li-cunxu-sijin", "li-cunxu-baixiang", "li-cunxu-chengdi", "li-cunxu-mieliang", "li-cunxu-beng"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "李克用（晋王，庙号武皇）",
+      "note": "庄宗为武皇长子，母贞简皇后曹氏。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷二十七·唐书·庄宗纪一",
+          "quote": "庄宗光圣神闵孝皇帝，讳存勗，武皇帝之长子也。母曰贞简皇后曹氏，以唐光启元年岁在乙巳，冬十月二十二日癸亥，生帝于晋阳宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B727",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世画像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": [
+    "薛史作「存勗」，后世多作「存勖」；同光四年四月崩后，李嗣源（明宗）即位。",
+    "天祐八年（911）柏乡之战、天祐五年嗣晋王位，皆沿用唐天祐正朔，时唐已亡于后梁。"
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年与生卒均有本纪明文",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

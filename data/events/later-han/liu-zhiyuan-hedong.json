@@ -1,0 +1,57 @@
+{
+  "id": "liu-zhiyuan-hedong",
+  "regime_id": "later-han",
+  "title": "封太原王",
+  "type": "other",
+  "date": {
+    "year_ce": 944,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "开运元年三月（公元 944 年）"
+  },
+  "end_date": null,
+  "location_ids": ["taiyuan-wudai"],
+  "parties": {
+    "primary_party": "liu-zhiyuan",
+    "participants": []
+  },
+  "summary": "开运元年三月，后晋封刘知远为太原王，镇河东。",
+  "claims": [
+    {
+      "claim_text": "开运元年三月，后晋封刘知远为太原王，镇河东。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷九十九·汉书·高祖纪上",
+          "quote": "三月，封太原王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B799",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷九十九·汉书·高祖纪上",
+      "quote": "三月，封太原王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B799",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["本批未立「开运」年号档（其改元文在本批缓存卷篇之外），故 era_id 暂空，纪年见 display。"]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "murong-chui-canhe",
+  "regime_id": "later-yan",
+  "title": "参合陂之败",
+  "type": "battle",
+  "date": {
+    "year_ce": 395,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太元二十年（公元 395 年）"
+  },
+  "end_date": null,
+  "location_ids": ["canhebei-northern-wei"],
+  "parties": {
+    "primary_party": "murong-chui",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "慕容宝率八万伐魏，还次参合，魏军夜袭，燕军奔溃，士众还者十一二。",
+  "claims": [
+    {
+      "claim_text": "慕容宝率八万伐魏，还次参合，魏军夜袭，燕军奔溃，士众还者十一二。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十三·载记第二十三·慕容垂",
+          "quote": "遣其太子宝及农与慕容麟等率众八万伐魏，慕容德、慕容绍以步骑一万八千为宝后继。魏闻宝将至，徙往河西。宝进师临河，惧不敢济。还次参合，忽有大风黑气，状若堤防，或高或下，临覆军上。沙门支昙猛言于宝曰：“风气暴迅，魏军将至之候，宜遣兵御之。”宝笑而不纳。昙猛固以为言，乃遣麟率骑三万为后殿，以御非常。麟以昙猛言为虚，纵骑游猎。俄而黄雾四塞，日月晦冥，是夜魏师大至，三军奔溃，宝与德等数千骑奔免，士众还者十一二",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百二十三·载记第二十三·慕容垂",
+      "quote": "遣其太子宝及农与慕容麟等率众八万伐魏，慕容德、慕容绍以步骑一万八千为宝后继。魏闻宝将至，徙往河西。宝进师临河，惧不敢济。还次参合，忽有大风黑气，状若堤防，或高或下，临覆军上。沙门支昙猛言于宝曰：“风气暴迅，魏军将至之候，宜遣兵御之。”宝笑而不纳。昙猛固以为言，乃遣麟率骑三万为后殿，以御非常。麟以昙猛言为虚，纵骑游猎。俄而黄雾四塞，日月晦冥，是夜魏师大至，三军奔溃，宝与德等数千骑奔免，士众还者十一二",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

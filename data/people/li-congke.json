@@ -1,0 +1,273 @@
+{
+  "id": "li-congke",
+  "name": "后唐末帝",
+  "name_en": "Emperor MoDi of Later Tang",
+  "sort_name": "后唐末帝",
+  "aliases": ["李从珂", "王从珂", "潞王", "末帝", "清泰帝"],
+  "names": {
+    "family": "李",
+    "given": "从珂",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": null,
+  "regnal_names": ["清泰"],
+  "honorific": null,
+  "tomb_name": "徽陵（封中附葬）",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "later-tang",
+  "roles": [
+    {
+      "regime_id": "later-tang",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 934,
+      "end": 936,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["qingtai-houtang"],
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十六·唐书·末帝纪一",
+          "quote": "乙亥，监国赴西宫，柩前告奠即位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B746",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 885,
+      "month": 1,
+      "day": 23,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "唐光启元年正月二十三日（公元 885 年）"
+    },
+    "place_id": "pingshan-houtang",
+    "sources": [
+      {
+        "work": "旧五代史",
+        "chapter": "卷四十六·唐书·末帝纪一",
+        "quote": "以光启元年岁在乙巳正月二十三日，生帝于平山。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B746",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 936,
+      "month": 11,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "清泰三年闰十一月（公元 936 年）",
+      "note": "卷四十八：清泰三年闰十一月辛巳辰时自燔于元武楼；《五代史阙文》同载。"
+    },
+    "place_id": "luoyang-houtang",
+    "sources": [
+      {
+        "work": "旧五代史",
+        "chapter": "卷四十八·唐书·末帝纪三",
+        "quote": "辛巳辰时，帝举族与皇太后曹氏自燔于元武楼。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B748",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "huiling-houtang",
+    "sources": [
+      {
+        "work": "旧五代史",
+        "chapter": "卷四十八·唐书·末帝纪三",
+        "quote": "晋高祖入洛，得帝烬骨于火中，来年三月，诏葬于徽陵之封中。帝在位共二年，年五十二。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B748",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "镇州人，本姓王氏，母宣宪皇后魏氏；少为明宗所掠养以为子，封潞王。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十六·唐书·末帝纪一",
+          "quote": "末帝，讳从珂，本姓王氏，镇州人也。母宣宪皇后魏氏",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B746",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十六·唐书·末帝纪一",
+          "quote": "景福中，明宗为武皇骑将，略地至平山",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B746",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "应顺元年二月移镇太原，遂举兵入洛即位，改元清泰；追尊生母鲁国太夫人曰宣宪皇太后；清泰二年分石敬瑭北军之权、以张敬达充北面行营副总管，三年进围晋阳，晋安寨既溃，闰十一月举族与皇太后曹氏自燔于元武楼，在位二年，年五十二。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十六·唐书·末帝纪一",
+          "quote": "乙亥，监国赴西宫，柩前告奠即位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B746",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十七·唐书·末帝纪二",
+          "quote": "己丑，宰臣卢文纪等上皇妣鲁国太夫人尊谥，曰宣宪皇太后，请择日册命。从之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B747",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十七·唐书·末帝纪二",
+          "quote": "乙巳，以徐州节度使张敬达充北面行营副总管。时契丹入边，石敬瑭屡请益兵",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B747",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷七十六·晋书·高祖纪二",
+          "quote": "闰十一月甲子，晋安寨副招讨使杨光远等杀上将张敬达，以诸军来降。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B776",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十八·唐书·末帝纪三",
+          "quote": "辛巳辰时，帝举族与皇太后曹氏自燔于元武楼。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B748",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["li-congke-jiwei", "li-congke-huangtaihou", "li-congke-weibing", "li-congke-jingan", "li-congke-fen"],
+  "relations": [
+    {
+      "type": "adopted",
+      "person_id": "li-siyuan",
+      "person_name": "唐明宗",
+      "note": "明宗为武皇骑将略地至平山，掠帝归养以为子。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十六·唐书·末帝纪一",
+          "quote": "景福中，明宗为武皇骑将，略地至平山",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B746",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "王氏（生父，镇州人）",
+      "note": "本姓王氏，母宣宪皇后魏氏。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十六·唐书·末帝纪一",
+          "quote": "末帝，讳从珂，本姓王氏，镇州人也。母宣宪皇后魏氏",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B746",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "usurped",
+      "person_id": "li-conghou",
+      "person_name": "唐闵帝",
+      "note": "兴兵入洛，废闵帝为鄂王而自立。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十五·唐书·闵帝纪",
+          "quote": "七日，废帝为鄂王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B745",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "succeeded",
+      "person_id": "shi-jingtang",
+      "person_name": "后晋高祖",
+      "note": "清泰三年晋阳起兵，契丹立石敬瑭，末帝自焚，后唐亡。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷七十六·晋书·高祖纪二",
+          "quote": "闰十一月甲子，晋安寨副招讨使杨光远等杀上将张敬达，以诸军来降。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B776",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": "li-conghou",
+      "person_name": "唐闵帝",
+      "note": "同为明宗子行（闵帝亲子，末帝养子）。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十六·唐书·末帝纪一",
+          "quote": "末帝，讳从珂，本姓王氏，镇州人也。母宣宪皇后魏氏",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B746",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世画像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": [
+    "薛史不立庙谥，但称末帝；《五代史阙文》称清泰帝。",
+    "本纪云光启元年（885）生，而卷四十六又记景福中（892—893）明宗掠归时「年十馀岁」，两说未合，今从篇首明文。",
+    "本纪云光启元年（885）生，而卷四十六又记景福中（892—893）明宗掠归时「年十馀岁」，两说未合，今从篇首明文。"
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧五代史》唐末帝纪直接记载；生年与在位年岁互证相合",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

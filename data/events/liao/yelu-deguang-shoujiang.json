@@ -1,0 +1,57 @@
+{
+  "id": "yelu-deguang-shoujiang",
+  "regime_id": "liao",
+  "title": "受杜重威之降",
+  "type": "battle",
+  "date": {
+    "year_ce": 946,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "huitong-liao",
+    "era_year": 9,
+    "ganzhi": null,
+    "display": "会同九年十二月（公元 946 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "yelu-deguang",
+    "participants": []
+  },
+  "summary": "晋军二十万众来降，太宗拥数万骑临大阜立马受之，授杜重威守太傅、邺都留守，分降卒之半隶赵延寿。",
+  "claims": [
+    {
+      "claim_text": "晋军二十万众来降，太宗拥数万骑临大阜立马受之，授杜重威守太傅、邺都留守，分降卒之半隶赵延寿。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷四·本纪第四·太宗下",
+          "quote": "上拥数万骑，临大阜，立马以受之。授重威守太傅、邺都留守",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷四·本纪第四·太宗下",
+      "quote": "上拥数万骑，临大阜，立马以受之。授重威守太傅、邺都留守",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

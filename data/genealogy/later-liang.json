@@ -1,0 +1,126 @@
+{
+  "id": "later-liang",
+  "regime_id": "later-liang",
+  "title": "后梁（太祖至末帝）",
+  "note": "太祖、郢王友珪、末帝友贞；友珪以篡弑居位，薛史不立其纪。",
+  "nodes": [
+    {
+      "id": "zhu-cheng",
+      "name": "朱诚",
+      "title": "追尊文穆皇帝（庙号烈祖）",
+      "person_id": null,
+      "reign_start": null,
+      "reign_end": null,
+      "note": "开平元年七月追尊文穆皇帝，庙号烈祖，葬咸宁陵（薛史原文作「咸寕陵」）。"
+    },
+    {
+      "id": "zhu-wen",
+      "name": "朱温",
+      "title": "后梁太祖",
+      "person_id": "zhu-wen",
+      "reign_start": 907,
+      "reign_end": 912,
+      "note": "本名温，唐赐名全忠，即位后改名晃。"
+    },
+    {
+      "id": "zhu-yougui",
+      "name": "朱友珪",
+      "title": "郢王（僭位）",
+      "person_id": "zhu-yougui",
+      "reign_start": 912,
+      "reign_end": 913,
+      "note": "弑父篡位，改元凤历，寻为袁象先所诛。"
+    },
+    {
+      "id": "zhu-youzhen",
+      "name": "朱友贞",
+      "title": "后梁末帝",
+      "person_id": "zhu-youzhen",
+      "reign_start": 913,
+      "reign_end": 923,
+      "note": "初名友贞，即位改名锽，又改瑱。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "zhu-cheng",
+      "to": "zhu-wen",
+      "type": "father",
+      "note": "太祖为朱诚第三子。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一·梁书·太祖纪一",
+          "quote": "宋州砀山人。其先舜司徒虎之后，高祖黯，曾祖茂琳，祖信，父诚。帝即诚之第三子，母曰文惠王皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-wen",
+      "to": "zhu-yougui",
+      "type": "father",
+      "note": "友珪为太祖诸子次序第三。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷七·梁书·太祖纪七",
+          "quote": "次郢王友珪，其母亳州营倡也，为左右控鹤都指挥使。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-wen",
+      "to": "zhu-youzhen",
+      "type": "father",
+      "note": "末帝为太祖第四子。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷八·梁书·末帝纪上",
+          "quote": "太祖第四子也。母曰元贞皇后张氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-yougui",
+      "to": "zhu-wen",
+      "type": "usurped",
+      "note": "郢王友珪弑太祖而自立。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷七·梁书·太祖纪七",
+          "quote": "辛巳，丁昭溥还，闻友文已死，乃发丧，宣遗制，友珪即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-yougui",
+      "to": "zhu-youzhen",
+      "type": "succeeded",
+      "note": "凤历二月袁象先入宫诛友珪，均王即位于东京。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷八·梁书·末帝纪上",
+          "quote": "是月，帝即位于东京，乃去珪历之号，称乾化三年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

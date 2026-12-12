@@ -1,0 +1,73 @@
+{
+  "id": "wenzong-jiwei",
+  "regime_id": "tang",
+  "title": "即位于宣政殿",
+  "type": "other",
+  "date": {
+    "year_ce": 826,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "baoli-tang",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "宝历二年十二月（公元 826 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-wenzong",
+    "participants": []
+  },
+  "summary": "敬宗遇害后，王守澄、梁守谦诛绛王，迎江王李昂入宫；宝历二年十二月乙巳，即位于宣政殿。",
+  "claims": [
+    {
+      "claim_text": "敬宗遇害后，王守澄、梁守谦诛绛王，迎江王李昂入宫；宝历二年十二月乙巳，即位于宣政殿。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十七上·敬宗文宗本纪上",
+          "quote": "乙巳，即位于宣政殿。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十七上·敬宗文宗本纪上",
+          "quote": "枢密使王守澄、中尉梁守谦率禁军讨贼，诛绛王，迎上于江邸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十七上·敬宗文宗本纪上",
+      "quote": "乙巳，即位于宣政殿。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十七上·敬宗文宗本纪上",
+      "quote": "枢密使王守澄、中尉梁守谦率禁军讨贼，诛绛王，迎上于江邸。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

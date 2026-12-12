@@ -1,0 +1,57 @@
+{
+  "id": "li-conghou-jiwei",
+  "regime_id": "later-tang",
+  "title": "自邺入洛即位",
+  "type": "other",
+  "date": {
+    "year_ce": 933,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "changxing-houtang",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "长兴四年十二月（公元 933 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-houtang"],
+  "parties": {
+    "primary_party": "li-conghou",
+    "participants": []
+  },
+  "summary": "明宗崩，闵帝自邺至洛，长兴四年十二月发丧于西宫，柩前即位，寻缞服见群臣于广寿门。",
+  "claims": [
+    {
+      "claim_text": "明宗崩，闵帝自邺至洛，长兴四年十二月发丧于西宫，柩前即位，寻缞服见群臣于广寿门。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十五·唐书·闵帝纪",
+          "quote": "十二月癸卯朔，发丧于西宫，帝于柩前即位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B745",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷四十五·唐书·闵帝纪",
+      "quote": "十二月癸卯朔，发丧于西宫，帝于柩前即位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B745",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

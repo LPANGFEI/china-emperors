@@ -1,0 +1,58 @@
+{
+  "id": "ranmin-shahu",
+  "regime_id": "ran-wei",
+  "title": "颁杀胡令",
+  "type": "other",
+  "date": {
+    "year_ce": 350,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永和六年（公元 350 年）"
+  },
+  "end_date": null,
+  "location_ids": ["ye-houzhao"],
+  "parties": {
+    "primary_party": "ran-min",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "冉闵知胡人不为己用，班令内外赵人斩胡首送凤阳门者进位拜官，一日斩首数万。",
+  "claims": [
+    {
+      "claim_text": "冉闵知胡人不为己用，班令内外赵人斩胡首送凤阳门者进位拜官，一日斩首数万。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百七·载记第七·石季龙下",
+          "quote": "闵知胡之不为己用也，班令内外赵人，斩一胡首送凤阳门者，文官进位三等，武职悉拜牙门。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7107",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百七·载记第七·石季龙下",
+      "quote": "闵知胡之不为己用也，班令内外赵人，斩一胡首送凤阳门者，文官进位三等，武职悉拜牙门。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7107",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

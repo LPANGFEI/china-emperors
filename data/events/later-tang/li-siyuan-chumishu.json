@@ -1,0 +1,57 @@
+{
+  "id": "li-siyuan-chumishu",
+  "regime_id": "later-tang",
+  "title": "安重诲判枢密",
+  "type": "other",
+  "date": {
+    "year_ce": 926,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tiancheng-houtang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "天成元年四月（公元 926 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "li-siyuan",
+    "participants": []
+  },
+  "summary": "明宗以枢密使安重诲为检校司空、守左领军大将军，依前充枢密使；天成、长兴间重诲主兵柄，权倾朝廷。",
+  "claims": [
+    {
+      "claim_text": "明宗以枢密使安重诲为检校司空、守左领军大将军，依前充枢密使；天成、长兴间重诲主兵柄，权倾朝廷。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷三十六·唐书·明宗纪二",
+          "quote": "以枢密使安重诲为检校司空，守左领军大将军，依前充枢密使。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B736",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷三十六·唐书·明宗纪二",
+      "quote": "以枢密使安重诲为检校司空，守左领军大将军，依前充枢密使。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B736",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["卷三十六系此事于天成元年四月丁未百官受册之后。"]
+}

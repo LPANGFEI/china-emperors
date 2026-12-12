@@ -1,0 +1,58 @@
+{
+  "id": "jin-xiaowu-jiwei",
+  "regime_id": "eastern-jin",
+  "title": "即位",
+  "type": "other",
+  "date": {
+    "year_ce": 372,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "咸安二年（公元 372 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-eastern-jin"],
+  "parties": {
+    "primary_party": "jin-xiaowudi",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "简文帝崩，太子司马曜即皇帝位。",
+  "claims": [
+    {
+      "claim_text": "简文帝崩，太子司马曜即皇帝位。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷九·孝武帝纪",
+          "quote": "咸安二年秋七月己未，立为皇太子。是日，简文帝崩，太子即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷九·孝武帝纪",
+      "quote": "咸安二年秋七月己未，立为皇太子。是日，简文帝崩，太子即皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7009",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》帝纪为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

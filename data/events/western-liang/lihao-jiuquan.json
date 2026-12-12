@@ -1,0 +1,58 @@
+{
+  "id": "lihao-jiuquan",
+  "regime_id": "western-liang",
+  "title": "迁都酒泉",
+  "type": "other",
+  "date": {
+    "year_ce": 405,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "义熙元年（公元 405 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiuquan-xiliang"],
+  "parties": {
+    "primary_party": "li-hao",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "李暠将迁都酒泉，以逼寇穴，遂迁居于酒泉。",
+  "claims": [
+    {
+      "claim_text": "李暠将迁都酒泉，以逼寇穴，遂迁居于酒泉。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷八十七·凉武昭王李玄盛传",
+          "quote": "吾将迁都酒泉，渐逼寇穴，诸君以为何如？”张邈赞成其议，玄盛大悦曰：“二人同心，其利断金。张长史与孤同矣，夫复何疑！”乃以张体顺为甯远将军、建康太守，镇乐涫，征宋繇为右将军，领敦煌护军，与其子敦煌太守让镇敦煌，遂迁居于酒泉。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷八十七·凉武昭王李玄盛传",
+      "quote": "吾将迁都酒泉，渐逼寇穴，诸君以为何如？”张邈赞成其议，玄盛大悦曰：“二人同心，其利断金。张长史与孤同矣，夫复何疑！”乃以张体顺为甯远将军、建康太守，镇乐涫，征宋繇为右将军，领敦煌护军，与其子敦煌太守让镇敦煌，遂迁居于酒泉。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

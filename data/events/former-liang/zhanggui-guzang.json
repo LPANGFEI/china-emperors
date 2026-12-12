@@ -1,0 +1,58 @@
+{
+  "id": "zhanggui-guzang",
+  "regime_id": "former-liang",
+  "title": "大城姑臧",
+  "type": "other",
+  "date": {
+    "year_ce": 305,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "约永兴二年（公元 305 年）"
+  },
+  "end_date": null,
+  "location_ids": ["guzang-qianliang"],
+  "parties": {
+    "primary_party": "zhang-gui",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "张轨大城姑臧，城本匈奴所筑，南北七里，东西三里，地有龙形，故名卧龙城。",
+  "claims": [
+    {
+      "claim_text": "张轨大城姑臧，城本匈奴所筑，南北七里，东西三里，地有龙形，故名卧龙城。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷八十六·张轨传",
+          "quote": "于是大城姑臧。其城本匈奴所筑也，南北七里，东西三里，地有龙形，故名卧龙城。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7086",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷八十六·张轨传",
+      "quote": "于是大城姑臧。其城本匈奴所筑也，南北七里，东西三里，地有龙形，故名卧龙城。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7086",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《晋书》系于「永兴中」，本年取约数。"]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "yaochang-chengwang",
+  "regime_id": "later-qin",
+  "title": "称万年秦王，建元白雀",
+  "type": "other",
+  "date": {
+    "year_ce": 384,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太元九年（公元 384 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "yao-chang",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "苻坚败后，姚苌奔渭北，西州豪族推为盟主；苌自称大将军、大单于、万年秦王，大赦，年号白雀，称制行事。",
+  "claims": [
+    {
+      "claim_text": "苻坚败后，姚苌奔渭北，西州豪族推为盟主；苌自称大将军、大单于、万年秦王，大赦，年号白雀，称制行事。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十六·载记第十六·姚苌",
+          "quote": "坚既败于淮南，归长安，慕容泓起兵叛坚。坚遣子叡讨之，以苌为司马。为泓所败，叡死之。苌遣龙骧长史赵都诣坚谢罪，坚怒，杀之。苌惧，奔于渭北，遂如马牧。西州豪族尹详、赵曜、王钦卢、王钦卢、牛双、狄广、张干等率五万馀家，咸推苌为盟主。苌将距之，天水尹纬说苌曰：“今百六之数既臻，秦亡之兆已见，以将军威灵命世，必能匡济时艰，故豪杰驱驰，咸同推仰。明公宜降心从议，以副群望，不可坐观沈溺而不拯救之。”苌乃从纬谋，以太元九年自称大将军、大单于、万年秦王，大赦境内，年号白雀，称制行事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百十六·载记第十六·姚苌",
+      "quote": "坚既败于淮南，归长安，慕容泓起兵叛坚。坚遣子叡讨之，以苌为司马。为泓所败，叡死之。苌遣龙骧长史赵都诣坚谢罪，坚怒，杀之。苌惧，奔于渭北，遂如马牧。西州豪族尹详、赵曜、王钦卢、王钦卢、牛双、狄广、张干等率五万馀家，咸推苌为盟主。苌将距之，天水尹纬说苌曰：“今百六之数既臻，秦亡之兆已见，以将军威灵命世，必能匡济时艰，故豪杰驱驰，咸同推仰。明公宜降心从议，以副群望，不可坐观沈溺而不拯救之。”苌乃从纬谋，以太元九年自称大将军、大单于、万年秦王，大赦境内，年号白雀，称制行事。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

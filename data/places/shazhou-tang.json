@@ -1,0 +1,30 @@
+{
+  "id": "shazhou-tang",
+  "name": "沙州",
+  "aliases": [],
+  "modern_name": "甘肃省敦煌市",
+  "modern_coords": {
+    "lat": 40.14,
+    "lng": 94.66
+  },
+  "coords": {
+    "lat": 40.14,
+    "lng": 94.66
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八下·宣宗本纪",
+      "quote": "沙州刺史张义潮遣兄义泽以瓜、沙、伊、肃等十一州户口来献",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "张义潮以瓜沙等十一州归唐，置归义军。"
+}

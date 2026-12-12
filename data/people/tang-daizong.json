@@ -1,0 +1,200 @@
+{
+  "id": "tang-daizong",
+  "name": "唐代宗",
+  "name_en": "Emperor Daizong of Tang",
+  "sort_name": "唐代宗",
+  "aliases": ["李豫", "李俶", "代宗"],
+  "names": {
+    "family": "李",
+    "given": "豫",
+    "style": null
+  },
+  "temple_name": "代宗",
+  "posthumous_name": {
+    "full": "睿文孝武皇帝",
+    "short": "睿文"
+  },
+  "regnal_names": ["宝应", "广德", "永泰", "大历"],
+  "honorific": null,
+  "tomb_name": "元陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "tang",
+  "roles": [
+    {
+      "regime_id": "tang",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 762,
+      "end": 779,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["baoying-tang", "guangde-tang", "yongtai-tang", "dali-tang"],
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十一·代宗本纪",
+          "quote": "己巳，即皇帝位于柩前。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 726,
+      "month": 12,
+      "day": 13,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "开元十四年十二月十三日（公元 726 年）",
+      "note": "十二月十三日，公历已入 727 年。"
+    },
+    "place_id": "luoyang-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷十一·代宗本纪",
+        "quote": "以开元十四年十二月十三日生于东都上阳宫。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 779,
+      "month": 5,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "大历十四年五月（公元 779 年）"
+    },
+    "place_id": "changan-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷十一·代宗本纪",
+        "quote": "是夕，上崩于紫宸之内殿。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yuanling-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷十一·代宗本纪",
+        "quote": "十月己酉，葬于元陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "肃宗长子，母章敬皇太后吴氏；生于东都上阳宫。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十一·代宗本纪",
+          "quote": "代宗睿文孝武皇帝讳豫，肃宗长子，母曰章敬皇太后吴氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "即位后平定史朝义，安史之乱结束；广德元年吐蕃入长安，出幸陕州，郭子仪旋收复京师；永泰元年仆固怀恩引吐蕃入寇。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十一·代宗本纪",
+          "quote": "贼范阳尹李怀仙斩史朝义首来献，请降。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十一·代宗本纪",
+          "quote": "戊寅，吐蕃入京师，立广武王承宏为帝",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十一·代宗本纪",
+          "quote": "冬十月丙寅，仆固怀恩引吐蕃二万寇邠州",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["daizong-jiwei", "daizong-pinganshi", "daizong-tubo", "daizong-pugu", "daizong-beng"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "tang-suzong",
+      "person_name": "唐肃宗",
+      "note": "代宗为肃宗长子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十一·代宗本纪",
+          "quote": "代宗睿文孝武皇帝讳豫，肃宗长子，母曰章敬皇太后吴氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "tang-dezong",
+      "person_name": "唐德宗",
+      "note": "德宗为代宗长子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十二·德宗本纪上",
+          "quote": "德宗神武孝文皇帝讳适，代宗长子，母曰睿真皇后沈氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世画像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["吐蕃入京师时出幸陕州，郭子仪旋收复。"],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

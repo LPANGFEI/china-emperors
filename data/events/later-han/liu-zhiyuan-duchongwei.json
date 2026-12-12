@@ -1,0 +1,57 @@
+{
+  "id": "liu-zhiyuan-duchongwei",
+  "regime_id": "later-han",
+  "title": "杜重威伏诛",
+  "type": "other",
+  "date": {
+    "year_ce": 948,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qianyou-houhan",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "乾祐元年正月（公元 948 年）"
+  },
+  "end_date": null,
+  "location_ids": ["dongjing-houzhou"],
+  "parties": {
+    "primary_party": "liu-zhiyuan",
+    "participants": []
+  },
+  "summary": "乾祐元年正月，太傅杜重威伏诛。",
+  "claims": [
+    {
+      "claim_text": "乾祐元年正月，太傅杜重威伏诛。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百·汉书·高祖纪下",
+          "quote": "庚辰，太傅杜重威伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7100",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百·汉书·高祖纪下",
+      "quote": "庚辰，太傅杜重威伏诛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7100",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

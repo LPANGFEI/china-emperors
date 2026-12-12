@@ -1,0 +1,57 @@
+{
+  "id": "zhaozong-feili",
+  "regime_id": "tang",
+  "title": "刘季述废立",
+  "type": "coup",
+  "date": {
+    "year_ce": 900,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "guanghua-tang",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "光化三年十一月（公元 900 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-zhaozong",
+    "participants": []
+  },
+  "summary": "光化三年十一月，左右军中尉刘季述、王仲先废昭宗，幽于东内问安宫，请太子李裕监国。",
+  "claims": [
+    {
+      "claim_text": "光化三年十一月，左右军中尉刘季述、王仲先废昭宗，幽于东内问安宫，请太子李裕监国。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷二十上·昭宗本纪",
+          "quote": "十一月乙酉朔。庚寅，左右军中尉刘季述、王仲先废昭宗，幽于东内问安宫，请皇太子裕监国。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷二十上·昭宗本纪",
+      "quote": "十一月乙酉朔。庚寅，左右军中尉刘季述、王仲先废昭宗，幽于东内问安宫，请皇太子裕监国。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

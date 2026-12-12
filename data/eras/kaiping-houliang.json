@@ -1,0 +1,19 @@
+{
+  "id": "kaiping-houliang",
+  "name": "开平",
+  "regime_id": "later-liang",
+  "ruler_ids": ["zhu-wen"],
+  "start": {
+    "year_ce": 907,
+    "month": null,
+    "day": null,
+    "display": "开平元年（公元 907 年）"
+  },
+  "end": {
+    "year_ce": 911,
+    "month": null,
+    "day": null,
+    "display": "开平五年（公元 911 年）"
+  },
+  "note": "朱温受禅，改唐天祐四年为开平元年；开平五年五月改元乾化。"
+}

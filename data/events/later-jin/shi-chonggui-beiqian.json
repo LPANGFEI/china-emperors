@@ -1,0 +1,92 @@
+{
+  "id": "shi-chonggui-beiqian",
+  "regime_id": "later-jin",
+  "title": "降封负义侯，北迁黄龙府",
+  "type": "other",
+  "date": {
+    "year_ce": 947,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "kaiyun-houjin",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "开运三年十二月（公元 947 年）"
+  },
+  "end_date": null,
+  "location_ids": ["dongjing-houzhou"],
+  "parties": {
+    "primary_party": "shi-chonggui",
+    "participants": []
+  },
+  "summary": "开运三年十二月契丹入汴，降晋帝为光禄大夫、检校太尉，封负义侯，迁于黄龙府安置；次年正月，帝与皇太后李氏、皇太妃安氏、皇后冯氏、皇弟重睿、皇子延煦延宝俱北行。",
+  "claims": [
+    {
+      "claim_text": "开运三年十二月契丹入汴，降晋帝为光禄大夫、检校太尉，封负义侯，迁于黄龙府安置；次年正月，帝与皇太后李氏、皇太妃安氏、皇后冯氏、皇弟重睿、皇子延煦延宝俱北行。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷八十五·晋书·少帝纪五",
+          "quote": "辛卯，契丹制，降帝为光禄大夫、检校太尉，封负义侯，黄龙府安置。其地在渤海国界。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B785",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷八十五·晋书·少帝纪五",
+          "quote": "癸卯，帝与皇太后李氏、皇太妃安氏、皇后冯氏、皇弟重睿、皇子延煦延宝俱北行",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B785",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "辽史",
+          "chapter": "卷四·本纪第四·太宗下",
+          "quote": "晋帝重贵素服拜命，舆母李氏奉表请罪。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷八十五·晋书·少帝纪五",
+      "quote": "辛卯，契丹制，降帝为光禄大夫、检校太尉，封负义侯，黄龙府安置。其地在渤海国界。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B785",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷八十五·晋书·少帝纪五",
+      "quote": "癸卯，帝与皇太后李氏、皇太妃安氏、皇后冯氏、皇弟重睿、皇子延煦延宝俱北行",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B785",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "辽史",
+      "chapter": "卷四·本纪第四·太宗下",
+      "quote": "晋帝重贵素服拜命，舆母李氏奉表请罪。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "降封、北行之命皆在开运三年十二月（当公历 947 年 1 月），故 year_ce 记 947。",
+    "《辽史》作「癸卯，遣赵莹、冯玉、李彦韬将三百骑送负义侯及其母李氏……于黄龙府安置」，与薛史同。"
+  ]
+}

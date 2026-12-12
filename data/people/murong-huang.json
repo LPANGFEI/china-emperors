@@ -1,0 +1,197 @@
+{
+  "aliases": ["慕容皝", "前燕文明帝"],
+  "names": {
+    "family": "慕容",
+    "given": "皝",
+    "style": "元真"
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "文明皇帝",
+    "short": "文明"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "king",
+  "roles": [
+    {
+      "regime_id": "former-yan",
+      "title_type": "king",
+      "title": "燕王",
+      "start": 337,
+      "end": 348,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百九·载记第九·慕容皝",
+          "quote": "皝于是以咸康三年僭即王位，赦其境内。以封弈为国相，韩寿为司马，裴开、阳骛、王寓、李洪、杜群、宋该、刘瞻、石琮、皇甫真、阳协、宋晃、平熙、张泓等并为列卿将帅。起文昌殿，乘金根车，驾六马，出入称警跸。以其妻段氏为王后，世子俊为太子，皆如魏武、晋文辅政故事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7109",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "慕容廆",
+      "note": "慕容皝之父，辽东公。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百九·载记第九·慕容皝",
+          "quote": "慕容皝，字元真，廆第三子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7109",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "murong-chui",
+      "person_name": "慕容垂",
+      "note": "慕容垂为慕容皝第五子。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十三·载记第二十三·慕容垂",
+          "quote": "慕容垂，字道明，皝之第五子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["《晋书》未载陵墓。"],
+  "id": "murong-huang",
+  "name": "慕容皝",
+  "name_en": "Murong Huang",
+  "sort_name": "慕容皝",
+  "regime_id": "former-yan",
+  "birth": {
+    "date": {
+      "year_ce": 297,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 297 年（据卒年五十二逆推）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百九·载记第九·慕容皝",
+        "quote": "以永和四年死，在位十五年，时年五十二。俊僭号，追谥文明皇帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7109",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 348,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "永和四年（公元 348 年）"
+    },
+    "place_id": "longcheng-qianyan",
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百九·载记第九·慕容皝",
+        "quote": "以永和四年死，在位十五年，时年五十二。俊僭号，追谥文明皇帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7109",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百九·载记第九·慕容皝",
+        "quote": "以永和四年死，在位十五年，时年五十二。俊僭号，追谥文明皇帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7109",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "慕容廆第三子，字元真；廆卒嗣位。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百九·载记第九·慕容皝",
+          "quote": "慕容皝，字元真，廆第三子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7109",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "咸康三年称燕王，迁都龙城，破高句丽、宇文部，开地千里。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百九·载记第九·慕容皝",
+          "quote": "皝于是以咸康三年僭即王位，赦其境内。以封弈为国相，韩寿为司马，裴开、阳骛、王寓、李洪、杜群、宋该、刘瞻、石琮、皇甫真、阳协、宋晃、平熙、张泓等并为列卿将帅。起文昌殿，乘金根车，驾六马，出入称警跸。以其妻段氏为王后，世子俊为太子，皆如魏武、晋文辅政故事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7109",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百九·载记第九·慕容皝",
+          "quote": "寻又率骑二万亲伐宇文归，以翰及垂为前锋。归使其骑将涉奕于尽众距翰，皝驰遣谓翰曰：“奕于雄悍，宜小避之，待虏势骄，然后取也。”翰曰：“归之精锐，尽在于此，今若克之，则归可不劳兵而灭。奕于徒有虚名，其实易与耳，不宜纵敌挫吾兵气。”于是前战，斩奕于，尽俘其众，归远遁漠北。皝开地千馀里",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7109",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "murong-huang-jinwang",
+    "murong-huang-longcheng",
+    "murong-huang-gaogouli",
+    "murong-huang-yuwen",
+    "murong-huang-si"
+  ],
+  "image_note": "无同时代画像传世；后世慕容皝像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

@@ -1,0 +1,57 @@
+{
+  "id": "zhaozong-fanzheng",
+  "regime_id": "tang",
+  "title": "昭宗反正",
+  "type": "coup",
+  "date": {
+    "year_ce": 901,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tianfu-tang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "天复元年正月（公元 901 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-zhaozong",
+    "participants": []
+  },
+  "summary": "天复元年正月，孙德昭等杀王仲先，昭宗复位，登长乐门楼受朝贺。",
+  "claims": [
+    {
+      "claim_text": "天复元年正月，孙德昭等杀王仲先，昭宗复位，登长乐门楼受朝贺。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷二十上·昭宗本纪",
+          "quote": "天复元年春正月甲申朔，昭宗反正，登长乐门楼，受朝贺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷二十上·昭宗本纪",
+      "quote": "天复元年春正月甲申朔，昭宗反正，登长乐门楼，受朝贺。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

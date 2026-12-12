@@ -1,0 +1,73 @@
+{
+  "id": "yelu-deguang-jiwei",
+  "regime_id": "liao",
+  "title": "嗣圣皇帝即位",
+  "type": "other",
+  "date": {
+    "year_ce": 927,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tianxian-liao",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "天显二年十一月（公元 927 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "yelu-deguang",
+    "participants": []
+  },
+  "summary": "太祖崩后皇太后摄军国事，天显二年十一月德光即皇帝位，谒太祖庙、行柴册礼，群臣上尊号曰嗣圣皇帝，有司请改元不许。",
+  "claims": [
+    {
+      "claim_text": "太祖崩后皇太后摄军国事，天显二年十一月德光即皇帝位，谒太祖庙、行柴册礼，群臣上尊号曰嗣圣皇帝，有司请改元不许。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷三·本纪第三·太宗上",
+          "quote": "是日即皇帝位。癸亥，谒太祖庙。丙寅，行柴册礼。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "辽史",
+          "chapter": "卷三·本纪第三·太宗上",
+          "quote": "壬申，御宣政殿，群臣上尊号曰嗣圣皇帝。大赦。有司请改元，不许。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷三·本纪第三·太宗上",
+      "quote": "是日即皇帝位。癸亥，谒太祖庙。丙寅，行柴册礼。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "辽史",
+      "chapter": "卷三·本纪第三·太宗上",
+      "quote": "壬申，御宣政殿，群臣上尊号曰嗣圣皇帝。大赦。有司请改元，不许。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

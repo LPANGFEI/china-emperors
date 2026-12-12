@@ -1,0 +1,19 @@
+{
+  "id": "dashun-tang",
+  "name": "大顺",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-zhaozong"],
+  "start": {
+    "year_ce": 890,
+    "month": null,
+    "day": null,
+    "display": "大顺元年（公元 890 年）"
+  },
+  "end": {
+    "year_ce": 891,
+    "month": null,
+    "day": null,
+    "display": "大顺二年（公元 891 年）"
+  },
+  "note": "龙纪元年（889）正月改元；大顺二年（891）后，于景福元年正月（892）大赦改元景福。"
+}

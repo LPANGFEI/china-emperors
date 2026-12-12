@@ -1,0 +1,30 @@
+{
+  "id": "jiankang-eastern-jin",
+  "name": "建康",
+  "aliases": ["建邺"],
+  "modern_name": "江苏省南京市",
+  "modern_coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "东晋",
+  "regime_ids": ["eastern-jin"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷六·元帝纪",
+      "quote": "永嘉初，用王导计，始镇建邺，以顾荣为军司马，贺循为参佐，王敦、王导、周𫖮、刁协并为腹心股肱，宾礼名贤，存问风俗，江东归心焉。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "东晋都城；元帝始镇建邺，后改建康。"
+}

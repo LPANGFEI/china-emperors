@@ -1,0 +1,19 @@
+{
+  "id": "guangming-tang",
+  "name": "广明",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-xizong"],
+  "start": {
+    "year_ce": 880,
+    "month": null,
+    "day": null,
+    "display": "广明元年（公元 880 年）"
+  },
+  "end": {
+    "year_ce": 881,
+    "month": null,
+    "day": null,
+    "display": "广明二年（公元 881 年）"
+  },
+  "note": "僖宗于广明元年正月（880）御正殿改元，是十二月黄巢入长安、车驾出幸；广明二年正月（881）改元中和。"
+}

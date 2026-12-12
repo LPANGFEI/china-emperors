@@ -1,0 +1,58 @@
+{
+  "id": "lihao-si",
+  "regime_id": "western-liang",
+  "title": "卒，葬建世陵",
+  "type": "other",
+  "date": {
+    "year_ce": 417,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "义熙十三年（公元 417 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiuquan-xiliang"],
+  "parties": {
+    "primary_party": "li-hao",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "义熙十三年（建初十三年），李暠薨，时年六十七；谥武昭王，墓曰建世陵，庙号太祖。",
+  "claims": [
+    {
+      "claim_text": "义熙十三年（建初十三年），李暠薨，时年六十七；谥武昭王，墓曰建世陵，庙号太祖。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷八十七·凉武昭王李玄盛传",
+          "quote": "十三年，薨，时年六十七。国人上谥曰武昭王，墓曰建世陵，庙号太祖。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷八十七·凉武昭王李玄盛传",
+      "quote": "十三年，薨，时年六十七。国人上谥曰武昭王，墓曰建世陵，庙号太祖。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

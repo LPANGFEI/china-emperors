@@ -1,0 +1,57 @@
+{
+  "id": "suzong-xiangzhou",
+  "regime_id": "tang",
+  "title": "相州之败",
+  "type": "battle",
+  "date": {
+    "year_ce": 759,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qianyuan-tang",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "乾元二年三月（公元 759 年）"
+  },
+  "end_date": null,
+  "location_ids": ["xiangzhou-tang"],
+  "parties": {
+    "primary_party": "tang-suzong",
+    "participants": []
+  },
+  "summary": "乾元二年，九节度之师围安庆绪于相州，史思明来援，官军溃败，郭子仪断河阳桥退保东京。",
+  "claims": [
+    {
+      "claim_text": "乾元二年，九节度之师围安庆绪于相州，史思明来援，官军溃败，郭子仪断河阳桥退保东京。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十·肃宗本纪",
+          "quote": "壬申，相州行营郭子仪等与贼史思明战，王师不利，九节度兵溃",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十·肃宗本纪",
+      "quote": "壬申，相州行营郭子仪等与贼史思明战，王师不利，九节度兵溃",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

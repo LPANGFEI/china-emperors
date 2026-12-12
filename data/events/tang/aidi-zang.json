@@ -1,0 +1,57 @@
+{
+  "id": "aidi-zang",
+  "regime_id": "tang",
+  "title": "葬于定陶",
+  "type": "other",
+  "date": {
+    "year_ce": 908,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "tianyou-tang",
+    "era_year": 5,
+    "ganzhi": null,
+    "display": "天祐五年（公元 908 年）"
+  },
+  "end_date": null,
+  "location_ids": ["wenling-tang"],
+  "parties": {
+    "primary_party": "tang-aidi",
+    "participants": []
+  },
+  "summary": "哀帝遇害后谥曰哀皇帝，以王礼葬于济阴县定陶乡，后世称温陵。",
+  "claims": [
+    {
+      "claim_text": "哀帝遇害后谥曰哀皇帝，以王礼葬于济阴县定陶乡，后世称温陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷二十下·哀帝本纪",
+          "quote": "以王礼葬于济阴县之定陶乡。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷二十下·哀帝本纪",
+      "quote": "以王礼葬于济阴县之定陶乡。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

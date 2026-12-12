@@ -1,0 +1,73 @@
+{
+  "id": "daizong-pugu",
+  "regime_id": "tang",
+  "title": "仆固怀恩引吐蕃入寇",
+  "type": "battle",
+  "date": {
+    "year_ce": 765,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yongtai-tang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "永泰元年十月（公元 765 年）"
+  },
+  "end_date": null,
+  "location_ids": ["fengtian-tang"],
+  "parties": {
+    "primary_party": "tang-daizong",
+    "participants": []
+  },
+  "summary": "永泰元年，仆固怀恩引吐蕃寇邠州、奉天，京师戒严；郭子仪屯泾阳拒之。",
+  "claims": [
+    {
+      "claim_text": "永泰元年，仆固怀恩引吐蕃寇邠州、奉天，京师戒严；郭子仪屯泾阳拒之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十一·代宗本纪",
+          "quote": "冬十月丙寅，仆固怀恩引吐蕃二万寇邠州",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十一·代宗本纪",
+          "quote": "丁卯，寇奉天，京师戒严。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十一·代宗本纪",
+      "quote": "冬十月丙寅，仆固怀恩引吐蕃二万寇邠州",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十一·代宗本纪",
+      "quote": "丁卯，寇奉天，京师戒严。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "former-yan",
+  "name": "燕",
+  "full_name": "前燕",
+  "sort": 23,
+  "start_year": 337,
+  "end_year": 370,
+  "status": "active",
+  "render": true,
+  "color": "#7b6a8a",
+  "capital_ids": ["longcheng-qianyan"],
+  "person_ids": ["murong-huang"],
+  "description": "慕容皝称燕王，都龙城，后迁邺；370 年为前秦所灭。",
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百九·载记第九·慕容皝",
+      "quote": "皝于是以咸康三年僭即王位，赦其境内。以封弈为国相，韩寿为司马，裴开、阳骛、王寓、李洪、杜群、宋该、刘瞻、石琮、皇甫真、阳协、宋晃、平熙、张泓等并为列卿将帅。起文昌殿，乘金根车，驾六马，出入称警跸。以其妻段氏为王后，世子俊为太子，皆如魏武、晋文辅政故事。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7109",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,215 @@
+{
+  "id": "tang-xizong",
+  "name": "唐僖宗",
+  "name_en": "Emperor Xizong of Tang",
+  "sort_name": "唐僖宗",
+  "aliases": ["李儇", "李俨", "普王", "僖宗"],
+  "names": {
+    "family": "李",
+    "given": "儇",
+    "style": null
+  },
+  "temple_name": "僖宗",
+  "posthumous_name": {
+    "full": "惠圣恭定孝皇帝",
+    "short": "惠圣"
+  },
+  "regnal_names": ["乾符", "广明", "中和", "光启", "文德"],
+  "honorific": null,
+  "tomb_name": "靖陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "tang",
+  "roles": [
+    {
+      "regime_id": "tang",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 873,
+      "end": 888,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["qianfu-tang", "guangming-tang", "zhonghe-tang", "guangqi-tang", "wende-tang"],
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九下·僖宗本纪",
+          "quote": "二十日，即皇帝位于柩前，时年十二。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 862,
+      "month": 5,
+      "day": 8,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "咸通三年五月八日（公元 862 年）"
+    },
+    "place_id": "changan-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷十九下·僖宗本纪",
+        "quote": "僖宗惠圣恭定孝皇帝讳儇，懿宗第五子，母曰惠安皇后王氏。咸通三年五月八日生于东内。初封普王，名俨。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 888,
+      "month": 3,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "文德元年三月（公元 888 年）"
+    },
+    "place_id": "changan-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷十九下·僖宗本纪",
+        "quote": "是夕，崩于武德殿，圣寿二十七，群臣上谥曰惠圣恭定孝皇帝，庙号僖宗。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "jingling-xizong",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷十九下·僖宗本纪",
+        "quote": "其年十二月，葬于靖陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "懿宗第五子，母惠安皇后王氏；初封普王，名俨，即位后改今讳。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九下·僖宗本纪",
+          "quote": "僖宗惠圣恭定孝皇帝讳儇，懿宗第五子，母曰惠安皇后王氏。咸通三年五月八日生于东内。初封普王，名俨。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "乾符二年王仙芝起兵，关东诸州府兵不能讨；广明元年黄巢入长安，僖宗自含光殿金光门出奔山南，旋幸成都；光启元年自蜀还京。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九下·僖宗本纪",
+          "quote": "五月，濮州贼首王仙芝聚于长垣县，其众三千，剽掠闾井，进陷濮州，俘丁壮万人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九下·僖宗本纪",
+          "quote": "壬辰，黄巢据大内，僭号大齐，称年号金统。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九下·僖宗本纪",
+          "quote": "是日，上与诸王、妃、后数百骑，自子城由含光殿金光门出幸山南",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九下·僖宗本纪",
+          "quote": "车驾幸成都府",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九下·僖宗本纪",
+          "quote": "己卯，僖宗自蜀还京。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["xizong-jiwei", "xizong-wangxianzhi", "xizong-huangchao", "xizong-huijing", "xizong-beng"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "tang-yizong",
+      "person_name": "唐懿宗",
+      "note": "僖宗为懿宗第五子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九下·僖宗本纪",
+          "quote": "僖宗惠圣恭定孝皇帝讳儇，懿宗第五子，母曰惠安皇后王氏。咸通三年五月八日生于东内。初封普王，名俨。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": "tang-zhaozong",
+      "person_name": "唐昭宗",
+      "note": "昭宗为懿宗第七子，与僖宗同母，故于僖宗为母弟。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷二十上·昭宗本纪",
+          "quote": "昭宗圣穆景文孝皇帝讳晔，懿宗第七子，母曰惠安太后王氏。以咸通八年二月二十二日生于东内。十三年四月，封寿王，名杰。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世画像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["立储之议出自宦官田令孜，本纪但书懿宗大渐后立皇太子。"],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年与生卒均有本纪明文",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "qianyuan-tang",
+  "name": "乾元",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-suzong"],
+  "start": {
+    "year_ce": 758,
+    "month": null,
+    "day": null,
+    "display": "乾元元年（公元 758 年）"
+  },
+  "end": {
+    "year_ce": 760,
+    "month": null,
+    "day": null,
+    "display": "乾元三年（公元 760 年）"
+  },
+  "note": "至德三载二月改元；上元元年（760）闰四月改元上元。"
+}

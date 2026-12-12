@@ -1,0 +1,57 @@
+{
+  "id": "xizong-wangxianzhi",
+  "regime_id": "tang",
+  "title": "王仙芝起兵",
+  "type": "coup",
+  "date": {
+    "year_ce": 875,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qianfu-tang",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "乾符二年五月（公元 875 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "tang-xizong",
+    "participants": []
+  },
+  "summary": "乾符二年五月，濮州王仙芝聚众于长垣，攻陷濮州，众至万人。",
+  "claims": [
+    {
+      "claim_text": "乾符二年五月，濮州王仙芝聚众于长垣，攻陷濮州，众至万人。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九下·僖宗本纪",
+          "quote": "五月，濮州贼首王仙芝聚于长垣县，其众三千，剽掠闾井，进陷濮州，俘丁壮万人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十九下·僖宗本纪",
+      "quote": "五月，濮州贼首王仙芝聚于长垣县，其众三千，剽掠闾井，进陷濮州，俘丁壮万人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["濮州、长垣未单立地点。"]
+}

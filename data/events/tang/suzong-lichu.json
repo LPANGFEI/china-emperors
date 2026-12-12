@@ -1,0 +1,57 @@
+{
+  "id": "suzong-lichu",
+  "regime_id": "tang",
+  "title": "立为皇太子",
+  "type": "other",
+  "date": {
+    "year_ce": 738,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "kaiyuan",
+    "era_year": 26,
+    "ganzhi": null,
+    "display": "开元二十六年六月（公元 738 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-suzong",
+    "participants": []
+  },
+  "summary": "开元二十六年六月，玄宗立忠王李亨为皇太子，改名绍，后再改今名。",
+  "claims": [
+    {
+      "claim_text": "开元二十六年六月，玄宗立忠王李亨为皇太子，改名绍，后再改今名。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十·肃宗本纪",
+          "quote": "二十六年六月庚子，立上为皇太子，改名绍。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十·肃宗本纪",
+      "quote": "二十六年六月庚子，立上为皇太子，改名绍。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

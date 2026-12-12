@@ -1,0 +1,74 @@
+{
+  "id": "jin-yuandi-jiwei",
+  "regime_id": "eastern-jin",
+  "title": "即皇帝位，改元大兴",
+  "type": "other",
+  "date": {
+    "year_ce": 318,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "大兴元年（公元 318 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-eastern-jin"],
+  "parties": {
+    "primary_party": "jin-yuandi",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "愍帝崩问至，司马睿即皇帝位，大赦改元，立皇太子。",
+  "claims": [
+    {
+      "claim_text": "愍帝崩问至，司马睿即皇帝位，大赦改元，立皇太子。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷六·元帝纪",
+          "quote": "三月癸丑，愍帝崩问至，帝斩缞居庐。丙辰，百僚上尊号。令曰：“孤以不德，当厄运之极，臣节未立，匡救未举，夙夜所以忘寝食也。今宗庙废绝，亿兆无系，群官庶尹，咸勉之以大政，亦何敢辞，辄敬从所执。”是日，即皇帝位。诏曰：“昔我高祖宣皇帝诞应期运，廓开王基。景、文皇帝奕世重光，缉熙诸夏。爰暨世祖，应天顺时，受兹明命。功格天地，仁济宇宙。昊天不融，降此鞠凶，怀帝短世，越去王都。天祸荐臻，大行皇帝崩殂，社稷无奉。肆群后三司六事之人，畴咨庶尹，至于华戎，致葺大命于朕躬。予一人畏天之威，用弗敢违。遂登坛南狱，受终文祖，焚柴颁瑞，告类上帝。惟朕寡德，缵我洪绪，若涉大川，罔知攸济。惟尔股肱爪牙之佐，文武熊罴之臣，用能弼宁晋室，辅余一人。思与万国，共同休庆。”于是大赦，改元，文武增位二等。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷六·元帝纪",
+          "quote": "庚午，立王太子绍为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷六·元帝纪",
+      "quote": "三月癸丑，愍帝崩问至，帝斩缞居庐。丙辰，百僚上尊号。令曰：“孤以不德，当厄运之极，臣节未立，匡救未举，夙夜所以忘寝食也。今宗庙废绝，亿兆无系，群官庶尹，咸勉之以大政，亦何敢辞，辄敬从所执。”是日，即皇帝位。诏曰：“昔我高祖宣皇帝诞应期运，廓开王基。景、文皇帝奕世重光，缉熙诸夏。爰暨世祖，应天顺时，受兹明命。功格天地，仁济宇宙。昊天不融，降此鞠凶，怀帝短世，越去王都。天祸荐臻，大行皇帝崩殂，社稷无奉。肆群后三司六事之人，畴咨庶尹，至于华戎，致葺大命于朕躬。予一人畏天之威，用弗敢违。遂登坛南狱，受终文祖，焚柴颁瑞，告类上帝。惟朕寡德，缵我洪绪，若涉大川，罔知攸济。惟尔股肱爪牙之佐，文武熊罴之臣，用能弼宁晋室，辅余一人。思与万国，共同休庆。”于是大赦，改元，文武增位二等。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "晋书",
+      "chapter": "卷六·元帝纪",
+      "quote": "庚午，立王太子绍为皇太子。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》帝纪为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

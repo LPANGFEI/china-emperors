@@ -1,0 +1,167 @@
+{
+  "id": "later-tang",
+  "regime_id": "later-tang",
+  "title": "后唐（庄宗至末帝）",
+  "note": "庄宗、明宗及闵帝、末帝；明宗非武皇亲子，末帝本姓王氏，皆以养子相承。",
+  "nodes": [
+    {
+      "id": "li-keyong",
+      "name": "李克用",
+      "title": "晋王（庙号武皇）",
+      "person_id": null,
+      "reign_start": null,
+      "reign_end": null,
+      "note": "唐封晋王，殁后庙号武皇。"
+    },
+    {
+      "id": "li-cunxu",
+      "name": "李存勖",
+      "title": "后唐庄宗",
+      "person_id": "li-cunxu",
+      "reign_start": 923,
+      "reign_end": 926,
+      "note": "薛史本纪作「存勗」；天祐五年嗣晋王位，同光元年称帝。"
+    },
+    {
+      "id": "li-siyuan",
+      "name": "李嗣源",
+      "title": "后唐明宗",
+      "person_id": "li-siyuan",
+      "reign_start": 926,
+      "reign_end": 933,
+      "note": "即位后改讳亶。"
+    },
+    {
+      "id": "li-conghou",
+      "name": "李从厚",
+      "title": "后唐闵帝",
+      "person_id": "li-conghou",
+      "reign_start": 933,
+      "reign_end": 934,
+      "note": "明宗第三子，遇鸩于卫州。"
+    },
+    {
+      "id": "li-congke",
+      "name": "李从珂",
+      "title": "后唐末帝",
+      "person_id": "li-congke",
+      "reign_start": 934,
+      "reign_end": 936,
+      "note": "本姓王氏，明宗养以为子。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "li-keyong",
+      "to": "li-cunxu",
+      "type": "father",
+      "note": "庄宗为武皇长子。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷二十七·唐书·庄宗纪一",
+          "quote": "庄宗光圣神闵孝皇帝，讳存勗，武皇帝之长子也。母曰贞简皇后曹氏",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B727",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-siyuan",
+      "to": "li-conghou",
+      "type": "father",
+      "note": "闵帝为明宗第三子。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十五·唐书·闵帝纪",
+          "quote": "闵帝，讳从厚，小字菩萨奴，明宗第三子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B745",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-keyong",
+      "to": "li-siyuan",
+      "type": "adopted",
+      "note": "嗣源事武皇，赐姓编于属籍。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷三十五·唐书·明宗纪一",
+          "quote": "明宗圣德和武钦孝皇帝，讳亶，初名嗣源，及即位，改今讳，代北人也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B735",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-siyuan",
+      "to": "li-congke",
+      "type": "adopted",
+      "note": "明宗略地至平山，掠从珂归，养以为子。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十六·唐书·末帝纪一",
+          "quote": "景福中，明宗为武皇骑将，略地至平山",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B746",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-siyuan",
+      "to": "li-conghou",
+      "type": "succeeded",
+      "note": "长兴四年十一月明宗崩，闵帝自邺入洛即位。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十五·唐书·闵帝纪",
+          "quote": "二十六日，明宗崩，二十九日，帝至自邺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B745",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-congke",
+      "to": "li-conghou",
+      "type": "usurped",
+      "note": "潞王举兵入洛，废闵帝而自立。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十六·唐书·末帝纪一",
+          "quote": "乙亥，监国赴西宫，柩前告奠即位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B746",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-cunxu",
+      "to": "li-siyuan",
+      "type": "succeeded",
+      "note": "同光四年兴教门之变后，嗣源入洛，天成元年四月柩前即位。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷三十六·唐书·明宗纪二",
+          "quote": "乃于柩前即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B736",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

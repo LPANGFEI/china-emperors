@@ -1,0 +1,30 @@
+{
+  "id": "longpingling-eastern-jin",
+  "name": "隆平陵",
+  "aliases": [],
+  "modern_name": "江苏省南京市一带（具体地望待考）",
+  "modern_coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "precision": "unknown",
+  "kind": "tomb",
+  "period": "东晋",
+  "regime_ids": ["eastern-jin"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷九·孝武帝纪",
+      "quote": "秋九月庚申，帝崩于清暑殿，时年三十五。葬隆平陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7009",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "晋孝武帝陵。"
+}

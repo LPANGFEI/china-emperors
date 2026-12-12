@@ -1,0 +1,18 @@
+{
+  "id": "later-qin",
+  "regime_id": "later-qin",
+  "title": "后秦",
+  "note": "本朝仅收录姚苌一人；姚兴以下待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "yao-chang",
+      "name": "姚苌",
+      "title": "后秦武昭帝",
+      "person_id": "yao-chang",
+      "reign_start": 384,
+      "reign_end": 393,
+      "note": "姚弋仲第二十四子。"
+    }
+  ],
+  "edges": []
+}

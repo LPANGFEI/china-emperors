@@ -1,0 +1,58 @@
+{
+  "id": "zhanggui-chuzhen",
+  "regime_id": "former-liang",
+  "title": "出为凉州刺史",
+  "type": "other",
+  "date": {
+    "year_ce": 301,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永宁元年（公元 301 年）"
+  },
+  "end_date": null,
+  "location_ids": ["guzang-qianliang"],
+  "parties": {
+    "primary_party": "zhang-gui",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "永宁初，张轨出为护羌校尉、凉州刺史；到官讨破鲜卑，威著西州，化行河右。",
+  "claims": [
+    {
+      "claim_text": "永宁初，张轨出为护羌校尉、凉州刺史；到官讨破鲜卑，威著西州，化行河右。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷八十六·张轨传",
+          "quote": "永甯初，出为护羌校尉、凉州刺史。于时鲜卑反叛，寇盗从横，轨到官，即讨破之，斩首万馀级，遂威著西州，化行河右。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7086",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷八十六·张轨传",
+      "quote": "永甯初，出为护羌校尉、凉州刺史。于时鲜卑反叛，寇盗从横，轨到官，即讨破之，斩首万馀级，遂威著西州，化行河右。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7086",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

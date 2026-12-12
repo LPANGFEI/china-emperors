@@ -1,0 +1,58 @@
+{
+  "id": "ranmin-zhan",
+  "regime_id": "ran-wei",
+  "title": "斩于遏陉山",
+  "type": "other",
+  "date": {
+    "year_ce": 352,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永和八年（公元 352 年）"
+  },
+  "end_date": null,
+  "location_ids": ["longcheng-qianyan"],
+  "parties": {
+    "primary_party": "ran-min",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "慕容俊送冉闵至龙城，斩于遏陉山；后谥曰武悼天王。",
+  "claims": [
+    {
+      "claim_text": "慕容俊送冉闵至龙城，斩于遏陉山；后谥曰武悼天王。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百七·载记第七·石季龙下",
+          "quote": "俊送闵既至龙城，斩于遏陉山。山左右七里草木悉枯，蝗虫大起，五月不雨，至于十二月。俊遣使者祀之，谥曰武悼天王",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7107",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百七·载记第七·石季龙下",
+      "quote": "俊送闵既至龙城，斩于遏陉山。山左右七里草木悉枯，蝗虫大起，五月不雨，至于十二月。俊遣使者祀之，谥曰武悼天王",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7107",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《晋书》未载冉闵生年与葬地。"]
+}

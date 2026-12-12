@@ -1,0 +1,57 @@
+{
+  "id": "zhu-yougui-chusuren",
+  "regime_id": "later-liang",
+  "title": "追削为庶人",
+  "type": "other",
+  "date": {
+    "year_ce": 913,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qianhua-houliang",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "乾化三年（公元 913 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-yougui",
+    "participants": []
+  },
+  "summary": "均王友贞即位后，追削友珪为庶人，故薛史但称「庶人友珪」。",
+  "claims": [
+    {
+      "claim_text": "均王友贞即位后，追削友珪为庶人，故薛史但称「庶人友珪」。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷十二·梁书·宗室",
+          "quote": "少帝即位，追削为庶人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷十二·梁书·宗室",
+      "quote": "少帝即位，追削为庶人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

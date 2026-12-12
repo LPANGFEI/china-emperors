@@ -1,0 +1,57 @@
+{
+  "id": "ye-luruan-huanghe",
+  "regime_id": "liao",
+  "title": "潢河之争",
+  "type": "battle",
+  "date": {
+    "year_ce": 947,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "datong-liao",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "大同元年闰七月（公元 947 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "ye-luruan",
+    "participants": []
+  },
+  "summary": "太后遣太弟李胡率兵拒世宗；军至潢河，太后、李胡整兵拒于横渡，相持数日，卒赖耶律屋质谕解。",
+  "claims": [
+    {
+      "claim_text": "太后遣太弟李胡率兵拒世宗；军至潢河，太后、李胡整兵拒于横渡，相持数日，卒赖耶律屋质谕解。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷五·本纪第五·世宗",
+          "quote": "太后、李胡整兵拒于横渡，相持数日",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷五·本纪第五·世宗",
+      "quote": "太后、李胡整兵拒于横渡，相持数日",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["闰七月系辽历，本条月份仍记 7。"]
+}

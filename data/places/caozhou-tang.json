@@ -1,0 +1,38 @@
+{
+  "id": "caozhou-tang",
+  "name": "曹州",
+  "aliases": [],
+  "modern_name": "山东省菏泽市",
+  "modern_coords": {
+    "lat": 35.23,
+    "lng": 115.48
+  },
+  "coords": {
+    "lat": 35.23,
+    "lng": 115.48
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "唐",
+  "regime_ids": ["tang", "later-liang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷二十下·哀帝本纪",
+      "quote": "全忠建国，奉帝为济阴王，迁于曹州",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷四·梁书·太祖纪四",
+      "quote": "是月弑济阴王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "唐曹州；梁开平二年二月，唐济阴王（哀帝）徙居于此并被弑。"
+}

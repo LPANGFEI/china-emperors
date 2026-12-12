@@ -1,0 +1,19 @@
+{
+  "id": "jianchu-houqin",
+  "name": "建初",
+  "regime_id": "later-qin",
+  "ruler_ids": ["yao-chang"],
+  "start": {
+    "year_ce": 386,
+    "month": null,
+    "day": null,
+    "display": "建初元年（公元 386 年）"
+  },
+  "end": {
+    "year_ce": 394,
+    "month": null,
+    "day": null,
+    "display": "建初末年（公元 394 年）"
+  },
+  "note": "姚苌称帝后年号；姚苌卒后姚兴沿用至 394 年。"
+}

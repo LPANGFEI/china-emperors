@@ -1,0 +1,19 @@
+{
+  "id": "guangde-tang",
+  "name": "广德",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-daizong"],
+  "start": {
+    "year_ce": 763,
+    "month": null,
+    "day": null,
+    "display": "广德元年（公元 763 年）"
+  },
+  "end": {
+    "year_ce": 765,
+    "month": null,
+    "day": null,
+    "display": "广德三年（公元 765 年）"
+  },
+  "note": "宝应二年七月改元；广德三年（765）正月改元永泰。"
+}

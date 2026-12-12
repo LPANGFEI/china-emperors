@@ -1,0 +1,85 @@
+{
+  "id": "later-han",
+  "regime_id": "later-han",
+  "title": "后汉（高祖至隐帝）",
+  "note": "隐帝为高祖第二子；乾祐三年十一月崩，后周代汉。",
+  "nodes": [
+    {
+      "id": "liu-tian",
+      "name": "刘琠",
+      "title": "追尊章圣皇帝（庙号显祖）",
+      "person_id": null,
+      "reign_start": null,
+      "reign_end": null,
+      "note": "事后唐武皇帝为列校，汉赠太师。"
+    },
+    {
+      "id": "liu-zhiyuan",
+      "name": "刘知远",
+      "title": "后汉高祖",
+      "person_id": "liu-zhiyuan",
+      "reign_start": 947,
+      "reign_end": 948,
+      "note": "即位后改名暠。"
+    },
+    {
+      "id": "liu-chengyou",
+      "name": "刘承祐",
+      "title": "后汉隐帝",
+      "person_id": "liu-chengyou",
+      "reign_start": 948,
+      "reign_end": 950,
+      "note": "崩年二十，未及册后。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "liu-tian",
+      "to": "liu-zhiyuan",
+      "type": "father",
+      "note": "高祖皇考为琠。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷九十九·汉书·高祖纪上",
+          "quote": "皇考讳琠，事后唐武皇帝为列校，晋赠太师，追尊为章圣皇帝，庙号显祖",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B799",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "liu-zhiyuan",
+      "to": "liu-chengyou",
+      "type": "father",
+      "note": "隐帝为高祖第二子。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百一·汉书·隐帝纪一",
+          "quote": "隐皇帝，讳承祐，高祖第二子也。母曰李太后",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7101",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "liu-zhiyuan",
+      "to": "liu-chengyou",
+      "type": "succeeded",
+      "note": "乾祐元年二月周王承祐于柩前即皇帝位。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百一·汉书·隐帝纪一",
+          "quote": "周王承祐，可于柩前即皇帝位。服纪日月，一依旧制。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7101",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
+}

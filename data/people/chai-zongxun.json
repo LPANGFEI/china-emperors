@@ -1,0 +1,221 @@
+{
+  "id": "chai-zongxun",
+  "name": "后周恭帝",
+  "name_en": "Emperor GongDi of Later Zhou",
+  "sort_name": "后周恭帝",
+  "aliases": ["柴宗训", "郑王", "梁王", "恭帝"],
+  "names": {
+    "family": "柴",
+    "given": "宗训",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "恭皇帝",
+    "short": "恭"
+  },
+  "regnal_names": ["显德"],
+  "honorific": null,
+  "tomb_name": "顺陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "houzhou",
+  "roles": [
+    {
+      "regime_id": "houzhou",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 959,
+      "end": 960,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["xiande"],
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百二十·周书·恭帝纪",
+          "quote": "甲午，内出遗制，命帝柩前即皇帝位。是日，群臣奉帝即位而退。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 953,
+      "month": 8,
+      "day": 4,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "后周广顺三年八月四日（公元 953 年）"
+    },
+    "place_id": "chanzhou-wudai",
+    "sources": [
+      {
+        "work": "旧五代史",
+        "chapter": "卷一百二十·周书·恭帝纪",
+        "quote": "广顺三年，岁在癸丑，八月四日，生于澶州之府第。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 973,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "宋开宝六年春（公元 973 年）"
+    },
+    "place_id": "fangzhou-houzhou",
+    "sources": [
+      {
+        "work": "旧五代史",
+        "chapter": "卷一百二十·周书·恭帝纪",
+        "quote": "皇朝开宝六年春，崩于房陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "shunling-houzhou",
+    "sources": [
+      {
+        "work": "旧五代史",
+        "chapter": "卷一百二十·周书·恭帝纪",
+        "quote": "诏有司定谥曰恭皇帝，陵曰顺陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "世宗之子，广顺三年生于澶州之府第；显德六年六月封梁王，癸巳世宗崩，甲午柩前即位。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百二十·周书·恭帝纪",
+          "quote": "恭帝，讳宗训，世宗子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百二十·周书·恭帝纪",
+          "quote": "甲午，内出遗制，命帝柩前即皇帝位。是日，群臣奉帝即位而退。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "即位年七岁，范质、王溥参知枢密院事；显德六年十一月葬世宗于庆陵；七年正月禁军陈桥拥立赵匡胤，还汴受禅，封为郑王；建隆三年出居房州，开宝六年春崩，归葬庆陵之侧，谥曰恭皇帝。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百二十·周书·恭帝纪",
+          "quote": "葬世宗皇帝于庆陵，以贞惠皇后刘氏祔焉。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百二十·周书·恭帝纪",
+          "quote": "未曙，军变，将士大噪呼万岁，擐甲将刃，推戴今上升大位",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百二十·周书·恭帝纪",
+          "quote": "制封周帝为郑王，以奉周祀，正朔服色一如旧制，奉皇太后为周太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百二十·周书·恭帝纪",
+          "quote": "诏有司定谥曰恭皇帝，陵曰顺陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "chai-zongxun-jiwei",
+    "chai-zongxun-shanling",
+    "chai-zongxun-chenqiao",
+    "chai-zongxun-chanwei",
+    "chai-zongxun-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "zhou-shizong",
+      "person_name": "后周世宗",
+      "note": "恭帝为世宗之子。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百二十·周书·恭帝纪",
+          "quote": "恭帝，讳宗训，世宗子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "abdicated_to",
+      "person_id": "song-taizu",
+      "person_name": "宋太祖",
+      "note": "显德七年正月宋受周禅，封恭帝为郑王，奉周祀。",
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百二十·周书·恭帝纪",
+          "quote": "制封周帝为郑王，以奉周祀，正朔服色一如旧制，奉皇太后为周太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世画像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["宋太祖闻崩震恸发哀，辍视朝十日；嘉祐四年诏取柴氏谱系推最长一人岁时奉周祀。"],
+  "confidence": "high",
+  "confidence_reason": "《旧五代史》恭帝纪直接记载；生卒葬谥均有明文",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

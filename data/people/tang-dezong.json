@@ -1,0 +1,206 @@
+{
+  "id": "tang-dezong",
+  "name": "唐德宗",
+  "name_en": "Emperor Dezong of Tang",
+  "sort_name": "唐德宗",
+  "aliases": ["李适", "德宗"],
+  "names": {
+    "family": "李",
+    "given": "适",
+    "style": null
+  },
+  "temple_name": "德宗",
+  "posthumous_name": {
+    "full": "神武孝文皇帝",
+    "short": "神武"
+  },
+  "regnal_names": ["建中", "兴元", "贞元"],
+  "honorific": null,
+  "tomb_name": "崇陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "tang",
+  "roles": [
+    {
+      "regime_id": "tang",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 779,
+      "end": 805,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["jianzhong-tang", "xingyuan-tang", "zhenyuan-tang"],
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十二·德宗本纪上",
+          "quote": "大历十四年五月辛酉，代宗崩。癸亥，即位于太极殿。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 742,
+      "month": 4,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "天宝元年四月癸巳（公元 742 年）"
+    },
+    "place_id": "changan-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷十二·德宗本纪上",
+        "quote": "天宝元年四月癸巳，生于长安大内之东宫。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B712",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 805,
+      "month": 1,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "贞元二十一年正月（公元 805 年）"
+    },
+    "place_id": "changan-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷十三·德宗本纪下",
+        "quote": "是日，上崩于会宁殿，享寿六十四。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B713",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "chongling-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷十三·德宗本纪下",
+        "quote": "十月己酉，葬于崇陵",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B713",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "代宗长子，母睿真皇后沈氏。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十二·德宗本纪上",
+          "quote": "德宗神武孝文皇帝讳适，代宗长子，母曰睿真皇后沈氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "建中元年行两税法；建中四年泾原兵变，出幸奉天；兴元元年下罪己诏，改元大赦；贞元间对藩镇多所姑息。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十二·德宗本纪上",
+          "quote": "自艰难以来，征赋名目颇多。今后除两税外，辄率一钱，以枉法论。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十二·德宗本纪上",
+          "quote": "冬十月丙午，诏泾原节度使姚令言率泾原之师救哥舒曜。丁未，泾原军出京城，至浐水，倒戈谋叛，姚令言不能禁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十二·德宗本纪上",
+          "quote": "可大赦天下，改建中五年为兴元元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "dezong-jiwei",
+    "dezong-liangshui",
+    "dezong-jingyuan",
+    "dezong-fengtian",
+    "dezong-xingyuan",
+    "dezong-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "tang-daizong",
+      "person_name": "唐代宗",
+      "note": "德宗为代宗长子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十二·德宗本纪上",
+          "quote": "德宗神武孝文皇帝讳适，代宗长子，母曰睿真皇后沈氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "tang-shunzong",
+      "person_name": "唐顺宗",
+      "note": "顺宗为德宗长子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十四·顺宗宪宗本纪上",
+          "quote": "顺宗至德大圣大安孝皇帝讳诵，德宗长子，母昭德皇后王氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世画像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": [],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

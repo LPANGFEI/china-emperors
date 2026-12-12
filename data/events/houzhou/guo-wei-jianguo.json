@@ -1,0 +1,73 @@
+{
+  "id": "guo-wei-jianguo",
+  "regime_id": "houzhou",
+  "title": "称帝，国号大周",
+  "type": "other",
+  "date": {
+    "year_ce": 951,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "guangshun-houzhou",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "广顺元年正月（公元 951 年）"
+  },
+  "end_date": null,
+  "location_ids": ["dongjing-houzhou"],
+  "parties": {
+    "primary_party": "guo-wei",
+    "participants": []
+  },
+  "summary": "广顺元年正月，郭威于崇元殿即皇帝位，国号大周，改汉乾祐四年为广顺元年。",
+  "claims": [
+    {
+      "claim_text": "广顺元年正月，郭威于崇元殿即皇帝位，国号大周，改汉乾祐四年为广顺元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百十·周书·太祖纪一",
+          "quote": "是日，帝自皋门入大内，御崇元殿，即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7110",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百十·周书·太祖纪一",
+          "quote": "今建国宜以大周为号，可改汉乾祐四年为广顺元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7110",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百十·周书·太祖纪一",
+      "quote": "是日，帝自皋门入大内，御崇元殿，即皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7110",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百十·周书·太祖纪一",
+      "quote": "今建国宜以大周为号，可改汉乾祐四年为广顺元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7110",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

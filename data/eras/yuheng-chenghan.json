@@ -1,0 +1,19 @@
+{
+  "id": "yuheng-chenghan",
+  "name": "玉衡",
+  "regime_id": "cheng-han",
+  "ruler_ids": ["li-xiong"],
+  "start": {
+    "year_ce": 311,
+    "month": null,
+    "day": null,
+    "display": "玉衡元年（公元 311 年）"
+  },
+  "end": {
+    "year_ce": 334,
+    "month": null,
+    "day": null,
+    "display": "玉衡末年（公元 334 年）"
+  },
+  "note": "李雄年号。"
+}

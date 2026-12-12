@@ -1,0 +1,30 @@
+{
+  "id": "xuanpingling-houyan",
+  "name": "宣平陵",
+  "aliases": [],
+  "modern_name": "辽宁省朝阳市一带（具体地望待考）",
+  "modern_coords": {
+    "lat": 41.57,
+    "lng": 120.45
+  },
+  "coords": {
+    "lat": 41.57,
+    "lng": 120.45
+  },
+  "precision": "unknown",
+  "kind": "tomb",
+  "period": "后燕",
+  "regime_ids": ["later-yan"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百二十三·载记第二十三·慕容垂",
+      "quote": "垂至上谷之沮阳，以太元二十一年死，时年七十一，凡在位十三年。遗令曰：“方今祸难尚殷，丧礼一从简易，朝终夕殡，事讫成服，三日之后，释服从政。强寇伺隙，秘勿发丧，至京然后举哀行服。”宝等遵行之。伪谥成武皇帝，庙号世祖，墓曰宣平陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "慕容垂陵。"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "jin-xiaowu-xiean",
+  "regime_id": "eastern-jin",
+  "title": "谢安薨",
+  "type": "other",
+  "date": {
+    "year_ce": 385,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太元十年（公元 385 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiankang-eastern-jin"],
+  "parties": {
+    "primary_party": "jin-xiaowudi",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "太元十年八月，太保谢安薨。",
+  "claims": [
+    {
+      "claim_text": "太元十年八月，太保谢安薨。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷九·孝武帝纪",
+          "quote": "八月甲午，大赦。丁酉，使持节、侍中、中书监、大都督十五州诸军事、卫将军、太保谢安薨。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷九·孝武帝纪",
+      "quote": "八月甲午，大赦。丁酉，使持节、侍中、中书监、大都督十五州诸军事、卫将军、太保谢安薨。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7009",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》帝纪为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

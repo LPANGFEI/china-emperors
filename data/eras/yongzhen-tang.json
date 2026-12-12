@@ -1,0 +1,19 @@
+{
+  "id": "yongzhen-tang",
+  "name": "永贞",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-shunzong"],
+  "start": {
+    "year_ce": 805,
+    "month": null,
+    "day": null,
+    "display": "永贞元年（公元 805 年）"
+  },
+  "end": {
+    "year_ce": 805,
+    "month": null,
+    "day": null,
+    "display": "永贞元年（公元 805 年）"
+  },
+  "note": "贞元二十一年八月改元；宪宗即位后次年正月改元元和。"
+}

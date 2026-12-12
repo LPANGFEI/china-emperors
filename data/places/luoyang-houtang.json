@@ -1,0 +1,38 @@
+{
+  "id": "luoyang-houtang",
+  "name": "洛阳",
+  "aliases": [],
+  "modern_name": "河南省洛阳市",
+  "modern_coords": {
+    "lat": 34.62,
+    "lng": 112.45
+  },
+  "coords": {
+    "lat": 34.62,
+    "lng": 112.45
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "五代",
+  "regime_ids": ["later-liang", "later-tang", "later-jin"],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷七十六·晋书·高祖纪二",
+      "quote": "至晚，车驾入洛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B776",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷三·梁书·太祖纪三",
+      "quote": "宜升汴州为开封府，建名东都。其东都改为西都",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "开平元年升汴州为开封府建名东都，改洛阳为西都；后梁西都、后唐都洛阳、后晋初入洛皆在此。"
+}

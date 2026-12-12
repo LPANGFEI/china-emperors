@@ -1,0 +1,19 @@
+{
+  "id": "zhide-tang",
+  "name": "至德",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-suzong"],
+  "start": {
+    "year_ce": 756,
+    "month": null,
+    "day": null,
+    "display": "至德元载（公元 756 年）"
+  },
+  "end": {
+    "year_ce": 758,
+    "month": null,
+    "day": null,
+    "display": "至德三载（公元 758 年）"
+  },
+  "note": "肃宗灵武即位后改元；乾元元年（758）二月改元乾元。唐纪年称“载”。"
+}

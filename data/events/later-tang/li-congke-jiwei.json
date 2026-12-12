@@ -1,0 +1,73 @@
+{
+  "id": "li-congke-jiwei",
+  "regime_id": "later-tang",
+  "title": "即位，改元清泰",
+  "type": "other",
+  "date": {
+    "year_ce": 934,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qingtai-houtang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "清泰元年闰四月（公元 934 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-houtang"],
+  "parties": {
+    "primary_party": "li-congke",
+    "participants": []
+  },
+  "summary": "潞王入洛，乙亥于西宫柩前告奠即位，宣制改应顺元年为清泰元年，大赦天下。",
+  "claims": [
+    {
+      "claim_text": "潞王入洛，乙亥于西宫柩前告奠即位，宣制改应顺元年为清泰元年，大赦天下。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十六·唐书·末帝纪一",
+          "quote": "乙亥，监国赴西宫，柩前告奠即位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B746",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十六·唐书·末帝纪一",
+          "quote": "宣制改应顺元年为清泰元年，大赦天下",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B746",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷四十六·唐书·末帝纪一",
+      "quote": "乙亥，监国赴西宫，柩前告奠即位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B746",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷四十六·唐书·末帝纪一",
+      "quote": "宣制改应顺元年为清泰元年，大赦天下",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B746",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["卷四十六册文作「应顺元年岁次甲午，四月庚午朔，六日乙亥」，其四月为闰四月；改元清泰即在其年。"]
+}

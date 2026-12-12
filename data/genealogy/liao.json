@@ -1,8 +1,8 @@
 {
   "id": "liao",
   "regime_id": "liao",
-  "title": "辽",
-  "note": "本朝仅收录辽太祖一人；其余帝系待补，非完整世系。",
+  "title": "辽（太祖至世宗）",
+  "note": "太祖、太宗、世宗三朝；让国皇帝突欲为太祖长子，世宗即其子。",
   "nodes": [
     {
       "id": "yeli-abaoji",
@@ -12,7 +12,108 @@
       "reign_start": 907,
       "reign_end": 926,
       "note": "即契丹可汗位至崩。"
+    },
+    {
+      "id": "yeli-tuyu",
+      "name": "耶律突欲",
+      "title": "人皇王（让国皇帝）",
+      "person_id": null,
+      "reign_start": null,
+      "reign_end": null,
+      "note": "太祖长子，让国后奔唐；世宗之父。"
+    },
+    {
+      "id": "yelu-deguang",
+      "name": "耶律德光",
+      "title": "辽太宗",
+      "person_id": "yelu-deguang",
+      "reign_start": 927,
+      "reign_end": 947,
+      "note": "灭后晋，入汴建号大辽。"
+    },
+    {
+      "id": "ye-luruan",
+      "name": "耶律阮",
+      "title": "辽世宗",
+      "person_id": "ye-luruan",
+      "reign_start": 947,
+      "reign_end": 951,
+      "note": "天禄五年察割之变遇弑。"
+    },
+    {
+      "id": "yeli-yuer",
+      "name": "耶律倍",
+      "title": "让国皇帝（人皇王）",
+      "person_id": null,
+      "reign_start": null,
+      "reign_end": null,
+      "note": "薛史《明宗纪》长兴二年契丹东丹王突欲自渤海国率众到阙；《辽史》又称人皇王倍。"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "yeli-abaoji",
+      "to": "yelu-deguang",
+      "type": "father",
+      "note": "太宗为太祖第二子。",
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷三·本纪第三·太宗上",
+          "quote": "太宗孝武惠文皇帝，讳德光，字德谨，小字尧骨。太祖第二子，母淳钦",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "yeli-abaoji",
+      "to": "yeli-tuyu",
+      "type": "father",
+      "note": "让国皇帝（人皇王）为太祖长子，世宗即其子。",
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷四·本纪第四·太宗下",
+          "quote": "丙申，上思人皇王，遣惕隐率宗室以下祭其行宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "yeli-tuyu",
+      "to": "ye-luruan",
+      "type": "father",
+      "note": "世宗为让国皇帝长子。",
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷五·本纪第五·世宗",
+          "quote": "世宗孝和庄宪皇帝，讳阮，小字兀欲。让国皇帝长子，母柔贞皇后萧氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "yelu-deguang",
+      "to": "ye-luruan",
+      "type": "succeeded",
+      "note": "太宗崩于栾城，世宗即位于柩前。",
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷五·本纪第五·世宗",
+          "quote": "戊寅，梓宫次镇阳，即皇帝位于柩前。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,18 @@
+{
+  "id": "former-liang",
+  "regime_id": "former-liang",
+  "title": "前凉",
+  "note": "本朝仅收录张轨一人；张寔以下待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "zhang-gui",
+      "name": "张轨",
+      "title": "前凉武公",
+      "person_id": "zhang-gui",
+      "reign_start": 301,
+      "reign_end": 314,
+      "note": "前凉奠基者。"
+    }
+  ],
+  "edges": []
+}

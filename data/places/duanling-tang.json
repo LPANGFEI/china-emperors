@@ -1,0 +1,30 @@
+{
+  "id": "duanling-tang",
+  "name": "端陵",
+  "aliases": [],
+  "modern_name": "陕西省咸阳市三原县",
+  "modern_coords": {
+    "lat": 34.73,
+    "lng": 109.02
+  },
+  "coords": {
+    "lat": 34.73,
+    "lng": 109.02
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八上·武宗本纪",
+      "quote": "其年八月，葬于端陵",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "武宗陵。"
+}

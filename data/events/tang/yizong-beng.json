@@ -1,0 +1,73 @@
+{
+  "id": "yizong-beng",
+  "regime_id": "tang",
+  "title": "崩于咸宁殿",
+  "type": "other",
+  "date": {
+    "year_ce": 873,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xiantong-tang",
+    "era_year": 14,
+    "ganzhi": null,
+    "display": "咸通十四年七月（公元 873 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-yizong",
+    "participants": []
+  },
+  "summary": "咸通十四年七月，懿宗崩于咸宁殿，圣寿四十一；十五年二月葬简陵。",
+  "claims": [
+    {
+      "claim_text": "咸通十四年七月，懿宗崩于咸宁殿，圣寿四十一；十五年二月葬简陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九上·懿宗本纪",
+          "quote": "是日，崩于咸宁殿，圣寿四十一。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九上·懿宗本纪",
+          "quote": "十五年二月，葬于简陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十九上·懿宗本纪",
+      "quote": "是日，崩于咸宁殿，圣寿四十一。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十九上·懿宗本纪",
+      "quote": "十五年二月，葬于简陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "chanzhou-wudai",
+  "name": "澶州",
+  "aliases": [],
+  "modern_name": "河南省濮阳市",
+  "modern_coords": {
+    "lat": 35.76,
+    "lng": 115.03
+  },
+  "coords": {
+    "lat": 35.76,
+    "lng": 115.03
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "后周",
+  "regime_ids": ["houzhou"],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百十·周书·太祖纪一",
+      "quote": "十一月十四日，澶州节度使李洪义、侍卫步军都指挥使王殷遣澶州副使陈光穗至邺都，报京师有变",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7110",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "乾祐三年十二月，郭威自魏州南下至澶州，为军士拥立，裂黄旗加身。"
+}

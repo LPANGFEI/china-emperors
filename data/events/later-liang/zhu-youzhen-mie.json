@@ -1,0 +1,77 @@
+{
+  "id": "zhu-youzhen-mie",
+  "regime_id": "later-liang",
+  "title": "建国楼之亡",
+  "type": "other",
+  "date": {
+    "year_ce": 923,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "longde-houliang",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "龙德三年十月（公元 923 年）"
+  },
+  "end_date": null,
+  "location_ids": ["dongjing-houzhou"],
+  "parties": {
+    "primary_party": "zhu-youzhen",
+    "participants": []
+  },
+  "summary": "唐军既至，传国宝为人所窃以迎唐帝；末帝召控鹤都将皇甫麟，进刃于建国楼廊下而崩，麟也自刭。",
+  "claims": [
+    {
+      "claim_text": "唐军既至，传国宝为人所窃以迎唐帝；末帝召控鹤都将皇甫麟，进刃于建国楼廊下而崩，麟也自刭。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷十·梁书·末帝纪下",
+          "quote": "戊寅夕，麟进刃于建国楼之廊下，帝崩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷十·梁书·末帝纪下",
+          "quote": "帝置传国宝于卧内，俄失其所在，已为左右所窃迎唐帝矣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷十·梁书·末帝纪下",
+      "quote": "戊寅夕，麟进刃于建国楼之廊下，帝崩。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷十·梁书·末帝纪下",
+      "quote": "帝置传国宝于卧内，俄失其所在，已为左右所窃迎唐帝矣。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "《五代会要》云末帝年三十六。",
+    "《旧五代史》卷十系于龙德三年冬十月辛未朔之后，戊寅夕崩；《庄宗纪》作十月唐军入汴。",
+    "《旧五代史》卷十系于龙德三年冬十月辛未朔之后，戊寅夕崩；《庄宗纪》作十月唐军入汴。"
+  ]
+}

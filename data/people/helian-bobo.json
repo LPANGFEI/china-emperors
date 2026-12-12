@@ -1,0 +1,216 @@
+{
+  "aliases": ["刘勃勃", "屈孑", "胡夏世祖"],
+  "names": {
+    "family": "赫连",
+    "given": "勃勃",
+    "style": "屈孑"
+  },
+  "temple_name": null,
+  "posthumous_name": null,
+  "regnal_names": ["龙升", "凤翔", "昌武", "真兴"],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "hu-xia",
+      "title_type": "king",
+      "title": "天王",
+      "start": 407,
+      "end": 418,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["longsheng-huxia", "fengxiang-huxia"],
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百三十·载记第三十·赫连勃勃",
+          "quote": "义熙三年，僭称天王、大单于，赦其境内，建元曰龙升，署置百官。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7130",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "regime_id": "hu-xia",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 418,
+      "end": 425,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["changwu-huxia", "zhenxing-huxia"],
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百三十·载记第三十·赫连勃勃",
+          "quote": "于是为坛于灞上，僭即皇帝位，赦其境内，改元为昌武。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7130",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "刘卫辰",
+      "note": "赫连勃勃之父，为北魏所杀。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百三十·载记第三十·赫连勃勃",
+          "quote": "赫连勃勃，字屈孑，匈奴右贤王去卑之后，刘元海之族也。曾祖武，刘聪世以宗室封楼烦公，拜安北将军、监鲜卑诸军事、丁零中郎将，雄据肆卢川。为代王猗卢所败，遂出塞表。祖豹子招集种落，复为诸部之雄，石季龙遣使就拜平北将军、左贤王、丁零单于。父卫辰入居塞内，苻坚以为西单于，督摄河西诸虏，屯于代来城。及坚国乱，遂有朔方之地，控弦之士三万八千。后魏师伐之，辰令其子力俟提距战，为魏所败。魏人乘胜济河，克代来，执辰杀之。勃勃乃奔于叱干部。叱干他斗伏送勃勃于魏。他斗伏兄子阿利先戍大洛川。闻将送勃勃，驰谏曰：“鸟雀投人，尚宜济免，况勃勃国破家亡，归命于我？纵不能容，犹宜任其所奔。今执而送之，深非仁者之举。”他斗伏惧为魏所责，弗从。阿利潜遣劲勇篡勃勃于路，送于姚兴高平公没奕于，奕于以女妻之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7130",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "赫连昌",
+      "note": "赫连勃勃第三子，后继位。",
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷九十五·列传第八十三",
+          "quote": "始光二年，屈孑死，昌僭立。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B795",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["生年、葬地史源未载。", "《十六国春秋》称世祖武烈皇帝、葬嘉平陵；本志因史源未入正史，字段留空。"],
+  "id": "helian-bobo",
+  "name": "赫连勃勃",
+  "name_en": "Helian Bobo",
+  "sort_name": "赫连勃勃",
+  "regime_id": "hu-xia",
+  "birth": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "生年无载（通行 381 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷九十五·列传第八十三",
+        "quote": "始光二年，屈孑死，昌僭立。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B795",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 425,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "始光二年（公元 425 年）"
+    },
+    "place_id": "tongwan-northern-wei",
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷九十五·列传第八十三",
+        "quote": "始光二年，屈孑死，昌僭立。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B795",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "魏书",
+        "chapter": "卷九十五·列传第八十三",
+        "quote": "始光二年，屈孑死，昌僭立。",
+        "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B795",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "匈奴右贤王去卑之后，刘卫辰之子；父被杀后奔姚兴，后自立。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百三十·载记第三十·赫连勃勃",
+          "quote": "赫连勃勃，字屈孑，匈奴右贤王去卑之后，刘元海之族也。曾祖武，刘聪世以宗室封楼烦公，拜安北将军、监鲜卑诸军事、丁零中郎将，雄据肆卢川。为代王猗卢所败，遂出塞表。祖豹子招集种落，复为诸部之雄，石季龙遣使就拜平北将军、左贤王、丁零单于。父卫辰入居塞内，苻坚以为西单于，督摄河西诸虏，屯于代来城。及坚国乱，遂有朔方之地，控弦之士三万八千。后魏师伐之，辰令其子力俟提距战，为魏所败。魏人乘胜济河，克代来，执辰杀之。勃勃乃奔于叱干部。叱干他斗伏送勃勃于魏。他斗伏兄子阿利先戍大洛川。闻将送勃勃，驰谏曰：“鸟雀投人，尚宜济免，况勃勃国破家亡，归命于我？纵不能容，犹宜任其所奔。今执而送之，深非仁者之举。”他斗伏惧为魏所责，弗从。阿利潜遣劲勇篡勃勃于路，送于姚兴高平公没奕于，奕于以女妻之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7130",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "义熙三年称天王，建元龙升；营统万城；取长安后称帝；始光二年死。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百三十·载记第三十·赫连勃勃",
+          "quote": "义熙三年，僭称天王、大单于，赦其境内，建元曰龙升，署置百官。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7130",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百三十·载记第三十·赫连勃勃",
+          "quote": "乃赦其境内，改元为凤翔，以叱干阿利领将作大匠，发岭北夷夏十万人，于朔方水北、黑水之南营起都城。勃勃自言：“朕方统一天下，君临万邦，可以统万为名。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7130",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "魏书",
+          "chapter": "卷九十五·列传第八十三",
+          "quote": "始光二年，屈孑死，昌僭立。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B795",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["helian-tianwang", "helian-tutan", "helian-tongwan", "helian-chengdi", "helian-zhenxing", "helian-si"],
+  "image_note": "无同时代画像传世；后世赫连勃勃像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》《魏书》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

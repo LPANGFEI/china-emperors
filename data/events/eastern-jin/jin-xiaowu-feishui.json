@@ -1,0 +1,74 @@
+{
+  "id": "jin-xiaowu-feishui",
+  "regime_id": "eastern-jin",
+  "title": "淝水之战",
+  "type": "battle",
+  "date": {
+    "year_ce": 383,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "太元八年（公元 383 年）"
+  },
+  "end_date": null,
+  "location_ids": ["feishui-qianqin"],
+  "parties": {
+    "primary_party": "jin-xiaowudi",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "苻坚南伐，晋将谢石、谢玄等与秦军战于肥水，大破之，俘斩数万，获坚舆辇。",
+  "claims": [
+    {
+      "claim_text": "苻坚南伐，晋将谢石、谢玄等与秦军战于肥水，大破之，俘斩数万，获坚舆辇。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷九·孝武帝纪",
+          "quote": "冬十月，苻坚弟融陷寿春。乙亥，诸将及苻坚战于肥水，大破之，俘斩数万计，获坚舆辇及云母车。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷九·孝武帝纪",
+          "quote": "八月，苻坚帅众渡淮，遣征讨都督谢石、冠军将军谢玄、辅国将军谢琰、西中郎将桓伊等距之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷九·孝武帝纪",
+      "quote": "冬十月，苻坚弟融陷寿春。乙亥，诸将及苻坚战于肥水，大破之，俘斩数万计，获坚舆辇及云母车。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7009",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "晋书",
+      "chapter": "卷九·孝武帝纪",
+      "quote": "八月，苻坚帅众渡淮，遣征讨都督谢石、冠军将军谢玄、辅国将军谢琰、西中郎将桓伊等距之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7009",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》帝纪为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

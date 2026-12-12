@@ -1,0 +1,58 @@
+{
+  "id": "zhanggui-xuexiao",
+  "regime_id": "former-liang",
+  "title": "立学校，置崇文祭酒",
+  "type": "reform",
+  "date": {
+    "year_ce": 301,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "永宁元年（公元 301 年）"
+  },
+  "end_date": null,
+  "location_ids": ["guzang-qianliang"],
+  "parties": {
+    "primary_party": "zhang-gui",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "张轨征九郡胄子五百人，立学校，始置崇文祭酒，春秋行乡射之礼。",
+  "claims": [
+    {
+      "claim_text": "张轨征九郡胄子五百人，立学校，始置崇文祭酒，春秋行乡射之礼。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷八十六·张轨传",
+          "quote": "征九郡胄子五百人，立学校，始置崇文祭酒，位视别驾，春秋行乡射之礼。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7086",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷八十六·张轨传",
+      "quote": "征九郡胄子五百人，立学校，始置崇文祭酒，位视别驾，春秋行乡射之礼。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7086",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

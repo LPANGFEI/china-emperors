@@ -1,0 +1,19 @@
+{
+  "id": "gengzi-xiliang",
+  "name": "庚子",
+  "regime_id": "western-liang",
+  "ruler_ids": ["li-hao"],
+  "start": {
+    "year_ce": 400,
+    "month": null,
+    "day": null,
+    "display": "庚子元年（公元 400 年）"
+  },
+  "end": {
+    "year_ce": 404,
+    "month": null,
+    "day": null,
+    "display": "庚子末年（公元 404 年）"
+  },
+  "note": "李暠称凉公时年号。"
+}

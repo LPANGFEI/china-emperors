@@ -1,0 +1,57 @@
+{
+  "id": "zhu-youzhen-mou",
+  "regime_id": "later-liang",
+  "title": "东京定讨逆之谋",
+  "type": "coup",
+  "date": {
+    "year_ce": 913,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qianhua-houliang",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "乾化三年正月（公元 913 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-youzhen",
+    "participants": []
+  },
+  "summary": "均王友贞以东京物望所在，遣马慎交说魏博将帅，与赵岩、袁象先定议讨友珪。",
+  "claims": [
+    {
+      "claim_text": "均王友贞以东京物望所在，遣马慎交说魏博将帅，与赵岩、袁象先定议讨友珪。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷八·梁书·末帝纪上",
+          "quote": "郢王杀君害父，篡居大位，宫中荒淫，靡所不至。洛下人情已去，东京物望所归",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷八·梁书·末帝纪上",
+      "quote": "郢王杀君害父，篡居大位，宫中荒淫，靡所不至。洛下人情已去，东京物望所归",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

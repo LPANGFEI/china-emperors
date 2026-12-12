@@ -1,0 +1,57 @@
+{
+  "id": "shunzong-chuanwei",
+  "regime_id": "tang",
+  "title": "内禅宪宗",
+  "type": "other",
+  "date": {
+    "year_ce": 805,
+    "month": 8,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yongzhen-tang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "永贞元年八月（公元 805 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-shunzong",
+    "participants": []
+  },
+  "summary": "永贞元年八月，顺宗自称太上皇，传位于皇太子李纯；宪宗即位于宣政殿。",
+  "claims": [
+    {
+      "claim_text": "永贞元年八月，顺宗自称太上皇，传位于皇太子李纯；宪宗即位于宣政殿。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十四·顺宗宪宗本纪上",
+          "quote": "八月丁酉朔，受内禅。乙巳，即皇帝位于宣政殿。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十四·顺宗宪宗本纪上",
+      "quote": "八月丁酉朔，受内禅。乙巳，即皇帝位于宣政殿。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

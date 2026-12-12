@@ -1,0 +1,60 @@
+{
+  "id": "shi-chonggui-kaiyun",
+  "regime_id": "later-jin",
+  "title": "改天福九年为开运元年",
+  "type": "other",
+  "date": {
+    "year_ce": 944,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "kaiyun-houjin",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "开运元年七月（公元 944 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "shi-chonggui",
+    "participants": []
+  },
+  "summary": "开运元年秋七月辛未朔，出帝御崇元殿大赦，改天福九年为开运元年；是日宣赦未毕而大雷雨，都下震死数百人。",
+  "claims": [
+    {
+      "claim_text": "开运元年秋七月辛未朔，出帝御崇元殿大赦，改天福九年为开运元年；是日宣赦未毕而大雷雨，都下震死数百人。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷八十三·晋书·少帝纪三",
+          "quote": "开运元年秋七月辛未朔，帝御崇元殿，大赦天下，改天福九年为开运元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B783",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷八十三·晋书·少帝纪三",
+      "quote": "开运元年秋七月辛未朔，帝御崇元殿，大赦天下，改天福九年为开运元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B783",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "天福九年即开运元年，本年七月改元，无逾年改元之事。",
+    "「是冬大饥，河南诸州饿死者二万六千馀口」系天福八年事，见卷八十二。"
+  ]
+}

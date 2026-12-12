@@ -1,0 +1,58 @@
+{
+  "id": "murong-chui-chengdi",
+  "regime_id": "later-yan",
+  "title": "定都中山，称帝",
+  "type": "other",
+  "date": {
+    "year_ce": 386,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "建兴元年（公元 386 年）"
+  },
+  "end_date": null,
+  "location_ids": ["zhongshan-houyan"],
+  "parties": {
+    "primary_party": "murong-chui",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "慕容垂定都中山，登国元年僭称大位，号年建兴，建宗庙社稷，尽有幽、冀、平州之地。",
+  "claims": [
+    {
+      "claim_text": "慕容垂定都中山，登国元年僭称大位，号年建兴，建宗庙社稷，尽有幽、冀、平州之地。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "魏书",
+          "chapter": "卷九十五·列传第八十三",
+          "quote": "垂定都中山。登国元年，垂僭称大位，号年为建兴。建宗庙社稷于中山，尽有幽、冀、平州之地。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B795",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷九十五·列传第八十三",
+      "quote": "垂定都中山。登国元年，垂僭称大位，号年为建兴。建宗庙社稷于中山，尽有幽、冀、平州之地。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B795",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ran-wei",
+  "regime_id": "ran-wei",
+  "title": "冉魏",
+  "note": "本朝仅收录冉闵一人，非完整世系。",
+  "nodes": [
+    {
+      "id": "ran-min",
+      "name": "冉闵",
+      "title": "冉魏武悼天王",
+      "person_id": "ran-min",
+      "reign_start": 350,
+      "reign_end": 352,
+      "note": "石虎养孙，复姓冉氏。"
+    }
+  ],
+  "edges": []
+}

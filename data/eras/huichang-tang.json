@@ -1,0 +1,19 @@
+{
+  "id": "huichang-tang",
+  "name": "会昌",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-wuzong"],
+  "start": {
+    "year_ce": 841,
+    "month": null,
+    "day": null,
+    "display": "会昌元年（公元 841 年）"
+  },
+  "end": {
+    "year_ce": 846,
+    "month": null,
+    "day": null,
+    "display": "会昌六年（公元 846 年）"
+  },
+  "note": "开成六年正月改元；宣宗即位后沿用至大中元年（847）。"
+}

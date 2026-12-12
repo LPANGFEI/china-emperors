@@ -1,0 +1,30 @@
+{
+  "id": "yingzhou-houtang",
+  "name": "应州金城县",
+  "aliases": [],
+  "modern_name": "山西省朔州市应县",
+  "modern_coords": {
+    "lat": 39.55,
+    "lng": 113.46
+  },
+  "coords": {
+    "lat": 39.55,
+    "lng": 113.46
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "五代",
+  "regime_ids": ["later-tang"],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷三十五·唐书·明宗纪一",
+      "quote": "懿皇后生帝于应州之金城县",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B735",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "后唐明宗生于应州金城县。"
+}

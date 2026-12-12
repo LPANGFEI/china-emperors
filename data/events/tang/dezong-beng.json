@@ -1,0 +1,73 @@
+{
+  "id": "dezong-beng",
+  "regime_id": "tang",
+  "title": "崩于会宁殿",
+  "type": "other",
+  "date": {
+    "year_ce": 805,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "zhenyuan-tang",
+    "era_year": 21,
+    "ganzhi": null,
+    "display": "贞元二十一年正月（公元 805 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-dezong",
+    "participants": []
+  },
+  "summary": "贞元二十一年正月，德宗崩于会宁殿，享寿六十四；十月葬崇陵。",
+  "claims": [
+    {
+      "claim_text": "贞元二十一年正月，德宗崩于会宁殿，享寿六十四；十月葬崇陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十三·德宗本纪下",
+          "quote": "是日，上崩于会宁殿，享寿六十四。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十三·德宗本纪下",
+          "quote": "十月己酉，葬于崇陵",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十三·德宗本纪下",
+      "quote": "是日，上崩于会宁殿，享寿六十四。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B713",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十三·德宗本纪下",
+      "quote": "十月己酉，葬于崇陵",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B713",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

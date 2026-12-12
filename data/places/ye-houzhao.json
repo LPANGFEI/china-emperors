@@ -13,8 +13,8 @@
   },
   "precision": "approx",
   "kind": "capital",
-  "period": "十六国·后赵",
-  "regime_ids": ["later-zhao"],
+  "period": "十六国·后赵—冉魏",
+  "regime_ids": ["later-zhao", "ran-wei"],
   "sources": [
     {
       "work": "晋书",
@@ -26,5 +26,5 @@
     }
   ],
   "alternate_sites": [],
-  "note": "石勒称帝后自襄国徙都临漳，即邺城。"
+  "note": "后赵都城；冉闵建冉魏亦都此。"
 }

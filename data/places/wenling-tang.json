@@ -1,0 +1,30 @@
+{
+  "id": "wenling-tang",
+  "name": "温陵",
+  "aliases": [],
+  "modern_name": "山东省菏泽市定陶区",
+  "modern_coords": {
+    "lat": 35.07,
+    "lng": 115.57
+  },
+  "coords": {
+    "lat": 35.07,
+    "lng": 115.57
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷二十下·哀帝本纪",
+      "quote": "以王礼葬于济阴县之定陶乡。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "唐哀帝陵，后称温陵。"
+}

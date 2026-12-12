@@ -1,0 +1,30 @@
+{
+  "id": "chongling-tang",
+  "name": "崇陵",
+  "aliases": [],
+  "modern_name": "陕西省咸阳市泾阳县",
+  "modern_coords": {
+    "lat": 34.66,
+    "lng": 108.68
+  },
+  "coords": {
+    "lat": 34.66,
+    "lng": 108.68
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十三·德宗本纪下",
+      "quote": "十月己酉，葬于崇陵",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B713",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "德宗陵，在嵯峨山。"
+}

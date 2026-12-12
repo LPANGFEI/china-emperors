@@ -1,0 +1,58 @@
+{
+  "id": "yaochang-dajie",
+  "regime_id": "later-qin",
+  "title": "夜袭苻登辎重",
+  "type": "battle",
+  "date": {
+    "year_ce": 389,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "约太元十四年（公元 389 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "yao-chang",
+    "participants": []
+  },
+  "world_event": true,
+  "summary": "苻登进逼安定，姚苌留姚旻守城，夜袭登辎重于大界，克之。",
+  "claims": [
+    {
+      "claim_text": "苻登进逼安定，姚苌留姚旻守城，夜袭登辎重于大界，克之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百十六·载记第十六·姚苌",
+          "quote": "登进逼安定，诸将劝苌决战，苌曰：“与穷寇竞胜，兵家之下。吾将以计取之。”于是留其尚书令姚旻守安定，夜袭登辎重于大界，克之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百十六·载记第十六·姚苌",
+      "quote": "登进逼安定，诸将劝苌决战，苌曰：“与穷寇竞胜，兵家之下。吾将以计取之。”于是留其尚书令姚旻守安定，夜袭登辎重于大界，克之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《晋书》未系年，据上下文推在太元十四年前后。"]
+}

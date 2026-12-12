@@ -1,0 +1,19 @@
+{
+  "id": "qianyou-houhan",
+  "name": "乾祐",
+  "regime_id": "later-han",
+  "ruler_ids": ["liu-zhiyuan", "liu-chengyou"],
+  "start": {
+    "year_ce": 948,
+    "month": null,
+    "day": null,
+    "display": "乾祐元年（公元 948 年）"
+  },
+  "end": {
+    "year_ce": 950,
+    "month": null,
+    "day": null,
+    "display": "乾祐三年（公元 950 年）"
+  },
+  "note": "天福十二年（947）次年改元；高祖崩后隐帝沿用，乾祐三年（950）后汉亡。"
+}

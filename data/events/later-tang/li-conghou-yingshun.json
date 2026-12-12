@@ -1,0 +1,57 @@
+{
+  "id": "li-conghou-yingshun",
+  "regime_id": "later-tang",
+  "title": "改元应顺",
+  "type": "other",
+  "date": {
+    "year_ce": 934,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yingshun-houtang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "应顺元年正月（公元 934 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "li-conghou",
+    "participants": []
+  },
+  "summary": "应顺元年正月壬申朔御广寿殿视朝，百僚诣阁门奉慰，改元应顺。",
+  "claims": [
+    {
+      "claim_text": "应顺元年正月壬申朔御广寿殿视朝，百僚诣阁门奉慰，改元应顺。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十五·唐书·闵帝纪",
+          "quote": "应顺元年春正月壬申朔，帝御广寿殿视朝",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B745",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷四十五·唐书·闵帝纪",
+      "quote": "应顺元年春正月壬申朔，帝御广寿殿视朝",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B745",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

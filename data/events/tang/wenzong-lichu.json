@@ -1,0 +1,57 @@
+{
+  "id": "wenzong-lichu",
+  "regime_id": "tang",
+  "title": "立陈王成美为皇太子",
+  "type": "other",
+  "date": {
+    "year_ce": 839,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "kaicheng-tang",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "开成四年十月（公元 839 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-wenzong",
+    "participants": []
+  },
+  "summary": "开成四年十月，文宗立敬宗第六子陈王成美为皇太子。",
+  "claims": [
+    {
+      "claim_text": "开成四年十月，文宗立敬宗第六子陈王成美为皇太子。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十七下·文宗本纪下",
+          "quote": "丙寅，制以敬宗第六男陈王成美为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十七下·文宗本纪下",
+      "quote": "丙寅，制以敬宗第六男陈王成美为皇太子。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

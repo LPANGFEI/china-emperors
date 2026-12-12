@@ -1,0 +1,175 @@
+{
+  "aliases": ["石闵", "冉永曾", "武悼天王"],
+  "names": {
+    "family": "冉",
+    "given": "闵",
+    "style": "永曾"
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "武悼天王",
+    "short": "武悼"
+  },
+  "regnal_names": ["永兴"],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "emperor",
+  "roles": [
+    {
+      "regime_id": "ran-wei",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 350,
+      "end": 352,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["yongxing-ranwei"],
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百七·载记第七·石季龙下",
+          "quote": "永和六年，杀石鉴，其司徒申钟、司空郎闿等四十八人上尊号于闵，闵固让李农，农以死固请，于是僭即皇帝位于南郊，大赦，改元曰永兴，国号大魏，复姓冉氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7107",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "冉瞻（冉良）",
+      "note": "冉闵之父，石虎养子。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百七·载记第七·石季龙下",
+          "quote": "闵字永曾，小字棘奴，季龙之养孙也。父瞻，字弘武，本姓冉，名良，魏郡内黄人也。其先汉黎阳骑都督，累世牙门。勒破陈午，获瞻，时年十二，命季龙子之。骁猛多力，攻战无前。历位左积射将军、西华侯。闵幼而果锐，季龙抚之如孙。及长，身长八尺，善谋策，勇力绝人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7107",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["《晋书》未载生年与葬地。"],
+  "id": "ran-min",
+  "name": "冉闵",
+  "name_en": "Ran Min",
+  "sort_name": "冉闵",
+  "regime_id": "ran-wei",
+  "birth": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "生年无载"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百七·载记第七·石季龙下",
+        "quote": "闵字永曾，小字棘奴，季龙之养孙也。父瞻，字弘武，本姓冉，名良，魏郡内黄人也。其先汉黎阳骑都督，累世牙门。勒破陈午，获瞻，时年十二，命季龙子之。骁猛多力，攻战无前。历位左积射将军、西华侯。闵幼而果锐，季龙抚之如孙。及长，身长八尺，善谋策，勇力绝人。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7107",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 352,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "永和八年（公元 352 年）"
+    },
+    "place_id": "longcheng-qianyan",
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百七·载记第七·石季龙下",
+        "quote": "俊送闵既至龙城，斩于遏陉山。山左右七里草木悉枯，蝗虫大起，五月不雨，至于十二月。俊遣使者祀之，谥曰武悼天王",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7107",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷一百七·载记第七·石季龙下",
+        "quote": "俊送闵既至龙城，斩于遏陉山。山左右七里草木悉枯，蝗虫大起，五月不雨，至于十二月。俊遣使者祀之，谥曰武悼天王",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7107",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "石虎养孙，本姓冉，父冉瞻（冉良），魏郡内黄人。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百七·载记第七·石季龙下",
+          "quote": "闵字永曾，小字棘奴，季龙之养孙也。父瞻，字弘武，本姓冉，名良，魏郡内黄人也。其先汉黎阳骑都督，累世牙门。勒破陈午，获瞻，时年十二，命季龙子之。骁猛多力，攻战无前。历位左积射将军、西华侯。闵幼而果锐，季龙抚之如孙。及长，身长八尺，善谋策，勇力绝人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7107",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "永和六年杀石鉴，称帝建魏，颁杀胡令；攻襄国大败，魏昌被擒，斩于遏陉山。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百七·载记第七·石季龙下",
+          "quote": "闵知胡之不为己用也，班令内外赵人，斩一胡首送凤阳门者，文官进位三等，武职悉拜牙门。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7107",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百七·载记第七·石季龙下",
+          "quote": "俊送闵既至龙城，斩于遏陉山。山左右七里草木悉枯，蝗虫大起，五月不雨，至于十二月。俊遣使者祀之，谥曰武悼天王",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7107",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["ranmin-shahu", "ranmin-chengdi", "ranmin-xiangguo", "ranmin-qin", "ranmin-zhan"],
+  "image_note": "无同时代画像传世；后世冉闵像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《晋书·载记》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

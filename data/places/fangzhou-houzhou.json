@@ -1,0 +1,30 @@
+{
+  "id": "fangzhou-houzhou",
+  "name": "房州",
+  "aliases": [],
+  "modern_name": "湖北省十堰市房县",
+  "modern_coords": {
+    "lat": 32.65,
+    "lng": 110.73
+  },
+  "coords": {
+    "lat": 32.65,
+    "lng": 110.73
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "五代",
+  "regime_ids": ["houzhou"],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百二十·周书·恭帝纪",
+      "quote": "皇朝开宝六年春，崩于房陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "周郑王出居房州，开宝六年（973）崩于此。"
+}

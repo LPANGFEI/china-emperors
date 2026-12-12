@@ -1,0 +1,19 @@
+{
+  "id": "jianxing-houyan",
+  "name": "建兴",
+  "regime_id": "later-yan",
+  "ruler_ids": ["murong-chui"],
+  "start": {
+    "year_ce": 386,
+    "month": null,
+    "day": null,
+    "display": "建兴元年（公元 386 年）"
+  },
+  "end": {
+    "year_ce": 396,
+    "month": null,
+    "day": null,
+    "display": "建兴末年（公元 396 年）"
+  },
+  "note": "慕容垂称帝后年号。"
+}

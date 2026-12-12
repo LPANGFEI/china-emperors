@@ -1,0 +1,175 @@
+{
+  "aliases": ["张士彦", "前凉武公"],
+  "names": {
+    "family": "张",
+    "given": "轨",
+    "style": "士彦"
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "武公",
+    "short": "武"
+  },
+  "regnal_names": [],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "duke",
+  "roles": [
+    {
+      "regime_id": "former-liang",
+      "title_type": "duke",
+      "title": "凉州刺史",
+      "start": 301,
+      "end": 314,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷八十六·张轨传",
+          "quote": "永甯初，出为护羌校尉、凉州刺史。于时鲜卑反叛，寇盗从横，轨到官，即讨破之，斩首万馀级，遂威著西州，化行河右。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7086",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "张寔",
+      "note": "张轨世子，后继位。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷八十六·张轨传",
+          "quote": "表立子寔为世子。卒年六十。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7086",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["前凉沿用晋建兴年号，未单列年号实体。", "凉州刺史为职任，非爵位；谥武公。"],
+  "id": "zhang-gui",
+  "name": "张轨",
+  "name_en": "Zhang Gui",
+  "sort_name": "张轨",
+  "regime_id": "former-liang",
+  "birth": {
+    "date": {
+      "year_ce": 255,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 255 年（据卒年六十逆推）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷八十六·张轨传",
+        "quote": "在州十三年，寝疾，遗令曰：“吾无德于人，今疾病弥留，殆将命也。文武将佐咸当弘尽忠规，务安百姓，上思报国，下以宁家。素棺薄葬，无藏金玉。善相安逊，以听朝旨。”表立子寔为世子。卒年六十。谥曰武公。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7086",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 314,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "建兴二年（公元 314 年）"
+    },
+    "place_id": "guzang-qianliang",
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷八十六·张轨传",
+        "quote": "在州十三年，寝疾，遗令曰：“吾无德于人，今疾病弥留，殆将命也。文武将佐咸当弘尽忠规，务安百姓，上思报国，下以宁家。素棺薄葬，无藏金玉。善相安逊，以听朝旨。”表立子寔为世子。卒年六十。谥曰武公。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7086",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "晋书",
+        "chapter": "卷八十六·张轨传",
+        "quote": "在州十三年，寝疾，遗令曰：“吾无德于人，今疾病弥留，殆将命也。文武将佐咸当弘尽忠规，务安百姓，上思报国，下以宁家。素棺薄葬，无藏金玉。善相安逊，以听朝旨。”表立子寔为世子。卒年六十。谥曰武公。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7086",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "安定乌氏人，汉常山景王张耳十七代孙，以儒学显。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷八十六·张轨传",
+          "quote": "张轨，字士彦，安定乌氏人，汉常山景王耳十七代孙也。家世孝廉，以儒学显。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7086",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "永宁初出为凉州刺史，讨破鲜卑，大城姑臧，立学校；保据河西，为前凉奠基。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷八十六·张轨传",
+          "quote": "永甯初，出为护羌校尉、凉州刺史。于时鲜卑反叛，寇盗从横，轨到官，即讨破之，斩首万馀级，遂威著西州，化行河右。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7086",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷八十六·张轨传",
+          "quote": "于是大城姑臧。其城本匈奴所筑也，南北七里，东西三里，地有龙形，故名卧龙城。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7086",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["zhanggui-chuzhen", "zhanggui-xuexiao", "zhanggui-guzang", "zhanggui-baneng", "zhanggui-si"],
+  "image_note": "无同时代画像传世；后世张轨像皆出想象，本站主图位留空。",
+  "confidence": "medium",
+  "confidence_reason": "《晋书·张轨传》为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

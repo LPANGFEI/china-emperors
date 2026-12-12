@@ -1,0 +1,25 @@
+{
+  "id": "later-han",
+  "name": "汉",
+  "full_name": "后汉",
+  "sort": 45,
+  "start_year": 947,
+  "end_year": 951,
+  "status": "active",
+  "render": true,
+  "color": "#8a6a6a",
+  "capital_ids": ["dongjing-houzhou"],
+  "person_ids": ["liu-zhiyuan", "liu-chengyou"],
+  "description": "刘知远称帝太原，国号汉，入开封；951 年为郭威所代。",
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷九十九·汉书·高祖纪上",
+      "quote": "辛未，帝于太原宫受册，即皇帝位，制改晋开运四年为天福十二年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B799",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

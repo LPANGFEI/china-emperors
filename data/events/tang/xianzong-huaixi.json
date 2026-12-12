@@ -1,0 +1,57 @@
+{
+  "id": "xianzong-huaixi",
+  "regime_id": "tang",
+  "title": "平淮西吴元济",
+  "type": "battle",
+  "date": {
+    "year_ce": 817,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yuanhe-tang",
+    "era_year": 12,
+    "ganzhi": null,
+    "display": "元和十二年十月（公元 817 年）"
+  },
+  "end_date": null,
+  "location_ids": ["caizhou-tang"],
+  "parties": {
+    "primary_party": "tang-xianzong",
+    "participants": []
+  },
+  "summary": "元和十二年十月，李愬率师入蔡州，执吴元济以献，淮西平。",
+  "claims": [
+    {
+      "claim_text": "元和十二年十月，李愬率师入蔡州，执吴元济以献，淮西平。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十五·宪宗本纪下",
+          "quote": "己卯、随、唐节度使李愬率师入蔡州，执吴元济以献，淮西平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十五·宪宗本纪下",
+      "quote": "己卯、随、唐节度使李愬率师入蔡州，执吴元济以献，淮西平。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B715",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

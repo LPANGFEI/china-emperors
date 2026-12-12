@@ -1,0 +1,30 @@
+{
+  "id": "guzang-qianliang",
+  "name": "姑臧",
+  "aliases": [],
+  "modern_name": "甘肃省武威市",
+  "modern_coords": {
+    "lat": 37.93,
+    "lng": 102.63
+  },
+  "coords": {
+    "lat": 37.93,
+    "lng": 102.63
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "前凉",
+  "regime_ids": ["former-liang"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷八十六·张轨传",
+      "quote": "于是大城姑臧。其城本匈奴所筑也，南北七里，东西三里，地有龙形，故名卧龙城。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7086",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "前凉都城。"
+}

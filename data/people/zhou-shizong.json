@@ -4,9 +4,16 @@
   "name_en": "Emperor Shizong of Later Zhou",
   "sort_name": "周世宗",
   "aliases": ["柴荣", "郭荣", "周世宗"],
-  "names": { "family": "柴", "given": "荣", "style": null },
+  "names": {
+    "family": "柴",
+    "given": "荣",
+    "style": null
+  },
   "temple_name": "世宗",
-  "posthumous_name": { "full": "睿武孝文皇帝", "short": "周世宗" },
+  "posthumous_name": {
+    "full": "睿武孝文皇帝",
+    "short": "周世宗"
+  },
   "regnal_names": [],
   "honorific": null,
   "tomb_name": "庆陵",
@@ -166,7 +173,7 @@
   "relations": [
     {
       "type": "adopted",
-      "person_id": null,
+      "person_id": "guo-wei",
       "person_name": "郭威（后周太祖）",
       "note": "世宗本姓柴，幼从姑长太祖家，太祖以为子。",
       "sources": [

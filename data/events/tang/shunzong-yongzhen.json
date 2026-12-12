@@ -1,0 +1,57 @@
+{
+  "id": "shunzong-yongzhen",
+  "regime_id": "tang",
+  "title": "王伾、王叔文用事",
+  "type": "reform",
+  "date": {
+    "year_ce": 805,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "zhenyuan-tang",
+    "era_year": 21,
+    "ganzhi": null,
+    "display": "贞元二十一年二月（公元 805 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-shunzong",
+    "participants": []
+  },
+  "summary": "顺宗即位后，以王伾、王叔文为翰林学士，参预机政，时称二王。",
+  "claims": [
+    {
+      "claim_text": "顺宗即位后，以王伾、王叔文为翰林学士，参预机政，时称二王。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十四·顺宗宪宗本纪上",
+          "quote": "壬寅，以太子侍书、翰林待诏王伾为左散骑常侍，充翰林学士。以前司功参军、翰林待诏王叔文为起居舍人，充翰林学士。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十四·顺宗宪宗本纪上",
+      "quote": "壬寅，以太子侍书、翰林待诏王伾为左散骑常侍，充翰林学士。以前司功参军、翰林待诏王叔文为起居舍人，充翰林学士。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["永贞革新诸条散见《旧唐书·顺宗纪》，此条取二王入翰林事。"]
+}

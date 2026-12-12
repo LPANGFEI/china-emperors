@@ -1,0 +1,57 @@
+{
+  "id": "li-congke-weibing",
+  "regime_id": "later-tang",
+  "title": "以张敬达充北面行营副总管",
+  "type": "battle",
+  "date": {
+    "year_ce": 935,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qingtai-houtang",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "清泰二年六月（公元 935 年）"
+  },
+  "end_date": null,
+  "location_ids": ["taiyuan-wudai"],
+  "parties": {
+    "primary_party": "li-congke",
+    "participants": []
+  },
+  "summary": "清泰二年六月，以徐州节度使张敬达充北面行营副总管；时契丹入边，石敬瑭屡请益兵，朝廷分其军势，敬瑭由是益不自安。",
+  "claims": [
+    {
+      "claim_text": "清泰二年六月，以徐州节度使张敬达充北面行营副总管；时契丹入边，石敬瑭屡请益兵，朝廷分其军势，敬瑭由是益不自安。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷四十七·唐书·末帝纪二",
+          "quote": "乙巳，以徐州节度使张敬达充北面行营副总管。时契丹入边，石敬瑭屡请益兵",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B747",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷四十七·唐书·末帝纪二",
+      "quote": "乙巳，以徐州节度使张敬达充北面行营副总管。时契丹入边，石敬瑭屡请益兵",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B747",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["卷四十七系此命于清泰二年六月甲子朔之后；清泰三年张敬达改充西北面蕃汉马步都部署，遂进围晋阳（卷四十八）。"]
+}

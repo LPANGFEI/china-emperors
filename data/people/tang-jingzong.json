@@ -1,0 +1,176 @@
+{
+  "id": "tang-jingzong",
+  "name": "唐敬宗",
+  "name_en": "Emperor Jingzong of Tang",
+  "sort_name": "唐敬宗",
+  "aliases": ["李湛", "敬宗"],
+  "names": {
+    "family": "李",
+    "given": "湛",
+    "style": null
+  },
+  "temple_name": "敬宗",
+  "posthumous_name": {
+    "full": "睿武昭湣孝皇帝",
+    "short": "昭湣"
+  },
+  "regnal_names": ["宝历"],
+  "honorific": null,
+  "tomb_name": "庄陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "tang",
+  "roles": [
+    {
+      "regime_id": "tang",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 824,
+      "end": 826,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["baoli-tang"],
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十七上·敬宗文宗本纪上",
+          "quote": "四年正月壬申，穆宗崩。癸酉，皇太子即位柩前，时年十六。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 809,
+      "month": 6,
+      "day": 7,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "元和四年六月七日（公元 809 年）"
+    },
+    "place_id": "changan-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷十七上·敬宗文宗本纪上",
+        "quote": "元和四年六月七日，生于东内之别殿。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 826,
+      "month": 12,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "宝历二年十二月（公元 826 年）",
+      "note": "宝历二年十二月辛丑，公历已入 827 年 1 月。"
+    },
+    "place_id": "changan-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷十七上·敬宗文宗本纪上",
+        "quote": "帝方酣，入室埂衣，殿上烛忽灭，刘克明等同谋害帝，即时殂于室内，时年十八。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "zhuangling-tang",
+    "sources": [
+      {
+        "work": "旧唐书",
+        "chapter": "卷十七上·敬宗文宗本纪上",
+        "quote": "大和元年七月十三日葬于庄陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "穆宗长子，母恭僖太后王氏。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十七上·敬宗文宗本纪上",
+          "quote": "敬宗睿武昭湣孝皇帝讳湛，穆宗长子，母曰恭僖太后王氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "为政",
+      "value": "长庆四年即位，年十六；宝历二年遇弑，年十八。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十七上·敬宗文宗本纪上",
+          "quote": "四年正月壬申，穆宗崩。癸酉，皇太子即位柩前，时年十六。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十七上·敬宗文宗本纪上",
+          "quote": "帝方酣，入室埂衣，殿上烛忽灭，刘克明等同谋害帝，即时殂于室内，时年十八。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["jingzong-jiwei", "jingzong-zhangshao", "jingzong-baoli", "jingzong-xingjiaofang", "jingzong-shihai"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "tang-muzong",
+      "person_name": "唐穆宗",
+      "note": "敬宗为穆宗长子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十七上·敬宗文宗本纪上",
+          "quote": "敬宗睿武昭湣孝皇帝讳湛，穆宗长子，母曰恭僖太后王氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世画像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": ["《旧唐书》书“殂于室内”；《通鉴》明言刘克明等弑逆。"],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

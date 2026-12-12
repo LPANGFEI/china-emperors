@@ -1,0 +1,33 @@
+{
+  "id": "later-tang",
+  "name": "唐",
+  "full_name": "后唐",
+  "sort": 43,
+  "start_year": 923,
+  "end_year": 936,
+  "status": "active",
+  "render": true,
+  "color": "#6f7a4a",
+  "capital_ids": ["luoyang-houtang"],
+  "person_ids": ["li-cunxu", "li-siyuan", "li-conghou", "li-congke"],
+  "description": "李存勖灭后梁称帝，国号唐，都洛阳；936 年为后晋所代。",
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷二十九·唐书·庄宗纪三",
+      "quote": "帝升坛，祭告昊天上帝，遂即皇帝位",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B729",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷二十九·唐书·庄宗纪三",
+      "quote": "改天佑二十年为同光元年",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B729",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["后唐自称继承唐朝，国号唐。"]
+}

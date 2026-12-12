@@ -1,0 +1,73 @@
+{
+  "id": "zhu-wen-jiwei",
+  "regime_id": "later-liang",
+  "title": "受禅称帝，国号大梁",
+  "type": "other",
+  "date": {
+    "year_ce": 907,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "kaiping-houliang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "开平元年四月（公元 907 年）"
+  },
+  "end_date": null,
+  "location_ids": ["dongjing-houzhou"],
+  "parties": {
+    "primary_party": "zhu-wen",
+    "participants": []
+  },
+  "summary": "开平元年四月，朱温即皇帝位，改唐天祐四年为开平元年，国号大梁。",
+  "claims": [
+    {
+      "claim_text": "开平元年四月，朱温即皇帝位，改唐天祐四年为开平元年，国号大梁。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷三·梁书·太祖纪三",
+          "quote": "戊辰，即位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷三·梁书·太祖纪三",
+          "quote": "可改唐天祐四年为开平元年，国号大梁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷三·梁书·太祖纪三",
+      "quote": "戊辰，即位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷三·梁书·太祖纪三",
+      "quote": "可改唐天祐四年为开平元年，国号大梁。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

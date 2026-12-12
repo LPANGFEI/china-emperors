@@ -1,0 +1,19 @@
+{
+  "id": "longji-tang",
+  "name": "龙纪",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-zhaozong"],
+  "start": {
+    "year_ce": 889,
+    "month": null,
+    "day": null,
+    "display": "龙纪元年（公元 889 年）"
+  },
+  "end": {
+    "year_ce": 889,
+    "month": null,
+    "day": null,
+    "display": "龙纪元年（公元 889 年）"
+  },
+  "note": "文德元年（888）昭宗即位，次年改元龙纪。"
+}

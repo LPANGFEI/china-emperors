@@ -1,0 +1,19 @@
+{
+  "id": "guangshun-houzhou",
+  "name": "广顺",
+  "regime_id": "houzhou",
+  "ruler_ids": ["guo-wei"],
+  "start": {
+    "year_ce": 951,
+    "month": null,
+    "day": null,
+    "display": "广顺元年（公元 951 年）"
+  },
+  "end": {
+    "year_ce": 953,
+    "month": null,
+    "day": null,
+    "display": "广顺三年（公元 953 年）"
+  },
+  "note": "郭威称帝，改汉乾祐四年为广顺元年；广顺四年正月改元显德。"
+}

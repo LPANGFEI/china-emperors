@@ -1,0 +1,19 @@
+{
+  "id": "tiancheng-houtang",
+  "name": "天成",
+  "regime_id": "later-tang",
+  "ruler_ids": ["li-siyuan"],
+  "start": {
+    "year_ce": 926,
+    "month": null,
+    "day": null,
+    "display": "天成元年（公元 926 年）"
+  },
+  "end": {
+    "year_ce": 930,
+    "month": null,
+    "day": null,
+    "display": "天成五年（公元 930 年）"
+  },
+  "note": "明宗入洛即位，制改同光四年为天成元年；天成五年（930）二月改元长兴。"
+}

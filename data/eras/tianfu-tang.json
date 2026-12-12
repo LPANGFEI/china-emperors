@@ -1,0 +1,19 @@
+{
+  "id": "tianfu-tang",
+  "name": "天复",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-zhaozong"],
+  "start": {
+    "year_ce": 901,
+    "month": null,
+    "day": null,
+    "display": "天复元年（公元 901 年）"
+  },
+  "end": {
+    "year_ce": 904,
+    "month": null,
+    "day": null,
+    "display": "天复四年（公元 904 年）"
+  },
+  "note": "光化四年四月（901）御长乐门大赦改元天复；天复四年（904）改元天祐，是岁迁都洛阳。"
+}

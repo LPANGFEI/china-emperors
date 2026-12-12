@@ -1,0 +1,30 @@
+{
+  "id": "zhangling-tang",
+  "name": "章陵",
+  "aliases": [],
+  "modern_name": "陕西省渭南市富平县",
+  "modern_coords": {
+    "lat": 34.92,
+    "lng": 109.08
+  },
+  "coords": {
+    "lat": 34.92,
+    "lng": 109.08
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十七下·文宗本纪下",
+      "quote": "其年八月十七日，葬于章陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "文宗陵，在天乳山。"
+}

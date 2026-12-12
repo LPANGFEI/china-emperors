@@ -1,0 +1,58 @@
+{
+  "id": "lihao-dunhuang",
+  "regime_id": "western-liang",
+  "title": "为敦煌太守",
+  "type": "other",
+  "date": {
+    "year_ce": 399,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "约隆安三年（公元 399 年）"
+  },
+  "end_date": null,
+  "location_ids": ["dunhuang-xiliang"],
+  "parties": {
+    "primary_party": "li-hao",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "敦煌护军郭谦、沙州治中索仙等以李暠有惠政，推为宁朔将军、敦煌太守。",
+  "claims": [
+    {
+      "claim_text": "敦煌护军郭谦、沙州治中索仙等以李暠有惠政，推为宁朔将军、敦煌太守。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷八十七·凉武昭王李玄盛传",
+          "quote": "敦煌护军冯翊郭谦、沙州治中敦煌索仙等以玄盛温毅有惠政，推为甯朔将军、敦煌太守。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷八十七·凉武昭王李玄盛传",
+      "quote": "敦煌护军冯翊郭谦、沙州治中敦煌索仙等以玄盛温毅有惠政，推为甯朔将军、敦煌太守。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《晋书》未系年，据上下文推在隆安三年前后。"]
+}

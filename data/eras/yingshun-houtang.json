@@ -1,0 +1,19 @@
+{
+  "id": "yingshun-houtang",
+  "name": "应顺",
+  "regime_id": "later-tang",
+  "ruler_ids": ["li-conghou"],
+  "start": {
+    "year_ce": 934,
+    "month": null,
+    "day": null,
+    "display": "应顺元年（公元 934 年）"
+  },
+  "end": {
+    "year_ce": 934,
+    "month": null,
+    "day": null,
+    "display": "应顺元年（公元 934 年）"
+  },
+  "note": "长兴四年十二月闵帝即位，明年正月改元应顺；闰四月潞王入洛，改应顺元年为清泰元年。"
+}

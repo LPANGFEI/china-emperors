@@ -1,0 +1,30 @@
+{
+  "id": "huailing-liao",
+  "name": "怀陵",
+  "aliases": [],
+  "modern_name": "内蒙古自治区赤峰市巴林右旗",
+  "modern_coords": {
+    "lat": 43.98,
+    "lng": 118.67
+  },
+  "coords": {
+    "lat": 43.98,
+    "lng": 118.67
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "五代",
+  "regime_ids": ["liao"],
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷四·本纪第四·太宗下",
+      "quote": "葬于凤山，陵曰怀陵，庙号太宗。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "辽太宗陵，在凤山。"
+}

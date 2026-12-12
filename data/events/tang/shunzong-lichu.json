@@ -1,0 +1,57 @@
+{
+  "id": "shunzong-lichu",
+  "regime_id": "tang",
+  "title": "立为皇太子",
+  "type": "other",
+  "date": {
+    "year_ce": 780,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianzhong-tang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "建中元年正月（公元 780 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-shunzong",
+    "participants": []
+  },
+  "summary": "建中元年正月，德宗立长子李诵为皇太子。",
+  "claims": [
+    {
+      "claim_text": "建中元年正月，德宗立长子李诵为皇太子。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十四·顺宗宪宗本纪上",
+          "quote": "建中元年正月丁卯，立为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十四·顺宗宪宗本纪上",
+      "quote": "建中元年正月丁卯，立为皇太子。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

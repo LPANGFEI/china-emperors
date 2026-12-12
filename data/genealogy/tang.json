@@ -1,8 +1,8 @@
 {
   "id": "tang",
   "regime_id": "tang",
-  "title": "唐（高祖至玄宗）",
-  "note": "仅示高祖至玄宗一段，含武周；中间帝位更迭已按正史衔接，非完整唐帝系。",
+  "title": "唐（高祖至哀帝）",
+  "note": "高祖至哀帝，含武周；中间帝位更迭已按正史衔接，非完整唐帝系。",
   "nodes": [
     {
       "id": "li-yuan",
@@ -66,6 +66,132 @@
       "reign_start": 712,
       "reign_end": 756,
       "note": null
+    },
+    {
+      "id": "li-heng",
+      "name": "李亨",
+      "title": "唐肃宗",
+      "person_id": "tang-suzong",
+      "reign_start": 756,
+      "reign_end": 762,
+      "note": null
+    },
+    {
+      "id": "li-yu",
+      "name": "李豫",
+      "title": "唐代宗",
+      "person_id": "tang-daizong",
+      "reign_start": 762,
+      "reign_end": 779,
+      "note": null
+    },
+    {
+      "id": "li-shi",
+      "name": "李适",
+      "title": "唐德宗",
+      "person_id": "tang-dezong",
+      "reign_start": 779,
+      "reign_end": 805,
+      "note": null
+    },
+    {
+      "id": "li-song",
+      "name": "李诵",
+      "title": "唐顺宗",
+      "person_id": "tang-shunzong",
+      "reign_start": 805,
+      "reign_end": 805,
+      "note": null
+    },
+    {
+      "id": "li-chun",
+      "name": "李纯",
+      "title": "唐宪宗",
+      "person_id": "tang-xianzong",
+      "reign_start": 805,
+      "reign_end": 820,
+      "note": null
+    },
+    {
+      "id": "li-heng2",
+      "name": "李恒",
+      "title": "唐穆宗",
+      "person_id": "tang-muzong",
+      "reign_start": 820,
+      "reign_end": 824,
+      "note": null
+    },
+    {
+      "id": "li-zhan",
+      "name": "李湛",
+      "title": "唐敬宗",
+      "person_id": "tang-jingzong",
+      "reign_start": 824,
+      "reign_end": 826,
+      "note": null
+    },
+    {
+      "id": "li-ang",
+      "name": "李昂",
+      "title": "唐文宗",
+      "person_id": "tang-wenzong",
+      "reign_start": 826,
+      "reign_end": 840,
+      "note": null
+    },
+    {
+      "id": "li-yan",
+      "name": "李炎",
+      "title": "唐武宗",
+      "person_id": "tang-wuzong",
+      "reign_start": 840,
+      "reign_end": 846,
+      "note": null
+    },
+    {
+      "id": "li-chen",
+      "name": "李忱",
+      "title": "唐宣宗",
+      "person_id": "tang-xuanzong-2",
+      "reign_start": 846,
+      "reign_end": 859,
+      "note": "宪宗第十三子，武宗之叔。"
+    },
+    {
+      "id": "li-cui",
+      "name": "李漼",
+      "title": "唐懿宗",
+      "person_id": "tang-yizong",
+      "reign_start": 859,
+      "reign_end": 873,
+      "note": null
+    },
+    {
+      "id": "li-xuan",
+      "name": "李儇",
+      "title": "唐僖宗",
+      "person_id": "tang-xizong",
+      "reign_start": 873,
+      "reign_end": 888,
+      "note": null
+    },
+    {
+      "id": "li-ye",
+      "name": "李晔",
+      "title": "唐昭宗",
+      "person_id": "tang-zhaozong",
+      "reign_start": 888,
+      "reign_end": 904,
+      "note": null
+    },
+    {
+      "id": "li-zhu",
+      "name": "李柷",
+      "title": "唐哀帝",
+      "person_id": "tang-aidi",
+      "reign_start": 904,
+      "reign_end": 907,
+      "note": "唐末帝，禅位后降封济阴王。"
     }
   ],
   "edges": [
@@ -304,6 +430,454 @@
           "chapter": "卷七·中宗睿宗本纪",
           "quote": "睿宗玄真大圣大兴孝皇帝，讳旦，高宗第八子，中宗母弟。龙朔二年六月己未，生于长安。",
           "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-longji",
+      "to": "li-heng",
+      "type": "father",
+      "note": "肃宗为玄宗第三子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十·肃宗本纪",
+          "quote": "肃宗文明武德大圣大宣孝皇帝讳亨，玄宗第三子，母曰元献皇后杨氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-heng",
+      "to": "li-yu",
+      "type": "father",
+      "note": "代宗为肃宗长子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十一·代宗本纪",
+          "quote": "代宗睿文孝武皇帝讳豫，肃宗长子，母曰章敬皇太后吴氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-yu",
+      "to": "li-shi",
+      "type": "father",
+      "note": "德宗为代宗长子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十二·德宗本纪上",
+          "quote": "德宗神武孝文皇帝讳适，代宗长子，母曰睿真皇后沈氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-shi",
+      "to": "li-song",
+      "type": "father",
+      "note": "顺宗为德宗长子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十四·顺宗宪宗本纪上",
+          "quote": "顺宗至德大圣大安孝皇帝讳诵，德宗长子，母昭德皇后王氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-song",
+      "to": "li-chun",
+      "type": "father",
+      "note": "宪宗为顺宗长子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十四·顺宗宪宗本纪上",
+          "quote": "宪宗圣神章武孝皇帝讳纯，顺宗长子也，母曰庄宪王太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-chun",
+      "to": "li-heng2",
+      "type": "father",
+      "note": "穆宗为宪宗第三子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十六·穆宗本纪",
+          "quote": "穆宗睿圣文惠孝皇帝讳恒，宪宗第三子，母曰懿安皇后郭氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-heng2",
+      "to": "li-zhan",
+      "type": "father",
+      "note": "敬宗为穆宗长子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十七上·敬宗文宗本纪上",
+          "quote": "敬宗睿武昭湣孝皇帝讳湛，穆宗长子，母曰恭僖太后王氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-heng2",
+      "to": "li-ang",
+      "type": "father",
+      "note": "文宗为穆宗第二子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十七上·敬宗文宗本纪上",
+          "quote": "文宗元圣昭献孝皇帝讳昂，穆宗第二子，母曰贞献皇后萧氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-heng2",
+      "to": "li-yan",
+      "type": "father",
+      "note": "武宗为穆宗第五子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八上·武宗本纪",
+          "quote": "武宗至道昭肃孝皇帝讳炎，穆宗第五子，母曰宣懿皇后韦氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-chun",
+      "to": "li-chen",
+      "type": "father",
+      "note": "宣宗为宪宗第十三子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八下·宣宗本纪",
+          "quote": "宣宗圣武献文孝皇帝讳忱，宪宗第十三子，母曰孝明皇后郑氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-longji",
+      "to": "li-heng",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十·肃宗本纪",
+          "quote": "是月甲子，上即皇帝位于灵武。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-heng",
+      "to": "li-yu",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十一·代宗本纪",
+          "quote": "己巳，即皇帝位于柩前。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-yu",
+      "to": "li-shi",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十二·德宗本纪上",
+          "quote": "大历十四年五月辛酉，代宗崩。癸亥，即位于太极殿。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-shi",
+      "to": "li-song",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十四·顺宗宪宗本纪上",
+          "quote": "贞元二十一年正月癸巳，德宗崩，丙申，即位于太极殿。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-song",
+      "to": "li-chun",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十四·顺宗宪宗本纪上",
+          "quote": "八月丁酉朔，受内禅。乙巳，即皇帝位于宣政殿。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-chun",
+      "to": "li-heng2",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十六·穆宗本纪",
+          "quote": "十五年正月庚子，宪宗崩。丙午，即皇帝位于太极殿东序。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-heng2",
+      "to": "li-zhan",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十七上·敬宗文宗本纪上",
+          "quote": "四年正月壬申，穆宗崩。癸酉，皇太子即位柩前，时年十六。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-zhan",
+      "to": "li-ang",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十七上·敬宗文宗本纪上",
+          "quote": "乙巳，即位于宣政殿。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-ang",
+      "to": "li-yan",
+      "type": "succeeded",
+      "note": "文宗诏立皇太弟，崩后遗诏即位；《武宗纪》称仇士良等矫诏迎立。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八上·武宗本纪",
+          "quote": "四日，文宗崩，宣遗诏：皇太弟宜于柩前即皇帝位，宰相杨嗣复摄冢宰。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-yan",
+      "to": "li-chen",
+      "type": "succeeded",
+      "note": "武宗崩，遗诏以皇太叔光王柩前即位。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八下·宣宗本纪",
+          "quote": "翌日，柩前即帝位，改今名，时年三十七。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-chen",
+      "to": "li-cui",
+      "type": "father",
+      "note": "懿宗为宣宗长子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九上·懿宗本纪",
+          "quote": "懿宗昭圣恭惠孝皇帝漼，宣宗长子，母曰元昭皇太后晁氏。大和七年十一月十四日，生于籓邸。会昌六年十月，封郓王，本名温。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-cui",
+      "to": "li-xuan",
+      "type": "father",
+      "note": "僖宗为懿宗第五子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九下·僖宗本纪",
+          "quote": "僖宗惠圣恭定孝皇帝讳儇，懿宗第五子，母曰惠安皇后王氏。咸通三年五月八日生于东内。初封普王，名俨。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-cui",
+      "to": "li-ye",
+      "type": "father",
+      "note": "昭宗为懿宗第七子，与僖宗同母。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷二十上·昭宗本纪",
+          "quote": "昭宗圣穆景文孝皇帝讳晔，懿宗第七子，母曰惠安太后王氏。以咸通八年二月二十二日生于东内。十三年四月，封寿王，名杰。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-ye",
+      "to": "li-zhu",
+      "type": "father",
+      "note": "哀帝为昭宗第九子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷二十下·哀帝本纪",
+          "quote": "哀皇帝讳柷，昭宗第九子，母曰积善太后何氏。景福元年九月三日，生于大内。乾宁四年二月，封辉王，名祚。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-chen",
+      "to": "li-cui",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九上·懿宗本纪",
+          "quote": "十三日，柩前即帝位，年二十七。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-cui",
+      "to": "li-xuan",
+      "type": "succeeded",
+      "note": "懿宗大渐，皇太子于柩前即位。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九下·僖宗本纪",
+          "quote": "二十日，即皇帝位于柩前，时年十二。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-xuan",
+      "to": "li-ye",
+      "type": "succeeded",
+      "note": "僖宗崩，立弟寿王杰为皇太弟，柩前即位。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷二十上·昭宗本纪",
+          "quote": "三月六日，宣遗诏立为皇太弟。八日，柩前即位，时年二十二。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "li-ye",
+      "to": "li-zhu",
+      "type": "succeeded",
+      "note": "昭宗遇弑，皇太子柩前即皇帝位。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷二十下·哀帝本纪",
+          "quote": "丙午，大行皇帝大殓，皇太子柩前即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8B",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }

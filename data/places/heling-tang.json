@@ -1,0 +1,30 @@
+{
+  "id": "heling-tang",
+  "name": "和陵",
+  "aliases": [],
+  "modern_name": "河南省洛阳市偃师区",
+  "modern_coords": {
+    "lat": 34.72,
+    "lng": 112.85
+  },
+  "coords": {
+    "lat": 34.72,
+    "lng": 112.85
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷二十上·昭宗本纪",
+      "quote": "二年二月二十日，葬于和陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "唐昭宗陵。"
+}

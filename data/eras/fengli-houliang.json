@@ -1,0 +1,19 @@
+{
+  "id": "fengli-houliang",
+  "name": "凤历",
+  "regime_id": "later-liang",
+  "ruler_ids": ["zhu-yougui"],
+  "start": {
+    "year_ce": 913,
+    "month": null,
+    "day": null,
+    "display": "凤历元年（公元 913 年）"
+  },
+  "end": {
+    "year_ce": 913,
+    "month": null,
+    "day": null,
+    "display": "凤历元年（公元 913 年）"
+  },
+  "note": "乾化二年六月郢王友珪篡位，明年正月改元凤历；二月袁象先入宫，友珪自杀，末帝去其年号，复称乾化三年。"
+}

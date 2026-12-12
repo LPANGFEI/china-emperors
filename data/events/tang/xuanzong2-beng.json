@@ -1,0 +1,73 @@
+{
+  "id": "xuanzong2-beng",
+  "regime_id": "tang",
+  "title": "崩于大明宫",
+  "type": "other",
+  "date": {
+    "year_ce": 859,
+    "month": 8,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "dazhong-tang",
+    "era_year": 13,
+    "ganzhi": null,
+    "display": "大中十三年八月（公元 859 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-xuanzong-2",
+    "participants": []
+  },
+  "summary": "大中十三年八月，宣宗崩于大明宫，圣寿五十；十四年二月葬贞陵。",
+  "claims": [
+    {
+      "claim_text": "大中十三年八月，宣宗崩于大明宫，圣寿五十；十四年二月葬贞陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八下·宣宗本纪",
+          "quote": "是日，崩于大明宫，圣寿五十。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八下·宣宗本纪",
+          "quote": "十四年二月，葬于贞陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八下·宣宗本纪",
+      "quote": "是日，崩于大明宫，圣寿五十。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八下·宣宗本纪",
+      "quote": "十四年二月，葬于贞陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

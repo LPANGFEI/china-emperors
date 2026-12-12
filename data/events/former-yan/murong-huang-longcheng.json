@@ -1,0 +1,74 @@
+{
+  "id": "murong-huang-longcheng",
+  "regime_id": "former-yan",
+  "title": "筑龙城，迁都",
+  "type": "other",
+  "date": {
+    "year_ce": 341,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "咸康七年（公元 341 年）"
+  },
+  "end_date": null,
+  "location_ids": ["longcheng-qianyan"],
+  "parties": {
+    "primary_party": "murong-huang",
+    "participants": []
+  },
+  "world_event": false,
+  "summary": "慕容皝使阳裕、唐柱等筑龙城，构宫庙，改柳城为龙城县；咸康七年迁都龙城。",
+  "claims": [
+    {
+      "claim_text": "慕容皝使阳裕、唐柱等筑龙城，构宫庙，改柳城为龙城县；咸康七年迁都龙城。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百九·载记第九·慕容皝",
+          "quote": "使阳裕、唐柱等筑龙城，构宫庙，改柳城为龙城县。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7109",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百九·载记第九·慕容皝",
+          "quote": "咸康七年，皝迁都龙城。率劲卒四万，入自南陕，以伐宇文、高句丽，又使翰及子垂为前锋，遣长史王寓等勒众万五千，从北置而进。高句丽王钊谓皝军之从北路也，乃遣其弟武统精锐五万距北置，躬率弱卒以防南陕。翰与钊战于木底，大败之，乘胜遂入丸都，钊单马而遁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7109",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百九·载记第九·慕容皝",
+      "quote": "使阳裕、唐柱等筑龙城，构宫庙，改柳城为龙城县。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7109",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "晋书",
+      "chapter": "卷一百九·载记第九·慕容皝",
+      "quote": "咸康七年，皝迁都龙城。率劲卒四万，入自南陕，以伐宇文、高句丽，又使翰及子垂为前锋，遣长史王寓等勒众万五千，从北置而进。高句丽王钊谓皝军之从北路也，乃遣其弟武统精锐五万距北置，躬率弱卒以防南陕。翰与钊战于木底，大败之，乘胜遂入丸都，钊单马而遁。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7109",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

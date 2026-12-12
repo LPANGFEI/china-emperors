@@ -1,0 +1,19 @@
+{
+  "id": "xiantong-tang",
+  "name": "咸通",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-yizong"],
+  "start": {
+    "year_ce": 860,
+    "month": null,
+    "day": null,
+    "display": "咸通元年（公元 860 年）"
+  },
+  "end": {
+    "year_ce": 873,
+    "month": null,
+    "day": null,
+    "display": "咸通十四年（公元 873 年）"
+  },
+  "note": "大中十三年（859）八月懿宗即位，次年十一月改元咸通。"
+}

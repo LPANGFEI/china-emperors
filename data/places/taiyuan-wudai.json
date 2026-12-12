@@ -1,0 +1,30 @@
+{
+  "id": "taiyuan-wudai",
+  "name": "太原",
+  "aliases": [],
+  "modern_name": "山西省太原市",
+  "modern_coords": {
+    "lat": 37.87,
+    "lng": 112.55
+  },
+  "coords": {
+    "lat": 37.87,
+    "lng": 112.55
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "五代",
+  "regime_ids": ["later-tang", "later-jin", "later-han", "houzhou"],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷二十七·唐书·庄宗纪一",
+      "quote": "生帝于晋阳宫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B727",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "晋阳/太原为沙陀集团根本；后唐庄宗生于晋阳宫，后晋、后汉皆自太原起兵。"
+}

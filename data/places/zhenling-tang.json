@@ -1,0 +1,30 @@
+{
+  "id": "zhenling-tang",
+  "name": "贞陵",
+  "aliases": [],
+  "modern_name": "陕西省咸阳市泾阳县",
+  "modern_coords": {
+    "lat": 34.72,
+    "lng": 108.55
+  },
+  "coords": {
+    "lat": 34.72,
+    "lng": 108.55
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "唐",
+  "regime_ids": ["tang"],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八下·宣宗本纪",
+      "quote": "十四年二月，葬于贞陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宣宗陵，在仲山。"
+}

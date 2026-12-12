@@ -1,0 +1,19 @@
+{
+  "id": "xingyuan-tang",
+  "name": "兴元",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-dezong"],
+  "start": {
+    "year_ce": 784,
+    "month": null,
+    "day": null,
+    "display": "兴元元年（公元 784 年）"
+  },
+  "end": {
+    "year_ce": 784,
+    "month": null,
+    "day": null,
+    "display": "兴元元年（公元 784 年）"
+  },
+  "note": "建中五年正月改元；次年正月改元贞元。"
+}

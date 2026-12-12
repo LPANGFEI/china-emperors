@@ -1,0 +1,19 @@
+{
+  "id": "taiwu-chenghan",
+  "name": "太武",
+  "regime_id": "cheng-han",
+  "ruler_ids": ["li-xiong"],
+  "start": {
+    "year_ce": 306,
+    "month": null,
+    "day": null,
+    "display": "太武元年（公元 306 年）"
+  },
+  "end": {
+    "year_ce": 310,
+    "month": null,
+    "day": null,
+    "display": "太武末年（公元 310 年）"
+  },
+  "note": "李雄称帝后年号；《晋书》作太武，通行年号表作晏平。"
+}

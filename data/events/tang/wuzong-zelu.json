@@ -1,0 +1,105 @@
+{
+  "id": "wuzong-zelu",
+  "regime_id": "tang",
+  "title": "平定泽潞刘稹",
+  "type": "battle",
+  "date": {
+    "year_ce": 844,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "huichang-tang",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "会昌四年七月（公元 844 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luzhou-tang"],
+  "parties": {
+    "primary_party": "tang-wuzong",
+    "participants": []
+  },
+  "summary": "会昌三年刘从谏卒，其侄刘稹自为留后拒命，武宗从李德裕议讨之；四年七月，潞州大将郭谊斩刘稹首迎石雄，泽潞五州平；八月，王宰传稹首献于京师。",
+  "claims": [
+    {
+      "claim_text": "会昌三年刘从谏卒，其侄刘稹自为留后拒命，武宗从李德裕议讨之；四年七月，潞州大将郭谊斩刘稹首迎石雄，泽潞五州平；八月，王宰传稹首献于京师。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八上·武宗本纪",
+          "quote": "四月，昭义节度使刘从谏卒，三军以从谏侄稹为兵马留后，上表请授节钺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八上·武宗本纪",
+          "quote": "独李德裕以为泽潞内地，前时从谏许袭，已是失断，自后跋扈难制，规胁朝廷。以稹竖子，不可复践前车，讨之必殄。武宗性雄俊，曰：“吾与德裕同之，保无后悔。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八上·武宗本纪",
+          "quote": "潞州大将郭谊、张谷、陈扬廷遣人至王宰军，请杀稹以自赎。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八上·武宗本纪",
+          "quote": "谊斩刘稹首以迎雄，泽、潞等五州平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八上·武宗本纪",
+      "quote": "四月，昭义节度使刘从谏卒，三军以从谏侄稹为兵马留后，上表请授节钺。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八上·武宗本纪",
+      "quote": "独李德裕以为泽潞内地，前时从谏许袭，已是失断，自后跋扈难制，规胁朝廷。以稹竖子，不可复践前车，讨之必殄。武宗性雄俊，曰：“吾与德裕同之，保无后悔。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八上·武宗本纪",
+      "quote": "潞州大将郭谊、张谷、陈扬廷遣人至王宰军，请杀稹以自赎。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八上·武宗本纪",
+      "quote": "谊斩刘稹首以迎雄，泽、潞等五州平。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《旧唐书》七月条载泽潞平，八月戊戌为传首献俘。"]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "yongtai-tang",
+  "name": "永泰",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-daizong"],
+  "start": {
+    "year_ce": 765,
+    "month": null,
+    "day": null,
+    "display": "永泰元年（公元 765 年）"
+  },
+  "end": {
+    "year_ce": 766,
+    "month": null,
+    "day": null,
+    "display": "永泰二年（公元 766 年）"
+  },
+  "note": "广德三年（765）正月改元；永泰二年（766）十一月改元大历。"
+}

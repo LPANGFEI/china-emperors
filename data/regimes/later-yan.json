@@ -1,0 +1,25 @@
+{
+  "id": "later-yan",
+  "name": "燕",
+  "full_name": "后燕",
+  "sort": 27,
+  "start_year": 384,
+  "end_year": 407,
+  "status": "active",
+  "render": true,
+  "color": "#7a5f7a",
+  "capital_ids": ["zhongshan-houyan"],
+  "person_ids": ["murong-chui"],
+  "description": "慕容垂复燕，都中山，后迁龙城；407 年为北燕所代。",
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百二十三·载记第二十三·慕容垂",
+      "quote": "垂引兵至荥阳，乙太元八年自称大将军、大都督、燕王，承制行事，建元曰燕元。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["《晋书》称燕王作「太元八年」，本志从通行 384 年；386 年称帝。"]
+}

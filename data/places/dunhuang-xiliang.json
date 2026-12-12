@@ -1,0 +1,30 @@
+{
+  "id": "dunhuang-xiliang",
+  "name": "敦煌",
+  "aliases": [],
+  "modern_name": "甘肃省敦煌市",
+  "modern_coords": {
+    "lat": 40.14,
+    "lng": 94.66
+  },
+  "coords": {
+    "lat": 40.14,
+    "lng": 94.66
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "西凉",
+  "regime_ids": ["western-liang"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷八十七·凉武昭王李玄盛传",
+      "quote": "敦煌护军冯翊郭谦、沙州治中敦煌索仙等以玄盛温毅有惠政，推为甯朔将军、敦煌太守。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7087",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "西凉初都敦煌。"
+}

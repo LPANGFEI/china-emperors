@@ -1,0 +1,19 @@
+{
+  "id": "qianhua-houliang",
+  "name": "乾化",
+  "regime_id": "later-liang",
+  "ruler_ids": ["zhu-wen", "zhu-yougui", "zhu-youzhen"],
+  "start": {
+    "year_ce": 911,
+    "month": null,
+    "day": null,
+    "display": "乾化元年（公元 911 年）"
+  },
+  "end": {
+    "year_ce": 915,
+    "month": null,
+    "day": null,
+    "display": "乾化五年（公元 915 年）"
+  },
+  "note": "开平五年五月（911）改元乾化；乾化二年六月（912）太祖遇弑。乾化五年（915）末后梁改元贞明，改元月日据《五代会要》，本批缓存未见改元明文。"
+}

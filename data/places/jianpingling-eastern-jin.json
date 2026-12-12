@@ -1,0 +1,30 @@
+{
+  "id": "jianpingling-eastern-jin",
+  "name": "建平陵",
+  "aliases": [],
+  "modern_name": "江苏省南京市一带（具体地望待考）",
+  "modern_coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "coords": {
+    "lat": 32.06,
+    "lng": 118.78
+  },
+  "precision": "unknown",
+  "kind": "tomb",
+  "period": "东晋",
+  "regime_ids": ["eastern-jin"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷六·元帝纪",
+      "quote": "闰月己丑，帝崩于内殿，时年四十七，葬建平陵，庙号中宗。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "晋元帝陵。"
+}

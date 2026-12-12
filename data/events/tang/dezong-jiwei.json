@@ -1,0 +1,57 @@
+{
+  "id": "dezong-jiwei",
+  "regime_id": "tang",
+  "title": "即位太极殿",
+  "type": "other",
+  "date": {
+    "year_ce": 779,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "dali-tang",
+    "era_year": 14,
+    "ganzhi": null,
+    "display": "大历十四年五月（公元 779 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-dezong",
+    "participants": []
+  },
+  "summary": "大历十四年五月代宗崩，太子李适即位于太极殿。",
+  "claims": [
+    {
+      "claim_text": "大历十四年五月代宗崩，太子李适即位于太极殿。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十二·德宗本纪上",
+          "quote": "大历十四年五月辛酉，代宗崩。癸亥，即位于太极殿。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十二·德宗本纪上",
+      "quote": "大历十四年五月辛酉，代宗崩。癸亥，即位于太极殿。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B712",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

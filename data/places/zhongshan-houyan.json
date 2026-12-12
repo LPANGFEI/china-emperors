@@ -1,0 +1,30 @@
+{
+  "id": "zhongshan-houyan",
+  "name": "中山",
+  "aliases": [],
+  "modern_name": "河北省定州市",
+  "modern_coords": {
+    "lat": 38.52,
+    "lng": 114.99
+  },
+  "coords": {
+    "lat": 38.52,
+    "lng": 114.99
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "后燕",
+  "regime_ids": ["later-yan"],
+  "sources": [
+    {
+      "work": "魏书",
+      "chapter": "卷九十五·列传第八十三",
+      "quote": "垂定都中山。登国元年，垂僭称大位，号年为建兴。建宗庙社稷于中山，尽有幽、冀、平州之地。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B795",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "后燕都城；慕容垂定都中山。"
+}

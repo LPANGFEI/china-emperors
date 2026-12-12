@@ -1,0 +1,30 @@
+{
+  "id": "changan-houqin",
+  "name": "长安",
+  "aliases": [],
+  "modern_name": "陕西省西安市",
+  "modern_coords": {
+    "lat": 34.27,
+    "lng": 108.95
+  },
+  "coords": {
+    "lat": 34.27,
+    "lng": 108.95
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "十六国·后秦—胡夏",
+  "regime_ids": ["later-qin", "hu-xia"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百十六·载记第十六·姚苌",
+      "quote": "以太元十一年苌僭即皇帝位于长安，大赦，改元曰建初，国号大秦，改长安曰常安。立妻虵氏为皇后，子兴为皇太子，置百官。自谓以火德承苻氏木行，服色如汉氏承周故事。徙安定五千馀户于长安。以弟征虏绪为司隶校尉，镇长安。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7116",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "后秦都城；姚苌改长安曰常安。"
+}

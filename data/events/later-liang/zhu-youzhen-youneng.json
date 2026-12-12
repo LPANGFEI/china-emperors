@@ -1,0 +1,57 @@
+{
+  "id": "zhu-youzhen-youneng",
+  "regime_id": "later-liang",
+  "title": "惠王友能之叛",
+  "type": "coup",
+  "date": {
+    "year_ce": 921,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "longde-houliang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "龙德元年四月（公元 921 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-youzhen",
+    "participants": []
+  },
+  "summary": "龙德元年四月，陈州刺史惠王友能反，举兵趋大梁，兵败还陈州，降后赦死，降封房陵侯。",
+  "claims": [
+    {
+      "claim_text": "龙德元年四月，陈州刺史惠王友能反，举兵趋大梁，兵败还陈州，降后赦死，降封房陵侯。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷十二·梁书·宗室",
+          "quote": "龙德元年夏四月，陈州刺史惠王友能反，举兵趋大梁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷十二·梁书·宗室",
+      "quote": "龙德元年夏四月，陈州刺史惠王友能反，举兵趋大梁。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["本条年月据卷十二注引《通鉴》，薛史正文已阙。"]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "li-cunxu-mieliang",
+  "regime_id": "later-tang",
+  "title": "灭后梁",
+  "type": "battle",
+  "date": {
+    "year_ce": 923,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tongguang-houtang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "同光元年十月（公元 923 年）"
+  },
+  "end_date": null,
+  "location_ids": ["dongjing-houzhou"],
+  "parties": {
+    "primary_party": "li-cunxu",
+    "participants": []
+  },
+  "summary": "同光元年十月，李嗣源前军至汴城，梁开封尹王瓒请降；梁末帝朱锽已为皇甫麟所杀，后梁亡。",
+  "claims": [
+    {
+      "claim_text": "同光元年十月，李嗣源前军至汴城，梁开封尹王瓒请降；梁末帝朱锽已为皇甫麟所杀，后梁亡。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷三十·唐书·庄宗纪四",
+          "quote": "己卯迟明，前军至汴城，嗣源令左右捉生攻封丘门，梁开封尹王瓒请以城降。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B730",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷三十·唐书·庄宗纪四",
+          "quote": "时梁末帝朱锽已为其将皇甫麟所杀",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B730",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷三十·唐书·庄宗纪四",
+      "quote": "己卯迟明，前军至汴城，嗣源令左右捉生攻封丘门，梁开封尹王瓒请以城降。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B730",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷三十·唐书·庄宗纪四",
+      "quote": "时梁末帝朱锽已为其将皇甫麟所杀",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B730",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

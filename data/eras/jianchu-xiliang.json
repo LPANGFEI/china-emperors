@@ -1,0 +1,19 @@
+{
+  "id": "jianchu-xiliang",
+  "name": "建初",
+  "regime_id": "western-liang",
+  "ruler_ids": ["li-hao"],
+  "start": {
+    "year_ce": 405,
+    "month": null,
+    "day": null,
+    "display": "建初元年（公元 405 年）"
+  },
+  "end": {
+    "year_ce": 417,
+    "month": null,
+    "day": null,
+    "display": "建初末年（公元 417 年）"
+  },
+  "note": "李暠年号。"
+}

@@ -3,12 +3,18 @@
   "name": "东京",
   "aliases": ["开封府", "汴州"],
   "modern_name": "河南省开封市",
-  "modern_coords": { "lat": 34.8, "lng": 114.31 },
-  "coords": { "lat": 34.8, "lng": 114.31 },
+  "modern_coords": {
+    "lat": 34.8,
+    "lng": 114.31
+  },
+  "coords": {
+    "lat": 34.8,
+    "lng": 114.31
+  },
   "precision": "approx",
   "kind": "capital",
-  "period": "后周",
-  "regime_ids": ["houzhou"],
+  "period": "五代",
+  "regime_ids": ["houzhou", "later-liang", "later-jin", "later-han"],
   "sources": [
     {
       "work": "旧五代史",
@@ -20,5 +26,5 @@
     }
   ],
   "alternate_sites": [],
-  "note": "后周都城；万岁殿在东京大内。"
+  "note": "后梁、后晋、后汉、后周皆都开封。"
 }

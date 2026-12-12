@@ -1,0 +1,57 @@
+{
+  "id": "shi-chonggui-jiwei",
+  "regime_id": "later-jin",
+  "title": "柩前即位",
+  "type": "other",
+  "date": {
+    "year_ce": 942,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tianfu-houjin",
+    "era_year": 7,
+    "ganzhi": null,
+    "display": "天福七年六月（公元 942 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "shi-chonggui",
+    "participants": []
+  },
+  "summary": "天福七年六月十三日高祖崩，少帝承遗制于柩前即皇帝位，寻赐侍卫诸军将校，以初即位示赍。",
+  "claims": [
+    {
+      "claim_text": "天福七年六月十三日高祖崩，少帝承遗制于柩前即皇帝位，寻赐侍卫诸军将校，以初即位示赍。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷八十一·晋书·少帝纪一",
+          "quote": "是岁六月十三日乙丑，高祖崩，承遗制命柩前即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B781",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷八十一·晋书·少帝纪一",
+      "quote": "是岁六月十三日乙丑，高祖崩，承遗制命柩前即皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B781",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

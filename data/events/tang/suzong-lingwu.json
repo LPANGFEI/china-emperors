@@ -1,0 +1,73 @@
+{
+  "id": "suzong-lingwu",
+  "regime_id": "tang",
+  "title": "灵武即位，改元至德",
+  "type": "other",
+  "date": {
+    "year_ce": 756,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "zhide-tang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "至德元载七月（公元 756 年）"
+  },
+  "end_date": null,
+  "location_ids": ["lingwu-tang"],
+  "parties": {
+    "primary_party": "tang-suzong",
+    "participants": []
+  },
+  "summary": "安禄山乱起、玄宗幸蜀后，李亨至灵武，为裴冕、杜鸿渐等所劝进，即皇帝位，遥尊玄宗为太上皇，改元至德。",
+  "claims": [
+    {
+      "claim_text": "安禄山乱起、玄宗幸蜀后，李亨至灵武，为裴冕、杜鸿渐等所劝进，即皇帝位，遥尊玄宗为太上皇，改元至德。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十·肃宗本纪",
+          "quote": "是月甲子，上即皇帝位于灵武。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十·肃宗本纪",
+          "quote": "可大赦天下，改元曰至德。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十·肃宗本纪",
+      "quote": "是月甲子，上即皇帝位于灵武。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十·肃宗本纪",
+      "quote": "可大赦天下，改元曰至德。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《旧唐书》系即位于是月甲子，即七月；制书改元至德。"]
+}

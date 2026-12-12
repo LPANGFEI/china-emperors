@@ -1,0 +1,19 @@
+{
+  "id": "kaicheng-tang",
+  "name": "开成",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-wenzong"],
+  "start": {
+    "year_ce": 836,
+    "month": null,
+    "day": null,
+    "display": "开成元年（公元 836 年）"
+  },
+  "end": {
+    "year_ce": 840,
+    "month": null,
+    "day": null,
+    "display": "开成五年（公元 840 年）"
+  },
+  "note": "太和十年正月改元；武宗即位后沿用至会昌元年（841）。"
+}

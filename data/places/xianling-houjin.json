@@ -1,0 +1,30 @@
+{
+  "id": "xianling-houjin",
+  "name": "显陵",
+  "aliases": [],
+  "modern_name": "河南省洛阳市宜阳县",
+  "modern_coords": {
+    "lat": 34.52,
+    "lng": 112.15
+  },
+  "coords": {
+    "lat": 34.52,
+    "lng": 112.15
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "五代",
+  "regime_ids": ["later-jin"],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷八十·晋书·高祖纪六",
+      "quote": "以其年十一月十日庚寅葬于显陵",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B780",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "后晋高祖石敬瑭陵。"
+}

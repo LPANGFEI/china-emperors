@@ -1,0 +1,30 @@
+{
+  "id": "anduling-chenghan",
+  "name": "安都陵",
+  "aliases": [],
+  "modern_name": "四川省成都市一带（具体地望待考）",
+  "modern_coords": {
+    "lat": 30.67,
+    "lng": 104.06
+  },
+  "coords": {
+    "lat": 30.67,
+    "lng": 104.06
+  },
+  "precision": "unknown",
+  "kind": "tomb",
+  "period": "成汉",
+  "regime_ids": ["cheng-han"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百二十一·载记第二十一·李雄",
+      "quote": "咸和八年，雄生疡于头，六日死，时年六十一，在位三十年。伪谥武帝，庙曰太宗，墓号安都陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7121",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "李雄陵。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "guangqi-tang",
+  "name": "光启",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-xizong"],
+  "start": {
+    "year_ce": 885,
+    "month": null,
+    "day": null,
+    "display": "光启元年（公元 885 年）"
+  },
+  "end": {
+    "year_ce": 888,
+    "month": null,
+    "day": null,
+    "display": "光启四年（公元 888 年）"
+  },
+  "note": "中和五年三月改元；光启四年二月改元文德。"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "wuzong-miefo",
+  "regime_id": "tang",
+  "title": "会昌灭佛",
+  "type": "reform",
+  "date": {
+    "year_ce": 845,
+    "month": 8,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "huichang-tang",
+    "era_year": 5,
+    "ganzhi": null,
+    "display": "会昌五年八月（公元 845 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "tang-wuzong",
+    "participants": []
+  },
+  "summary": "会昌五年八月，武宗下制拆寺四千六百余所，勒僧尼二十六万余人还俗，收寺田、奴婢入两税户。",
+  "claims": [
+    {
+      "claim_text": "会昌五年八月，武宗下制拆寺四千六百余所，勒僧尼二十六万余人还俗，收寺田、奴婢入两税户。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八上·武宗本纪",
+          "quote": "其天下所拆寺四千六百馀所，还俗僧尼二十六万五百人，收充两税户，拆招提、兰若四万馀所，收膏腴上田数千万顷，收奴婢为两税户十五万人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八上·武宗本纪",
+      "quote": "其天下所拆寺四千六百馀所，还俗僧尼二十六万五百人，收充两税户，拆招提、兰若四万馀所，收膏腴上田数千万顷，收奴婢为两税户十五万人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["数字据本纪所载制书。"]
+}

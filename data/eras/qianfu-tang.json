@@ -1,0 +1,19 @@
+{
+  "id": "qianfu-tang",
+  "name": "乾符",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-xizong"],
+  "start": {
+    "year_ce": 874,
+    "month": null,
+    "day": null,
+    "display": "乾符元年（公元 874 年）"
+  },
+  "end": {
+    "year_ce": 879,
+    "month": null,
+    "day": null,
+    "display": "乾符六年（公元 879 年）"
+  },
+  "note": "咸通十四年（873）七月僖宗即位，其年十一月南郊大赦改元为乾符，明年正月为乾符元年（874）；乾符六年（879）后改元广明。"
+}

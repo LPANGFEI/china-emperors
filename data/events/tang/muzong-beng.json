@@ -1,0 +1,73 @@
+{
+  "id": "muzong-beng",
+  "regime_id": "tang",
+  "title": "崩于寝殿",
+  "type": "other",
+  "date": {
+    "year_ce": 824,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "changqing-tang",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "长庆四年正月（公元 824 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-muzong",
+    "participants": []
+  },
+  "summary": "长庆四年正月，穆宗崩于寝殿，年三十；十一月葬光陵。",
+  "claims": [
+    {
+      "claim_text": "长庆四年正月，穆宗崩于寝殿，年三十；十一月葬光陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十六·穆宗本纪",
+          "quote": "壬申，上崩于寝殿，时年三十。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十六·穆宗本纪",
+          "quote": "十一月庚申，葬于光陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十六·穆宗本纪",
+      "quote": "壬申，上崩于寝殿，时年三十。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十六·穆宗本纪",
+      "quote": "十一月庚申，葬于光陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

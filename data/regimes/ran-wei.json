@@ -1,0 +1,25 @@
+{
+  "id": "ran-wei",
+  "name": "魏",
+  "full_name": "冉魏",
+  "sort": 24,
+  "start_year": 350,
+  "end_year": 352,
+  "status": "active",
+  "render": true,
+  "color": "#8a5f5f",
+  "capital_ids": ["ye-houzhao"],
+  "person_ids": ["ran-min"],
+  "description": "冉闵杀石鉴建魏，都邺；352 年为前燕所灭。",
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百七·载记第七·石季龙下",
+      "quote": "永和六年，杀石鉴，其司徒申钟、司空郎闿等四十八人上尊号于闵，闵固让李农，农以死固请，于是僭即皇帝位于南郊，大赦，改元曰永兴，国号大魏，复姓冉氏。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7107",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": []
+}

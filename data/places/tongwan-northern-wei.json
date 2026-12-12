@@ -12,9 +12,9 @@
     "lng": 108.86
   },
   "precision": "approx",
-  "kind": "event",
-  "period": "十六国—北魏",
-  "regime_ids": ["northern-wei"],
+  "kind": "capital",
+  "period": "十六国·胡夏—北魏",
+  "regime_ids": ["hu-xia", "northern-wei"],
   "sources": [
     {
       "work": "魏书",
@@ -26,5 +26,5 @@
     }
   ],
   "alternate_sites": [],
-  "note": "赫连夏都城；太武帝攻破统万，昌西走上邽。"
+  "note": "赫连夏都城；太武帝攻破统万，赫连昌西走上邽。"
 }

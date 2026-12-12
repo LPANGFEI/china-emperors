@@ -1,0 +1,57 @@
+{
+  "id": "li-siyuan-youzhou",
+  "regime_id": "later-tang",
+  "title": "幽州解围",
+  "type": "battle",
+  "date": {
+    "year_ce": 917,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "display": "天祐十四年（公元 917 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "li-siyuan",
+    "participants": []
+  },
+  "summary": "契丹攻幽州，李嗣源随庄宗北御，解围入幽州，周德威执手歔欷；师还魏州，进位检校太保。",
+  "claims": [
+    {
+      "claim_text": "契丹攻幽州，李嗣源随庄宗北御，解围入幽州，周德威执手歔欷；师还魏州，进位检校太保。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷三十五·唐书·明宗纪一",
+          "quote": "是日，解围，大军入幽州，周德威迎帝，执手歔欷",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B735",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷三十五·唐书·明宗纪一",
+      "quote": "是日，解围，大军入幽州，周德威迎帝，执手歔欷",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B735",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["天显为辽年号，本条用唐天祐纪年；晋王李存勖时未奉后梁正朔。"]
+}

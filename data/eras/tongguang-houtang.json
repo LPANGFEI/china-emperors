@@ -1,0 +1,19 @@
+{
+  "id": "tongguang-houtang",
+  "name": "同光",
+  "regime_id": "later-tang",
+  "ruler_ids": ["li-cunxu"],
+  "start": {
+    "year_ce": 923,
+    "month": null,
+    "day": null,
+    "display": "同光元年（公元 923 年）"
+  },
+  "end": {
+    "year_ce": 926,
+    "month": null,
+    "day": null,
+    "display": "同光四年（公元 926 年）"
+  },
+  "note": "李存勖称帝，改天祐二十年为同光元年；庄宗崩后明宗沿用至天成元年（926）。"
+}

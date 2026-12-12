@@ -1,0 +1,30 @@
+{
+  "id": "chengdu-chenghan",
+  "name": "成都",
+  "aliases": [],
+  "modern_name": "四川省成都市",
+  "modern_coords": {
+    "lat": 30.67,
+    "lng": 104.06
+  },
+  "coords": {
+    "lat": 30.67,
+    "lng": 104.06
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "成汉",
+  "regime_ids": ["cheng-han"],
+  "sources": [
+    {
+      "work": "晋书",
+      "chapter": "卷一百二十一·载记第二十一·李雄",
+      "quote": "以永兴元年僭称成都王，赦其境内，建元为建兴，除晋法，约法七章。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7121",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "成汉都城。"
+}

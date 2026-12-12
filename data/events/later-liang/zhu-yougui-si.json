@@ -1,0 +1,60 @@
+{
+  "id": "zhu-yougui-si",
+  "regime_id": "later-liang",
+  "title": "宫城被诛",
+  "type": "coup",
+  "date": {
+    "year_ce": 913,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qianhua-houliang",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "乾化三年二月（公元 913 年）"
+  },
+  "end_date": null,
+  "location_ids": ["luoyang-houtang"],
+  "parties": {
+    "primary_party": "zhu-yougui",
+    "participants": []
+  },
+  "summary": "凤历二月十七日，袁象先引禁军千人突入宫城诛友珪。",
+  "claims": [
+    {
+      "claim_text": "凤历二月十七日，袁象先引禁军千人突入宫城诛友珪。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷八·梁书·末帝纪上",
+          "quote": "十七日，象先引禁军千人突入宫城，遂诛友珪。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷八·梁书·末帝纪上",
+      "quote": "十七日，象先引禁军千人突入宫城，遂诛友珪。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "卷八叙事在「友珪改元之二月十五日」后，故记二月十七日；《五代会要》作三月十七日。",
+    "乾化三年二月末帝即位后复称乾化年号，故本条纪年作乾化三年。"
+  ]
+}

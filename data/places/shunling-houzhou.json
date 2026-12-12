@@ -1,0 +1,30 @@
+{
+  "id": "shunling-houzhou",
+  "name": "顺陵",
+  "aliases": [],
+  "modern_name": "河南省郑州市新郑市",
+  "modern_coords": {
+    "lat": 34.44,
+    "lng": 113.76
+  },
+  "coords": {
+    "lat": 34.44,
+    "lng": 113.76
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "五代",
+  "regime_ids": ["houzhou"],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百二十·周书·恭帝纪",
+      "quote": "诏有司定谥曰恭皇帝，陵曰顺陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "后周恭帝陵，在庆陵之侧。"
+}

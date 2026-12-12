@@ -1,0 +1,57 @@
+{
+  "id": "yizong-pangxun",
+  "regime_id": "tang",
+  "title": "庞勋起兵",
+  "type": "coup",
+  "date": {
+    "year_ce": 868,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xiantong-tang",
+    "era_year": 9,
+    "ganzhi": null,
+    "display": "咸通九年七月（公元 868 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "tang-yizong",
+    "participants": []
+  },
+  "summary": "咸通九年，徐州赴桂林戍卒杀将，推庞勋为都头，剽掠湘潭、衡山，擅还本镇。",
+  "claims": [
+    {
+      "claim_text": "咸通九年，徐州赴桂林戍卒杀将，推庞勋为都头，剽掠湘潭、衡山，擅还本镇。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九上·懿宗本纪",
+          "quote": "其月，徐州赴桂林戍卒五百人，官健许佶、赵可立杀其将王仲甫，以粮料判官庞勋为都头",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十九上·懿宗本纪",
+      "quote": "其月，徐州赴桂林戍卒五百人，官健许佶、赵可立杀其将王仲甫，以粮料判官庞勋为都头",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["徐州未单立地点。"]
+}

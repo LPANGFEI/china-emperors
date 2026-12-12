@@ -1,0 +1,73 @@
+{
+  "id": "liu-chengyou-beng",
+  "regime_id": "later-han",
+  "title": "萧墙之变而崩",
+  "type": "other",
+  "date": {
+    "year_ce": 950,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qianyou-houhan",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "乾祐三年十一月（公元 950 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "liu-chengyou",
+    "participants": []
+  },
+  "summary": "乾祐三年冬十一月，邺军入京，萧墙之乱起，隐帝崩，年二十；未及册立皇后。",
+  "claims": [
+    {
+      "claim_text": "乾祐三年冬十一月，邺军入京，萧墙之乱起，隐帝崩，年二十；未及册立皇后。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百五·汉书·宗室",
+          "quote": "乾祐三年冬十一月，萧墙之乱，隐帝崩",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7105",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷一百四·汉书·后妃传",
+          "quote": "盖隐帝在位三年，崩时年二十，故未及册立皇后也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7104",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百五·汉书·宗室",
+      "quote": "乾祐三年冬十一月，萧墙之乱，隐帝崩",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7105",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百四·汉书·后妃传",
+      "quote": "盖隐帝在位三年，崩时年二十，故未及册立皇后也。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7104",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["薛史《隐帝纪》此段残阙，崩处与年寿据卷一百五、卷一百四之追述与校语。"]
+}

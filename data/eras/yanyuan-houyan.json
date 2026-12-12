@@ -1,0 +1,19 @@
+{
+  "id": "yanyuan-houyan",
+  "name": "燕元",
+  "regime_id": "later-yan",
+  "ruler_ids": ["murong-chui"],
+  "start": {
+    "year_ce": 384,
+    "month": null,
+    "day": null,
+    "display": "燕元元年（公元 384 年）"
+  },
+  "end": {
+    "year_ce": 386,
+    "month": null,
+    "day": null,
+    "display": "燕元末年（公元 386 年）"
+  },
+  "note": "慕容垂称燕王时年号。"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "wenzong-shenxi",
+  "regime_id": "tang",
+  "title": "宋申锡谋诛宦官事泄",
+  "type": "coup",
+  "date": {
+    "year_ce": 831,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "taihe-tang",
+    "era_year": 5,
+    "ganzhi": null,
+    "display": "太和五年二月（公元 831 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-wenzong",
+    "participants": []
+  },
+  "summary": "太和五年，神策中尉王守澄告宰相宋申锡与漳王谋反，文宗令追捕；申锡贬为开州司马。",
+  "claims": [
+    {
+      "claim_text": "太和五年，神策中尉王守澄告宰相宋申锡与漳王谋反，文宗令追捕；申锡贬为开州司马。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十七下·文宗本纪下",
+          "quote": "戊戌，神策中尉王守澄奏得军虞候豆卢著状，告宰相宋申锡与漳王谋反。即令追捕。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十七下·文宗本纪下",
+          "quote": "癸卯，诏漳王凑可降为巢县公，右庶子宋申锡开州司马同正。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十七下·文宗本纪下",
+      "quote": "戊戌，神策中尉王守澄奏得军虞候豆卢著状，告宰相宋申锡与漳王谋反。即令追捕。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十七下·文宗本纪下",
+      "quote": "癸卯，诏漳王凑可降为巢县公，右庶子宋申锡开州司马同正。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

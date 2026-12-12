@@ -1,0 +1,57 @@
+{
+  "id": "jingzong-jiwei",
+  "regime_id": "tang",
+  "title": "柩前即位",
+  "type": "other",
+  "date": {
+    "year_ce": 824,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "changqing-tang",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "长庆四年正月（公元 824 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-jingzong",
+    "participants": []
+  },
+  "summary": "长庆四年正月穆宗崩，太子李湛即位柩前，时年十六。",
+  "claims": [
+    {
+      "claim_text": "长庆四年正月穆宗崩，太子李湛即位柩前，时年十六。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十七上·敬宗文宗本纪上",
+          "quote": "四年正月壬申，穆宗崩。癸酉，皇太子即位柩前，时年十六。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十七上·敬宗文宗本纪上",
+      "quote": "四年正月壬申，穆宗崩。癸酉，皇太子即位柩前，时年十六。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B717%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

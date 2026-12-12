@@ -2,16 +2,24 @@
   "id": "houzhou",
   "name": "周",
   "full_name": "后周",
-  "sort": 34,
+  "sort": 46,
   "start_year": 951,
   "end_year": 960,
   "status": "active",
   "render": true,
   "color": "#8b6f4a",
   "capital_ids": ["dongjing-houzhou"],
-  "person_ids": ["zhou-shizong"],
-  "description": "五代最后一个中原王朝，都东京开封；世宗柴荣北伐取三关后崩。",
+  "person_ids": ["guo-wei", "zhou-shizong", "chai-zongxun"],
+  "description": "郭威建周，都开封；世宗柴荣北伐取三关后崩。",
   "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百十·周书·太祖纪一",
+      "quote": "是日，帝自皋门入大内，御崇元殿，即皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7110",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
     {
       "work": "旧五代史",
       "chapter": "卷一百一十四·周书·世宗纪一",

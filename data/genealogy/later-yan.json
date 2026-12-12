@@ -1,0 +1,18 @@
+{
+  "id": "later-yan",
+  "regime_id": "later-yan",
+  "title": "后燕",
+  "note": "本朝仅收录慕容垂一人；慕容宝以下待补，非完整世系。",
+  "nodes": [
+    {
+      "id": "murong-chui",
+      "name": "慕容垂",
+      "title": "后燕成武帝",
+      "person_id": "murong-chui",
+      "reign_start": 384,
+      "reign_end": 396,
+      "note": "慕容皝第五子。"
+    }
+  ],
+  "edges": []
+}

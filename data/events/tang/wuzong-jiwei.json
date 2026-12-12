@@ -1,0 +1,89 @@
+{
+  "id": "wuzong-jiwei",
+  "regime_id": "tang",
+  "title": "受册即位",
+  "type": "other",
+  "date": {
+    "year_ce": 840,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "kaicheng-tang",
+    "era_year": 5,
+    "ganzhi": null,
+    "display": "开成五年正月（公元 840 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-wuzong",
+    "participants": []
+  },
+  "summary": "开成五年正月文宗崩，两军中尉仇士良、鱼弘志矫诏迎颍王；遗诏称皇太弟宜于柩前即位。十四日受册于正殿，时年二十七，更名炎。",
+  "claims": [
+    {
+      "claim_text": "开成五年正月文宗崩，两军中尉仇士良、鱼弘志矫诏迎颍王；遗诏称皇太弟宜于柩前即位。十四日受册于正殿，时年二十七，更名炎。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八上·武宗本纪",
+          "quote": "两军中尉仇士良、鱼弘志矫诏迎颍王于十六宅",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八上·武宗本纪",
+          "quote": "四日，文宗崩，宣遗诏：皇太弟宜于柩前即皇帝位，宰相杨嗣复摄冢宰。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十八上·武宗本纪",
+          "quote": "十四日，受册于正殿，时年二十七。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八上·武宗本纪",
+      "quote": "两军中尉仇士良、鱼弘志矫诏迎颍王于十六宅",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八上·武宗本纪",
+      "quote": "四日，文宗崩，宣遗诏：皇太弟宜于柩前即皇帝位，宰相杨嗣复摄冢宰。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十八上·武宗本纪",
+      "quote": "十四日，受册于正殿，时年二十七。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B718%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《文宗纪》载开成五年正月己卯诏立颍王为皇太弟；《武宗纪》称仇士良等矫诏迎立，两说并存。"]
+}

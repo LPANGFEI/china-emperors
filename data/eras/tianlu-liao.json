@@ -1,0 +1,19 @@
+{
+  "id": "tianlu-liao",
+  "name": "天禄",
+  "regime_id": "liao",
+  "ruler_ids": ["ye-luruan"],
+  "start": {
+    "year_ce": 947,
+    "month": null,
+    "day": null,
+    "display": "天禄元年（公元 947 年）"
+  },
+  "end": {
+    "year_ce": 951,
+    "month": null,
+    "day": null,
+    "display": "天禄五年（公元 951 年）"
+  },
+  "note": "大同元年九月行柴册礼，群臣上尊号天授皇帝，大赦改大同元年为天禄元年；天禄五年九月为察割所弑，应历元年改元。"
+}

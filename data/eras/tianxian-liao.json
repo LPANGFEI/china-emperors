@@ -1,0 +1,19 @@
+{
+  "id": "tianxian-liao",
+  "name": "天显",
+  "regime_id": "liao",
+  "ruler_ids": ["yelu-deguang"],
+  "start": {
+    "year_ce": 926,
+    "month": null,
+    "day": null,
+    "display": "天显元年（公元 926 年）"
+  },
+  "end": {
+    "year_ce": 938,
+    "month": null,
+    "day": null,
+    "display": "天显十三年（公元 938 年）"
+  },
+  "note": "天显为辽太祖年号，太宗沿用；天显十三年（938）十一月改元会同。"
+}

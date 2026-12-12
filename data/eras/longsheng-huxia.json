@@ -1,0 +1,19 @@
+{
+  "id": "longsheng-huxia",
+  "name": "龙升",
+  "regime_id": "hu-xia",
+  "ruler_ids": ["helian-bobo"],
+  "start": {
+    "year_ce": 407,
+    "month": null,
+    "day": null,
+    "display": "龙升元年（公元 407 年）"
+  },
+  "end": {
+    "year_ce": 413,
+    "month": null,
+    "day": null,
+    "display": "龙升末年（公元 413 年）"
+  },
+  "note": "赫连勃勃称天王时年号。"
+}

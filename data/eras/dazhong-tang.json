@@ -1,0 +1,19 @@
+{
+  "id": "dazhong-tang",
+  "name": "大中",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-xuanzong-2"],
+  "start": {
+    "year_ce": 847,
+    "month": null,
+    "day": null,
+    "display": "大中元年（公元 847 年）"
+  },
+  "end": {
+    "year_ce": 860,
+    "month": null,
+    "day": null,
+    "display": "大中十四年（公元 860 年）"
+  },
+  "note": "会昌七年正月改元；宣宗崩后懿宗沿用，大中十四年（860）十一月改元咸通。"
+}

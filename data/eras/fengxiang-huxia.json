@@ -1,0 +1,19 @@
+{
+  "id": "fengxiang-huxia",
+  "name": "凤翔",
+  "regime_id": "hu-xia",
+  "ruler_ids": ["helian-bobo"],
+  "start": {
+    "year_ce": 413,
+    "month": null,
+    "day": null,
+    "display": "凤翔元年（公元 413 年）"
+  },
+  "end": {
+    "year_ce": 418,
+    "month": null,
+    "day": null,
+    "display": "凤翔末年（公元 418 年）"
+  },
+  "note": "赫连勃勃年号；营统万城。"
+}

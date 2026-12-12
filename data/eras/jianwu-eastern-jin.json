@@ -1,0 +1,19 @@
+{
+  "id": "jianwu-eastern-jin",
+  "name": "建武",
+  "regime_id": "eastern-jin",
+  "ruler_ids": ["jin-yuandi"],
+  "start": {
+    "year_ce": 317,
+    "month": null,
+    "day": null,
+    "display": "建武元年（公元 317 年）"
+  },
+  "end": {
+    "year_ce": 318,
+    "month": null,
+    "day": null,
+    "display": "建武末年（公元 318 年）"
+  },
+  "note": "晋元帝称晋王后年号。"
+}

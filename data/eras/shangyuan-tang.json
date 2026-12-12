@@ -1,0 +1,19 @@
+{
+  "id": "shangyuan-tang",
+  "name": "上元",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-suzong"],
+  "start": {
+    "year_ce": 760,
+    "month": null,
+    "day": null,
+    "display": "上元元年（公元 760 年）"
+  },
+  "end": {
+    "year_ce": 761,
+    "month": null,
+    "day": null,
+    "display": "上元二年（公元 761 年）"
+  },
+  "note": "乾元三年闰四月改元；肃宗末年去上元号，宝应元年（762）四月改元宝应。"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "later-jin",
+  "name": "晋",
+  "full_name": "后晋",
+  "sort": 44,
+  "start_year": 936,
+  "end_year": 947,
+  "status": "active",
+  "render": true,
+  "color": "#6a6f8a",
+  "capital_ids": ["dongjing-houzhou"],
+  "person_ids": ["shi-jingtang", "shi-chonggui"],
+  "description": "石敬瑭借契丹兵灭后唐，被册为大晋皇帝，割燕云十六州；947 年为契丹所灭。",
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷七十五·晋书·高祖纪一",
+      "quote": "乃命筑坛于晋阳城南，册立为大晋皇帝",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B775",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": ["燕云十六州割让与契丹，事见《旧五代史·晋高祖纪》。"]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "xianzong-fogu",
+  "regime_id": "tang",
+  "title": "迎法门寺佛骨",
+  "type": "other",
+  "date": {
+    "year_ce": 819,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yuanhe-tang",
+    "era_year": 14,
+    "ganzhi": null,
+    "display": "元和十四年正月（公元 819 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang"],
+  "parties": {
+    "primary_party": "tang-xianzong",
+    "participants": []
+  },
+  "summary": "元和十四年正月，宪宗迎凤翔法门寺佛骨入京师，留禁中三日；韩愈上疏极谏，被贬潮州刺史。",
+  "claims": [
+    {
+      "claim_text": "元和十四年正月，宪宗迎凤翔法门寺佛骨入京师，留禁中三日；韩愈上疏极谏，被贬潮州刺史。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷十五·宪宗本纪下",
+          "quote": "迎凤翔法门寺佛骨至京师，留禁中三日，乃送诣寺",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十五·宪宗本纪下",
+          "quote": "刑部侍郎韩愈上疏极陈其弊。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十五·宪宗本纪下",
+          "quote": "癸巳，贬愈为潮州刺史。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷十五·宪宗本纪下",
+      "quote": "迎凤翔法门寺佛骨至京师，留禁中三日，乃送诣寺",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B715",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十五·宪宗本纪下",
+      "quote": "刑部侍郎韩愈上疏极陈其弊。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B715",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十五·宪宗本纪下",
+      "quote": "癸巳，贬愈为潮州刺史。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B715",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

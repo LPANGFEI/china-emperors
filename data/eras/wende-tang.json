@@ -1,0 +1,19 @@
+{
+  "id": "wende-tang",
+  "name": "文德",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-xizong", "tang-zhaozong"],
+  "start": {
+    "year_ce": 888,
+    "month": null,
+    "day": null,
+    "display": "文德元年（公元 888 年）"
+  },
+  "end": {
+    "year_ce": 888,
+    "month": null,
+    "day": null,
+    "display": "文德元年（公元 888 年）"
+  },
+  "note": "光启三年（887）末改元文德，文德元年为公元 888 年；三月僖宗崩，昭宗沿用是年，明年改元龙纪。"
+}

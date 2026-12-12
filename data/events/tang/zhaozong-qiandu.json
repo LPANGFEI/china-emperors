@@ -1,0 +1,57 @@
+{
+  "id": "zhaozong-qiandu",
+  "regime_id": "tang",
+  "title": "朱全忠逼迁洛阳",
+  "type": "other",
+  "date": {
+    "year_ce": 904,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tianyou-tang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "天祐元年正月（公元 904 年）"
+  },
+  "end_date": null,
+  "location_ids": ["changan-tang", "luoyang-tang"],
+  "parties": {
+    "primary_party": "tang-zhaozong",
+    "participants": []
+  },
+  "summary": "天祐元年正月，朱全忠率师屯河中，遣牙将奉表请车驾迁都洛阳；昭宗被迫东迁。",
+  "claims": [
+    {
+      "claim_text": "天祐元年正月，朱全忠率师屯河中，遣牙将奉表请车驾迁都洛阳；昭宗被迫东迁。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷二十上·昭宗本纪",
+          "quote": "己酉，全忠率师屯河中，遣牙将寇彦卿奉表请车驾迁都洛阳。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8A",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "chapter": "卷二十上·昭宗本纪",
+      "quote": "己酉，全忠率师屯河中，遣牙将寇彦卿奉表请车驾迁都洛阳。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}
