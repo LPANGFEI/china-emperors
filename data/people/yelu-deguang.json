@@ -3,7 +3,7 @@
   "name": "辽太宗",
   "name_en": "Emperor Taizong of Liao",
   "sort_name": "辽太宗",
-  "aliases": ["耶律德光", "尧骨", "德谨", "嗣圣皇帝"],
+  "aliases": ["耶律德光", "尧骨", "德谨"],
   "names": {
     "family": "耶律",
     "given": "德光",
@@ -15,7 +15,7 @@
     "short": "孝武"
   },
   "regnal_names": ["天显", "会同", "大同"],
-  "honorific": null,
+  "honorific": "嗣圣皇帝",
   "tomb_name": "怀陵",
   "taboo": [],
   "title_type": "emperor",

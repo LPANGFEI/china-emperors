@@ -3,7 +3,7 @@
   "name": "辽世宗",
   "name_en": "Emperor Shizong of Liao",
   "sort_name": "辽世宗",
-  "aliases": ["耶律阮", "兀欲", "天授皇帝", "永康王"],
+  "aliases": ["耶律阮", "兀欲", "永康王"],
   "names": {
     "family": "耶律",
     "given": "阮",
@@ -15,7 +15,7 @@
     "short": "孝和"
   },
   "regnal_names": ["天禄"],
-  "honorific": null,
+  "honorific": "天授皇帝",
   "tomb_name": "显陵",
   "taboo": [],
   "title_type": "emperor",
