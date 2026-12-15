@@ -1,0 +1,19 @@
+{
+  "id": "zhengping",
+  "name": "正平",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["taiwu-di"],
+  "start": {
+    "year_ce": 451,
+    "month": null,
+    "day": null,
+    "display": "正平元年（公元 451 年）"
+  },
+  "end": {
+    "year_ce": 452,
+    "month": null,
+    "day": null,
+    "display": "正平末年（公元 452 年）"
+  },
+  "note": "太武帝年号。《魏书·世祖纪下》标目正平元年春正月；正平二年（452）二月帝崩。"
+}

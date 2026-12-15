@@ -1,0 +1,19 @@
+{
+  "id": "huangshi",
+  "name": "皇始",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["daowu-di"],
+  "start": {
+    "year_ce": 396,
+    "month": null,
+    "day": null,
+    "display": "皇始元年（公元 396 年）"
+  },
+  "end": {
+    "year_ce": 397,
+    "month": null,
+    "day": null,
+    "display": "皇始末年（公元 397 年）"
+  },
+  "note": "道武帝年号。《魏书·太祖纪》纪年标目自皇始元年春正月起，篇目次第为登国十一年—皇始元年—二年—天兴元年；改元月份本纪未明书。"
+}

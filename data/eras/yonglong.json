@@ -1,0 +1,19 @@
+{
+  "id": "yonglong",
+  "name": "永隆",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-gaozong"],
+  "start": {
+    "year_ce": 680,
+    "month": 8,
+    "day": null,
+    "display": "永隆元年（公元 680 年）"
+  },
+  "end": {
+    "year_ce": 680,
+    "month": null,
+    "day": null,
+    "display": "永隆末年（公元 680 年）"
+  },
+  "note": "唐高宗年号。《高宗纪下》：改调露二年为永隆元年。永隆二年（681）十月改开耀。"
+}

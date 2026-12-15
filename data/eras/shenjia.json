@@ -1,0 +1,19 @@
+{
+  "id": "shenjia",
+  "name": "神䴥",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["taiwu-di"],
+  "start": {
+    "year_ce": 428,
+    "month": 2,
+    "day": null,
+    "display": "神䴥元年（公元 428 年）"
+  },
+  "end": {
+    "year_ce": 431,
+    "month": null,
+    "day": null,
+    "display": "神䴥末年（公元 431 年）"
+  },
+  "note": "太武帝年号。《魏书·世祖纪上》：神䴥元年二月，改元。神䴥四年后改延和。"
+}

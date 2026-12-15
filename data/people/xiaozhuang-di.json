@@ -24,7 +24,7 @@
       "end": 530,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["yongan-northern-wei"],
+      "era_ids": ["yongan-northern-wei", "jianyi"],
       "sources": [
         {
           "work": "魏书",

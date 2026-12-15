@@ -1,0 +1,19 @@
+{
+  "id": "yongping-northern-wei",
+  "name": "永平",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["xuanwu-di"],
+  "start": {
+    "year_ce": 508,
+    "month": null,
+    "day": null,
+    "display": "永平元年（公元 508 年）"
+  },
+  "end": {
+    "year_ce": 511,
+    "month": null,
+    "day": null,
+    "display": "永平末年（公元 511 年）"
+  },
+  "note": "宣武帝年号。《世宗纪》标目永平元年春正月；永平四年后改延昌。与汉明帝永平同名，另立本条。"
+}

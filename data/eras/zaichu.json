@@ -1,0 +1,19 @@
+{
+  "id": "zaichu",
+  "name": "载初",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-ruizong"],
+  "start": {
+    "year_ce": 689,
+    "month": 11,
+    "day": null,
+    "display": "载初元年（公元 689 年）"
+  },
+  "end": {
+    "year_ce": 690,
+    "month": null,
+    "day": null,
+    "display": "载初末年（公元 690 年）"
+  },
+  "note": "唐睿宗首次在位年号。《则天皇后纪》：改永昌元年十一月为载初元年正月，十二月为腊月，改旧正月为一月，行周正。天授元年（690）九月革命。"
+}

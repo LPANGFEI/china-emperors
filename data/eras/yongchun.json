@@ -1,0 +1,19 @@
+{
+  "id": "yongchun",
+  "name": "永淳",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-gaozong"],
+  "start": {
+    "year_ce": 682,
+    "month": 2,
+    "day": null,
+    "display": "永淳元年（公元 682 年）"
+  },
+  "end": {
+    "year_ce": 683,
+    "month": 12,
+    "day": null,
+    "display": "永淳末年（公元 683 年）"
+  },
+  "note": "唐高宗年号。《高宗纪下》：二月癸未，改开耀二年为永淳元年。永淳二年（683）十二月改弘道。"
+}

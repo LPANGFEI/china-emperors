@@ -1,0 +1,19 @@
+{
+  "id": "wufeng",
+  "name": "五凤",
+  "regime_id": "western-han",
+  "ruler_ids": ["han-xuandi"],
+  "start": {
+    "year_ce": -57,
+    "month": null,
+    "day": null,
+    "display": "五凤元年（公元前 57 年）"
+  },
+  "end": {
+    "year_ce": -54,
+    "month": null,
+    "day": null,
+    "display": "五凤末年（公元前 54 年）"
+  },
+  "note": "汉宣帝年号。《宣帝纪》标目五凤元年春正月；五凤四年后改甘露。"
+}

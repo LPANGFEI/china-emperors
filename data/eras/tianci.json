@@ -1,0 +1,19 @@
+{
+  "id": "tianci",
+  "name": "天赐",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["daowu-di"],
+  "start": {
+    "year_ce": 404,
+    "month": null,
+    "day": null,
+    "display": "天赐元年（公元 404 年）"
+  },
+  "end": {
+    "year_ce": 409,
+    "month": null,
+    "day": null,
+    "display": "天赐末年（公元 409 年）"
+  },
+  "note": "道武帝年号。《太祖纪》标目自天赐元年春正月起；天赐六年（409）帝崩。"
+}

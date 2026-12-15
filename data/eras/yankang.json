@@ -1,0 +1,19 @@
+{
+  "id": "yankang",
+  "name": "延康",
+  "regime_id": "eastern-han",
+  "ruler_ids": ["han-xiandi"],
+  "start": {
+    "year_ce": 220,
+    "month": 3,
+    "day": null,
+    "display": "延康元年（公元 220 年）"
+  },
+  "end": {
+    "year_ce": 220,
+    "month": null,
+    "day": null,
+    "display": "延康末年（公元 220 年）"
+  },
+  "note": "汉献帝年号。《献帝纪》：建安二十五年三月，改元延康；同年十月禅魏。"
+}

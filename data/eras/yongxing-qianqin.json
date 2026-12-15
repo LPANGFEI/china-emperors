@@ -1,0 +1,19 @@
+{
+  "id": "yongxing-qianqin",
+  "name": "永兴",
+  "regime_id": "former-qin",
+  "ruler_ids": ["fu-jian"],
+  "start": {
+    "year_ce": 357,
+    "month": null,
+    "day": null,
+    "display": "永兴元年（公元 357 年）"
+  },
+  "end": {
+    "year_ce": 359,
+    "month": 6,
+    "day": null,
+    "display": "永兴末年（公元 359 年）"
+  },
+  "note": "苻坚年号。《晋书·载记第十三》：以升平元年僭称大秦天王，赦其境内，改元曰永兴。甘露元年（359）六月改元。"
+}

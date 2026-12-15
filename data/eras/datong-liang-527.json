@@ -1,0 +1,19 @@
+{
+  "id": "datong-liang-527",
+  "name": "大通",
+  "regime_id": "liang",
+  "ruler_ids": ["xiao-yan"],
+  "start": {
+    "year_ce": 527,
+    "month": null,
+    "day": null,
+    "display": "大通元年（公元 527 年）"
+  },
+  "end": {
+    "year_ce": 528,
+    "month": null,
+    "day": null,
+    "display": "大通末年（公元 528 年）"
+  },
+  "note": "梁武帝年号。《武帝纪下》纪年标目大通元年春正月；普通七年后改元。中大通元年（529）止。与“大同”同音，id 附起年以别。"
+}

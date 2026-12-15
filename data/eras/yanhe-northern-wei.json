@@ -1,0 +1,19 @@
+{
+  "id": "yanhe-northern-wei",
+  "name": "延和",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["taiwu-di"],
+  "start": {
+    "year_ce": 432,
+    "month": 1,
+    "day": null,
+    "display": "延和元年（公元 432 年）"
+  },
+  "end": {
+    "year_ce": 434,
+    "month": null,
+    "day": null,
+    "display": "延和末年（公元 434 年）"
+  },
+  "note": "太武帝年号。《世祖纪上》：延和元年春正月，谒于太庙，大赦，改年。延和三年后改太延。与唐睿宗延和同名，另立本条。"
+}

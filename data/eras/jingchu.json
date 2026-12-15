@@ -1,0 +1,19 @@
+{
+  "id": "jingchu",
+  "name": "景初",
+  "regime_id": "wei",
+  "ruler_ids": ["cao-rui"],
+  "start": {
+    "year_ce": 237,
+    "month": 4,
+    "day": null,
+    "display": "景初元年（公元 237 年）"
+  },
+  "end": {
+    "year_ce": 239,
+    "month": null,
+    "day": null,
+    "display": "景初末年（公元 239 年）"
+  },
+  "note": "魏明帝年号。注引改历诏：改青龙五年三月为景初元年四月。景初三年正月帝崩。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "huangwu",
+  "name": "黄武",
+  "regime_id": "wu",
+  "ruler_ids": ["sun-quan"],
+  "start": {
+    "year_ce": 222,
+    "month": null,
+    "day": null,
+    "display": "黄武元年（公元 222 年）"
+  },
+  "end": {
+    "year_ce": 228,
+    "month": null,
+    "day": null,
+    "display": "黄武末年（公元 228 年）"
+  },
+  "note": "吴大帝年号（称帝前）。《三国志·吴主传》标目黄武元年春正月；黄武七年后，黄龙元年（229）四月称帝改元。"
+}

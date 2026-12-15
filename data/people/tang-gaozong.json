@@ -39,7 +39,22 @@
       "end": 683,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["yonghui-tang", "xianqing-tang", "linde-tang", "qianfeng-tang", "zongzhang-tang", "xianheng-tang"],
+      "era_ids": [
+        "yonghui-tang",
+        "xianqing-tang",
+        "linde-tang",
+        "qianfeng-tang",
+        "zongzhang-tang",
+        "xianheng-tang",
+        "longshuo",
+        "shangyuan-tang-gaozong",
+        "yifeng",
+        "diaolu",
+        "yonglong",
+        "kaiyao",
+        "yongchun",
+        "hongdao"
+      ],
       "sources": [
         {
           "work": "旧唐书",

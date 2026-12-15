@@ -1,0 +1,19 @@
+{
+  "id": "tianhe",
+  "name": "天和",
+  "regime_id": "northern-zhou",
+  "ruler_ids": ["yuwen-yong"],
+  "start": {
+    "year_ce": 566,
+    "month": 1,
+    "day": null,
+    "display": "天和元年（公元 566 年）"
+  },
+  "end": {
+    "year_ce": 572,
+    "month": null,
+    "day": null,
+    "display": "天和末年（公元 572 年）"
+  },
+  "note": "周武帝年号。《周书·武帝纪上》：天和元年春正月癸未，大赦改元。建德元年（572）三月改元，572 年共用。"
+}

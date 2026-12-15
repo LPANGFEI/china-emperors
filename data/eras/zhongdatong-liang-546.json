@@ -1,0 +1,19 @@
+{
+  "id": "zhongdatong-liang-546",
+  "name": "中大同",
+  "regime_id": "liang",
+  "ruler_ids": ["xiao-yan"],
+  "start": {
+    "year_ce": 546,
+    "month": null,
+    "day": null,
+    "display": "中大同元年（公元 546 年）"
+  },
+  "end": {
+    "year_ce": 546,
+    "month": null,
+    "day": null,
+    "display": "中大同末年（公元 546 年）"
+  },
+  "note": "梁武帝年号。《武帝纪下》标目中大同元年春正月；太清元年（547）改元。"
+}

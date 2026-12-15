@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "zhongdatong-liang-529",
+    "era_year": 1,
     "ganzhi": null,
     "display": "中大通元年（公元 529 年）"
   },

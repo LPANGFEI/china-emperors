@@ -1,0 +1,19 @@
+{
+  "id": "longshuo",
+  "name": "龙朔",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-gaozong"],
+  "start": {
+    "year_ce": 661,
+    "month": 3,
+    "day": null,
+    "display": "龙朔元年（公元 661 年）"
+  },
+  "end": {
+    "year_ce": 663,
+    "month": null,
+    "day": null,
+    "display": "龙朔末年（公元 663 年）"
+  },
+  "note": "唐高宗年号。《旧唐书·高宗纪下》：龙朔元年三月丙申朔，改元。龙朔三年后改麟德。"
+}

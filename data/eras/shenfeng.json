@@ -1,0 +1,19 @@
+{
+  "id": "shenfeng",
+  "name": "神凤",
+  "regime_id": "wu",
+  "ruler_ids": ["sun-quan"],
+  "start": {
+    "year_ce": 252,
+    "month": 2,
+    "day": null,
+    "display": "神凤元年（公元 252 年）"
+  },
+  "end": {
+    "year_ce": 252,
+    "month": null,
+    "day": null,
+    "display": "神凤末年（公元 252 年）"
+  },
+  "note": "吴大帝年号。《吴主传》：二月，大赦，改元为神凤；同年四月帝崩。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "huanglong-han",
+  "name": "黄龙",
+  "regime_id": "western-han",
+  "ruler_ids": ["han-xuandi"],
+  "start": {
+    "year_ce": -49,
+    "month": null,
+    "day": null,
+    "display": "黄龙元年（公元前 49 年）"
+  },
+  "end": {
+    "year_ce": -49,
+    "month": null,
+    "day": null,
+    "display": "黄龙末年（公元前 49 年）"
+  },
+  "note": "汉宣帝年号。《宣帝纪》标目黄龙元年春正月；同年十二月宣帝崩。与孙权黄龙同名，另立本条。"
+}

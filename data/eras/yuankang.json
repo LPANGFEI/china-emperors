@@ -1,0 +1,19 @@
+{
+  "id": "yuankang",
+  "name": "元康",
+  "regime_id": "western-han",
+  "ruler_ids": ["han-xuandi"],
+  "start": {
+    "year_ce": -65,
+    "month": 3,
+    "day": null,
+    "display": "元康元年（公元前 65 年）"
+  },
+  "end": {
+    "year_ce": -61,
+    "month": 3,
+    "day": null,
+    "display": "元康末年（公元前 61 年）"
+  },
+  "note": "汉宣帝年号。《宣帝纪》标目元康元年；元康五年三月诏：其以五年为神爵元年。"
+}

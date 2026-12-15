@@ -9,8 +9,8 @@
     "day": null,
     "precision": "month",
     "month_unknown": false,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "hongdao",
+    "era_year": 1,
     "ganzhi": null,
     "display": "弘道元年十二月（公元 683 年）"
   },

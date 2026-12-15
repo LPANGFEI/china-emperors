@@ -1,0 +1,19 @@
+{
+  "id": "yongchang-tang",
+  "name": "永昌",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-ruizong"],
+  "start": {
+    "year_ce": 689,
+    "month": 1,
+    "day": null,
+    "display": "永昌元年（公元 689 年）"
+  },
+  "end": {
+    "year_ce": 689,
+    "month": 11,
+    "day": null,
+    "display": "永昌末年（公元 689 年）"
+  },
+  "note": "唐睿宗首次在位年号，武后临朝。《则天皇后纪》：永昌元年春正月，大赦天下，改元。同年十一月改载初。与晋元帝永昌同名，另立本条。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "zhengshi",
+  "name": "正始",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["xuanwu-di"],
+  "start": {
+    "year_ce": 504,
+    "month": null,
+    "day": null,
+    "display": "正始元年（公元 504 年）"
+  },
+  "end": {
+    "year_ce": 507,
+    "month": null,
+    "day": null,
+    "display": "正始末年（公元 507 年）"
+  },
+  "note": "宣武帝年号。《魏书·世宗纪》标目正始元年春正月；正始四年后改永平。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "taiyuan-wu",
+  "name": "太元",
+  "regime_id": "wu",
+  "ruler_ids": ["sun-quan"],
+  "start": {
+    "year_ce": 251,
+    "month": 5,
+    "day": null,
+    "display": "太元元年（公元 251 年）"
+  },
+  "end": {
+    "year_ce": 252,
+    "month": 2,
+    "day": null,
+    "display": "太元末年（公元 252 年）"
+  },
+  "note": "吴大帝年号。《吴主传》：太元元年夏五月，立皇后潘氏，大赦，改年。太元二年二月改神凤，252 年共用。与晋孝武太元同名，另立本条。"
+}

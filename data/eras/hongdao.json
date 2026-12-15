@@ -1,0 +1,19 @@
+{
+  "id": "hongdao",
+  "name": "弘道",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-gaozong"],
+  "start": {
+    "year_ce": 683,
+    "month": 12,
+    "day": null,
+    "display": "弘道元年（公元 683 年）"
+  },
+  "end": {
+    "year_ce": 683,
+    "month": null,
+    "day": null,
+    "display": "弘道末年（公元 683 年）"
+  },
+  "note": "唐高宗年号。《高宗纪下》：十二月己酉，诏改永淳二年为弘道元年；同月帝崩。"
+}

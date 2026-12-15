@@ -1,0 +1,19 @@
+{
+  "id": "shenjue",
+  "name": "神爵",
+  "regime_id": "western-han",
+  "ruler_ids": ["han-xuandi"],
+  "start": {
+    "year_ce": -61,
+    "month": 3,
+    "day": null,
+    "display": "神爵元年（公元前 61 年）"
+  },
+  "end": {
+    "year_ce": -58,
+    "month": null,
+    "day": null,
+    "display": "神爵末年（公元前 58 年）"
+  },
+  "note": "汉宣帝年号。《宣帝纪》元康五年三月行幸河东，诏：其以五年为神爵元年。神爵四年后改五凤。"
+}

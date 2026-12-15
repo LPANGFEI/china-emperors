@@ -1,0 +1,19 @@
+{
+  "id": "jiahe",
+  "name": "嘉禾",
+  "regime_id": "wu",
+  "ruler_ids": ["sun-quan"],
+  "start": {
+    "year_ce": 232,
+    "month": null,
+    "day": null,
+    "display": "嘉禾元年（公元 232 年）"
+  },
+  "end": {
+    "year_ce": 238,
+    "month": 8,
+    "day": null,
+    "display": "嘉禾末年（公元 238 年）"
+  },
+  "note": "吴大帝年号。《吴主传》黄龙三年十二月大赦，改明年元；嘉禾元年春正月起。赤乌元年（238）八月改年，238 年共用。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "taiyan",
+  "name": "太延",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["taiwu-di"],
+  "start": {
+    "year_ce": 435,
+    "month": 1,
+    "day": null,
+    "display": "太延元年（公元 435 年）"
+  },
+  "end": {
+    "year_ce": 439,
+    "month": null,
+    "day": null,
+    "display": "太延末年（公元 439 年）"
+  },
+  "note": "太武帝年号。《世祖纪上》：太延元年春正月甲申，大赦，改年。太延五年后改太平真君。"
+}

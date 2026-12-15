@@ -1,0 +1,19 @@
+{
+  "id": "shangyuan-tang-gaozong",
+  "name": "上元",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-gaozong"],
+  "start": {
+    "year_ce": 674,
+    "month": 8,
+    "day": null,
+    "display": "上元元年（公元 674 年）"
+  },
+  "end": {
+    "year_ce": 676,
+    "month": 11,
+    "day": null,
+    "display": "上元末年（公元 676 年）"
+  },
+  "note": "唐高宗年号。《高宗纪下》：咸亨五年八月壬辰，改咸亨五年为上元元年，大赦；同纪改上元三年曰仪凤元年。与唐肃宗上元同名，另立本条。"
+}

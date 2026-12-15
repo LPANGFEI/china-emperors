@@ -1,0 +1,19 @@
+{
+  "id": "qinglong",
+  "name": "青龙",
+  "regime_id": "wei",
+  "ruler_ids": ["cao-rui"],
+  "start": {
+    "year_ce": 233,
+    "month": 2,
+    "day": null,
+    "display": "青龙元年（公元 233 年）"
+  },
+  "end": {
+    "year_ce": 237,
+    "month": 4,
+    "day": null,
+    "display": "青龙末年（公元 237 年）"
+  },
+  "note": "魏明帝年号。太和七年二月丁酉，幸摩陂观龙，于是改年（《三国志·魏书·明帝纪》）。青龙五年三月诏改景初历：改青龙五年三月为景初元年四月。"
+}

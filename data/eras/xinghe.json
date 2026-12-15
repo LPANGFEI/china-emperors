@@ -1,0 +1,19 @@
+{
+  "id": "xinghe",
+  "name": "兴和",
+  "regime_id": "eastern-wei",
+  "ruler_ids": ["yuan-shanjian"],
+  "start": {
+    "year_ce": 539,
+    "month": 11,
+    "day": null,
+    "display": "兴和元年（公元 539 年）"
+  },
+  "end": {
+    "year_ce": 542,
+    "month": null,
+    "day": null,
+    "display": "兴和末年（公元 542 年）"
+  },
+  "note": "孝静帝年号。《孝静纪》：兴和元年冬十一月癸亥，以新宫成，大赦天下，改元；纪年标目自正月起与改元记录有矛盾，起月从十一月。兴和四年后改武定。"
+}

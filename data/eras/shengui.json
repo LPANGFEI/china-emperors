@@ -1,0 +1,19 @@
+{
+  "id": "shengui",
+  "name": "神龟",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["xiaoming-di"],
+  "start": {
+    "year_ce": 518,
+    "month": 2,
+    "day": null,
+    "display": "神龟元年（公元 518 年）"
+  },
+  "end": {
+    "year_ce": 519,
+    "month": null,
+    "day": null,
+    "display": "神龟末年（公元 519 年）"
+  },
+  "note": "孝明帝年号。《肃宗纪》：神龟元年二月，诏以神龟表瑞，大赦改年。神龟二年后改正光。"
+}

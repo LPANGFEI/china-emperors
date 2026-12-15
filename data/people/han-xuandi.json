@@ -29,7 +29,7 @@
       "end": -49,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["benshi"],
+      "era_ids": ["dijie", "yuankang", "shenjue", "wufeng", "ganlu-han", "huanglong-han", "benshi"],
       "sources": [
         {
           "work": "汉书",

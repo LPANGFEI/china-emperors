@@ -9,8 +9,8 @@
     "day": null,
     "precision": "month",
     "month_unknown": false,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "shenfeng",
+    "era_year": 1,
     "ganzhi": null,
     "display": "神凤元年四月（公元 252 年）"
   },

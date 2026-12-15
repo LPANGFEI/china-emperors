@@ -24,7 +24,7 @@
       "end": 550,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["tianping-dongwei", "wuding-dongwei"],
+      "era_ids": ["tianping-dongwei", "wuding-dongwei", "yuanxiang", "xinghe"],
       "sources": [
         {
           "work": "魏书",

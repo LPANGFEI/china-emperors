@@ -29,7 +29,7 @@
       "end": 220,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["jianan"],
+      "era_ids": ["jianan", "chuping", "xingping", "yankang"],
       "sources": [
         {
           "work": "后汉书",

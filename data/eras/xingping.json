@@ -1,0 +1,19 @@
+{
+  "id": "xingping",
+  "name": "兴平",
+  "regime_id": "eastern-han",
+  "ruler_ids": ["han-xiandi"],
+  "start": {
+    "year_ce": 194,
+    "month": 1,
+    "day": null,
+    "display": "兴平元年（公元 194 年）"
+  },
+  "end": {
+    "year_ce": 195,
+    "month": null,
+    "day": null,
+    "display": "兴平末年（公元 195 年）"
+  },
+  "note": "汉献帝年号。《献帝纪》：兴平元年春正月辛酉，大赦天下，改元兴平。"
+}

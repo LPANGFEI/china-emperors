@@ -24,7 +24,15 @@
       "end": 549,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["tianjian-liang", "taiqing-liang"],
+      "era_ids": [
+        "tianjian-liang",
+        "taiqing-liang",
+        "putong",
+        "datong-liang-527",
+        "zhongdatong-liang-529",
+        "datong-liang-535",
+        "zhongdatong-liang-546"
+      ],
       "sources": [
         {
           "work": "梁书",

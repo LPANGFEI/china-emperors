@@ -1,0 +1,19 @@
+{
+  "id": "chiwu",
+  "name": "赤乌",
+  "regime_id": "wu",
+  "ruler_ids": ["sun-quan"],
+  "start": {
+    "year_ce": 238,
+    "month": 8,
+    "day": null,
+    "display": "赤乌元年（公元 238 年）"
+  },
+  "end": {
+    "year_ce": 251,
+    "month": 5,
+    "day": null,
+    "display": "赤乌末年（公元 251 年）"
+  },
+  "note": "吴大帝年号。《吴主传》赤乌元年秋八月，因麒麟见改年；太元元年（251）五月改年，251 年共用。"
+}

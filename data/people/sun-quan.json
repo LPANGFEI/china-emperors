@@ -29,7 +29,7 @@
       "end": 252,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["huanglong-wu"],
+      "era_ids": ["huanglong-wu", "jiahe", "chiwu", "taiyuan-wu", "shenfeng"],
       "sources": [
         {
           "work": "三国志",

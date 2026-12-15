@@ -1,0 +1,19 @@
+{
+  "id": "diaolu",
+  "name": "调露",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-gaozong"],
+  "start": {
+    "year_ce": 679,
+    "month": 6,
+    "day": null,
+    "display": "调露元年（公元 679 年）"
+  },
+  "end": {
+    "year_ce": 679,
+    "month": null,
+    "day": null,
+    "display": "调露末年（公元 679 年）"
+  },
+  "note": "唐高宗年号。《高宗纪下》：六月辛亥，制大赦天下，改仪凤四年为调露元年。调露二年（680）八月改永隆。"
+}

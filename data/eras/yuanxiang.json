@@ -1,0 +1,19 @@
+{
+  "id": "yuanxiang",
+  "name": "元象",
+  "regime_id": "eastern-wei",
+  "ruler_ids": ["yuan-shanjian"],
+  "start": {
+    "year_ce": 538,
+    "month": 1,
+    "day": null,
+    "display": "元象元年（公元 538 年）"
+  },
+  "end": {
+    "year_ce": 539,
+    "month": 11,
+    "day": null,
+    "display": "元象末年（公元 539 年）"
+  },
+  "note": "孝静帝年号。《魏书·孝静纪》：元象元年春正月丁卯，大赦，改元。兴和元年（539）十一月改元，539 年共用。"
+}

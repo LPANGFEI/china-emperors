@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "ganlu-qianqin",
+    "era_year": 1,
     "ganzhi": null,
     "display": "约公元 359 年（甘露初）",
     "note": "《晋书》系于甘露改元之后，约当公元 359 年。"

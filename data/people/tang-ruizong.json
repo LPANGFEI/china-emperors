@@ -24,7 +24,7 @@
       "end": 690,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["wenming-tang"],
+      "era_ids": ["wenming-tang", "guangzhai", "chuigong", "yongchang-tang", "zaichu"],
       "sources": [
         {
           "work": "旧唐书",

@@ -1,0 +1,19 @@
+{
+  "id": "yifeng",
+  "name": "仪凤",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-gaozong"],
+  "start": {
+    "year_ce": 676,
+    "month": 11,
+    "day": null,
+    "display": "仪凤元年（公元 676 年）"
+  },
+  "end": {
+    "year_ce": 679,
+    "month": 6,
+    "day": null,
+    "display": "仪凤末年（公元 679 年）"
+  },
+  "note": "唐高宗年号。《高宗纪下》：以上元三年改曰仪凤元年，大赦。仪凤四年（679）六月改调露。"
+}

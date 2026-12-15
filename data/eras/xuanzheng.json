@@ -1,0 +1,19 @@
+{
+  "id": "xuanzheng",
+  "name": "宣政",
+  "regime_id": "northern-zhou",
+  "ruler_ids": ["yuwen-yong"],
+  "start": {
+    "year_ce": 578,
+    "month": null,
+    "day": null,
+    "display": "宣政元年（公元 578 年）"
+  },
+  "end": {
+    "year_ce": 578,
+    "month": null,
+    "day": null,
+    "display": "宣政末年（公元 578 年）"
+  },
+  "note": "周武帝年号。《周书·武帝纪下》标目宣政元年春正月；改元月份本纪未明书（《通鉴》系三月）。宣政元年六月帝崩。"
+}

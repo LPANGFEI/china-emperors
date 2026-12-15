@@ -1,0 +1,19 @@
+{
+  "id": "wutai",
+  "name": "武泰",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["xiaoming-di"],
+  "start": {
+    "year_ce": 528,
+    "month": null,
+    "day": null,
+    "display": "武泰元年（公元 528 年）"
+  },
+  "end": {
+    "year_ce": 528,
+    "month": 4,
+    "day": null,
+    "display": "武泰末年（公元 528 年）"
+  },
+  "note": "孝明帝年号。《肃宗纪》标目武泰元年春正月；同年四月孝庄即位，改建义。"
+}

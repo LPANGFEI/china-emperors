@@ -1,0 +1,19 @@
+{
+  "id": "ganlu-han",
+  "name": "甘露",
+  "regime_id": "western-han",
+  "ruler_ids": ["han-xuandi"],
+  "start": {
+    "year_ce": -53,
+    "month": null,
+    "day": null,
+    "display": "甘露元年（公元前 53 年）"
+  },
+  "end": {
+    "year_ce": -50,
+    "month": null,
+    "day": null,
+    "display": "甘露末年（公元前 50 年）"
+  },
+  "note": "汉宣帝年号。《汉书·宣帝纪》标目甘露元年春正月；甘露四年后改黄龙。与苻坚甘露同名，另立本条。"
+}

@@ -30,7 +30,9 @@ const norm = (value) =>
     .replace(POINT_EDITION, "")
     .split("")
     .map((ch) => TRAD_TO_SIMP[ch] ?? ch)
-    .join("");
+    .join("")
+    // 卷号补零差异：缓存卷名多作「卷05」，引文链接常作「卷5」，两式视为同卷。
+    .replace(/卷0+(\d)/g, "卷$1");
 
 const tops = ["people", "events", "places", "genealogy", "eras", "regimes", "annotations"];
 
@@ -48,7 +50,7 @@ for (const entry of fs.readdirSync(CACHE)) {
   if (!fs.existsSync(txt)) continue;
   try {
     const title = JSON.parse(fs.readFileSync(path.join(CACHE, entry), "utf8")).parse?.title;
-    if (title) cacheByTitle.set(norm(title), stripNotes(fs.readFileSync(txt, "utf8")));
+    if (title) cacheByTitle.set(norm(title), stripNotes(fs.readFileSync(txt, "utf8")).replace(/\s+/g, ""));
   } catch {
     // 抓取失败的响应体没有 parse.title，直接跳过
   }
@@ -96,7 +98,7 @@ for (const citation of citations) {
   checked += 1;
   const segments = citation.quote
     .split("……")
-    .map((seg) => seg.trim())
+    .map((seg) => seg.replace(/\s+/g, ""))
     .filter((seg) => seg.length >= 4);
   const bad = segments.filter((seg) => !body.includes(seg));
   if (bad.length) {

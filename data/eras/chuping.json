@@ -1,0 +1,19 @@
+{
+  "id": "chuping",
+  "name": "初平",
+  "regime_id": "eastern-han",
+  "ruler_ids": ["han-xiandi"],
+  "start": {
+    "year_ce": 190,
+    "month": null,
+    "day": null,
+    "display": "初平元年（公元 190 年）"
+  },
+  "end": {
+    "year_ce": 193,
+    "month": null,
+    "day": null,
+    "display": "初平末年（公元 193 年）"
+  },
+  "note": "汉献帝年号。《后汉书·献帝纪》标目初平元年春正月，山东州郡起兵以讨董卓。初平四年后改兴平。"
+}

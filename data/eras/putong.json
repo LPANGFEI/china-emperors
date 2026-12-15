@@ -1,0 +1,19 @@
+{
+  "id": "putong",
+  "name": "普通",
+  "regime_id": "liang",
+  "ruler_ids": ["xiao-yan"],
+  "start": {
+    "year_ce": 520,
+    "month": 1,
+    "day": null,
+    "display": "普通元年（公元 520 年）"
+  },
+  "end": {
+    "year_ce": 526,
+    "month": null,
+    "day": null,
+    "display": "普通末年（公元 526 年）"
+  },
+  "note": "梁武帝年号。《梁书·武帝纪下》：普通元年春正月乙亥朔，改元，大赦天下。普通七年后改大通。"
+}

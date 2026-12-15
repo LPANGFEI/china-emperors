@@ -24,7 +24,7 @@
       "end": 398,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["dengguo-northern-wei"],
+      "era_ids": ["dengguo-northern-wei", "huangshi"],
       "sources": [
         {
           "work": "魏书",
@@ -44,7 +44,7 @@
       "end": 409,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["tianxing-northern-wei"],
+      "era_ids": ["tianxing-northern-wei", "tianci"],
       "sources": [
         {
           "work": "魏书",

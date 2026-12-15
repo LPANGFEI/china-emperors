@@ -1,0 +1,19 @@
+{
+  "id": "ganlu-qianqin",
+  "name": "甘露",
+  "regime_id": "former-qin",
+  "ruler_ids": ["fu-jian"],
+  "start": {
+    "year_ce": 359,
+    "month": 6,
+    "day": null,
+    "display": "甘露元年（公元 359 年）"
+  },
+  "end": {
+    "year_ce": 364,
+    "month": null,
+    "day": null,
+    "display": "甘露末年（公元 364 年）"
+  },
+  "note": "苻坚年号。《晋书·载记第十三》：大赦，复改元曰甘露；《资治通鉴》卷一百系于昇平三年（359）六月。建元元年（365）前止。"
+}

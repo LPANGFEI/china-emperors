@@ -1,0 +1,19 @@
+{
+  "id": "datong-liang-535",
+  "name": "大同",
+  "regime_id": "liang",
+  "ruler_ids": ["xiao-yan"],
+  "start": {
+    "year_ce": 535,
+    "month": 1,
+    "day": null,
+    "display": "大同元年（公元 535 年）"
+  },
+  "end": {
+    "year_ce": 545,
+    "month": null,
+    "day": null,
+    "display": "大同末年（公元 545 年）"
+  },
+  "note": "梁武帝年号。《武帝纪下》：大同元年春正月戊申朔，改元，大赦天下。大同十一年后改中大同。与辽太宗大同同名、与梁大通同音，id 附起年以别。"
+}

@@ -9,8 +9,8 @@
     "day": null,
     "precision": "month",
     "month_unknown": false,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "shangyuan-tang-gaozong",
+    "era_year": 2,
     "ganzhi": null,
     "display": "上元二年三月（公元 675 年）"
   },

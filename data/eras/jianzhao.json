@@ -1,0 +1,19 @@
+{
+  "id": "jianzhao",
+  "name": "建昭",
+  "regime_id": "western-han",
+  "ruler_ids": ["han-yuandi"],
+  "start": {
+    "year_ce": -38,
+    "month": null,
+    "day": null,
+    "display": "建昭元年（公元前 38 年）"
+  },
+  "end": {
+    "year_ce": -34,
+    "month": null,
+    "day": null,
+    "display": "建昭末年（公元前 34 年）"
+  },
+  "note": "汉元帝年号。《元帝纪》标目建昭元年春三月；建昭五年后改竟宁。"
+}

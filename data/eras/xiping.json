@@ -1,0 +1,19 @@
+{
+  "id": "xiping",
+  "name": "熙平",
+  "regime_id": "northern-wei",
+  "ruler_ids": ["xiaoming-di"],
+  "start": {
+    "year_ce": 516,
+    "month": 1,
+    "day": null,
+    "display": "熙平元年（公元 516 年）"
+  },
+  "end": {
+    "year_ce": 517,
+    "month": null,
+    "day": null,
+    "display": "熙平末年（公元 517 年）"
+  },
+  "note": "孝明帝年号。《魏书·肃宗纪》：熙平元年春正月戊辰朔，大赦，改年。熙平二年后改神龟。"
+}

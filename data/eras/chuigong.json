@@ -1,0 +1,19 @@
+{
+  "id": "chuigong",
+  "name": "垂拱",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-ruizong"],
+  "start": {
+    "year_ce": 685,
+    "month": 1,
+    "day": null,
+    "display": "垂拱元年（公元 685 年）"
+  },
+  "end": {
+    "year_ce": 688,
+    "month": null,
+    "day": null,
+    "display": "垂拱末年（公元 688 年）"
+  },
+  "note": "唐睿宗首次在位年号，武后临朝。《则天皇后纪》：垂拱元年春正月，以敬业平，大赦天下，改元。垂拱四年后改永昌。"
+}

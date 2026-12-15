@@ -1,0 +1,19 @@
+{
+  "id": "yongguang",
+  "name": "永光",
+  "regime_id": "western-han",
+  "ruler_ids": ["han-yuandi"],
+  "start": {
+    "year_ce": -43,
+    "month": null,
+    "day": null,
+    "display": "永光元年（公元前 43 年）"
+  },
+  "end": {
+    "year_ce": -39,
+    "month": null,
+    "day": null,
+    "display": "永光末年（公元前 39 年）"
+  },
+  "note": "汉元帝年号。《汉书·元帝纪》标目永光元年春正月；永光五年后改建昭。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "zhongdatong-liang-529",
+  "name": "中大通",
+  "regime_id": "liang",
+  "ruler_ids": ["xiao-yan"],
+  "start": {
+    "year_ce": 529,
+    "month": null,
+    "day": null,
+    "display": "中大通元年（公元 529 年）"
+  },
+  "end": {
+    "year_ce": 534,
+    "month": null,
+    "day": null,
+    "display": "中大通末年（公元 534 年）"
+  },
+  "note": "梁武帝年号。《武帝纪下》标目中大通元年正月；中大通六年后改大同。"
+}

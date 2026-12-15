@@ -1,0 +1,19 @@
+{
+  "id": "guangzhai",
+  "name": "光宅",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-ruizong"],
+  "start": {
+    "year_ce": 684,
+    "month": 9,
+    "day": null,
+    "display": "光宅元年（公元 684 年）"
+  },
+  "end": {
+    "year_ce": 684,
+    "month": null,
+    "day": null,
+    "display": "光宅末年（公元 684 年）"
+  },
+  "note": "唐睿宗首次在位年号，武后临朝。《旧唐书·则天皇后纪》：九月，大赦天下，改元为光宅。垂拱元年（685）正月改元。"
+}

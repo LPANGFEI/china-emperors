@@ -29,7 +29,7 @@
       "end": 239,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["taihe-caowei"],
+      "era_ids": ["taihe-caowei", "qinglong", "jingchu"],
       "sources": [
         {
           "work": "三国志",

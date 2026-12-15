@@ -1,0 +1,19 @@
+{
+  "id": "kaiyao",
+  "name": "开耀",
+  "regime_id": "tang",
+  "ruler_ids": ["tang-gaozong"],
+  "start": {
+    "year_ce": 681,
+    "month": 10,
+    "day": null,
+    "display": "开耀元年（公元 681 年）"
+  },
+  "end": {
+    "year_ce": 681,
+    "month": null,
+    "day": null,
+    "display": "开耀末年（公元 681 年）"
+  },
+  "note": "唐高宗年号。《高宗纪下》：冬十月乙丑，改永隆二年为开耀元年。开耀二年（682）二月改永淳。"
+}

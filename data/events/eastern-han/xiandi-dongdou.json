@@ -9,8 +9,8 @@
     "day": null,
     "precision": "month",
     "month_unknown": false,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "chuping",
+    "era_year": 1,
     "ganzhi": null,
     "display": "初平元年二月（公元 190 年）"
   },
