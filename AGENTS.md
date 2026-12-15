@@ -4,7 +4,7 @@
 
 ## 命令
 
-- 提交前校验：`npm run verify`（validate + verify:quotes）
+- 提交前校验：`npm run verify`（validate + verify:quotes）与 `npm run format:check`（新增数据/文档落盘后先 `npm run format` 统一 Prettier 排版；CI「校验数据与格式」job 必查）
 - 外链可达性（仅告警不阻断）：`npm run check:links`
 - 站点构建：`npm run build`（validate + data:build + site build）
 

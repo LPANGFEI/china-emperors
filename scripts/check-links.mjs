@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // 外链可达性检查：独立 CI job，continue-on-error，只告警不阻断。
-// 默认并发 4、10 秒超时；维基文库、馆藏页等可能限流。
+// 默认并发 4、10 秒超时；维基文库、馆藏页等可能限流，429 退避重试 2 次（5s/20s，尊重 Retry-After）。
 
 import fs from "node:fs";
 import path from "node:path";
@@ -10,6 +10,11 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = path.join(ROOT, "data");
 const TIMEOUT_MS = Number(process.env.LINK_TIMEOUT_MS ?? 10000);
 const CONCURRENCY = Number(process.env.LINK_CONCURRENCY ?? 4);
+const RETRIES = Number(process.env.LINK_RETRIES ?? 2);
+const RETRY_BASE_MS = Number(process.env.LINK_RETRY_BASE_MS ?? 5000);
+const RETRY_MAX_WAIT_MS = Number(process.env.LINK_RETRY_MAX_WAIT_MS ?? 30000);
+const USER_AGENT = "china-emperors-link-check/0.1 (+https://github.com/lpangfei/china-emperors)";
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 const files = [];
 const walkDir = (dir) => {
@@ -46,29 +51,45 @@ const results = [];
 const worker = async () => {
   while (queue.length > 0) {
     const url = queue.shift();
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
-    try {
-      let response = await fetch(url, {
-        method: "HEAD",
-        redirect: "follow",
-        signal: controller.signal,
-        headers: { "user-agent": "china-emperors-link-check/0.1 (+https://github.com/lpangfei/china-emperors)" },
-      });
-      if (response.status === 405 || response.status === 403 || response.status === 501) {
-        response = await fetch(url, {
-          method: "GET",
+    for (let attempt = 0; ; attempt += 1) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
+      try {
+        let response = await fetch(url, {
+          method: "HEAD",
           redirect: "follow",
           signal: controller.signal,
-          headers: { "user-agent": "china-emperors-link-check/0.1 (+https://github.com/lpangfei/china-emperors)" },
+          headers: { "user-agent": USER_AGENT },
         });
+        if (response.status === 405 || response.status === 403 || response.status === 501) {
+          await response.body?.cancel();
+          response = await fetch(url, {
+            method: "GET",
+            redirect: "follow",
+            signal: controller.signal,
+            headers: { "user-agent": USER_AGENT },
+          });
+        }
+        if (response.status === 429 && attempt < RETRIES) {
+          const retryAfter = Number(response.headers.get("retry-after"));
+          const waitMs = Math.min(
+            Number.isFinite(retryAfter) && retryAfter > 0 ? retryAfter * 1000 : RETRY_BASE_MS * 4 ** attempt,
+            RETRY_MAX_WAIT_MS
+          );
+          await response.body?.cancel();
+          console.log(`  … 429 退避重试 ${attempt + 1}/${RETRIES}（等 ${Math.round(waitMs / 1000)}s） ${url}`);
+          await sleep(waitMs);
+          continue;
+        }
         await response.body?.cancel();
+        results.push({ url, status: response.status, ok: response.ok, retries: attempt });
+        break;
+      } catch (error) {
+        results.push({ url, status: 0, ok: false, error: error.name === "AbortError" ? "timeout" : error.message });
+        break;
+      } finally {
+        clearTimeout(timer);
       }
-      results.push({ url, status: response.status, ok: response.ok });
-    } catch (error) {
-      results.push({ url, status: 0, ok: false, error: error.name === "AbortError" ? "timeout" : error.message });
-    } finally {
-      clearTimeout(timer);
     }
   }
 };
