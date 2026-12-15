@@ -1,0 +1,60 @@
+{
+  "id": "xuanzong-qijiaozhi",
+  "regime_id": "ming",
+  "title": "王通弃交阯，与黎利盟",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "month": 10,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "xuande",
+    "era_year": 2,
+    "ganzhi": null,
+    "year_ce": 1427,
+    "precision": "month",
+    "display": "宣德二年十月戊寅（公元 1427 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-zhanji",
+    "participants": []
+  },
+  "summary": "宣德二年十月，成山侯王通弃交阯，与黎利盟；十一月赦黎利，立陈暠为安南国王，召文武吏士还。",
+  "claims": [
+    {
+      "claim_text": "宣德二年十月戊寅，王通弃交阯，与黎利盟。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷九·宣宗纪",
+          "quote": "冬十月戊寅，王通弃交阯，与黎利盟。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷九·宣宗纪",
+      "quote": "冬十月戊寅，王通弃交阯，与黎利盟。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·宣宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "宣德三年闰四月论弃交阯罪，王通等下狱论死（见《明史·宣宗纪》）。"
+  ]
+}

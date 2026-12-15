@@ -1,0 +1,58 @@
+{
+  "id": "yingzong-caojixiang",
+  "regime_id": "ming",
+  "title": "曹吉祥、曹钦反，孙镗讨平之",
+  "type": "coup",
+  "world_event": false,
+  "date": {
+    "month": 7,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianshun",
+    "era_year": 5,
+    "ganzhi": null,
+    "year_ce": 1461,
+    "precision": "month",
+    "display": "天顺五年七月庚子（公元 1461 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-qizhen",
+    "participants": []
+  },
+  "summary": "天顺五年七月，总督京营太监曹吉祥及嗣子曹钦反，杀左都御史寇深、恭顺侯吴瑾；怀宁伯孙镗帅兵讨平之，吉祥磔于市。",
+  "claims": [
+    {
+      "claim_text": "天顺五年七月庚子，总督京营太监曹吉祥及昭武伯曹钦反，寇深、吴瑾被杀，孙镗帅兵讨平之，吉祥磔于市，党羽伏诛。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十二·英宗后纪",
+          "quote": "秋七月庚子，总督京营太监曹吉祥及昭武伯曹钦反，左都御史寇深、恭顺侯吴瑾被杀，怀宁伯孙镗帅兵讨平之。癸卯，磔吉祥于市，夷其族，其党汤序等悉伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十二·英宗后纪",
+      "quote": "秋七月庚子，总督京营太监曹吉祥及昭武伯曹钦反，左都御史寇深、恭顺侯吴瑾被杀，怀宁伯孙镗帅兵讨平之。癸卯，磔吉祥于市，夷其族，其党汤序等悉伏诛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·英宗后纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,60 @@
+{
+  "id": "jingtai-baowei",
+  "regime_id": "ming",
+  "title": "也先薄京师，于谦、石亨等连败之（北京保卫战）",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 10,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "zhengtong",
+    "era_year": 14,
+    "ganzhi": null,
+    "year_ce": 1449,
+    "precision": "month",
+    "display": "正统十四年十月壬戌（公元 1449 年）"
+  },
+  "end_date": null,
+  "location_ids": [
+    "beijing-ming"
+  ],
+  "parties": {
+    "primary_party": "zhu-qiyu",
+    "participants": []
+  },
+  "summary": "正统十四年十月，也先拥上皇至大同，旋陷紫荆关，薄京师；于谦提督诸营，石亨及诸将分守九门，连败也先于城下，寇退。",
+  "claims": [
+    {
+      "claim_text": "正统十四年十月，也先薄都城，于谦提督诸营，石亨及诸将分守九门，连败也先众于城下，壬戌寇退。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "冬十月戊申，也先拥上皇至大同。壬子，诏诸王勤王。乙卯，于谦提督诸营，石亨及诸将分守九门。丙辰，也先陷紫荆关，孙祥死之，京师戒严。丁巳，诏宣府、辽东总兵官，山东、河南、山西、陕西巡抚及募兵御史将兵入援。戊午，也先薄都城，都督高礼、毛福寿败之于彰义门。己未，右通政王复、太常少卿赵荣使也先营，朝上皇于土城。庚申，征兵于朝鲜，调河州诸卫土军入援。于谦、石亨等连败也先众于城下。壬戌，寇退。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十一·景帝纪",
+      "quote": "冬十月戊申，也先拥上皇至大同。壬子，诏诸王勤王。乙卯，于谦提督诸营，石亨及诸将分守九门。丙辰，也先陷紫荆关，孙祥死之，京师戒严。丁巳，诏宣府、辽东总兵官，山东、河南、山西、陕西巡抚及募兵御史将兵入援。戊午，也先薄都城，都督高礼、毛福寿败之于彰义门。己未，右通政王复、太常少卿赵荣使也先营，朝上皇于土城。庚申，征兵于朝鲜，调河州诸卫土军入援。于谦、石亨等连败也先众于城下。壬戌，寇退。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·景帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

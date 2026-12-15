@@ -1,0 +1,34 @@
+{
+  "id": "xianling-ming",
+  "name": "献陵",
+  "aliases": [
+    "明献陵"
+  ],
+  "modern_name": "北京市昌平区天寿山",
+  "modern_coords": {
+    "lat": 40.25,
+    "lng": 116.22
+  },
+  "coords": {
+    "lat": 40.25,
+    "lng": 116.22
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "明",
+  "regime_ids": [
+    "ming"
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷九·宣宗纪",
+      "quote": "九月壬寅，葬昭皇帝于献陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "仁宗陵。"
+}

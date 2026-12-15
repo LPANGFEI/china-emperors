@@ -2,7 +2,7 @@
   "id": "ming",
   "regime_id": "ming",
   "title": "明（太祖至神宗）",
-  "note": "节选太祖至神宗一线，含建文、景泰二帝；旁支与未收录帝系从略，非完整明帝系。",
+  "note": "节选太祖至神宗一线，含建文、景泰二帝及懿文太子朱标；旁支与未收录帝系从略，非完整明帝系。",
   "nodes": [
     {
       "id": "zhu-yuanzhang",
@@ -14,46 +14,55 @@
       "note": null
     },
     {
+      "id": "zhu-biao",
+      "name": "朱标",
+      "title": "懿文太子（追尊兴宗）",
+      "person_id": null,
+      "reign_start": null,
+      "reign_end": null,
+      "note": "太祖之子，建文帝之父；建文元年追尊孝康皇帝，庙号兴宗；成祖即位后仍称懿文太子。"
+    },
+    {
       "id": "zhu-yunwen",
       "name": "朱允炆",
       "title": "建文帝",
-      "person_id": null,
+      "person_id": "zhu-yunwen",
       "reign_start": 1398,
       "reign_end": 1402,
-      "note": "太祖孙，懿文太子第二子；衔接人物，未单独立传。"
+      "note": null
     },
     {
       "id": "zhu-di",
       "name": "朱棣",
       "title": "明成祖",
-      "person_id": null,
+      "person_id": "zhu-di",
       "reign_start": 1402,
       "reign_end": 1424,
-      "note": "衔接人物，未单独立传。"
+      "note": null
     },
     {
       "id": "zhu-gaochi",
       "name": "朱高炽",
       "title": "明仁宗",
-      "person_id": null,
+      "person_id": "zhu-gaochi",
       "reign_start": 1424,
       "reign_end": 1425,
-      "note": "衔接人物，未单独立传。"
+      "note": null
     },
     {
       "id": "zhu-zhanji",
       "name": "朱瞻基",
       "title": "明宣宗",
-      "person_id": null,
+      "person_id": "zhu-zhanji",
       "reign_start": 1425,
       "reign_end": 1435,
-      "note": "衔接人物，未单独立传。"
+      "note": null
     },
     {
       "id": "zhu-qizhen",
       "name": "朱祁镇",
       "title": "明英宗",
-      "person_id": null,
+      "person_id": "zhu-qizhen",
       "reign_start": 1435,
       "reign_end": 1464,
       "note": "正统末土木之变被俘，景泰八年夺门复位。"
@@ -61,8 +70,8 @@
     {
       "id": "zhu-qiyu",
       "name": "朱祁钰",
-      "title": "明代宗（景泰帝）",
-      "person_id": null,
+      "title": "明景帝（景泰帝）",
+      "person_id": "zhu-qiyu",
       "reign_start": 1449,
       "reign_end": 1457,
       "note": "英宗北狩时即位。"
@@ -123,6 +132,38 @@
     }
   ],
   "edges": [
+    {
+      "from": "zhu-biao",
+      "to": "zhu-yunwen",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "恭闵惠皇帝讳允炆。太祖孙，懿文太子第二子也。母妃吕氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-yuanzhang",
+      "to": "zhu-biao",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "恭闵惠皇帝讳允炆。太祖孙，懿文太子第二子也。母妃吕氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
     {
       "from": "zhu-yuanzhang",
       "to": "zhu-yunwen",

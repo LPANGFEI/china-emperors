@@ -1,0 +1,64 @@
+{
+  "id": "chengzu-jingnan-qibing",
+  "regime_id": "ming",
+  "title": "燕王棣举兵反，称师曰「靖难」",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 7,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jianwen",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1399,
+    "precision": "month",
+    "display": "建文元年七月癸酉（公元 1399 年）"
+  },
+  "end_date": null,
+  "location_ids": [
+    "beiping-ming"
+  ],
+  "parties": {
+    "primary_party": "zhu-di",
+    "participants": [
+      "zhu-yunwen"
+    ]
+  },
+  "summary": "建文元年七月癸酉，燕王朱棣诱杀北平布政使张昺、都指挥使谢贵，夺九门，上书指齐泰、黄子澄为奸臣，遂举兵，自署官属，称其师曰「靖难」。",
+  "claims": [
+    {
+      "claim_text": "建文元年七月癸酉，燕王朱棣杀张昺、谢贵，夺北平九门，上书后举兵，自署官属，称其师曰「靖难」。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷五·成祖纪一",
+          "quote": "秋七月癸酉，匿壮士端礼门，绐贵、昺入，杀之，遂夺九门。上书天子指泰、子澄为奸臣，并援祖训“朝无正臣，内有奸恶，则亲王训兵待命，天子密诏诸王统领镇兵讨平之”。书既发，遂举兵。自署官属，称其师曰“靖难”。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷五·成祖纪一",
+      "quote": "秋七月癸酉，匿壮士端礼门，绐贵、昺入，杀之，遂夺九门。上书天子指泰、子澄为奸臣，并援祖训“朝无正臣，内有奸恶，则亲王训兵待命，天子密诏诸王统领镇兵讨平之”。书既发，遂举兵。自署官属，称其师曰“靖难”。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·成祖纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "《明史·恭闵帝纪》系此事于建文元年秋七月癸酉：「燕王棣举兵反，杀布政使张昺、都司谢贵。」两纪互证。"
+  ]
+}

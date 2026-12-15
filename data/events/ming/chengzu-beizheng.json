@@ -1,0 +1,84 @@
+{
+  "id": "chengzu-beizheng",
+  "regime_id": "ming",
+  "title": "五征漠北：亲征鞑靼、瓦剌、阿鲁台",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 2,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "yongle",
+    "era_year": 8,
+    "ganzhi": null,
+    "year_ce": 1410,
+    "precision": "month",
+    "display": "永乐八年二月丁未（公元 1410 年）"
+  },
+  "end_date": {
+    "month": 7,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "yongle",
+    "era_year": 22,
+    "ganzhi": null,
+    "year_ce": 1424,
+    "precision": "month",
+    "display": "永乐二十二年七月（公元 1424 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-di",
+    "participants": []
+  },
+  "summary": "成祖五出漠北：永乐八年亲征鞑靼本雅失里、阿鲁台，十二年亲征瓦剌马哈木，败之于忽兰忽失温，二十年、二十一年、二十二年三征阿鲁台；二十二年七月崩于回师途中榆木川。",
+  "claims": [
+    {
+      "claim_text": "永乐八年二月辛丑，以北征诏天下，命户部尚书夏原吉辅皇长孙瞻基留守北京；丁未，发北京。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷六·成祖纪二",
+          "quote": "二月辛丑，以北征诏天下，命户部尚书夏原吉辅皇长孙瞻基留守北京。乙巳，皇太子录囚，奏贳杂犯死罪以下，从之。丁未，发北京。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "永乐十二年六月戊申，次忽兰忽失温，马哈木帅众来犯，大败之，追至土剌河，马哈木宵遁。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷七·成祖纪三",
+          "quote": "戊申，次忽兰忽失温，马哈木帅众来犯，大败之，追至土剌河，马哈木宵遁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷六·成祖纪二",
+      "quote": "二月辛丑，以北征诏天下，命户部尚书夏原吉辅皇长孙瞻基留守北京。乙巳，皇太子录囚，奏贳杂犯死罪以下，从之。丁未，发北京。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·成祖纪二、三》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "第一次亲征在永乐八年（本纪载斡难河大败本雅失里、击破阿鲁台）；十二年败瓦剌马哈木；二十年、二十一年、二十二年三征阿鲁台。"
+  ]
+}

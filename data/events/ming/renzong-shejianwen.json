@@ -1,0 +1,58 @@
+{
+  "id": "renzong-shejianwen",
+  "regime_id": "ming",
+  "title": "宥建文诸臣家属，还其田土",
+  "type": "reform",
+  "world_event": false,
+  "date": {
+    "month": 11,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "yongle",
+    "era_year": 22,
+    "ganzhi": null,
+    "year_ce": 1424,
+    "precision": "month",
+    "display": "永乐二十二年十一月（公元 1424 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-gaochi",
+    "participants": []
+  },
+  "summary": "诏礼部：建文诸臣家属在教坊司、锦衣卫、浣衣局及习匠、功臣家为奴者，悉宥为民，还其田土；言事谪戍者亦如之。",
+  "claims": [
+    {
+      "claim_text": "永乐二十二年十一月，诏宥建文诸臣家属为奴者为民，还其田土，言事谪戍者亦如之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷八·仁宗纪",
+          "quote": "十一月壬申朔，诏礼部：“建文诸臣家属在教坊司、锦衣卫、浣衣局及习匠、功臣家为奴者，悉宥为民，还其田土。言事谪戍者亦如之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷八·仁宗纪",
+      "quote": "十一月壬申朔，诏礼部：“建文诸臣家属在教坊司、锦衣卫、浣衣局及习匠、功臣家为奴者，悉宥为民，还其田土。言事谪戍者亦如之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·仁宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

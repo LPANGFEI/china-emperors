@@ -1,0 +1,74 @@
+{
+  "id": "renzong-beng",
+  "regime_id": "ming",
+  "title": "崩于钦安殿，遗诏传位皇太子",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 5,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "hongxi",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1425,
+    "precision": "month",
+    "display": "洪熙元年五月辛巳（公元 1425 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-gaochi",
+    "participants": []
+  },
+  "summary": "洪熙元年五月，仁宗不豫，大渐，遗诏传位皇太子；是日崩于钦安殿，年四十八。七月上尊谥，庙号仁宗，葬献陵。",
+  "claims": [
+    {
+      "claim_text": "洪熙元年五月，帝不豫，大渐，遗诏传位皇太子，是日崩于钦安殿，年四十有八。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷八·仁宗纪",
+          "quote": "庚辰，帝不豫，遣使召皇太子于南京。辛巳，大渐，遗诏传位皇太子。是日，崩于钦安殿，年四十有八。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "秋七月己巳，上尊谥，庙号仁宗，葬献陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷八·仁宗纪",
+          "quote": "秋七月己巳，上尊谥，庙号仁宗，葬献陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷八·仁宗纪",
+      "quote": "庚辰，帝不豫，遣使召皇太子于南京。辛巳，大渐，遗诏传位皇太子。是日，崩于钦安殿，年四十有八。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·仁宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "崩于钦安殿（紫禁城），本批未单列宫殿地点，place_id 留空。"
+  ]
+}

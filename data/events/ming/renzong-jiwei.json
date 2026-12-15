@@ -1,0 +1,58 @@
+{
+  "id": "renzong-jiwei",
+  "regime_id": "ming",
+  "title": "即皇帝位，罢西洋宝船及云南、交阯采办",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "yongle",
+    "era_year": 22,
+    "ganzhi": null,
+    "year_ce": 1424,
+    "precision": "month",
+    "display": "永乐二十二年八月丁巳（公元 1424 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-gaochi",
+    "participants": []
+  },
+  "summary": "成祖崩于榆木川，朱高炽即位，大赦天下，以明年为洪熙元年，并罢西洋宝船、迤西市马及云南、交阯采办。",
+  "claims": [
+    {
+      "claim_text": "永乐二十二年八月，朱高炽即皇帝位，大赦天下，以明年为洪熙元年，罢西洋宝船、迤西市马及云南、交阯采办。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷八·仁宗纪",
+          "quote": "二十二年七月，成祖崩于榆木川。八月甲辰，遗诏至，遣皇太孙迎丧开平。丁未，出夏原吉等于狱。丁巳，即皇帝位。大赦天下，以明年为洪熙元年。罢西洋宝船、迤西市马及云南、交阯采办。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷八·仁宗纪",
+      "quote": "二十二年七月，成祖崩于榆木川。八月甲辰，遗诏至，遣皇太孙迎丧开平。丁未，出夏原吉等于狱。丁巳，即皇帝位。大赦天下，以明年为洪熙元年。罢西洋宝船、迤西市马及云南、交阯采办。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·仁宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

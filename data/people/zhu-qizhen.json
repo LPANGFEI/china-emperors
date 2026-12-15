@@ -1,0 +1,454 @@
+{
+  "id": "zhu-qizhen",
+  "name": "明英宗",
+  "name_en": "Emperor Yingzong of Ming",
+  "sort_name": "明英宗",
+  "aliases": [
+    "朱祁镇",
+    "正统帝",
+    "天顺帝"
+  ],
+  "names": {
+    "family": "朱",
+    "given": "祁镇",
+    "style": null
+  },
+  "temple_name": "英宗",
+  "posthumous_name": {
+    "full": "法天立道仁明诚敬昭文宪武至德广孝睿皇帝",
+    "short": "孝睿"
+  },
+  "regnal_names": [
+    "正统",
+    "天顺"
+  ],
+  "honorific": null,
+  "tomb_name": "裕陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "ming",
+  "roles": [
+    {
+      "regime_id": "ming",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1435,
+      "end": 1449,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [
+        "zhengtong"
+      ],
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "宣德十年春正月，宣宗崩，壬午，即皇帝位。遵遗诏大事白皇太后行。大赦天下，以明年为正统元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "regime_id": "ming",
+      "title_type": "emperor",
+      "title": "皇帝（复位）",
+      "start": 1457,
+      "end": 1464,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [
+        "tianshun"
+      ],
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十二·英宗后纪",
+          "quote": "丙戌，诏赦天下，改景泰八年为天顺元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1427,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 1427 年（据崩时年三十八推算）",
+      "note": "本纪不载生年，据崩于天顺八年、年三十有八逆推。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十二·英宗后纪",
+        "quote": "八年春正月乙卯，帝不豫。己未，皇太子摄事于文华殿。己巳，大渐，遗诏罢宫妃殉葬。庚午，崩，年三十有八。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1464,
+      "month": 1,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "tianshun",
+      "era_year": 8,
+      "ganzhi": null,
+      "display": "天顺八年正月（公元 1464 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十二·英宗后纪",
+        "quote": "八年春正月乙卯，帝不豫。己未，皇太子摄事于文华殿。己巳，大渐，遗诏罢宫妃殉葬。庚午，崩，年三十有八。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yuling-ming",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十二·英宗后纪",
+        "quote": "二月乙未，上尊谥，庙号英宗，葬裕陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "明宣宗长子，母贵妃孙氏；生四月立为皇太子",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "英宗法天立道仁明诚敬昭文宪武至德广孝睿皇帝，讳祁镇，宣宗长子也。母贵妃孙氏。生四月，立为皇太子，遂册贵妃为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "宣德十年正月即皇帝位，以明年为正统元年",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "宣德十年春正月，宣宗崩，壬午，即皇帝位。遵遗诏大事白皇太后行。大赦天下，以明年为正统元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "王振掌司礼监",
+      "value": "宣德十年九月，王振掌司礼监",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "九月壬辰，诏督漕总兵及诸巡抚官，岁以八月至京会廷臣议事。是月，王振掌司礼监。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "麓川之役",
+      "value": "正统六年正月大举征麓川，蒋贵为平蛮将军，王骥总督军务",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "大举征麓川，定西伯蒋贵为平蛮将军，都督同知李安、佥事刘聚副之，兵部尚书王骥总督军务。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "己巳，王骥破思机发于金沙江，又破之鬼哭山，班师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "土木之变",
+      "value": "正统十四年七月瓦剌也先寇大同，下诏亲征；八月师溃土木，帝北狩",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "秋七月己丑，瓦剌也先寇大同，参将吴浩战死，下诏亲征。吏部尚书王直帅群臣谏，不听。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "辛酉，次土木，被围。壬戌，师溃，死者数十万。英国公张辅，泰宁侯陈瀛，驸马都尉井源，平乡伯陈怀，襄城伯李珍，遂安伯陈埙，修武伯沈荣，都督梁成、王贵，尚书王佐、邝埜，学士曹鼐、张益，侍郎丁铉、王永和，副都御史邓棨等，皆死，帝北狩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "北狩与还京",
+      "value": "景泰元年八月自瓦剌还京师，入居南宫",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "八月癸酉，上皇发瓦剌。戊寅，祀社稷。甲申，遣侍读商辂迎上皇于居庸关。丙戌，上皇还京师，帝迎于东安门，入居南宫，帝帅百官朝谒。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "夺门复辟",
+      "value": "天顺元年正月壬午复位奉天殿，改景泰八年为天顺元年",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十二·英宗后纪",
+          "quote": "天顺元年春正月壬午，昧爽，武清侯石亨，都督张𫐐、张𫐄，左都御史杨善，副都御史徐有贞，太监曹吉祥以兵迎帝于南宫，御奉天门，朝百官。徐有贞以原官兼翰林学士，入阁预机务。日中，御奉天殿即位。下兵部尚书于谦、大学士王文锦衣卫狱。太常寺卿许彬、大理寺卿薛瑄为礼部侍郎兼翰林学士，入阁预机务。丙戌，诏赦天下，改景泰八年为天顺元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十二·英宗后纪",
+          "quote": "丙戌，诏赦天下，改景泰八年为天顺元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "释建文帝幼子",
+      "value": "天顺元年十月释建文帝幼子文圭及其家属，安置凤阳",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十二·英宗后纪",
+          "quote": "丙辰，释建文帝幼子文圭及其家属，安置凤阳。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "曹吉祥之乱",
+      "value": "天顺五年七月曹吉祥、曹钦反，孙镗讨平之",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十二·英宗后纪",
+          "quote": "秋七月庚子，总督京营太监曹吉祥及昭武伯曹钦反，左都御史寇深、恭顺侯吴瑾被杀，怀宁伯孙镗帅兵讨平之。癸卯，磔吉祥于市，夷其族，其党汤序等悉伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "天顺八年正月崩，年三十八，遗诏罢宫妃殉葬；庙号英宗，葬裕陵",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十二·英宗后纪",
+          "quote": "八年春正月乙卯，帝不豫。己未，皇太子摄事于文华殿。己巳，大渐，遗诏罢宫妃殉葬。庚午，崩，年三十有八。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十二·英宗后纪",
+          "quote": "二月乙未，上尊谥，庙号英宗，葬裕陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "yingzong-jiwei",
+    "yingzong-luchuan",
+    "yingzong-tumu",
+    "yingzong-beishou",
+    "yingzong-duomen",
+    "yingzong-shijianwen",
+    "yingzong-caojixiang",
+    "yingzong-beng",
+    "xuanzong-litaizi",
+    "jingtai-feihaobeng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "zhu-zhanji",
+      "person_name": "朱瞻基",
+      "note": "明宣宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "英宗法天立道仁明诚敬昭文宪武至德广孝睿皇帝，讳祁镇，宣宗长子也。母贵妃孙氏。生四月，立为皇太子，遂册贵妃为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "孙氏",
+      "note": "贵妃，宣德三年立为皇后；《明史》本纪称母贵妃孙氏。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "英宗法天立道仁明诚敬昭文宪武至德广孝睿皇帝，讳祁镇，宣宗长子也。母贵妃孙氏。生四月，立为皇太子，遂册贵妃为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "spouse",
+      "person_id": null,
+      "person_name": "钱氏",
+      "note": "正统七年五月立为皇后。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "戊寅，立皇后钱氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "朱见深",
+      "note": "长子，正统十四年立为皇太子，景泰三年废为沂王，天顺元年复立，即明宪宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "己巳，皇太后命立皇子见深为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "夏五月甲午，废皇太子见深为沂王，立皇子见济为皇太子。废皇后汪氏，立太子母杭氏为皇后。封上皇子见清荣王，见淳许王。大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十二·英宗后纪",
+          "quote": "三月己巳，复立长子见深为皇太子，封皇子见潾为德王，见澍秀王，见泽崇王，见浚吉王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": "zhu-qiyu",
+      "person_name": "朱祁钰",
+      "note": "宣宗次子，英宗即位封郕王，土木之变后即帝位，即明代宗（景泰帝）。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "恭仁康定景皇帝，讳祁钰，宣宗次子也。母贤妃吴氏。英宗即位，封郕王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [
+    "zhu-qizhen-portrait"
+  ],
+  "image_status": "available",
+  "image_note": "明英宗坐像轴，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "evaluations": [
+    {
+      "evaluator": "《明史》赞",
+      "type": "contemporary",
+      "quote": "英宗承仁、宣之业，海内富庶，朝野清晏。大臣如三杨、胡濙、张辅，皆累朝勋旧，受遗辅政，纲纪未弛。独以王振擅权开衅，遂至乘舆播迁。乃复辟而后，犹追念不已，抑何其惑溺之深也。前后在位二十四年，无甚稗政。至于上恭让后谥，释建庶人之系，罢宫妃殉葬，则盛德之事可法后世者矣。",
+      "source": {
+        "work": "明史",
+        "chapter": "卷十二·英宗后纪·赞",
+        "quote": "英宗承仁、宣之业，海内富庶，朝野清晏。大臣如三杨、胡濙、张辅，皆累朝勋旧，受遗辅政，纲纪未弛。独以王振擅权开衅，遂至乘舆播迁。乃复辟而后，犹追念不已，抑何其惑溺之深也。前后在位二十四年，无甚稗政。至于上恭让后谥，释建庶人之系，罢宫妃殉葬，则盛德之事可法后世者矣。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《明史》英宗前后纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "本纪不载生年，birth 年据崩时年三十八逆推。",
+    "两度在位：正统十四年八月北狩，景泰元年八月还京居南宫，天顺元年正月复位，故 roles 分两段。",
+    "崩年遗诏罢宫妃殉葬，本纪与赞并称之。"
+  ]
+}

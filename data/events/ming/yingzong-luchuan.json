@@ -1,0 +1,88 @@
+{
+  "id": "yingzong-luchuan",
+  "regime_id": "ming",
+  "title": "大举征麓川，王骥总督军务",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "zhengtong",
+    "era_year": 6,
+    "ganzhi": null,
+    "year_ce": 1441,
+    "precision": "month",
+    "display": "正统六年正月乙卯（公元 1441 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-qizhen",
+    "participants": []
+  },
+  "summary": "正统六年正月，大举征麓川，定西伯蒋贵为平蛮将军，兵部尚书王骥总督军务；十二月克麓川，思任发走孟养。",
+  "claims": [
+    {
+      "claim_text": "正统六年正月，大举征麓川，蒋贵为平蛮将军，王骥总督军务。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "大举征麓川，定西伯蒋贵为平蛮将军，都督同知李安、佥事刘聚副之，兵部尚书王骥总督军务。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "正统六年十二月，王骥克麓川，思任发走孟养。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "十二月，王骥克麓川，思任发走孟养。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "正统十四年二月己巳，王骥破思机发于金沙江，又破之鬼哭山，班师。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "己巳，王骥破思机发于金沙江，又破之鬼哭山，班师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十·英宗前纪",
+      "quote": "大举征麓川，定西伯蒋贵为平蛮将军，都督同知李安、佥事刘聚副之，兵部尚书王骥总督军务。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·英宗前纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "麓川之役历正统三年至十四年，思任发、思机发父子相继。"
+  ]
+}

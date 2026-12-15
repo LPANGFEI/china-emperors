@@ -1,0 +1,72 @@
+{
+  "id": "xuanzong-feihou",
+  "regime_id": "ming",
+  "title": "废皇后胡氏，立贵妃孙氏为皇后",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 3,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "xuande",
+    "era_year": 3,
+    "ganzhi": null,
+    "year_ce": 1428,
+    "precision": "month",
+    "display": "宣德三年三月癸未（公元 1428 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-zhanji",
+    "participants": []
+  },
+  "summary": "宣德三年三月，废皇后胡氏，立贵妃孙氏为皇后。孙氏为皇长子祁镇生母。",
+  "claims": [
+    {
+      "claim_text": "宣德三年三月癸未，废皇后胡氏，立贵妃孙氏为皇后。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷九·宣宗纪",
+          "quote": "三月癸未，废皇后胡氏，立贵妃孙氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "英宗讳祁镇，宣宗长子也，母贵妃孙氏，生四月立为皇太子，遂册贵妃为皇后。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "英宗法天立道仁明诚敬昭文宪武至德广孝睿皇帝，讳祁镇，宣宗长子也。母贵妃孙氏。生四月，立为皇太子，遂册贵妃为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷九·宣宗纪",
+      "quote": "三月癸未，废皇后胡氏，立贵妃孙氏为皇后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·宣宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

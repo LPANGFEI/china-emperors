@@ -1,0 +1,21 @@
+{
+  "id": "xuande",
+  "name": "宣德",
+  "regime_id": "ming",
+  "ruler_ids": [
+    "zhu-zhanji"
+  ],
+  "start": {
+    "year_ce": 1426,
+    "month": null,
+    "day": null,
+    "display": "宣德元年（公元 1426 年）"
+  },
+  "end": {
+    "year_ce": 1435,
+    "month": null,
+    "day": null,
+    "display": "宣德十年（公元 1435 年）"
+  },
+  "note": "洪熙元年六月宣宗即位，以明年为宣德元年；宣德十年正月宣宗崩。"
+}

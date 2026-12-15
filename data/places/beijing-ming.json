@@ -1,0 +1,43 @@
+{
+  "id": "beijing-ming",
+  "name": "北京",
+  "aliases": [
+    "顺天府",
+    "京师"
+  ],
+  "modern_name": "北京市",
+  "modern_coords": {
+    "lat": 39.92,
+    "lng": 116.4
+  },
+  "coords": {
+    "lat": 39.92,
+    "lng": 116.4
+  },
+  "precision": "approx",
+  "kind": "capital",
+  "period": "明",
+  "regime_ids": [
+    "ming"
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷六·成祖纪二",
+      "quote": "复周王橚、齐王榑、代王桂、岷王楩旧封。以北平为北京。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷十·英宗前纪",
+      "quote": "十一月甲午朔，乾清、坤宁二宫，奉天、华盖、谨身三殿成，大赦。定都北京，文武诸司不称行在。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "永乐元年改北平为北京，十九年迁都；正统六年定都北京，不复称行在。"
+}

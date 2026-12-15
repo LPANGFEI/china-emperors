@@ -1,0 +1,22 @@
+{
+  "id": "zhu-di-portrait",
+  "person_id": "zhu-di",
+  "title": "明成祖坐像",
+  "kind": "portrait",
+  "reliability": "near_contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Ming_Chengzu.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "明代佚名绘，国立故宫博物院藏（Wikimedia Commons 影印）",
+  "date": "明代",
+  "collection": "国立故宫博物院（台北）",
+  "note": "明成祖坐像轴，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "file": {
+    "path": "/images/zhu-di.webp",
+    "width": 1103,
+    "height": 1600,
+    "bytes": 287636,
+    "sha256": "40d3a50b841a5c73c85b46ae071c338c5d47021a857ed00ca158d7bfed3a580e",
+    "format": "webp"
+  }
+}

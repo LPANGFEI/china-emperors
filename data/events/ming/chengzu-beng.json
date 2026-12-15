@@ -1,0 +1,76 @@
+{
+  "id": "chengzu-beng",
+  "regime_id": "ming",
+  "title": "崩于榆木川，年六十五，葬长陵",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 7,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "yongle",
+    "era_year": 22,
+    "ganzhi": null,
+    "year_ce": 1424,
+    "precision": "month",
+    "display": "永乐二十二年七月辛卯（公元 1424 年）"
+  },
+  "end_date": null,
+  "location_ids": [
+    "yumuchuan"
+  ],
+  "parties": {
+    "primary_party": "zhu-di",
+    "participants": []
+  },
+  "summary": "永乐二十二年七月，成祖北征回师次苍崖戍不豫，至榆木川大渐，遗诏传位皇太子，辛卯崩，年六十五；九月上尊谥，庙号太宗，葬长陵；嘉靖十七年改上尊谥，庙号成祖。",
+  "claims": [
+    {
+      "claim_text": "永乐二十二年七月己丑，次苍崖戍，不豫；庚寅，至榆木川，大渐，遗诏传位皇太子；辛卯，崩，年六十有五。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷七·成祖纪三",
+          "quote": "己丑，次苍崖戍，不豫。庚寅，至榆木川，大渐。遗诏传位皇太子，丧礼一如高皇帝遗制。辛卯，崩，年六十有五。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "九月壬午，上尊谥，庙号太宗，葬长陵；嘉靖十七年九月改上尊谥，庙号成祖。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷七·成祖纪三",
+          "quote": "九月壬午，上尊谥曰体天弘道高明广运圣武神功纯仁至孝文皇帝，庙号太宗，葬长陵。嘉靖十七年九月，改上尊谥曰启天弘道高明肇运圣武神功纯仁至孝文皇帝，庙号成祖。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷七·成祖纪三",
+      "quote": "己丑，次苍崖戍，不豫。庚寅，至榆木川，大渐。遗诏传位皇太子，丧礼一如高皇帝遗制。辛卯，崩，年六十有五。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·成祖纪三》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "本纪载成祖崩后太监马云与杨荣、金幼孜谋，以六军在外秘不发丧，镕锡为椑以敛。"
+  ]
+}

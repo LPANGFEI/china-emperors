@@ -1,0 +1,76 @@
+{
+  "id": "yingzong-tumu",
+  "regime_id": "ming",
+  "title": "亲征瓦剌，师溃土木，帝北狩（土木之变）",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "zhengtong",
+    "era_year": 14,
+    "ganzhi": null,
+    "year_ce": 1449,
+    "precision": "month",
+    "display": "正统十四年八月壬戌（公元 1449 年）"
+  },
+  "end_date": null,
+  "location_ids": [
+    "tumubao"
+  ],
+  "parties": {
+    "primary_party": "zhu-qizhen",
+    "participants": []
+  },
+  "summary": "正统十四年七月瓦剌也先寇大同，英宗下诏亲征，不听群臣之谏；八月师次土木被围，壬戌师溃，死者数十万，帝北狩。",
+  "claims": [
+    {
+      "claim_text": "正统十四年七月，瓦剌也先寇大同，英宗下诏亲征，吏部尚书王直帅群臣谏，不听。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "秋七月己丑，瓦剌也先寇大同，参将吴浩战死，下诏亲征。吏部尚书王直帅群臣谏，不听。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "八月辛酉，次土木，被围；壬戌，师溃，死者数十万，帝北狩。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "辛酉，次土木，被围。壬戌，师溃，死者数十万。英国公张辅，泰宁侯陈瀛，驸马都尉井源，平乡伯陈怀，襄城伯李珍，遂安伯陈埙，修武伯沈荣，都督梁成、王贵，尚书王佐、邝埜，学士曹鼐、张益，侍郎丁铉、王永和，副都御史邓棨等，皆死，帝北狩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十·英宗前纪",
+      "quote": "辛酉，次土木，被围。壬戌，师溃，死者数十万。英国公张辅，泰宁侯陈瀛，驸马都尉井源，平乡伯陈怀，襄城伯李珍，遂安伯陈埙，修武伯沈荣，都督梁成、王贵，尚书王佐、邝埜，学士曹鼐、张益，侍郎丁铉、王永和，副都御史邓棨等，皆死，帝北狩。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·英宗前纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "王振于宣德十年九月掌司礼监，正统间专权；土木之败死事者见本纪所列张辅、邝埜、王佐等数十人。"
+  ]
+}

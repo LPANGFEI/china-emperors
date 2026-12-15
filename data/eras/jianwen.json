@@ -1,0 +1,21 @@
+{
+  "id": "jianwen",
+  "name": "建文",
+  "regime_id": "ming",
+  "ruler_ids": [
+    "zhu-yunwen"
+  ],
+  "start": {
+    "year_ce": 1399,
+    "month": null,
+    "day": null,
+    "display": "建文元年（公元 1399 年）"
+  },
+  "end": {
+    "year_ce": 1402,
+    "month": null,
+    "day": null,
+    "display": "建文四年（公元 1402 年）"
+  },
+  "note": "太祖崩，皇太孙即位，以明年为建文元年。靖难后革除年号，成祖诏以当年为洪武三十五年；《明史·恭闵帝纪》仍以建文纪年，本库从之。"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "jingtai-jianji",
+  "regime_id": "ming",
+  "title": "皇太子见济薨",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 11,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jingtai",
+    "era_year": 4,
+    "ganzhi": null,
+    "year_ce": 1453,
+    "precision": "month",
+    "display": "景泰四年十一月辛未（公元 1453 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-qiyu",
+    "participants": []
+  },
+  "summary": "景泰四年十一月，皇太子朱见济薨；此后储位久虚，群臣有请复沂王为太子者多获罪。",
+  "claims": [
+    {
+      "claim_text": "景泰四年十一月辛未，皇太子见济薨。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "十一月辛未，皇太子见济薨。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十一·景帝纪",
+      "quote": "十一月辛未，皇太子见济薨。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·景帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

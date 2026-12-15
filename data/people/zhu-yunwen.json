@@ -1,0 +1,336 @@
+{
+  "id": "zhu-yunwen",
+  "name": "明建文帝",
+  "name_en": "Emperor Jianwen of Ming",
+  "sort_name": "明建文帝",
+  "aliases": [
+    "朱允炆",
+    "恭闵帝",
+    "惠帝"
+  ],
+  "names": {
+    "family": "朱",
+    "given": "允炆",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "恭闵惠皇帝",
+    "short": "闵惠"
+  },
+  "regnal_names": [
+    "建文"
+  ],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "ming",
+  "roles": [
+    {
+      "regime_id": "ming",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1398,
+      "end": 1402,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [
+        "jianwen"
+      ],
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "三十一年闰五月，太祖崩。辛卯，即皇帝位。大赦天下，以明年为建文元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "生年无考",
+      "note": "《明史·恭闵帝纪》不载生年。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷四·恭闵帝纪",
+        "quote": "恭闵惠皇帝讳允炆。太祖孙，懿文太子第二子也。母妃吕氏。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "卒年无考",
+      "note": "建文四年六月都城陷，帝不知所终；《明史》有自焚与出亡二说。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷四·恭闵帝纪",
+        "quote": "乙丑，燕兵犯金川门，左都督徐增寿谋内应，伏诛。谷王橞及李景隆叛，纳燕兵，都城陷。宫中火起，帝不知所终。燕王遣中使出帝后尸于火中，越八日壬申葬之。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      },
+      {
+        "work": "明史",
+        "chapter": "卷四·恭闵帝纪",
+        "quote": "或云帝由地道出亡。正统五年，有僧自云南至广西，诡称建文皇帝。思恩知府岑瑛闻于朝。按问，乃钧州人杨行祥，年已九十馀，下狱，阅四月死。同谋僧十二人，皆戍辽东。自后滇、黔、巴、蜀间，相传有帝为僧时往来迹。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷四·恭闵帝纪",
+        "quote": "燕王遣中使出帝后尸于火中，越八日壬申葬之。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "明太祖之孙，懿文太子朱标第二子，母妃吕氏",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "恭闵惠皇帝讳允炆。太祖孙，懿文太子第二子也。母妃吕氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "立皇太孙",
+      "value": "洪武二十五年九月立为皇太孙；尝请改定洪武律畸重者七十三条",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "洪武二十五年九月，立为皇太孙。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "尝请于太祖，遍考礼经，参之历朝刑法，改定洪武律畸重者七十三条，天下莫不颂德焉。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "洪武三十一年闰五月太祖崩，辛卯即皇帝位，以明年为建文元年",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "三十一年闰五月，太祖崩。辛卯，即皇帝位。大赦天下，以明年为建文元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "宽政",
+      "value": "召方孝孺为翰林院侍讲，诏行宽政，赦有罪，蠲逋赋",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "秋七月，召汉中府教授方孝孺为翰林院侍讲。诏行宽政，赦有罪，蠲逋赋。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "削藩",
+      "value": "即位后以罪废周王橚、齐王榑、代王桂、岷王楩，湘王柏自焚死",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "八月，周王橚有罪，废为庶人，徙云南。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "夏四月，湘王柏自焚死。齐王榑、代王桂有罪，废为庶人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "六月，岷王楩有罪，废为庶人，徙漳州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "结局",
+      "value": "建文四年六月燕兵入京师，宫中火起，帝不知所终",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "乙丑，燕兵犯金川门，左都督徐增寿谋内应，伏诛。谷王橞及李景隆叛，纳燕兵，都城陷。宫中火起，帝不知所终。燕王遣中使出帝后尸于火中，越八日壬申葬之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "追谥",
+      "value": "清乾隆元年诏廷臣集议，追谥恭闵惠皇帝",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "大清乾隆元年，诏廷臣集议，追谥曰恭闵惠皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "jianwen-jiwei",
+    "jianwen-kuanzheng",
+    "jianwen-xiaofan",
+    "jianwen-juntianfu",
+    "chengzu-jingnan-qibing",
+    "jianwen-ducheng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "朱标",
+      "note": "懿文太子；建文元年追尊为孝康皇帝，庙号兴宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "恭闵惠皇帝讳允炆。太祖孙，懿文太子第二子也。母妃吕氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "二月，追尊皇考曰孝康皇帝，庙号兴宗，妣常氏曰孝康皇后。尊母妃吕氏曰皇太后，册妃马氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "吕氏",
+      "note": "妃吕氏；建文元年尊为皇太后。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "恭闵惠皇帝讳允炆。太祖孙，懿文太子第二子也。母妃吕氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "二月，追尊皇考曰孝康皇帝，庙号兴宗，妣常氏曰孝康皇后。尊母妃吕氏曰皇太后，册妃马氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世建文帝像多出后世想象，本站主图位留空。",
+  "evaluations": [
+    {
+      "evaluator": "《明史》赞",
+      "type": "contemporary",
+      "quote": "惠帝天资仁厚。践阼之初，亲贤好学，召用方孝孺等。典章制度，锐意复古。尝因病晏朝，尹昌隆进谏，即深自引咎，宣其疏于中外。又除军卫单丁，减苏、松重赋，皆惠民之大者。乃革命而后，纪年复称洪武，嗣是子孙臣庶以纪载为嫌，草野传疑，不无讹谬。更越圣朝，得经论定，尊名壹惠，君德用彰，懿哉。",
+      "source": {
+        "work": "明史",
+        "chapter": "卷四·恭闵帝纪·赞",
+        "quote": "惠帝天资仁厚。践阼之初，亲贤好学，召用方孝孺等。典章制度，锐意复古。尝因病晏朝，尹昌隆进谏，即深自引咎，宣其疏于中外。又除军卫单丁，减苏、松重赋，皆惠民之大者。乃革命而后，纪年复称洪武，嗣是子孙臣庶以纪载为嫌，草野传疑，不无讹谬。更越圣朝，得经论定，尊名壹惠，君德用彰，懿哉。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "medium",
+  "confidence_reason": "《明史·恭闵帝纪》为直接记载，惟生年不载、卒年两说并存",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "《明史》本纪不书庙号；清乾隆元年追谥恭闵惠皇帝。",
+    "卒年两说并存：本纪既云燕王遣中使出帝后尸于火中葬之，又云或云帝由地道出亡，本站不判。",
+    "葬处不明：本纪仅云「越八日壬申葬之」，不载陵名地望，故 burial.place_id 留空。"
+  ]
+}

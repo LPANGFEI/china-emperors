@@ -1,0 +1,472 @@
+{
+  "id": "zhu-di",
+  "name": "明成祖",
+  "name_en": "Emperor Chengzu of Ming",
+  "sort_name": "明成祖",
+  "aliases": [
+    "朱棣",
+    "永乐帝",
+    "明太宗"
+  ],
+  "names": {
+    "family": "朱",
+    "given": "棣",
+    "style": null
+  },
+  "temple_name": "成祖",
+  "posthumous_name": {
+    "full": "启天弘道高明肇运圣武神功纯仁至孝文皇帝",
+    "short": "孝文"
+  },
+  "regnal_names": [
+    "永乐"
+  ],
+  "honorific": null,
+  "tomb_name": "长陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "ming",
+  "roles": [
+    {
+      "regime_id": "ming",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1402,
+      "end": 1424,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [
+        "yongle"
+      ],
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷五·成祖纪一",
+          "quote": "丙寅，诸王群臣上表劝进。己巳，王谒孝陵。群臣备法驾，奉宝玺，迎呼万岁。王升辇，诣奉天殿即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1360,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 1360 年（据崩时年六十五推算）",
+      "note": "本纪不载生年，据崩于永乐二十二年、年六十有五逆推。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷七·成祖纪三",
+        "quote": "己丑，次苍崖戍，不豫。庚寅，至榆木川，大渐。遗诏传位皇太子，丧礼一如高皇帝遗制。辛卯，崩，年六十有五。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1424,
+      "month": 7,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "yongle",
+      "era_year": 22,
+      "ganzhi": null,
+      "display": "永乐二十二年七月（公元 1424 年）"
+    },
+    "place_id": "yumuchuan",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷七·成祖纪三",
+        "quote": "己丑，次苍崖戍，不豫。庚寅，至榆木川，大渐。遗诏传位皇太子，丧礼一如高皇帝遗制。辛卯，崩，年六十有五。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "changling-ming",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷七·成祖纪三",
+        "quote": "九月壬午，上尊谥曰体天弘道高明广运圣武神功纯仁至孝文皇帝，庙号太宗，葬长陵。嘉靖十七年九月，改上尊谥曰启天弘道高明肇运圣武神功纯仁至孝文皇帝，庙号成祖。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "明太祖第四子，母孝慈高皇后；洪武三年封燕王，十三年之藩北平",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷五·成祖纪一",
+          "quote": "成祖启天弘道高明肇运圣武神功纯仁至孝文皇帝讳棣，太祖第四子也。母孝慈高皇后。洪武三年，封燕王。十三年，之藩北平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "起兵靖难",
+      "value": "建文元年七月举兵，自署官属，称其师曰「靖难」",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷五·成祖纪一",
+          "quote": "秋七月癸酉，匿壮士端礼门，绐贵、昺入，杀之，遂夺九门。上书天子指泰、子澄为奸臣，并援祖训“朝无正臣，内有奸恶，则亲王训兵待命，天子密诏诸王统领镇兵讨平之”。书既发，遂举兵。自署官属，称其师曰“靖难”。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "建文四年六月即皇帝位于奉天殿，诏当年为洪武三十五年、明年为永乐元年",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷五·成祖纪一",
+          "quote": "丙寅，诸王群臣上表劝进。己巳，王谒孝陵。群臣备法驾，奉宝玺，迎呼万岁。王升辇，诣奉天殿即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷五·成祖纪一",
+          "quote": "秋七月壬午朔，大祀天地于南郊，奉太祖配。诏：“今年以洪武三十五年为纪，明年为永乐元年。建文中更改成法，一复旧制。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "下西洋",
+      "value": "永乐三年六月遣中官郑和帅舟师使西洋诸国",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷六·成祖纪二",
+          "quote": "夏六月己卯，中官郑和帅舟师使西洋诸国。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "平安南",
+      "value": "永乐五年五月擒黎季犛、黎苍，安南平；六月置交阯布政司",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷六·成祖纪二",
+          "quote": "五月甲子，张辅擒黎季犛、黎苍献京师，安南平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷六·成祖纪二",
+          "quote": "六月癸未，以安南平，诏天下。置交阯布政司。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "亲征漠北",
+      "value": "永乐八年至二十二年五出漠北，十二年大败瓦剌马哈木于忽兰忽失温",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷六·成祖纪二",
+          "quote": "二月辛丑，以北征诏天下，命户部尚书夏原吉辅皇长孙瞻基留守北京。乙巳，皇太子录囚，奏贳杂犯死罪以下，从之。丁未，发北京。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷七·成祖纪三",
+          "quote": "戊申，次忽兰忽失温，马哈木帅众来犯，大败之，追至土剌河，马哈木宵遁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "立皇太孙",
+      "value": "永乐九年十一月立皇长孙瞻基为皇太孙",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷六·成祖纪二",
+          "quote": "十一月戊午，蠲陕西逋赋。癸亥，张辅败贼于生厥江。丁卯，立皇长孙瞻基为皇太孙。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "迁都",
+      "value": "永乐十八年诏以迁都北京诏天下，十九年正月御奉天殿受朝贺",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷七·成祖纪三",
+          "quote": "九月己巳，召皇太子。丁亥，诏自明年改京师为南京，北京为京师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷七·成祖纪三",
+          "quote": "十一月戊辰，以迁都北京诏天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷七·成祖纪三",
+          "quote": "十九年春正月甲子朔，奉安五庙神主于太庙。御奉天殿受朝贺，大宴。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "永乐二十二年七月崩于榆木川，年六十五；上尊谥，葬长陵",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷七·成祖纪三",
+          "quote": "己丑，次苍崖戍，不豫。庚寅，至榆木川，大渐。遗诏传位皇太子，丧礼一如高皇帝遗制。辛卯，崩，年六十有五。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷七·成祖纪三",
+          "quote": "九月壬午，上尊谥曰体天弘道高明广运圣武神功纯仁至孝文皇帝，庙号太宗，葬长陵。嘉靖十七年九月，改上尊谥曰启天弘道高明肇运圣武神功纯仁至孝文皇帝，庙号成祖。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "庙号改易",
+      "value": "初庙号太宗；嘉靖十七年九月改上尊谥，庙号成祖",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷七·成祖纪三",
+          "quote": "九月壬午，上尊谥曰体天弘道高明广运圣武神功纯仁至孝文皇帝，庙号太宗，葬长陵。嘉靖十七年九月，改上尊谥曰启天弘道高明肇运圣武神功纯仁至孝文皇帝，庙号成祖。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "chengzu-jingnan-qibing",
+    "chengzu-jiwei",
+    "chengzu-xiaxiyang",
+    "chengzu-beizheng",
+    "chengzu-annan",
+    "chengzu-litaizun",
+    "chengzu-qiandu",
+    "chengzu-wenyuange",
+    "chengzu-beng",
+    "jianwen-ducheng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "zhu-yuanzhang",
+      "person_name": "朱元璋",
+      "note": "明太祖。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷五·成祖纪一",
+          "quote": "成祖启天弘道高明肇运圣武神功纯仁至孝文皇帝讳棣，太祖第四子也。母孝慈高皇后。洪武三年，封燕王。十三年，之藩北平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "孝慈高皇后马氏",
+      "note": "《明史》本纪称母孝慈高皇后。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷五·成祖纪一",
+          "quote": "成祖启天弘道高明肇运圣武神功纯仁至孝文皇帝讳棣，太祖第四子也。母孝慈高皇后。洪武三年，封燕王。十三年，之藩北平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "spouse",
+      "person_id": null,
+      "person_name": "徐氏",
+      "note": "仁孝文皇后，建文四年十一月立为皇后。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷五·成祖纪一",
+          "quote": "十一月壬辰，立妃徐氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "zhu-gaochi",
+      "person_name": "朱高炽",
+      "note": "长子，永乐二年立为皇太子，即明仁宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷八·仁宗纪",
+          "quote": "仁宗敬天体道纯诚至德弘文钦武章圣达孝昭皇帝，讳高炽，成祖长子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷六·成祖纪二",
+          "quote": "甲戌，立子高炽为皇太子，封高煦汉王，高燧赵王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "朱高煦",
+      "note": "次子，永乐二年封汉王。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷八·仁宗纪",
+          "quote": "先是，郡王高煦、高燧俱以慧黠有宠于成祖。而高煦从军有功，宦寺黄俨等复党高燧，阴谋夺嫡，谮世子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷六·成祖纪二",
+          "quote": "甲戌，立子高炽为皇太子，封高煦汉王，高燧赵王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "朱高燧",
+      "note": "第三子，永乐二年封赵王。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷八·仁宗纪",
+          "quote": "先是，郡王高煦、高燧俱以慧黠有宠于成祖。而高煦从军有功，宦寺黄俨等复党高燧，阴谋夺嫡，谮世子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷六·成祖纪二",
+          "quote": "甲戌，立子高炽为皇太子，封高煦汉王，高燧赵王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [
+    "zhu-di-portrait"
+  ],
+  "image_status": "available",
+  "image_note": "明成祖坐像轴，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "evaluations": [
+    {
+      "evaluator": "《明史》赞",
+      "type": "contemporary",
+      "quote": "文皇少长习兵，据幽燕形胜之地，乘建文孱弱，长驱内向，奄有四海。即位以后，躬行节俭，水旱朝告夕振，无有壅蔽。知人善任，表里洞达，雄武之略，同符高祖。六师屡出，漠北尘清。至其季年，威德遐被，四方宾服，受朝命而入贡者殆三十国。幅陨之广，远迈汉、唐。成功骏烈，卓乎盛矣。然而革除之际，倒行逆施，惭德亦曷可掩哉。",
+      "source": {
+        "work": "明史",
+        "chapter": "卷七·成祖纪三·赞",
+        "quote": "文皇少长习兵，据幽燕形胜之地，乘建文孱弱，长驱内向，奄有四海。即位以后，躬行节俭，水旱朝告夕振，无有壅蔽。知人善任，表里洞达，雄武之略，同符高祖。六师屡出，漠北尘清。至其季年，威德遐被，四方宾服，受朝命而入贡者殆三十国。幅陨之广，远迈汉、唐。成功骏烈，卓乎盛矣。然而革除之际，倒行逆施，惭德亦曷可掩哉。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《明史》成祖三卷本纪直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "本纪不载生年，birth 年据崩时年六十五逆推。",
+    "庙号：永乐二十二年上尊谥，庙号太宗；嘉靖十七年九月改上尊谥，庙号成祖（见《明史·成祖纪三》）。别名「明太宗」即旧庙号。",
+    "永乐十八年始设东厂，命中官刺事（见《明史·成祖纪三》）。",
+    "《明史》本纪称母孝慈高皇后，从之。"
+  ]
+}

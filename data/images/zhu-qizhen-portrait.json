@@ -1,0 +1,22 @@
+{
+  "id": "zhu-qizhen-portrait",
+  "person_id": "zhu-qizhen",
+  "title": "明英宗坐像",
+  "kind": "portrait",
+  "reliability": "near_contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ming_Yingzong.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "明代佚名绘，国立故宫博物院藏（Wikimedia Commons 影印）",
+  "date": "明代",
+  "collection": "国立故宫博物院（台北）",
+  "note": "明英宗坐像轴，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "file": {
+    "path": "/images/zhu-qizhen.webp",
+    "width": 993,
+    "height": 1326,
+    "bytes": 283816,
+    "sha256": "bb02c2419a31a47e926e9f22323f37a5cfd4c4095d7c2967fda362eb1c0887ba",
+    "format": "webp"
+  }
+}

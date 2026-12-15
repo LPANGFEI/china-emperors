@@ -1,0 +1,58 @@
+{
+  "id": "jianwen-kuanzheng",
+  "regime_id": "ming",
+  "title": "诏行宽政，召方孝孺为翰林院侍讲",
+  "type": "reform",
+  "world_event": false,
+  "date": {
+    "year_ce": 1398,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "hongwu",
+    "era_year": 31,
+    "ganzhi": null,
+    "display": "洪武三十一年七月（公元 1398 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-yunwen",
+    "participants": []
+  },
+  "summary": "建文即位之初召方孝孺入翰林，下诏行宽政，赦有罪，蠲逋赋。",
+  "claims": [
+    {
+      "claim_text": "洪武三十一年七月，召汉中府教授方孝孺为翰林院侍讲，诏行宽政，赦有罪，蠲逋赋。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "秋七月，召汉中府教授方孝孺为翰林院侍讲。诏行宽政，赦有罪，蠲逋赋。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷四·恭闵帝纪",
+      "quote": "秋七月，召汉中府教授方孝孺为翰林院侍讲。诏行宽政，赦有罪，蠲逋赋。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·恭闵帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

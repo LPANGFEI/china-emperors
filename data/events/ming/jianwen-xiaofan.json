@@ -1,0 +1,102 @@
+{
+  "id": "jianwen-xiaofan",
+  "regime_id": "ming",
+  "title": "先后废周、湘、齐、代、岷诸王",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1398,
+    "month": 8,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "hongwu",
+    "era_year": 31,
+    "ganzhi": null,
+    "display": "洪武三十一年八月（公元 1398 年）"
+  },
+  "end_date": {
+    "year_ce": 1399,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianwen",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "建文元年六月（公元 1399 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-yunwen",
+    "participants": []
+  },
+  "summary": "建文即位后推行削藩：先废周王橚，继而湘王柏自焚死，齐王榑、代王桂、岷王楩先后废为庶人。",
+  "claims": [
+    {
+      "claim_text": "洪武三十一年八月周王橚有罪废为庶人徙云南；建文元年四月湘王柏自焚死，齐王榑、代王桂废为庶人；六月岷王楩废为庶人徙漳州。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "八月，周王橚有罪，废为庶人，徙云南。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "夏四月，湘王柏自焚死。齐王榑、代王桂有罪，废为庶人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷四·恭闵帝纪",
+          "quote": "六月，岷王楩有罪，废为庶人，徙漳州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷四·恭闵帝纪",
+      "quote": "八月，周王橚有罪，废为庶人，徙云南。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷四·恭闵帝纪",
+      "quote": "夏四月，湘王柏自焚死。齐王榑、代王桂有罪，废为庶人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷四·恭闵帝纪",
+      "quote": "六月，岷王楩有罪，废为庶人，徙漳州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·恭闵帝纪》分月直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "成祖纪亦载削藩事：「帝纳齐泰、黄子澄谋，欲因事以次削除之」，可与本纪互证。"
+  ]
+}

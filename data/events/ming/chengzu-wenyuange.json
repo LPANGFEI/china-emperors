@@ -1,0 +1,74 @@
+{
+  "id": "chengzu-wenyuange",
+  "regime_id": "ming",
+  "title": "翰林官入直文渊阁，预机务",
+  "type": "reform",
+  "world_event": false,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jianwen",
+    "era_year": 4,
+    "ganzhi": null,
+    "year_ce": 1402,
+    "precision": "month",
+    "display": "建文四年八月壬子（公元 1402 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-di",
+    "participants": []
+  },
+  "summary": "成祖即位后，侍读解缙、编修黄淮入直文渊阁，又命胡广、杨荣、杨士奇、金幼孜、胡俨同入直，并预机务；《明史·职官志》称「永乐初，选翰林官入直内阁」。",
+  "claims": [
+    {
+      "claim_text": "建文四年八月壬子，侍读解缙、编修黄淮入直文渊阁，寻命胡广、杨荣、杨士奇、金幼孜、胡俨同入直，并预机务。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷五·成祖纪一",
+          "quote": "八月壬子，侍读解缙、编修黄淮入直文渊阁。寻命侍读胡广，修撰杨荣，编修杨士奇，检讨金幼孜、胡俨同入直，并预机务。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "《明史·职官志》：「永乐初，选翰林官入直内阁。」",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷七十二·职官志一",
+          "quote": "永乐初，选翰林官入直内阁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B772",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷五·成祖纪一",
+      "quote": "八月壬子，侍读解缙、编修黄淮入直文渊阁。寻命侍读胡广，修撰杨荣，编修杨士奇，检讨金幼孜、胡俨同入直，并预机务。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·成祖纪一》《职官志一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "成祖即位后诏革除建文年号，以当年为洪武三十五年；《明史·成祖纪一》仍以建文四年系月，本库从纪文。"
+  ]
+}

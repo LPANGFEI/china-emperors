@@ -1,0 +1,21 @@
+{
+  "id": "hongxi",
+  "name": "洪熙",
+  "regime_id": "ming",
+  "ruler_ids": [
+    "zhu-gaochi"
+  ],
+  "start": {
+    "year_ce": 1425,
+    "month": null,
+    "day": null,
+    "display": "洪熙元年（公元 1425 年）"
+  },
+  "end": {
+    "year_ce": 1425,
+    "month": null,
+    "day": null,
+    "display": "洪熙元年（公元 1425 年）"
+  },
+  "note": "永乐二十二年八月仁宗即位，以明年为洪熙元年；元年五月仁宗崩。"
+}

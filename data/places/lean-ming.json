@@ -1,0 +1,34 @@
+{
+  "id": "lean-ming",
+  "name": "乐安",
+  "aliases": [
+    "武定州"
+  ],
+  "modern_name": "山东省惠民县",
+  "modern_coords": {
+    "lat": 37.49,
+    "lng": 117.51
+  },
+  "coords": {
+    "lat": 37.49,
+    "lng": 117.51
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": [
+    "ming"
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷九·宣宗纪",
+      "quote": "辛巳，至乐安，帝两遣书谕降，又以敕系矢射城中谕祸福。壬午，高煦出降。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "汉王高煦就藩乐安，宣德元年反，宣宗亲征至此受降，改乐安为武定州。"
+}

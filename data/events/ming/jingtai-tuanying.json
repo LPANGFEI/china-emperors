@@ -1,0 +1,58 @@
+{
+  "id": "jingtai-tuanying",
+  "regime_id": "ming",
+  "title": "始立团营",
+  "type": "reform",
+  "world_event": false,
+  "date": {
+    "month": 12,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jingtai",
+    "era_year": 3,
+    "ganzhi": null,
+    "year_ce": 1452,
+    "precision": "month",
+    "display": "景泰三年十二月癸巳（公元 1452 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-qiyu",
+    "participants": []
+  },
+  "summary": "景泰三年十二月，始立团营，太监阮让、都督杨俊等分统之，听于谦、石亨、太监刘永诚、曹吉祥节制。",
+  "claims": [
+    {
+      "claim_text": "景泰三年十二月癸巳，始立团营，太监阮让、都督杨俊等分统之，听于谦、石亨、太监刘永诚、曹吉祥节制。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "十二月癸巳，始立团营，太监阮让、都督杨俊等分统之，听于谦、石亨、太监刘永诚、曹吉祥节制。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十一·景帝纪",
+      "quote": "十二月癸巳，始立团营，太监阮让、都督杨俊等分统之，听于谦、石亨、太监刘永诚、曹吉祥节制。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·景帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

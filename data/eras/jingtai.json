@@ -1,0 +1,21 @@
+{
+  "id": "jingtai",
+  "name": "景泰",
+  "regime_id": "ming",
+  "ruler_ids": [
+    "zhu-qiyu"
+  ],
+  "start": {
+    "year_ce": 1450,
+    "month": null,
+    "day": null,
+    "display": "景泰元年（公元 1450 年）"
+  },
+  "end": {
+    "year_ce": 1457,
+    "month": null,
+    "day": null,
+    "display": "景泰八年（公元 1457 年）"
+  },
+  "note": "正统十四年九月郕王即皇帝位，以明年为景泰元年；景泰八年正月英宗复位，改景泰八年为天顺元年。"
+}

@@ -1,0 +1,415 @@
+{
+  "id": "zhu-qiyu",
+  "name": "明景帝",
+  "name_en": "Emperor Jingtai of Ming",
+  "sort_name": "明景帝",
+  "aliases": [
+    "朱祁钰",
+    "景泰帝",
+    "郕王",
+    "明代宗"
+  ],
+  "names": {
+    "family": "朱",
+    "given": "祁钰",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "恭仁康定景皇帝",
+    "short": "定景"
+  },
+  "regnal_names": [
+    "景泰"
+  ],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "ming",
+  "roles": [
+    {
+      "regime_id": "ming",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1449,
+      "end": 1457,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": [
+        "jingtai"
+      ],
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "九月癸未，王即皇帝位，遥尊皇帝为太上皇帝，以明年为景泰元年，大赦天下，免景泰二年田租十之三。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1428,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 1428 年（据薨时年三十推算）",
+      "note": "本纪不载生年，据薨于景泰八年、年三十逆推。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十一·景帝纪",
+        "quote": "二月乙未，废帝为郕王，迁西内，皇太后吴氏以下悉仍旧号。癸丑，王薨于西宫，年三十。谥曰戾。毁所营寿陵，以亲王礼葬西山，给武成中卫军二百户守护。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1457,
+      "month": 2,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "jingtai",
+      "era_year": 8,
+      "ganzhi": null,
+      "display": "景泰八年二月（公元 1457 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十一·景帝纪",
+        "quote": "二月乙未，废帝为郕王，迁西内，皇太后吴氏以下悉仍旧号。癸丑，王薨于西宫，年三十。谥曰戾。毁所营寿陵，以亲王礼葬西山，给武成中卫军二百户守护。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "jingtailing-ming",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十一·景帝纪",
+        "quote": "二月乙未，废帝为郕王，迁西内，皇太后吴氏以下悉仍旧号。癸丑，王薨于西宫，年三十。谥曰戾。毁所营寿陵，以亲王礼葬西山，给武成中卫军二百户守护。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      },
+      {
+        "work": "明史",
+        "chapter": "卷十一·景帝纪",
+        "quote": "成化十一年十二月戊子，制曰：“朕叔郕王践阼，戡难保邦，奠安宗社，殆将八载。弥留之际，奸臣贪功，妄兴谗构，请削帝号。先帝旋知其枉，每用悔恨，以次抵诸奸于法，不幸上宾，未及举正。朕敦念亲亲，用成先志，可仍皇帝之号，其议谥以闻。”遂上尊谥。敕有司缮陵寝，祭飨视诸陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "明宣宗次子，母贤妃吴氏；英宗即位封郕王",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "恭仁康定景皇帝，讳祁钰，宣宗次子也。母贤妃吴氏。英宗即位，封郕王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "监国",
+      "value": "正统十四年八月英宗北狩，皇太后命郕王监国",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "正统十四年秋八月，英宗北狩，皇太后命王监国。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "正统十四年九月即皇帝位，遥尊英宗为太上皇帝，以明年为景泰元年",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "九月癸未，王即皇帝位，遥尊皇帝为太上皇帝，以明年为景泰元年，大赦天下，免景泰二年田租十之三。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "北京保卫战",
+      "value": "正统十四年十月也先薄京师，于谦、石亨等连败之，寇退",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "冬十月戊申，也先拥上皇至大同。壬子，诏诸王勤王。乙卯，于谦提督诸营，石亨及诸将分守九门。丙辰，也先陷紫荆关，孙祥死之，京师戒严。丁巳，诏宣府、辽东总兵官，山东、河南、山西、陕西巡抚及募兵御史将兵入援。戊午，也先薄都城，都督高礼、毛福寿败之于彰义门。己未，右通政王复、太常少卿赵荣使也先营，朝上皇于土城。庚申，征兵于朝鲜，调河州诸卫土军入援。于谦、石亨等连败也先众于城下。壬戌，寇退。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "易储",
+      "value": "景泰三年五月废皇太子见深为沂王，立皇子见济为皇太子",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "夏五月甲午，废皇太子见深为沂王，立皇子见济为皇太子。废皇后汪氏，立太子母杭氏为皇后。封上皇子见清荣王，见淳许王。大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "立团营",
+      "value": "景泰三年十二月始立团营，听于谦、石亨等节制",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "十二月癸巳，始立团营，太监阮让、都督杨俊等分统之，听于谦、石亨、太监刘永诚、曹吉祥节制。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "储位再变",
+      "value": "景泰四年十一月皇太子见济薨",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "十一月辛未，皇太子见济薨。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "废薨",
+      "value": "英宗复位后废为郕王，薨于西宫，年三十，谥曰戾，以亲王礼葬西山",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "二月乙未，废帝为郕王，迁西内，皇太后吴氏以下悉仍旧号。癸丑，王薨于西宫，年三十。谥曰戾。毁所营寿陵，以亲王礼葬西山，给武成中卫军二百户守护。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "成化复号",
+      "value": "成化十一年复皇帝号，上尊谥，缮陵寝",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "成化十一年十二月戊子，制曰：“朕叔郕王践阼，戡难保邦，奠安宗社，殆将八载。弥留之际，奸臣贪功，妄兴谗构，请削帝号。先帝旋知其枉，每用悔恨，以次抵诸奸于法，不幸上宾，未及举正。朕敦念亲亲，用成先志，可仍皇帝之号，其议谥以闻。”遂上尊谥。敕有司缮陵寝，祭飨视诸陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "jingtai-jiwei",
+    "jingtai-baowei",
+    "jingtai-yichu",
+    "jingtai-jianji",
+    "jingtai-tuanying",
+    "jingtai-feihaobeng",
+    "yingzong-duomen",
+    "yingzong-beishou"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "zhu-zhanji",
+      "person_name": "朱瞻基",
+      "note": "明宣宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "恭仁康定景皇帝，讳祁钰，宣宗次子也。母贤妃吴氏。英宗即位，封郕王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "吴氏",
+      "note": "贤妃；《明史》本纪称母贤妃吴氏。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "恭仁康定景皇帝，讳祁钰，宣宗次子也。母贤妃吴氏。英宗即位，封郕王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": "zhu-qizhen",
+      "person_name": "朱祁镇",
+      "note": "宣宗长子，即明英宗；英宗即位封郕王。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "恭仁康定景皇帝，讳祁钰，宣宗次子也。母贤妃吴氏。英宗即位，封郕王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "九月癸未，王即皇帝位，遥尊皇帝为太上皇帝，以明年为景泰元年，大赦天下，免景泰二年田租十之三。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "spouse",
+      "person_id": null,
+      "person_name": "汪氏",
+      "note": "正统十四年十二月立为皇后，景泰三年五月废。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "甲寅，立妃汪氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "夏五月甲午，废皇太子见深为沂王，立皇子见济为皇太子。废皇后汪氏，立太子母杭氏为皇后。封上皇子见清荣王，见淳许王。大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "spouse",
+      "person_id": null,
+      "person_name": "杭氏",
+      "note": "太子见济生母，景泰三年五月立为皇后。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "夏五月甲午，废皇太子见深为沂王，立皇子见济为皇太子。废皇后汪氏，立太子母杭氏为皇后。封上皇子见清荣王，见淳许王。大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "朱见济",
+      "note": "景泰三年五月立为皇太子，四年十一月薨。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "夏五月甲午，废皇太子见深为沂王，立皇子见济为皇太子。废皇后汪氏，立太子母杭氏为皇后。封上皇子见清荣王，见淳许王。大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "十一月辛未，皇太子见济薨。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "传世景泰帝像来源或身份存疑（有题作景泰或成化者），本站主图位留空。",
+  "evaluations": [
+    {
+      "evaluator": "《明史》赞",
+      "type": "contemporary",
+      "quote": "景帝当倥偬之时，奉命居摄，旋正大位以系人心，事之权而得其正者也。笃任贤能，励精政治，强寇深入而宗社乂安，再造之绩良云伟矣。而乃汲汲易储，南内深锢，朝谒不许，恩谊恝然。终于舆疾斋宫，小人乘间窃发，事起仓猝，不克以令名终。惜夫！",
+      "source": {
+        "work": "明史",
+        "chapter": "卷十一·景帝纪·赞",
+        "quote": "景帝当倥偬之时，奉命居摄，旋正大位以系人心，事之权而得其正者也。笃任贤能，励精政治，强寇深入而宗社乂安，再造之绩良云伟矣。而乃汲汲易储，南内深锢，朝谒不许，恩谊恝然。终于舆疾斋宫，小人乘间窃发，事起仓猝，不克以令名终。惜夫！",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《明史·景帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "《明史》本纪不书庙号，取谥称「景帝」立名；别名「明代宗」为后世通行称谓。",
+    "本纪不载生年，birth 年据薨时年三十逆推。",
+    "初谥曰戾，毁所营寿陵，以亲王礼葬西山；成化十一年复皇帝号，缮陵寝，后世称景泰陵。本纪不书陵号，故 tomb_name 留空。",
+    "薨于西宫，本批未单列宫殿地点，place_id 留空。"
+  ]
+}

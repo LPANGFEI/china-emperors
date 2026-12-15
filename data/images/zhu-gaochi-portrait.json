@@ -1,0 +1,22 @@
+{
+  "id": "zhu-gaochi-portrait",
+  "person_id": "zhu-gaochi",
+  "title": "明仁宗坐像",
+  "kind": "portrait",
+  "reliability": "near_contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Ming_Renzong.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "明代佚名绘，国立故宫博物院藏（Wikimedia Commons 影印）",
+  "date": "明代",
+  "collection": "国立故宫博物院（台北）",
+  "note": "明仁宗坐像轴，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "file": {
+    "path": "/images/zhu-gaochi.webp",
+    "width": 1116,
+    "height": 1600,
+    "bytes": 215394,
+    "sha256": "f988530d4fd297d67d605392ff9604c4b15c41fc154793e64c31021e6c2e54e9",
+    "format": "webp"
+  }
+}

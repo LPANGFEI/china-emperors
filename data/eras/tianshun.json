@@ -1,0 +1,21 @@
+{
+  "id": "tianshun",
+  "name": "天顺",
+  "regime_id": "ming",
+  "ruler_ids": [
+    "zhu-qizhen"
+  ],
+  "start": {
+    "year_ce": 1457,
+    "month": null,
+    "day": null,
+    "display": "天顺元年（公元 1457 年）"
+  },
+  "end": {
+    "year_ce": 1464,
+    "month": null,
+    "day": null,
+    "display": "天顺八年（公元 1464 年）"
+  },
+  "note": "景泰八年正月英宗复位，诏改景泰八年为天顺元年；天顺八年正月英宗崩。"
+}

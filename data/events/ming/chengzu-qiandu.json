@@ -1,0 +1,88 @@
+{
+  "id": "chengzu-qiandu",
+  "regime_id": "ming",
+  "title": "诏以迁都北京诏天下，御奉天殿受朝贺",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "month": 11,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "yongle",
+    "era_year": 18,
+    "ganzhi": null,
+    "year_ce": 1420,
+    "precision": "month",
+    "display": "永乐十八年十一月戊辰（公元 1420 年）"
+  },
+  "end_date": null,
+  "location_ids": [
+    "beijing-ming"
+  ],
+  "parties": {
+    "primary_party": "zhu-di",
+    "participants": []
+  },
+  "summary": "永乐十八年九月诏自明年改京师为南京、北京为京师；十一月戊辰，以迁都北京诏天下；十九年正月御奉天殿受朝贺，大宴。",
+  "claims": [
+    {
+      "claim_text": "永乐十八年九月丁亥，诏自明年改京师为南京，北京为京师。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷七·成祖纪三",
+          "quote": "九月己巳，召皇太子。丁亥，诏自明年改京师为南京，北京为京师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十一月戊辰，以迁都北京诏天下。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷七·成祖纪三",
+          "quote": "十一月戊辰，以迁都北京诏天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十九年春正月甲子朔，奉安五庙神主于太庙，御奉天殿受朝贺，大宴。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷七·成祖纪三",
+          "quote": "十九年春正月甲子朔，奉安五庙神主于太庙。御奉天殿受朝贺，大宴。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷七·成祖纪三",
+      "quote": "十一月戊辰，以迁都北京诏天下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·成祖纪三》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

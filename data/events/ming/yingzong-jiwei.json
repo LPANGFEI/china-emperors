@@ -1,0 +1,58 @@
+{
+  "id": "yingzong-jiwei",
+  "regime_id": "ming",
+  "title": "即皇帝位，以明年为正统元年",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "xuande",
+    "era_year": 10,
+    "ganzhi": null,
+    "year_ce": 1435,
+    "precision": "month",
+    "display": "宣德十年正月壬午（公元 1435 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-qizhen",
+    "participants": []
+  },
+  "summary": "宣德十年正月宣宗崩，朱祁镇即皇帝位，遵遗诏大事白皇太后行，大赦天下，以明年为正统元年。",
+  "claims": [
+    {
+      "claim_text": "宣德十年正月壬午，朱祁镇即皇帝位，以明年为正统元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十·英宗前纪",
+          "quote": "宣德十年春正月，宣宗崩，壬午，即皇帝位。遵遗诏大事白皇太后行。大赦天下，以明年为正统元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十·英宗前纪",
+      "quote": "宣德十年春正月，宣宗崩，壬午，即皇帝位。遵遗诏大事白皇太后行。大赦天下，以明年为正统元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·英宗前纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

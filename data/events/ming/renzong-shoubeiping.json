@@ -1,0 +1,60 @@
+{
+  "id": "renzong-shoubeiping",
+  "regime_id": "ming",
+  "title": "以燕世子守北平，拒李景隆五十万众",
+  "type": "battle",
+  "world_event": false,
+  "date": {
+    "month": 10,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jianwen",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1399,
+    "precision": "month",
+    "display": "建文元年十月（公元 1399 年）"
+  },
+  "end_date": null,
+  "location_ids": [
+    "beiping-ming"
+  ],
+  "parties": {
+    "primary_party": "zhu-gaochi",
+    "participants": []
+  },
+  "summary": "靖难兵起，朱高炽以燕世子留守北平，善拊士卒，以万人拒李景隆五十万众，城赖以全。",
+  "claims": [
+    {
+      "claim_text": "成祖举兵，世子朱高炽守北平，以万人拒李景隆五十万众，城赖以全。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷八·仁宗纪",
+          "quote": "成祖举兵，世子守北平，善拊士卒，以万人拒李景隆五十万众，城赖以全。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷八·仁宗纪",
+      "quote": "成祖举兵，世子守北平，善拊士卒，以万人拒李景隆五十万众，城赖以全。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·仁宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

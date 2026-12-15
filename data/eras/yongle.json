@@ -1,0 +1,21 @@
+{
+  "id": "yongle",
+  "name": "永乐",
+  "regime_id": "ming",
+  "ruler_ids": [
+    "zhu-di"
+  ],
+  "start": {
+    "year_ce": 1403,
+    "month": null,
+    "day": null,
+    "display": "永乐元年（公元 1403 年）"
+  },
+  "end": {
+    "year_ce": 1424,
+    "month": null,
+    "day": null,
+    "display": "永乐二十二年（公元 1424 年）"
+  },
+  "note": "建文四年六月成祖即位，诏以明年为永乐元年；永乐二十二年七月成祖崩于榆木川。"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "yingzong-shijianwen",
+  "regime_id": "ming",
+  "title": "释建文帝幼子朱文圭及其家属，安置凤阳",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 10,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianshun",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1457,
+    "precision": "month",
+    "display": "天顺元年十月丙辰（公元 1457 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-qizhen",
+    "participants": []
+  },
+  "summary": "天顺元年十月，释建文帝幼子朱文圭及其家属，安置凤阳；《明史》赞以此与罢宫妃殉葬并称盛德。",
+  "claims": [
+    {
+      "claim_text": "天顺元年十月丙辰，释建文帝幼子文圭及其家属，安置凤阳。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十二·英宗后纪",
+          "quote": "丙辰，释建文帝幼子文圭及其家属，安置凤阳。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十二·英宗后纪",
+      "quote": "丙辰，释建文帝幼子文圭及其家属，安置凤阳。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·英宗后纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

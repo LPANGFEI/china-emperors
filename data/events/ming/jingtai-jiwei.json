@@ -1,0 +1,66 @@
+{
+  "id": "jingtai-jiwei",
+  "regime_id": "ming",
+  "title": "郕王即皇帝位，遥尊英宗为太上皇帝",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 9,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "zhengtong",
+    "era_year": 14,
+    "ganzhi": null,
+    "year_ce": 1449,
+    "precision": "month",
+    "display": "正统十四年九月癸未（公元 1449 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-qiyu",
+    "participants": []
+  },
+  "summary": "正统十四年八月英宗北狩，皇太后命郕王监国；九月癸未，郕王即皇帝位，遥尊英宗为太上皇帝，以明年为景泰元年。",
+  "claims": [
+    {
+      "claim_text": "正统十四年八月英宗北狩，皇太后命郕王监国；九月癸未，王即皇帝位，遥尊皇帝为太上皇帝，以明年为景泰元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "正统十四年秋八月，英宗北狩，皇太后命王监国。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "九月癸未，王即皇帝位，遥尊皇帝为太上皇帝，以明年为景泰元年，大赦天下，免景泰二年田租十之三。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十一·景帝纪",
+      "quote": "九月癸未，王即皇帝位，遥尊皇帝为太上皇帝，以明年为景泰元年，大赦天下，免景泰二年田租十之三。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·景帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

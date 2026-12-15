@@ -1,0 +1,60 @@
+{
+  "id": "renzong-litaizi",
+  "regime_id": "ming",
+  "title": "立长子瞻基为皇太子",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 10,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "yongle",
+    "era_year": 22,
+    "ganzhi": null,
+    "year_ce": 1424,
+    "precision": "month",
+    "display": "永乐二十二年十月壬子（公元 1424 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-gaochi",
+    "participants": [
+      "zhu-zhanji"
+    ]
+  },
+  "summary": "洪熙帝即位后立长子朱瞻基为皇太子。",
+  "claims": [
+    {
+      "claim_text": "永乐二十二年十月壬子，立长子朱瞻基为皇太子。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷八·仁宗纪",
+          "quote": "壬子，立长子瞻基为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B78",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷八·仁宗纪",
+      "quote": "壬子，立长子瞻基为皇太子。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·仁宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,60 @@
+{
+  "id": "jingtai-yichu",
+  "regime_id": "ming",
+  "title": "废皇太子见深为沂王，立皇子见济为皇太子",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 5,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jingtai",
+    "era_year": 3,
+    "ganzhi": null,
+    "year_ce": 1452,
+    "precision": "month",
+    "display": "景泰三年五月甲午（公元 1452 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-qiyu",
+    "participants": []
+  },
+  "summary": "景泰三年五月，景泰帝废皇太子朱见深为沂王，立皇子朱见济为皇太子；废皇后汪氏，立太子母杭氏为皇后，大赦天下。",
+  "claims": [
+    {
+      "claim_text": "景泰三年五月甲午，废皇太子见深为沂王，立皇子见济为皇太子；废皇后汪氏，立太子母杭氏为皇后，大赦天下。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "夏五月甲午，废皇太子见深为沂王，立皇子见济为皇太子。废皇后汪氏，立太子母杭氏为皇后。封上皇子见清荣王，见淳许王。大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十一·景帝纪",
+      "quote": "夏五月甲午，废皇太子见深为沂王，立皇子见济为皇太子。废皇后汪氏，立太子母杭氏为皇后。封上皇子见清荣王，见淳许王。大赦天下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·景帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "景泰五年五月礼部郎中章纶、御史锺同以请复沂王为皇太子下锦衣卫狱（见《明史·景帝纪》）。"
+  ]
+}

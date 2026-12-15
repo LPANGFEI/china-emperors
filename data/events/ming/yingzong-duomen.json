@@ -1,0 +1,64 @@
+{
+  "id": "yingzong-duomen",
+  "regime_id": "ming",
+  "title": "夺门之变，复位奉天殿，改景泰八年为天顺元年",
+  "type": "coup",
+  "world_event": true,
+  "date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianshun",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1457,
+    "precision": "month",
+    "display": "天顺元年正月壬午（公元 1457 年）"
+  },
+  "end_date": null,
+  "location_ids": [
+    "beijing-ming"
+  ],
+  "parties": {
+    "primary_party": "zhu-qizhen",
+    "participants": [
+      "zhu-qiyu"
+    ]
+  },
+  "summary": "天顺元年正月壬午，石亨、徐有贞、曹吉祥等以兵迎英宗于南宫复位，御奉天殿即位，诏改景泰八年为天顺元年；旋下于谦、王文于狱。",
+  "claims": [
+    {
+      "claim_text": "天顺元年正月壬午，石亨、徐有贞、曹吉祥等以兵迎帝于南宫，御奉天殿即位，改景泰八年为天顺元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十二·英宗后纪",
+          "quote": "天顺元年春正月壬午，昧爽，武清侯石亨，都督张𫐐、张𫐄，左都御史杨善，副都御史徐有贞，太监曹吉祥以兵迎帝于南宫，御奉天门，朝百官。徐有贞以原官兼翰林学士，入阁预机务。日中，御奉天殿即位。下兵部尚书于谦、大学士王文锦衣卫狱。太常寺卿许彬、大理寺卿薛瑄为礼部侍郎兼翰林学士，入阁预机务。丙戌，诏赦天下，改景泰八年为天顺元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十二·英宗后纪",
+      "quote": "天顺元年春正月壬午，昧爽，武清侯石亨，都督张𫐐、张𫐄，左都御史杨善，副都御史徐有贞，太监曹吉祥以兵迎帝于南宫，御奉天门，朝百官。徐有贞以原官兼翰林学士，入阁预机务。日中，御奉天殿即位。下兵部尚书于谦、大学士王文锦衣卫狱。太常寺卿许彬、大理寺卿薛瑄为礼部侍郎兼翰林学士，入阁预机务。丙戌，诏赦天下，改景泰八年为天顺元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B712",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·英宗后纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "同日下兵部尚书于谦、大学士王文锦衣卫狱，后杀之。"
+  ]
+}

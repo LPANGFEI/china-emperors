@@ -1,0 +1,32 @@
+{
+  "id": "juyongguan-ming",
+  "name": "居庸关",
+  "aliases": [],
+  "modern_name": "北京市昌平区",
+  "modern_coords": {
+    "lat": 40.29,
+    "lng": 116.07
+  },
+  "coords": {
+    "lat": 40.29,
+    "lng": 116.07
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": [
+    "ming"
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十·英宗前纪",
+      "quote": "甲午，发京师。乙未，次龙虎台，军中夜惊。丁酉，次居庸关。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "京师北面关隘。正统十四年英宗北征出居庸关。"
+}

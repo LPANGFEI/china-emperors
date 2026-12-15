@@ -1,0 +1,32 @@
+{
+  "id": "datong-ming",
+  "name": "大同",
+  "aliases": [],
+  "modern_name": "山西省大同市",
+  "modern_coords": {
+    "lat": 40.08,
+    "lng": 113.3
+  },
+  "coords": {
+    "lat": 40.08,
+    "lng": 113.3
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": [
+    "ming"
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十·英宗前纪",
+      "quote": "八月戊申，次大同。镇守太监郭敬谏，议旋师。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "明九边重镇之一。正统十四年英宗北征次大同，旋议还师。"
+}

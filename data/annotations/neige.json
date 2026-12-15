@@ -1,0 +1,34 @@
+{
+  "id": "neige",
+  "term": "内阁",
+  "aliases": [],
+  "category": "office",
+  "gloss": "明代殿阁大学士预机务之建置。中极殿、建极殿、文华殿、武英殿、文渊阁、东阁大学士并正五品，掌献替可否、票拟批答；以其常侍天子殿阁之下，避宰相之名，故称内阁。",
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷七十二·职官志一",
+      "quote": "中极殿大学士(旧名华盖殿)，建极殿大学士(旧名谨身殿)，文华殿大学士，武英殿大学士，文渊阁大学士，东阁大学士，并正五品，掌献替可否，奉陈规诲，点检题奏，票拟批答，以平允庶政。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B772",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷七十二·职官志一",
+      "quote": "以其授餐大内，常侍天子殿阁之下，避宰相之名，又名内阁。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B772",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷五·成祖纪一",
+      "quote": "八月壬子，侍读解缙、编修黄淮入直文渊阁。寻命侍读胡广，修撰杨荣，编修杨士奇，检讨金幼孜、胡俨同入直，并预机务。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}

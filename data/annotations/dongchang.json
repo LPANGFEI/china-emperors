@@ -1,0 +1,26 @@
+{
+  "id": "dongchang",
+  "term": "东厂",
+  "aliases": [],
+  "category": "office",
+  "gloss": "明代由宦官提督的侦缉机构，永乐十八年始设，命中官刺事。设提督太监一员，掌班、领班、司房无定员，贴刑二员掌刺缉刑狱，贴刑官用锦衣卫千百户为之。",
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷七·成祖纪三",
+      "quote": "是年，始设东厂，命中官刺事。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷七十四·职官志三",
+      "quote": "提督东厂，掌印太监一员，掌班、领班、司房无定员。贴刑二员，掌刺缉刑狱之事。旧选各监中一人提督，后专用司礼、秉笔第二人或第三人为之。其贴刑官，则用锦衣卫千百户为之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B774",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}

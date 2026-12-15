@@ -1,0 +1,76 @@
+{
+  "id": "yingzong-beishou",
+  "regime_id": "ming",
+  "title": "上皇自瓦剌还京师，入居南宫",
+  "type": "exile",
+  "world_event": false,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jingtai",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1450,
+    "precision": "month",
+    "display": "景泰元年八月丙戌（公元 1450 年）"
+  },
+  "end_date": null,
+  "location_ids": [
+    "beijing-ming"
+  ],
+  "parties": {
+    "primary_party": "zhu-qizhen",
+    "participants": [
+      "zhu-qiyu"
+    ]
+  },
+  "summary": "景泰元年八月，杨善至瓦剌，也先许上皇归；上皇自瓦剌发还，入居南宫，景泰帝帅百官朝谒。",
+  "claims": [
+    {
+      "claim_text": "景泰元年七月己巳，杨善至瓦剌，也先许上皇归。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "己巳，杨善至瓦剌，也先许上皇归。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "八月癸酉，上皇发瓦剌；丙戌，上皇还京师，帝迎于东安门，入居南宫，帝帅百官朝谒。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十一·景帝纪",
+          "quote": "八月癸酉，上皇发瓦剌。戊寅，祀社稷。甲申，遣侍读商辂迎上皇于居庸关。丙戌，上皇还京师，帝迎于东安门，入居南宫，帝帅百官朝谒。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十一·景帝纪",
+      "quote": "八月癸酉，上皇发瓦剌。戊寅，祀社稷。甲申，遣侍读商辂迎上皇于居庸关。丙戌，上皇还京师，帝迎于东安门，入居南宫，帝帅百官朝谒。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·景帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

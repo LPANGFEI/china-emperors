@@ -1,0 +1,34 @@
+{
+  "id": "jinyiwei",
+  "term": "锦衣卫",
+  "aliases": [],
+  "category": "office",
+  "gloss": "明代亲军上十二卫之一，掌侍卫、缉捕、刑狱之事，恒以勋戚都督领之；主巡察、缉捕、理诏狱，朝会巡幸则服飞鱼服、佩绣春刀侍左右。洪武十五年罢仪鸾司改置。",
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷七十六·职官志五",
+      "quote": "锦衣卫，掌侍卫、缉捕、刑狱之事，恒以勋戚都督领之，恩荫寄禄无常员。凡朝会、巡幸，则具卤簿仪仗，率大汉将军共一千五百七员等侍从扈行。宿卫则分番入直。朝日、夕月、耕耤、视牲，则服飞鱼服，佩绣春刀，侍左右。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B776",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷七十六·职官志五",
+      "quote": "设亲军诸卫，名为上二十二卫，分掌宿卫。而锦衣卫主巡察、缉捕、理诏狱，以都督、都指挥领之，盖特异于诸卫焉。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B776",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷七十六·职官志五",
+      "quote": "罢仪鸾司，改置锦衣卫，秩从三品，其属有御椅等七员，皆正六品。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B776",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}

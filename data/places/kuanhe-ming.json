@@ -1,0 +1,32 @@
+{
+  "id": "kuanhe-ming",
+  "name": "宽河",
+  "aliases": [],
+  "modern_name": "河北省宽城满族自治县一带",
+  "modern_coords": {
+    "lat": 40.6,
+    "lng": 118.48
+  },
+  "coords": {
+    "lat": 40.6,
+    "lng": 118.48
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": [
+    "ming"
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷九·宣宗纪",
+      "quote": "九月辛亥，次石门驿。兀良哈寇会州，帝帅精卒三千人往击之。乙卯，出喜峰口，击寇于宽河。帝亲射其前锋，殪三人，两翼军并发，大破之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宣德三年宣宗巡边，出喜峰口破兀良哈于此。"
+}
