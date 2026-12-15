@@ -24,7 +24,7 @@
       "end": 452,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["shiguang", "taiping-zhenjun", "shenjia", "yanhe-northern-wei", "taiyan", "zhengping"],
+      "era_ids": ["shiguang", "shenjia", "yanhe-northern-wei", "taiyan", "taiping-zhenjun", "zhengping"],
       "sources": [
         {
           "work": "魏书",

@@ -24,7 +24,7 @@
       "end": 578,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["baoding-beizhou", "jiande-beizhou", "tianhe", "xuanzheng"],
+      "era_ids": ["baoding-beizhou", "tianhe", "jiande-beizhou", "xuanzheng"],
       "sources": [
         {
           "work": "周书",

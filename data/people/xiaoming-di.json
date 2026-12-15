@@ -24,7 +24,7 @@
       "end": 528,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["zhengguang-northern-wei", "xiaochang-northern-wei", "xiping", "shengui", "wutai"],
+      "era_ids": ["xiping", "shengui", "zhengguang-northern-wei", "xiaochang-northern-wei", "wutai"],
       "sources": [
         {
           "work": "魏书",

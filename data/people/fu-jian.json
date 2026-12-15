@@ -24,7 +24,7 @@
       "end": 385,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["jianyuan-qianqin", "yongxing-qianqin", "ganlu-qianqin"],
+      "era_ids": ["yongxing-qianqin", "ganlu-qianqin", "jianyuan-qianqin"],
       "sources": [
         {
           "work": "晋书",

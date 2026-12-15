@@ -24,7 +24,7 @@
       "end": 515,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["jingming-northern-wei", "yanchang-northern-wei", "zhengshi", "yongping-northern-wei"],
+      "era_ids": ["jingming-northern-wei", "zhengshi", "yongping-northern-wei", "yanchang-northern-wei"],
       "sources": [
         {
           "work": "魏书",

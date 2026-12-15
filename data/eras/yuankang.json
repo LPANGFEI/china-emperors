@@ -5,7 +5,7 @@
   "ruler_ids": ["han-xuandi"],
   "start": {
     "year_ce": -65,
-    "month": 3,
+    "month": null,
     "day": null,
     "display": "元康元年（公元前 65 年）"
   },

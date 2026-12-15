@@ -26,12 +26,12 @@
       "reigned": true,
       "era_ids": [
         "tianjian-liang",
-        "taiqing-liang",
         "putong",
         "datong-liang-527",
         "zhongdatong-liang-529",
         "datong-liang-535",
-        "zhongdatong-liang-546"
+        "zhongdatong-liang-546",
+        "taiqing-liang"
       ],
       "sources": [
         {
