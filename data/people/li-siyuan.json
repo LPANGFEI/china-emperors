@@ -12,7 +12,7 @@
   "temple_name": "明宗",
   "posthumous_name": {
     "full": "圣德和武钦孝皇帝",
-    "short": "圣德"
+    "short": "钦孝"
   },
   "regnal_names": ["天成", "长兴"],
   "honorific": null,
@@ -120,7 +120,7 @@
         {
           "work": "旧五代史",
           "chapter": "卷三十六·唐书·明宗纪二",
-          "quote": "制改同光四年为天成元年，大赦天",
+          "quote": "制改同光四年为天成元年，大赦天下",
           "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B736",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -224,7 +224,6 @@
   "further_reading": [],
   "notes": [
     "谥议初上「圣智仁德钦孝皇帝」，宰臣冯道请改为「圣德和武钦孝皇帝」。",
-    "本纪正文记崩日与山陵较略，今从卷四十四本文；「寿六十七」与篇首咸通丁亥生年相合。",
     "本纪正文记崩日与山陵较略，今从卷四十四本文；「寿六十七」与篇首咸通丁亥生年相合。"
   ],
   "confidence": "high",

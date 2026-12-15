@@ -12,9 +12,9 @@
   "temple_name": "高祖",
   "posthumous_name": {
     "full": "文皇帝",
-    "short": "隋文帝"
+    "short": "文"
   },
-  "regnal_names": [],
+  "regnal_names": ["开皇", "仁寿"],
   "honorific": null,
   "tomb_name": "太陵（泰陵）",
   "taboo": [],

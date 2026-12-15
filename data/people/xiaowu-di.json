@@ -92,15 +92,15 @@
   "death": {
     "date": {
       "year_ce": 534,
-      "month": null,
+      "month": 12,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": null,
       "era_year": null,
       "ganzhi": null,
       "display": "永熙三年闰十二月（公元 534 年）",
-      "note": "闰十二月，公历已入 535 年初。"
+      "note": "闰十二月，公历已入 535 年初；依 R4 month 记本数 12。"
     },
     "place_id": "changan-beizhou",
     "sources": [

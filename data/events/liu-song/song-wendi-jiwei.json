@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "yuanjia",
+    "era_year": 1,
     "ganzhi": null,
     "display": "元嘉元年（公元 424 年）"
   },

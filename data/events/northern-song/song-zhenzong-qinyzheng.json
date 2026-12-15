@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 1004,
-    "month": null,
+    "month": 9,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "jingde",
     "era_year": 1,
     "ganzhi": "丁酉",
-    "display": "景德元年（公元 1004 年）"
+    "display": "景德元年九月（公元 1004 年）"
   },
   "end_date": null,
   "location_ids": ["bianjing-song"],
@@ -20,10 +20,10 @@
     "primary_party": "song-zhenzong",
     "participants": []
   },
-  "summary": "景德元年九月，契丹兵至定州一带，真宗召宰相议亲征。",
+  "summary": "景德元年九月丁酉，召宰相议亲征。",
   "claims": [
     {
-      "claim_text": "景德元年九月，契丹兵至定州一带，真宗召宰相议亲征。",
+      "claim_text": "景德元年九月丁酉，召宰相议亲征。",
       "disputed": false,
       "sources": [
         {

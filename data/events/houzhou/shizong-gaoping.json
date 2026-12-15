@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["gaoping-houzhou"],
-  "parties": { "primary_party": "zhou-shizong", "participants": [] },
+  "parties": {
+    "primary_party": "zhou-shizong",
+    "participants": []
+  },
   "summary": "世宗亲征，与北汉刘崇、契丹杨衮大战于高平，北汉军败绩。",
   "claims": [
     {

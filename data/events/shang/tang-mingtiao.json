@@ -17,7 +17,10 @@
   },
   "end_date": null,
   "location_ids": ["mingtiao-shang"],
-  "parties": { "primary_party": "shang-tang", "participants": [] },
+  "parties": {
+    "primary_party": "shang-tang",
+    "participants": []
+  },
   "summary": "汤兴师伐桀，桀败于有娀之虚，奔鸣条，夏师败绩。",
   "claims": [
     {

@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 1735,
-    "month": null,
+    "month": 9,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "雍正十三年（公元 1735 年）"
+    "display": "雍正十三年九月（公元 1735 年）"
   },
   "end_date": null,
   "location_ids": ["beijing-qing"],
@@ -55,5 +55,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+  "notes": ["待回查原文；默认缓存缺卷，verify:quotes 未纳入比对。"]
 }

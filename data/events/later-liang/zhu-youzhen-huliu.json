@@ -7,8 +7,8 @@
     "year_ce": 918,
     "month": 12,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "zhenming-houliang",
     "era_year": 4,
     "ganzhi": null,
@@ -55,6 +55,6 @@
   "self_verified": false,
   "notes": [
     "《旧五代史·庄宗纪》卷二十八系此事于天祐十五年，与梁贞明四年十二月同日（癸亥）。",
-    "贞明四年十二月当公历 919 年初，year_ce 仍从年号换算记 918。"
+    "贞明四年十二月当公历 919 年初，year_ce 仍从年号换算记 918（R4 允许相差一年，此注说明）。"
   ]
 }

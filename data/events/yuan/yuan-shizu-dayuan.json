@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "yuan-shizu", "participants": [] },
+  "parties": {
+    "primary_party": "yuan-shizu",
+    "participants": []
+  },
   "summary": "忽必烈建国号曰大元，取《易经》“乾元”之义。",
   "claims": [
     {

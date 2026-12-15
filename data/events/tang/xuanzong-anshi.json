@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["fanyang-tang"],
-  "parties": { "primary_party": "tang-xuanzong", "participants": [] },
+  "parties": {
+    "primary_party": "tang-xuanzong",
+    "participants": []
+  },
   "summary": "范阳节度使安禄山以诛杨国忠为名，率蕃汉之兵自幽州南下。",
   "claims": [
     {

@@ -12,7 +12,7 @@
   "temple_name": "高宗",
   "posthumous_name": {
     "full": "法天隆运至诚先觉体元立极敷文奋武钦明孝慈神圣纯皇帝",
-    "short": "纯皇帝"
+    "short": "圣纯"
   },
   "regnal_names": ["乾隆"],
   "honorific": null,
@@ -74,8 +74,8 @@
       "year_ce": 1799,
       "month": 1,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": null,
       "era_year": null,
       "ganzhi": null,
@@ -111,7 +111,7 @@
   "profile": [
     {
       "label": "世系",
-      "value": "雍正帝第四子，母钮祜禄氏",
+      "value": "雍正帝第四子，母孝圣宪皇后",
       "sources": [
         {
           "work": "清史稿",
@@ -195,7 +195,7 @@
       "type": "child",
       "person_id": null,
       "person_name": "嘉庆帝",
-      "note": "乾隆六十年宣示立皇十五子嘉亲王为皇太子。",
+      "note": "嘉庆元年正月戊申朔举行授受大典，立皇太子为皇帝，尊为太上皇帝。",
       "sources": [
         {
           "work": "清史稿",

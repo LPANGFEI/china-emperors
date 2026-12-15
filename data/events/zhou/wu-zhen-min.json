@@ -17,7 +17,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "zhou-wu-wang", "participants": [] },
+  "parties": {
+    "primary_party": "zhou-wu-wang",
+    "participants": []
+  },
   "summary": "武王命南宫括散鹿台之财、发钜桥之粟，以振贫弱。",
   "claims": [
     {

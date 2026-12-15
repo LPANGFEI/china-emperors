@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["ye-wei"],
-  "parties": { "primary_party": "cao-cao", "participants": [] },
+  "parties": {
+    "primary_party": "cao-cao",
+    "participants": []
+  },
   "summary": "天子进曹操爵为魏王。",
   "claims": [
     {

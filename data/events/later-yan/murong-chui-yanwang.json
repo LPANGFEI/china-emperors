@@ -21,11 +21,27 @@
     "participants": []
   },
   "world_event": true,
-  "summary": "慕容垂引兵至荥阳，自称大将军、大都督、燕王，承制行事，建元燕元。",
+  "summary": "慕容垂引兵至荥阳，自称大将军、大都督、燕王，承制行事，建元燕元。《晋书》系太元八年（383），《通鉴》系太元九年（384）。",
   "claims": [
     {
-      "claim_text": "慕容垂引兵至荥阳，自称大将军、大都督、燕王，承制行事，建元燕元。",
-      "disputed": false,
+      "claim_text": "《晋书·载记》：垂引兵至荥阳，以太元八年（383）自称大将军、大都督、燕王，承制行事，建元曰燕元。",
+      "disputed": true,
+      "note": "《晋书》作太元八年。",
+      "sources": [
+        {
+          "work": "晋书",
+          "chapter": "卷一百二十三·载记第二十三·慕容垂",
+          "quote": "垂引兵至荥阳，乙太元八年自称大将军、大都督、燕王，承制行事，建元曰燕元。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "《通鉴》系慕容垂称燕王于太元九年（384）。",
+      "disputed": true,
+      "note": "本页 date 从《通鉴》384 说，晋书异文并列。",
       "sources": [
         {
           "work": "晋书",
@@ -49,10 +65,10 @@
     }
   ],
   "confidence": "medium",
-  "confidence_reason": "《晋书》载记为后世正史记载；纪年确切",
-  "review_status": "pending",
+  "confidence_reason": "《晋书》作太元八年（383），《通鉴》系太元九年（384），两说并存",
+  "review_status": "disputed",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["《晋书》作「太元八年」；通鉴系太元九年（384），本志从 384。", "称燕王于荥阳，定都中山在称帝前后。"]
+  "notes": ["《晋书》作「太元八年」；《通鉴》系太元九年（384）；date 从 384 说，异说并列。"]
 }

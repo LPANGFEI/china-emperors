@@ -1,7 +1,7 @@
 {
   "id": "song-qinzong-jiwei",
   "regime_id": "northern-song",
-  "title": "钦宗即位",
+  "title": "徽宗内禅，钦宗即位",
   "type": "other",
   "date": {
     "year_ce": 1126,
@@ -18,12 +18,12 @@
   "location_ids": ["bianjing-song"],
   "parties": {
     "primary_party": "song-qinzong",
-    "participants": []
+    "participants": ["song-huizong"]
   },
-  "summary": "宣和七年十二月徽宗内禅，钦宗即位，御垂拱殿见群臣；翌年改元靖康。",
+  "summary": "宣和七年十二月庚申，徽宗诏内禅皇太子，尊帝为教主道君太上皇帝，居于龙德宫；辛酉，钦宗即皇帝位，御垂拱殿见群臣。",
   "claims": [
     {
-      "claim_text": "宣和七年十二月徽宗内禅，钦宗即位，御垂拱殿见群臣；翌年改元靖康。",
+      "claim_text": "宣和七年十二月庚申，徽宗诏内禅皇太子，尊帝为教主道君太上皇帝，居于龙德宫；辛酉，钦宗即皇帝位，御垂拱殿见群臣。",
       "disputed": false,
       "sources": [
         {
@@ -31,6 +31,14 @@
           "chapter": "卷二十三·钦宗本纪",
           "quote": "辛酉，即皇帝位，御垂拱殿见群臣。",
           "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7023",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷二十二·徽宗本纪四",
+          "quote": "庚申，诏内禅，皇太子即皇帝位。尊帝为教主道君太上皇帝，居于龙德宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7022",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -45,16 +53,26 @@
       "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7023",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十二·徽宗本纪四",
+      "quote": "庚申，诏内禅，皇太子即皇帝位。尊帝为教主道君太上皇帝，居于龙德宫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7022",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "high",
-  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "confidence_reason": "两处正史纪/载记互见，合并为一条，双方互列参与方",
   "review_status": "pending",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
   "notes": [
-    "引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。",
-    "本条农历十二月跨公元年，依补充规则 R4 记 year_ce 1126。"
-  ]
+    "本条农历十二月跨公元年，依补充规则 R4 记 year_ce 1126。",
+    "原 northern-song/song-qinzong-jiwei 与 northern-song/song-huizong-chanshan 重复，合并为一条，参与方互列。",
+    "庚申诏内禅（十二月初），辛酉即位（次日）；农历十二月跨公元年，依 R4 记 year_ce 1126。"
+  ],
+  "world_event": true
 }

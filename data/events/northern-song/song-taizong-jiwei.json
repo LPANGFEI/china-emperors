@@ -20,16 +20,24 @@
     "primary_party": "song-taizong",
     "participants": []
   },
-  "summary": "开宝九年十月癸丑太祖崩于万岁殿，太宗即位，翌年改元太平兴国。",
+  "summary": "开宝九年冬十月癸丑，太祖崩，太宗即皇帝位；十二月大赦，改是岁为太平兴国元年。",
   "claims": [
     {
-      "claim_text": "开宝九年十月癸丑太祖崩于万岁殿，太宗即位，翌年改元太平兴国。",
+      "claim_text": "开宝九年冬十月癸丑，太祖崩，太宗即皇帝位；十二月大赦，改是岁为太平兴国元年。",
       "disputed": false,
       "sources": [
         {
           "work": "宋史",
           "chapter": "卷四·太宗本纪一",
           "quote": "开宝九年冬十月癸丑，太祖崩，帝遂即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四·太宗本纪一",
+          "quote": "甲寅，御乾元殿受朝，乐县而不作。大赦，改是岁为太平兴国元年。",
           "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7004",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -42,6 +50,14 @@
       "work": "宋史",
       "chapter": "卷四·太宗本纪一",
       "quote": "开宝九年冬十月癸丑，太祖崩，帝遂即皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四·太宗本纪一",
+      "quote": "甲寅，御乾元殿受朝，乐县而不作。大赦，改是岁为太平兴国元年。",
       "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7004",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"

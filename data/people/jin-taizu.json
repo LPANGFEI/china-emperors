@@ -4,14 +4,18 @@
   "name_en": "Emperor Taizu of Jin",
   "sort_name": "金太祖",
   "aliases": ["完颜阿骨打", "完颜旻", "阿骨打"],
-  "names": { "family": "完颜", "given": "旻", "style": null },
+  "names": {
+    "family": "完颜",
+    "given": "旻",
+    "style": null
+  },
   "temple_name": "太祖",
   "posthumous_name": {
     "full": "应乾兴运昭德定功仁明庄孝大圣武元皇帝",
-    "short": "金太祖"
+    "short": "武元"
   },
-  "regnal_names": [],
-  "honorific": null,
+  "regnal_names": ["收国", "天辅"],
+  "honorific": "大圣皇帝",
   "tomb_name": "睿陵",
   "taboo": [],
   "title_type": "emperor",
@@ -42,12 +46,12 @@
     "date": {
       "year_ce": 1068,
       "month": 7,
-      "day": null,
-      "precision": "month",
+      "day": 1,
+      "precision": "day",
       "month_unknown": false,
       "era_id": null,
       "era_year": null,
-      "ganzhi": null,
+      "ganzhi": "戊申",
       "display": "咸雍四年七月一日（公元 1068 年）"
     },
     "place_id": null,
@@ -155,6 +159,20 @@
           "edition": "维基文库简体标点本"
         }
       ]
+    },
+    {
+      "label": "尊号",
+      "value": "收国二年十二月，群臣上尊号曰大圣皇帝，改明年为天辅元年。",
+      "sources": [
+        {
+          "work": "金史",
+          "chapter": "卷二·太祖本纪",
+          "quote": "十二月庚申朔，谙班勃极烈吴乞买及群臣上尊号曰大圣皇帝，改明年为天辅元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
     }
   ],
   "events": ["aguda-qibing", "aguda-chengdi", "aguda-huanglongfu", "aguda-hubudagang", "aguda-yanjing", "aguda-death"],
@@ -198,5 +216,8 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["葬地本纪未载；初葬上京，后迁睿陵，见《金史》后纪。", "部堵泺地望待考。"]
+  "notes": [
+    "本纪载天辅七年九月乙卯葬宫城西南建宁神殿；天会十三年改葬和陵，皇统四年改称睿陵，贞元三年改葬大房山仍号睿陵。",
+    "部堵泺地望待考。"
+  ]
 }

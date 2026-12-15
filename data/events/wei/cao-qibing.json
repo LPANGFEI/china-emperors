@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "cao-cao", "participants": [] },
+  "parties": {
+    "primary_party": "cao-cao",
+    "participants": []
+  },
   "summary": "曹操至陈留散家财、合义兵以诛董卓，冬十二月起兵于己吾。",
   "claims": [
     {

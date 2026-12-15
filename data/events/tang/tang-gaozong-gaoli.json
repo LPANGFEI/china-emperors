@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 668,
-    "month": null,
+    "month": 9,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "zongzhang-tang",
+    "era_year": 1,
     "ganzhi": null,
-    "display": "总章元年（公元 668 年）"
+    "display": "总章元年九月（公元 668 年）"
   },
   "end_date": null,
   "location_ids": [],

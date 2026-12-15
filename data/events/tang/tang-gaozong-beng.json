@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 683,
-    "month": null,
+    "month": 12,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "弘道元年（公元 683 年）"
+    "display": "弘道元年十二月（公元 683 年）"
   },
   "end_date": {
     "year_ce": 684,

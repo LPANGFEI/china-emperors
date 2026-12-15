@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "shang-tang", "participants": [] },
+  "parties": {
+    "primary_party": "shang-tang",
+    "participants": []
+  },
   "summary": "汤崩，太子太丁未立而卒，立太丁之弟外丙。",
   "claims": [
     {

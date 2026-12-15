@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["guandu-wei"],
-  "parties": { "primary_party": "cao-cao", "participants": [] },
+  "parties": {
+    "primary_party": "cao-cao",
+    "participants": []
+  },
   "summary": "曹操与袁绍相持官渡，夜袭乌巢，燔其粮谷，大破袁军。",
   "claims": [
     {

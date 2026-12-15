@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "taiyuan-eastern-jin",
+    "era_year": 10,
     "ganzhi": null,
     "display": "太元十年（公元 385 年）"
   },

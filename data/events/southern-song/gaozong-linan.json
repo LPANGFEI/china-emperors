@@ -5,22 +5,25 @@
   "type": "other",
   "date": {
     "year_ce": 1138,
-    "month": null,
+    "month": 2,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "shaoxing",
     "era_year": 8,
     "ganzhi": null,
-    "display": "绍兴八年（公元 1138 年）"
+    "display": "绍兴八年二月（公元 1138 年）"
   },
   "end_date": null,
   "location_ids": ["linan-song"],
-  "parties": { "primary_party": "song-gaozong", "participants": [] },
-  "summary": "高宗至临安，临安成为南宋行在。",
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴八年二月，帝至临安。",
   "claims": [
     {
-      "claim_text": "绍兴八年，高宗至临安。",
+      "claim_text": "绍兴八年二月，帝至临安。",
       "disputed": false,
       "sources": [
         {

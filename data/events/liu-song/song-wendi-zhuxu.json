@@ -5,14 +5,14 @@
   "type": "coup",
   "date": {
     "year_ce": 426,
-    "month": null,
+    "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yuanjia",
+    "era_year": 3,
     "ganzhi": null,
-    "display": "元嘉三年（公元 426 年）"
+    "display": "元嘉三年正月（公元 426 年）"
   },
   "end_date": null,
   "location_ids": ["jiankang-song"],
@@ -21,24 +21,16 @@
     "participants": []
   },
   "world_event": false,
-  "summary": "元嘉三年正月，徐羡之、傅亮以罪伏诛，文帝亲率六师西征，到彦之等大破谢晦于隐矶，擒晦伏诛。",
+  "summary": "元嘉三年正月，徐羡之、傅亮以罪伏诛；文帝遣将讨谢晦，亲率六师西征。",
   "claims": [
     {
-      "claim_text": "元嘉三年正月，徐羡之、傅亮以罪伏诛，文帝亲率六师西征，到彦之等大破谢晦于隐矶，擒晦伏诛。",
+      "claim_text": "元嘉三年正月，徐羡之、傅亮以罪伏诛；文帝遣将讨谢晦，亲率六师西征。",
       "disputed": false,
       "sources": [
         {
           "work": "宋书",
           "chapter": "卷五·文帝纪",
           "quote": "三年春正月丙寅，司徒、录尚书事、扬州刺史徐羡之，尚书令、护军将军、左光禄大夫傅亮，有罪伏诛。",
-          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
-          "source_type": "official_history",
-          "edition": "维基文库简体标点本"
-        },
-        {
-          "work": "宋书",
-          "chapter": "卷五·文帝纪",
-          "quote": "戊辰，到彦之、檀道济大破谢晦于隐矶。",
           "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -51,14 +43,6 @@
       "work": "宋书",
       "chapter": "卷五·文帝纪",
       "quote": "三年春正月丙寅，司徒、录尚书事、扬州刺史徐羡之，尚书令、护军将军、左光禄大夫傅亮，有罪伏诛。",
-      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
-      "source_type": "official_history",
-      "edition": "维基文库简体标点本"
-    },
-    {
-      "work": "宋书",
-      "chapter": "卷五·文帝纪",
-      "quote": "戊辰，到彦之、檀道济大破谢晦于隐矶。",
       "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"

@@ -4,10 +4,17 @@
   "name_en": "Yelü Abaoji",
   "sort_name": "耶律阿保机",
   "aliases": ["耶律亿", "啜里只", "辽太祖"],
-  "names": { "family": "耶律", "given": "亿", "style": "阿保机" },
+  "names": {
+    "family": "耶律",
+    "given": "亿",
+    "style": "阿保机"
+  },
   "temple_name": "太祖",
-  "posthumous_name": { "full": "大圣大明神烈天皇帝", "short": "辽太祖" },
-  "regnal_names": [],
+  "posthumous_name": {
+    "full": "大圣大明神烈天皇帝",
+    "short": "烈天"
+  },
+  "regnal_names": ["神册", "天赞", "天显"],
   "honorific": "大圣大明天皇帝",
   "tomb_name": "祖陵",
   "taboo": [],
@@ -182,7 +189,7 @@
       ]
     }
   ],
-  "events": ["abaoji-khan", "abaoji-shence", "abaoji-capital", "abaoji-dongdan", "abaoji-death"],
+  "events": ["abaoji-khan", "abaoji-shence", "abaoji-capital", "abaoji-dongdan", "abaoji-dongdan-gai", "abaoji-death"],
   "relations": [
     {
       "type": "father",

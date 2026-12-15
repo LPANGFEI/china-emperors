@@ -5,14 +5,14 @@
   "type": "reform",
   "date": {
     "year_ce": -167,
-    "month": null,
+    "month": 5,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "文帝十三年（公元前 167 年）"
+    "display": "文帝后七年五月（公元前 157 年）"
   },
   "end_date": null,
   "location_ids": [],

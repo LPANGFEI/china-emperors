@@ -8,7 +8,7 @@
   "temple_name": "睿宗",
   "posthumous_name": {
     "full": "玄真大圣大兴孝皇帝",
-    "short": "玄真"
+    "short": "兴孝"
   },
   "regnal_names": ["文明", "光宅", "垂拱", "永昌", "载初", "景云", "太极", "延和"],
   "honorific": null,
@@ -248,14 +248,7 @@
       ]
     }
   ],
-  "events": [
-    "ruizong-jiwei",
-    "ruizong-jiangwei",
-    "ruizong-fuwei",
-    "ruizong-jingyun",
-    "ruizong-chuanwei",
-    "ruizong-beng"
-  ],
+  "events": ["ruizong-jiwei", "ruizong-fuwei", "ruizong-jingyun", "ruizong-chuanwei", "ruizong-beng", "wu-zhou"],
   "image_note": "无同时代画像传世；后世李旦像皆出想象，本站主图位留空。",
   "confidence": "medium",
   "confidence_reason": "《旧唐书·中宗睿宗本纪》为后世正史记载；纪年确切",

@@ -70,10 +70,10 @@
   "death": {
     "date": {
       "year_ce": 252,
-      "month": null,
+      "month": 4,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": null,
       "era_year": null,
       "ganzhi": null,

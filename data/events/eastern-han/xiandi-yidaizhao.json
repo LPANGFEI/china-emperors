@@ -5,14 +5,14 @@
   "type": "coup",
   "date": {
     "year_ce": 200,
-    "month": null,
+    "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianan",
+    "era_year": 5,
     "ganzhi": null,
-    "display": "建安五年（公元 200 年）"
+    "display": "建安五年正月（公元 200 年）"
   },
   "end_date": null,
   "location_ids": [],

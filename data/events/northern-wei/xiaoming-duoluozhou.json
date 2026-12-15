@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "xiaochang-northern-wei",
+    "era_year": 1,
     "ganzhi": null,
     "display": "孝昌元年（公元 525 年）"
   },

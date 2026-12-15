@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 75,
-    "month": null,
+    "month": 8,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yongping",
+    "era_year": 18,
     "ganzhi": null,
-    "display": "永平十八年（公元 75 年）"
+    "display": "永平十八年八月（公元 75 年）"
   },
   "end_date": null,
   "location_ids": ["luoyang-eastern-han"],

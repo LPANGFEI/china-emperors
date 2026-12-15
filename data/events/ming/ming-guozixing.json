@@ -5,14 +5,15 @@
   "type": "other",
   "date": {
     "year_ce": 1352,
-    "month": null,
+    "month": 3,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "至正十二年（公元 1352 年）"
+    "display": "至正十二年闰三月（公元 1352 年）",
+    "note": "至正十二年闰三月，依 R4 month 记本数 3，闰月见 display。"
   },
   "end_date": null,
   "location_ids": ["haozhou-ming"],

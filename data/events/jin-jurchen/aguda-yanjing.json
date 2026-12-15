@@ -12,11 +12,15 @@
     "era_id": "tianfu",
     "era_year": 6,
     "ganzhi": null,
-    "display": "天辅六年十二月（公元 1122 年）"
+    "display": "天辅六年十二月（公元 1122 年）",
+    "note": "天辅六年十二月，依 R4 month 记 12；十二月跨公历 1123 年初，year_ce 仍从年号换算记 1122。"
   },
   "end_date": null,
   "location_ids": ["yanjing-jin"],
-  "parties": { "primary_party": "jin-taizu", "participants": [] },
+  "parties": {
+    "primary_party": "jin-taizu",
+    "participants": []
+  },
   "summary": "太祖伐燕京，入自南门，辽知枢密院左企弓等奉表降。",
   "claims": [
     {

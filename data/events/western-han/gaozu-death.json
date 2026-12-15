@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["changan-han"],
-  "parties": { "primary_party": "han-gaozu", "participants": [] },
+  "parties": {
+    "primary_party": "han-gaozu",
+    "participants": []
+  },
   "summary": "高祖崩于长乐宫，葬长陵，群臣上尊号为高皇帝。",
   "claims": [
     {

@@ -5,14 +5,14 @@
   "type": "reform",
   "date": {
     "year_ce": 705,
-    "month": null,
+    "month": 2,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shenlong-tang",
+    "era_year": 1,
     "ganzhi": null,
-    "display": "神龙元年（公元 705 年）"
+    "display": "神龙元年二月（公元 705 年）"
   },
   "end_date": null,
   "location_ids": ["luoyang-tang"],

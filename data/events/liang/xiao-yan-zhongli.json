@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "tianjian-liang",
+    "era_year": 6,
     "ganzhi": null,
     "display": "天监六年（公元 507 年）"
   },

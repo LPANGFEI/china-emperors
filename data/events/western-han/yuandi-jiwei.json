@@ -4,15 +4,16 @@
   "title": "即位",
   "type": "other",
   "date": {
-    "year_ce": -49,
-    "month": null,
+    "year_ce": -48,
+    "month": 12,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "黄龙元年（公元前 49 年）"
+    "display": "黄龙元年十二月（公元前 48 年）",
+    "note": "黄龙元年十二月当公历公元前 48 年初，依 R4 记 year_ce -48。"
   },
   "end_date": null,
   "location_ids": [],
@@ -29,7 +30,7 @@
         {
           "work": "汉书",
           "chapter": "卷九·元帝纪",
-          "quote": "孝元皇帝，宣帝太子也。母曰共哀许皇后，宣帝微时生民间。",
+          "quote": "黄龙元年十二月，宣帝崩。癸巳，太子即皇帝位，谒高庙。尊皇太后曰太皇太后，皇后曰皇太后。",
           "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -41,7 +42,7 @@
     {
       "work": "汉书",
       "chapter": "卷九·元帝纪",
-      "quote": "孝元皇帝，宣帝太子也。母曰共哀许皇后，宣帝微时生民间。",
+      "quote": "黄龙元年十二月，宣帝崩。癸巳，太子即皇帝位，谒高庙。尊皇太后曰太皇太后，皇后曰皇太后。",
       "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"

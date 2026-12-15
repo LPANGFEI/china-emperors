@@ -157,7 +157,7 @@
       ]
     }
   ],
-  "events": ["aidi-jiwei", "aidi-baima", "aidi-shanwei", "aidi-beihai", "aidi-zang"],
+  "events": ["aidi-jiwei", "aidi-baima", "aidi-shanwei", "aidi-zang", "zhu-wen-shiaidi", "aidi-yuanshuai"],
   "relations": [
     {
       "type": "father",

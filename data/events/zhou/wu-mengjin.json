@@ -17,7 +17,10 @@
   },
   "end_date": null,
   "location_ids": ["mengjin-zhou"],
-  "parties": { "primary_party": "zhou-wu-wang", "participants": [] },
+  "parties": {
+    "primary_party": "zhou-wu-wang",
+    "participants": []
+  },
   "summary": "武王东观兵至盟津，载文王木主，自称太子发；诸侯不期而会者八百，武王以天命未可而还师。",
   "claims": [
     {

@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["dadu-yuan"],
-  "parties": { "primary_party": "yuan-shizu", "participants": [] },
+  "parties": {
+    "primary_party": "yuan-shizu",
+    "participants": []
+  },
   "summary": "世祖崩于紫檀殿，在位三十五年，寿八十，葬起辇谷。",
   "claims": [
     {

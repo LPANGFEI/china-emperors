@@ -12,11 +12,15 @@
     "era_id": "shaoxing",
     "era_year": 11,
     "ganzhi": null,
-    "display": "绍兴十一年十二月癸巳（公元 1141 年）"
+    "display": "绍兴十一年十二月（公元 1141 年）",
+    "note": "绍兴十一年十二月当公历 1142 年初；依 R4 month 记本数 12，year_ce 仍从年号换算记 1141。"
   },
   "end_date": null,
   "location_ids": ["linan-song"],
-  "parties": { "primary_party": "song-gaozong", "participants": [] },
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
   "summary": "高宗赐岳飞死于大理寺，其子岳云及张宪被斩。",
   "claims": [
     {

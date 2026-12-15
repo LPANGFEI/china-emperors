@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["bashang-han"],
-  "parties": { "primary_party": "han-gaozu", "participants": [] },
+  "parties": {
+    "primary_party": "han-gaozu",
+    "participants": []
+  },
   "summary": "沛公先诸侯至霸上，秦王子婴出降；刘邦与父老约法三章。",
   "claims": [
     {

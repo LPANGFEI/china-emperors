@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["dongjing-houzhou"],
-  "parties": { "primary_party": "zhou-shizong", "participants": [] },
+  "parties": {
+    "primary_party": "zhou-shizong",
+    "participants": []
+  },
   "summary": "世宗北伐遇疾还京，六月崩，年三十九；两史所记崩所殿名不同。",
   "claims": [
     {

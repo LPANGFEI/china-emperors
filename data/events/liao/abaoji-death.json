@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["fuyu-liao"],
-  "parties": { "primary_party": "yeli-abaoji", "participants": [] },
+  "parties": {
+    "primary_party": "yeli-abaoji",
+    "participants": []
+  },
   "summary": "太祖灭渤海还师，次扶馀府不豫，七月辛巳崩，年五十五。",
   "claims": [
     {

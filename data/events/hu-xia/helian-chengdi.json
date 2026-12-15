@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "changwu-huxia",
+    "era_year": 1,
     "ganzhi": null,
     "display": "昌武元年（公元 418 年）"
   },

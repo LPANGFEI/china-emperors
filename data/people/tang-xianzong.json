@@ -12,7 +12,7 @@
   "temple_name": "宪宗",
   "posthumous_name": {
     "full": "圣神章武孝皇帝",
-    "short": "章武"
+    "short": "武孝"
   },
   "regnal_names": ["元和"],
   "honorific": null,
@@ -165,7 +165,14 @@
       ]
     }
   ],
-  "events": ["xianzong-jiwei", "xianzong-xichuan", "xianzong-huaixi", "xianzong-fogu", "xianzong-beng"],
+  "events": [
+    "xianzong-xichuan",
+    "xianzong-huaixi",
+    "xianzong-fogu",
+    "xianzong-beng",
+    "shunzong-chuanwei",
+    "xianzong-luqing"
+  ],
   "relations": [
     {
       "type": "father",

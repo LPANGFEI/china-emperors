@@ -13,7 +13,7 @@
     "era_year": null,
     "ganzhi": null,
     "display": "太清二年（公元 548 年）",
-    "note": "《陈书》系于太清元年（547）；《梁书·武帝纪》系李贲被斩于太清二年（548）三月，此处从《梁书》。"
+    "note": "《陈书》系于太清元年（547）；《梁书·武帝纪》系李贲被斩于太清二年（548）三月。"
   },
   "end_date": null,
   "location_ids": ["jiaozhou-chen"],
@@ -22,11 +22,12 @@
     "participants": []
   },
   "world_event": false,
-  "summary": "陈霸先随杨炀南讨李贲，率所部乘江水暴涨先进，大溃贲众；李贲逃入屈獠洞，被斩传首。",
+  "summary": "陈霸先随杨炀南讨李贲，率所部乘江水暴涨先进，大溃贲众；李贲逃入屈獠洞，被斩传首。《陈书》系于太清元年（547），《梁书·武帝纪》系于太清二年（548）三月，两说并存。",
   "claims": [
     {
-      "claim_text": "陈霸先随杨炀南讨李贲，率所部乘江水暴涨先进，大溃贲众；李贲逃入屈獠洞，被斩传首。",
-      "disputed": false,
+      "claim_text": "《陈书·卷一·高祖纪上》：大溃贲众，贲窜入屈獠洞，屈獠斩贲，传首京师，在太清元年（547）。",
+      "disputed": true,
+      "note": "《陈书·高祖纪上》系于太清元年。",
       "sources": [
         {
           "work": "陈书",
@@ -35,7 +36,14 @@
           "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
-        },
+        }
+      ]
+    },
+    {
+      "claim_text": "《梁书·卷三·武帝纪下》：太清二年三月，屈獠洞斩李贲，传首京师。",
+      "disputed": true,
+      "note": "《梁书·武帝纪下》系于太清二年三月。",
+      "sources": [
         {
           "work": "梁书",
           "chapter": "卷三·武帝纪下",
@@ -66,10 +74,10 @@
     }
   ],
   "confidence": "medium",
-  "confidence_reason": "《陈书·高祖纪》为后世正史记载；纪年确切",
-  "review_status": "pending",
+  "confidence_reason": "《陈书》《梁书》所记李贲被斩年份相差一年（太清元年/二年三月），并列存疑",
+  "review_status": "disputed",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": ["《陈书·高祖纪》与《梁书·武帝纪》异说并列，编者不判。"]
 }

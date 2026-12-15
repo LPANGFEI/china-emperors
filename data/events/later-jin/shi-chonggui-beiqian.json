@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 947,
-    "month": 12,
+    "month": 1,
     "day": null,
     "precision": "month",
     "month_unknown": false,
-    "era_id": "kaiyun-houjin",
-    "era_year": 3,
+    "era_id": "tianfu-houjin",
+    "era_year": 12,
     "ganzhi": null,
-    "display": "开运三年十二月（公元 947 年）"
+    "display": "天福十二年正月（公元 947 年）"
   },
   "end_date": null,
   "location_ids": ["dongjing-houzhou"],
@@ -20,10 +20,10 @@
     "primary_party": "shi-chonggui",
     "participants": []
   },
-  "summary": "开运三年十二月契丹入汴，降晋帝为光禄大夫、检校太尉，封负义侯，迁于黄龙府安置；次年正月，帝与皇太后李氏、皇太妃安氏、皇后冯氏、皇弟重睿、皇子延煦延宝俱北行。",
+  "summary": "开运三年十二月契丹入汴；明年正月辛卯，契丹制降帝为光禄大夫、检校太尉，封负义侯，黄龙府安置；癸卯，帝与皇太后李氏、皇太妃安氏、皇后冯氏、皇弟重睿、皇子延煦、延宝俱北行。",
   "claims": [
     {
-      "claim_text": "开运三年十二月契丹入汴，降晋帝为光禄大夫、检校太尉，封负义侯，迁于黄龙府安置；次年正月，帝与皇太后李氏、皇太妃安氏、皇后冯氏、皇弟重睿、皇子延煦延宝俱北行。",
+      "claim_text": "开运三年十二月契丹入汴；明年正月辛卯，契丹制降帝为光禄大夫、检校太尉，封负义侯，黄龙府安置；癸卯，帝与皇太后李氏、皇太妃安氏、皇后冯氏、皇弟重睿、皇子延煦、延宝俱北行。",
       "disputed": false,
       "sources": [
         {
@@ -47,6 +47,14 @@
           "chapter": "卷四·本纪第四·太宗下",
           "quote": "晋帝重贵素服拜命，舆母李氏奉表请罪。",
           "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷九十九·汉书·高祖纪上",
+          "quote": "天福十二年春正月丁亥朔，契丹主入东京。癸巳，晋少帝蒙尘于封禅寺。癸卯，少帝北迁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B799",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -77,6 +85,14 @@
       "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷九十九·汉书·高祖纪上",
+      "quote": "天福十二年春正月丁亥朔，契丹主入东京。癸巳，晋少帝蒙尘于封禅寺。癸卯，少帝北迁。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B799",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "high",
@@ -86,7 +102,7 @@
   "verified_date": null,
   "self_verified": false,
   "notes": [
-    "降封、北行之命皆在开运三年十二月（当公历 947 年 1 月），故 year_ce 记 947。",
+    "降封、北行皆在契丹入汴之后的正月（天福十二年正月，公历 947 年 2 月）；《旧五代史·卷九十九》系癸卯少帝北迁于天福十二年正月。",
     "《辽史》作「癸卯，遣赵莹、冯玉、李彦韬将三百骑送负义侯及其母李氏……于黄龙府安置」，与薛史同。"
   ]
 }

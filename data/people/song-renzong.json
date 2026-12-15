@@ -155,6 +155,36 @@
           "edition": "维基文库简体标点本"
         }
       ]
+    },
+    {
+      "label": "尊号",
+      "value": "天圣二年上「圣文睿武仁明孝德皇帝」；明道二年改上「睿圣文武体天法道仁明孝德皇帝」，旋去「睿圣文武」四字，存「体天法道仁明孝德皇帝」。本字段存首上之号。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷九·仁宗本纪一",
+          "quote": "百官上尊号曰圣文睿武仁明孝德皇帝，上皇太后尊号曰应元崇德仁寿慈圣皇太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷十·仁宗本纪二",
+          "quote": "百官上尊号曰睿圣文武体天法道仁明孝德皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7010",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷十·仁宗本纪二",
+          "quote": "诏以蝗旱，去尊号“睿圣文武”四字，以告天地宗庙，仍令中外直言阙政。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7010",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
     }
   ],
   "events": [
@@ -227,7 +257,8 @@
   "notes": [
     "本纪初谥「神文圣武明孝皇帝」，元丰年间加上此尊谥。",
     "本纪不书仁宗寿数，生年据卷首「大中祥符三年四月十四日生」明文；「在位四十二年」出《卷十二》纪赞。",
-    "庆历更张、侬智高之役、商胡决河诸条均取本纪本文，不采笔记异说。"
+    "庆历更张、侬智高之役、商胡决河诸条均取本纪本文，不采笔记异说。",
+    "本纪只书「百官上尊号曰」，其后又有改上、去号之事，知曾实际行用；今存首上之号，演变见 profile 尊号条。"
   ],
   "confidence": "high",
   "confidence_reason": "《宋史》本纪为直接记载；生卒、葬地、谥号、尊号均有本纪明文。",

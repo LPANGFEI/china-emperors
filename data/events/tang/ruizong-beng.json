@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 716,
-    "month": null,
+    "month": 6,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "kaiyuan",
+    "era_year": 4,
     "ganzhi": null,
-    "display": "开元四年（公元 716 年）"
+    "display": "开元四年六月（公元 716 年）"
   },
   "end_date": null,
   "location_ids": ["baifudian-tang"],

@@ -12,7 +12,7 @@
   "temple_name": "高祖",
   "posthumous_name": {
     "full": "圣文章武明德孝皇帝",
-    "short": "圣文"
+    "short": "德孝"
   },
   "regnal_names": ["天福"],
   "honorific": null,
@@ -194,9 +194,9 @@
     "shi-jingtang-qibing",
     "shi-jingtang-cefeng",
     "shi-jingtang-geyan",
-    "shi-jingtang-mietang",
     "shi-jingtang-qianbian",
-    "shi-jingtang-beng"
+    "shi-jingtang-beng",
+    "li-congke-fen"
   ],
   "relations": [
     {

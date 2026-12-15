@@ -95,7 +95,11 @@
   "image_status": "no_reliable_portrait",
   "evaluations": [],
   "further_reading": [],
-  "notes": ["高澄生前为东魏渤海王，北齐追尊文襄皇帝。", "追尊角色起讫取渤海王任期。"],
+  "notes": [
+    "高澄生前为东魏渤海王，北齐追尊文襄皇帝。",
+    "追尊角色起讫取渤海王任期。",
+    "《北齐书·卷三》系卒于武定七年七月辛卯，《卷四》称武定七年八月，两说并存，故 death 只系年。"
+  ],
   "id": "gao-cheng",
   "name": "北齐文襄帝",
   "name_en": "Gao Cheng",

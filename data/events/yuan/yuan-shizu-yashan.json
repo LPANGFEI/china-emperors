@@ -5,18 +5,21 @@
   "type": "battle",
   "date": {
     "year_ce": 1279,
-    "month": 2,
+    "month": 1,
     "day": null,
     "precision": "month",
     "month_unknown": false,
     "era_id": "zhiyuan",
     "era_year": 16,
     "ganzhi": null,
-    "display": "至元十六年二月（公元 1279 年）"
+    "display": "至元十六年正月甲戌（公元 1279 年）"
   },
   "end_date": null,
   "location_ids": ["yashan-yuan"],
-  "parties": { "primary_party": "yuan-shizu", "participants": [] },
+  "parties": {
+    "primary_party": "yuan-shizu",
+    "participants": []
+  },
   "summary": "张弘范追宋二王至崖山，败张世杰，宋广王昺赴海死。",
   "claims": [
     {

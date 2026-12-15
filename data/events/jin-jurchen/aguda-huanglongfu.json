@@ -20,7 +20,7 @@
     "primary_party": "jin-taizu",
     "participants": []
   },
-  "summary": "太祖亲征黄龙府，渡混同江，遂克之。",
+  "summary": "太祖亲征黄龙府。",
   "claims": [
     {
       "claim_text": "收国元年八月，太祖亲征黄龙府。",
@@ -53,6 +53,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["克黄龙府详见同卷后续记载。"],
+  "notes": ["《金史·卷二》：「八月戊戌，上亲征黄龙府。次混同江……九月，克黄龙府。」克城在九月，不在本条八月内。"],
   "world_event": true
 }

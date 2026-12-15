@@ -12,7 +12,7 @@
   "temple_name": "高宗",
   "posthumous_name": {
     "full": "孝元皇帝",
-    "short": "元"
+    "short": "孝元"
   },
   "regnal_names": ["初元", "永光", "建昭", "竟宁"],
   "honorific": null,
@@ -34,7 +34,7 @@
         {
           "work": "汉书",
           "chapter": "卷九·元帝纪",
-          "quote": "孝元皇帝，宣帝太子也。",
+          "quote": "黄龙元年十二月，宣帝崩。癸巳，太子即皇帝位，谒高庙。尊皇太后曰太皇太后，皇后曰皇太后。",
           "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7009",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -70,14 +70,14 @@
   "death": {
     "date": {
       "year_ce": -33,
-      "month": null,
+      "month": 5,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": null,
       "era_year": null,
       "ganzhi": null,
-      "display": "竟宁元年（公元前 33 年）"
+      "display": "竟宁元年五月（公元前 33 年）"
     },
     "place_id": "changan-han",
     "sources": [

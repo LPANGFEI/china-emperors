@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 621,
-    "month": null,
+    "month": 5,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "wude-tang",
+    "era_year": 4,
     "ganzhi": null,
-    "display": "武德四年（公元 621 年）"
+    "display": "武德四年五月（公元 621 年）"
   },
   "end_date": null,
   "location_ids": [],

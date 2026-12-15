@@ -26,7 +26,10 @@
     "display": "万历二十年九月壬申（公元 1592 年）"
   },
   "location_ids": ["ningxia-ming"],
-  "parties": { "primary_party": "ming-shenzong", "participants": [] },
+  "parties": {
+    "primary_party": "ming-shenzong",
+    "participants": []
+  },
   "summary": "宁夏副总兵哱拜据城反，官军讨之；九月宁夏平。",
   "claims": [
     {

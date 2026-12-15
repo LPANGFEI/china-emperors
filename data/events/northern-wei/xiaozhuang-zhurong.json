@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "yongan-northern-wei",
+    "era_year": 3,
     "ganzhi": null,
     "display": "永安三年（公元 530 年）"
   },

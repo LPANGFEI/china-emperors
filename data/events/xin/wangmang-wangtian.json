@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "wang-mang", "participants": [] },
+  "parties": {
+    "primary_party": "wang-mang",
+    "participants": []
+  },
   "summary": "王莽更名天下田曰王田、奴婢曰私属，皆不得买卖。",
   "claims": [
     {

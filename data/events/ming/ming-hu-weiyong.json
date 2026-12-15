@@ -5,14 +5,14 @@
   "type": "coup",
   "date": {
     "year_ce": 1380,
-    "month": null,
+    "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "hongwu",
     "era_year": 13,
     "ganzhi": null,
-    "display": "洪武十三年（公元 1380 年）"
+    "display": "洪武十三年正月（公元 1380 年）"
   },
   "end_date": null,
   "location_ids": ["yingtian-ming"],

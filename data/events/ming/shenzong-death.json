@@ -16,11 +16,14 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "ming-shenzong", "participants": [] },
-  "summary": "神宗崩，太子常洛即位，是为光宗。",
+  "parties": {
+    "primary_party": "ming-shenzong",
+    "participants": []
+  },
+  "summary": "神宗崩。",
   "claims": [
     {
-      "claim_text": "万历四十八年七月，神宗崩。",
+      "claim_text": "神宗崩。",
       "disputed": false,
       "sources": [
         {
@@ -50,5 +53,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": ["太子常洛即位在万历四十八年八月丙午朔，见《明史·卷二十一》，本页不并入本条。"]
 }

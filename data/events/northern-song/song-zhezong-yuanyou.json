@@ -4,15 +4,15 @@
   "title": "司马光除门下侍郎",
   "type": "other",
   "date": {
-    "year_ce": 1086,
-    "month": 12,
+    "year_ce": 1085,
+    "month": 5,
     "day": null,
     "precision": "month",
     "month_unknown": false,
     "era_id": "yuanfeng",
     "era_year": 8,
     "ganzhi": "戊午",
-    "display": "元丰八年十二月（公元 1086 年）"
+    "display": "元丰八年五月（公元 1085 年）"
   },
   "end_date": null,
   "location_ids": ["bianjing-song"],
@@ -20,10 +20,10 @@
     "primary_party": "song-zhezong",
     "participants": []
   },
-  "summary": "元丰八年十二月，以蔡确为左仆射、司马光为门下侍郎。",
+  "summary": "元丰八年五月，以蔡确为左仆射、司马光为门下侍郎。",
   "claims": [
     {
-      "claim_text": "元丰八年十二月，以蔡确为左仆射、司马光为门下侍郎。",
+      "claim_text": "元丰八年五月，以蔡确为左仆射、司马光为门下侍郎。",
       "disputed": false,
       "sources": [
         {
@@ -53,8 +53,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": [
-    "引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。",
-    "本条农历十二月跨公元年，依补充规则 R4 记 year_ce 1086。"
-  ]
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
 }

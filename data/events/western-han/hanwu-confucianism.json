@@ -47,11 +47,14 @@
       "edition": "维基文库简体标点本"
     }
   ],
-  "confidence": "high",
-  "confidence_reason": "正史本纪直接记载",
+  "confidence": "medium",
+  "confidence_reason": "《汉书·董仲舒传》载对策未系年；《武帝纪》建元元年举贤良，《资治通鉴》卷十七亦系建元元年；另有元光元年说。",
   "review_status": "pending",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["此为对策主张，实际政策推行有过程。"]
+  "notes": [
+    "《汉书·卷五十六·董仲舒传》：「武帝即位，举贤良文学之士前后百数，而仲舒以贤良对策焉。」未系年。",
+    "《汉书·卷六·武帝纪》建元元年冬十月「举贤良方正直言极谏之士」；《资治通鉴·卷十七》系董仲舒对策于建元元年；后世亦有元光元年说，故 confidence 降为 medium。"
+  ]
 }

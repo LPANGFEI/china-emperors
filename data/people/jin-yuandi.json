@@ -112,15 +112,15 @@
   "death": {
     "date": {
       "year_ce": 322,
-      "month": null,
+      "month": 11,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": null,
       "era_year": null,
       "ganzhi": null,
       "display": "永昌元年闰十一月（公元 322 年）",
-      "note": "闰十一月，公历已入 323 年。"
+      "note": "闰月依 R4，month 记本数 11，闰十一月见 display。"
     },
     "place_id": "jiankang-eastern-jin",
     "sources": [

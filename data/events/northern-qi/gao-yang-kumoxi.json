@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "tianbao-beiqi",
+    "era_year": 3,
     "ganzhi": null,
     "display": "天保三年（公元 552 年）"
   },

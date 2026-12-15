@@ -16,11 +16,14 @@
   },
   "end_date": null,
   "location_ids": ["linan-yuan"],
-  "parties": { "primary_party": "yuan-shizu", "participants": [] },
-  "summary": "元军至临安，宋主称臣降表送至军前。",
+  "parties": {
+    "primary_party": "yuan-shizu",
+    "participants": []
+  },
+  "summary": "至元十三年正月，宋主称臣降表送至军前。",
   "claims": [
     {
-      "claim_text": "至元十三年，宋主称臣降表至元军军前。",
+      "claim_text": "至元十三年正月，宋主称臣降表送至军前。",
       "disputed": false,
       "sources": [
         {

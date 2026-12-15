@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["wangjing-ming"],
-  "parties": { "primary_party": "ming-shenzong", "participants": [] },
+  "parties": {
+    "primary_party": "ming-shenzong",
+    "participants": []
+  },
   "summary": "倭犯朝鲜，陷王京，朝鲜王李昖奔义州求救，明廷议援。",
   "claims": [
     {

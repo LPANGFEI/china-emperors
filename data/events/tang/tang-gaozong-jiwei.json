@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 649,
-    "month": null,
+    "month": 6,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "zhenguan",
+    "era_year": 23,
     "ganzhi": null,
-    "display": "贞观二十三年（公元 649 年）"
+    "display": "贞观二十三年六月（公元 649 年）"
   },
   "end_date": null,
   "location_ids": ["changan-tang"],

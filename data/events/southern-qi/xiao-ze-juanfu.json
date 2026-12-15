@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "yongming-nanqi",
+    "era_year": 5,
     "ganzhi": null,
     "display": "永明五年（公元 487 年）"
   },

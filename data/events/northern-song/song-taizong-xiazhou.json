@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 982,
-    "month": 6,
+    "month": 5,
     "day": null,
     "precision": "month",
     "month_unknown": false,
     "era_id": "taiping-xingguo",
     "era_year": 7,
-    "ganzhi": null,
-    "display": "太平兴国七年六月（公元 982 年）"
+    "ganzhi": "己酉",
+    "display": "太平兴国七年五月（公元 982 年）"
   },
   "end_date": null,
   "location_ids": [],
@@ -20,12 +20,20 @@
     "primary_party": "song-taizong",
     "participants": []
   },
-  "summary": "太平兴国七年，夏州留后李继捧献银、夏、绥、宥四州，其弟继迁奔地斤泽。",
+  "summary": "太平兴国七年五月己酉，夏州留后李继捧献银、夏、绥、宥四州；六月乙亥，遣使发其缌麻以上亲赴阙，其弟继迁奔地斤泽。",
   "claims": [
     {
-      "claim_text": "太平兴国七年，夏州留后李继捧献银、夏、绥、宥四州，其弟继迁奔地斤泽。",
+      "claim_text": "太平兴国七年五月己酉，夏州留后李继捧献银、夏、绥、宥四州；六月乙亥，遣使发其缌麻以上亲赴阙，其弟继迁奔地斤泽。",
       "disputed": false,
       "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四·太宗本纪一",
+          "quote": "己酉，夏州留后李继捧献其银、夏、绥、宥四州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
         {
           "work": "宋史",
           "chapter": "卷四·太宗本纪一",
@@ -38,6 +46,14 @@
     }
   ],
   "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四·太宗本纪一",
+      "quote": "己酉，夏州留后李继捧献其银、夏、绥、宥四州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
     {
       "work": "宋史",
       "chapter": "卷四·太宗本纪一",

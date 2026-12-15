@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 660,
-    "month": null,
+    "month": 3,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xianqing-tang",
+    "era_year": 5,
     "ganzhi": null,
-    "display": "显庆五年（公元 660 年）"
+    "display": "显庆五年三月（公元 660 年）"
   },
   "end_date": null,
   "location_ids": [],

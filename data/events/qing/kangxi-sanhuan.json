@@ -5,14 +5,15 @@
   "type": "battle",
   "date": {
     "year_ce": 1673,
-    "month": null,
+    "month": 12,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "kangxi",
     "era_year": 12,
     "ganzhi": null,
-    "display": "康熙十二年（公元 1673 年）"
+    "display": "康熙十二年十二月（公元 1673 年）",
+    "note": "康熙十二年十二月当公历 1674 年初；依 R4，year_ce 仍从年号换算记 1673，month 记本数 12。"
   },
   "end_date": null,
   "location_ids": ["yunnan-qing"],
@@ -55,6 +56,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"],
+  "notes": ["待回查原文；默认缓存缺卷，verify:quotes 未纳入比对。"],
   "world_event": true
 }

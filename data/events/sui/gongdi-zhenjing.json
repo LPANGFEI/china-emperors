@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "daye-sui",
+    "era_year": 11,
     "ganzhi": null,
     "display": "大业十一年（公元 615 年）"
   },

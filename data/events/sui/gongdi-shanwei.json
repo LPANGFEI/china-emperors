@@ -1,7 +1,7 @@
 {
   "id": "gongdi-shanwei",
   "regime_id": "sui",
-  "title": "禅位大唐",
+  "title": "禅位大唐，高祖受禅",
   "type": "other",
   "date": {
     "year_ce": 618,
@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "yining-sui",
+    "era_year": 2,
     "ganzhi": null,
     "display": "义宁二年（公元 618 年）"
   },
@@ -18,13 +18,13 @@
   "location_ids": ["daxing-sui"],
   "parties": {
     "primary_party": "yang-you",
-    "participants": []
+    "participants": ["tang-gaozu"]
   },
   "world_event": true,
-  "summary": "恭帝逊位于大唐，降为酅国公。",
+  "summary": "义宁二年（武德元年），恭帝逊位于大唐，降为酅国公；李渊即皇帝位于太极殿，告于南郊，大赦天下，改隋义宁二年为唐武德元年。",
   "claims": [
     {
-      "claim_text": "恭帝逊位于大唐，降为酅国公。",
+      "claim_text": "义宁二年（武德元年），恭帝逊位于大唐，降为酅国公；李渊即皇帝位于太极殿，告于南郊，大赦天下，改隋义宁二年为唐武德元年。",
       "disputed": false,
       "sources": [
         {
@@ -32,6 +32,14 @@
           "chapter": "卷五·恭帝纪",
           "quote": "是日，上逊位于大唐，以为酅国公。",
           "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷一·高祖本纪",
+          "quote": "甲子，高祖即皇帝位于太极殿，命刑部尚书萧造兼太尉，告于南郊，大赦天下，改隋义宁二年为唐武德元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -46,13 +54,21 @@
       "link": "https://zh.wikisource.org/zh-hans/%E9%9A%8B%E6%9B%B8/%E5%8D%B705",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷一·高祖本纪",
+      "quote": "甲子，高祖即皇帝位于太极殿，命刑部尚书萧造兼太尉，告于南郊，大赦天下，改隋义宁二年为唐武德元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "medium",
-  "confidence_reason": "正史本纪记载；纪年确切",
+  "confidence_reason": "两处正史纪/载记互见，合并为一条，双方互列参与方",
   "review_status": "pending",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": ["原 sui/gongdi-shanwei 与 tang/tang-gaozu-shouchan 重复，合并为一条，参与方互列。"]
 }

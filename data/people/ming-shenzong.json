@@ -4,13 +4,17 @@
   "name_en": "Emperor Shenzong of Ming",
   "sort_name": "明神宗",
   "aliases": ["朱翊钧", "万历帝", "明神宗"],
-  "names": { "family": "朱", "given": "翊钧", "style": null },
+  "names": {
+    "family": "朱",
+    "given": "翊钧",
+    "style": null
+  },
   "temple_name": "神宗",
   "posthumous_name": {
     "full": "范天合道哲肃敦简光文章武安仁止孝显皇帝",
-    "short": "明神宗"
+    "short": "孝显"
   },
-  "regnal_names": [],
+  "regnal_names": ["万历"],
   "honorific": null,
   "tomb_name": "定陵",
   "taboo": [],
@@ -131,12 +135,20 @@
     },
     {
       "label": "宁夏之役",
-      "value": "万历二十年哱拜反宁夏，同年平定",
+      "value": "万历二十年三月哱拜据宁夏反，同年九月平定",
       "sources": [
         {
           "work": "明史",
           "chapter": "卷二十·神宗纪一",
           "quote": "三月戊辰，宁夏致仕副总兵哱拜杀巡抚都御史党馨、副使石继芳，据城反。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十·神宗纪一",
+          "quote": "九月壬申，宁夏贼平。",
           "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"

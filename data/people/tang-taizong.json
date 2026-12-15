@@ -12,7 +12,7 @@
   "temple_name": "太宗",
   "posthumous_name": {
     "full": "文武大圣大广孝皇帝",
-    "short": "文皇帝"
+    "short": "广孝"
   },
   "regnal_names": ["贞观"],
   "honorific": "天可汗",
@@ -72,8 +72,8 @@
       "year_ce": 649,
       "month": 5,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": "zhenguan",
       "era_year": 23,
       "ganzhi": null,
@@ -154,6 +154,20 @@
           "edition": "维基文库简体标点本"
         }
       ]
+    },
+    {
+      "label": "尊号",
+      "value": "西北诸蕃请上尊号为天可汗。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷三·太宗本纪下",
+          "quote": "自是西北诸蕃咸请上尊号为“天可汗”，于是降玺书册命其君长，则兼称之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
     }
   ],
   "events": ["tang-xuanwumen", "tang-accession", "tang-turks", "tang-wencheng", "tang-weizheng", "tang-death"],
@@ -178,13 +192,13 @@
       "type": "spouse",
       "person_id": null,
       "person_name": "长孙皇后",
-      "note": "太宗即位后立妃长孙氏为皇后。",
+      "note": "太宗即位，立为皇后（文德顺圣皇后长孙氏）。",
       "sources": [
         {
           "work": "旧唐书",
-          "chapter": "卷二·太宗本纪上",
-          "quote": "八月癸亥，高祖传位于皇太子，太宗即位于东宫显德殿。",
-          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B72",
+          "chapter": "卷五十一·后妃传上",
+          "quote": "太宗文德顺圣皇后长孙氏，长安人，隋右骁卫将军晟之女也。……太宗即位，立为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B751",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }

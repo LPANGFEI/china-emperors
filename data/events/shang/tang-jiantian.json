@@ -17,7 +17,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "shang-tang", "participants": [] },
+  "parties": {
+    "primary_party": "shang-tang",
+    "participants": []
+  },
   "summary": "汤胜夏后，诸侯毕服，遂践天子位，平定海内。",
   "claims": [
     {

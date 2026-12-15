@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["luoyang-jin"],
-  "parties": { "primary_party": "jin-wudi", "participants": [] },
+  "parties": {
+    "primary_party": "jin-wudi",
+    "participants": []
+  },
   "summary": "受禅次日，晋封魏帝为陈留王，魏氏诸王皆为县侯。",
   "claims": [
     {

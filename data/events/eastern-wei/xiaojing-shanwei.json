@@ -1,7 +1,7 @@
 {
   "id": "xiaojing-shanwei",
   "regime_id": "eastern-wei",
-  "title": "禅位北齐",
+  "title": "禅位北齐，高洋受禅",
   "type": "other",
   "date": {
     "year_ce": 550,
@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "wuding-dongwei",
+    "era_year": 8,
     "ganzhi": null,
     "display": "武定八年（公元 550 年）"
   },
@@ -18,13 +18,13 @@
   "location_ids": ["ye-dongwei"],
   "parties": {
     "primary_party": "yuan-shanjian",
-    "participants": []
+    "participants": ["gao-yang"]
   },
   "world_event": true,
-  "summary": "高洋受禅，孝静帝下诏归位于齐国，即日逊于别宫；北齐封为中山王。",
+  "summary": "武定八年，孝静帝下诏归位于齐国，即日逊于别宫；高洋于南郊即皇帝位，改武定八年为天保元年；北齐封帝为中山王。",
   "claims": [
     {
-      "claim_text": "高洋受禅，孝静帝下诏归位于齐国，即日逊于别宫；北齐封为中山王。",
+      "claim_text": "武定八年，孝静帝下诏归位于齐国，即日逊于别宫；高洋于南郊即皇帝位，改武定八年为天保元年；北齐封帝为中山王。",
       "disputed": false,
       "sources": [
         {
@@ -40,6 +40,22 @@
           "chapter": "卷十二·孝静纪",
           "quote": "齐天保元年五月己未，封帝为中山王，邑一万户",
           "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B712",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "戊午，乃即皇帝位于南郊",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "北齐书",
+          "chapter": "卷四·文宣帝纪",
+          "quote": "改武定八年为天保元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -62,13 +78,29 @@
       "link": "https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B712",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "北齐书",
+      "chapter": "卷四·文宣帝纪",
+      "quote": "戊午，乃即皇帝位于南郊",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "北齐书",
+      "chapter": "卷四·文宣帝纪",
+      "quote": "改武定八年为天保元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8C%97%E9%BD%8A%E6%9B%B8/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "medium",
-  "confidence_reason": "《魏书·孝静纪》为后世正史记载；纪年确切",
+  "confidence_reason": "两处正史纪/载记互见，合并为一条，双方互列参与方",
   "review_status": "pending",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": ["原 eastern-wei/xiaojing-shanwei 与 northern-qi/gao-yang-shouchan 重复，合并为一条，参与方互列。"]
 }

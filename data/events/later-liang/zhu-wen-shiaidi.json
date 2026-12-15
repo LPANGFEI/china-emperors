@@ -1,7 +1,7 @@
 {
   "id": "zhu-wen-shiaidi",
   "regime_id": "later-liang",
-  "title": "弑济阴王",
+  "title": "弑济阴王（唐哀帝）",
   "type": "other",
   "date": {
     "year_ce": 908,
@@ -18,12 +18,12 @@
   "location_ids": ["caozhou-tang"],
   "parties": {
     "primary_party": "zhu-wen",
-    "participants": []
+    "participants": ["tang-aidi"]
   },
-  "summary": "开平二年二月，朱温弑唐哀帝（济阴王）。",
+  "summary": "开平二年（天祐五年）二月，朱温弑唐哀帝（济阴王）；哀帝禅位后被封济阴王，迁于曹州，时年十七。",
   "claims": [
     {
-      "claim_text": "开平二年二月，朱温弑唐哀帝（济阴王）。",
+      "claim_text": "开平二年（天祐五年）二月，朱温弑唐哀帝（济阴王）；哀帝禅位后被封济阴王，迁于曹州，时年十七。",
       "disputed": false,
       "sources": [
         {
@@ -31,6 +31,14 @@
           "chapter": "卷四·梁书·太祖纪四",
           "quote": "是月弑济阴王。",
           "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷二十下·哀帝本纪",
+          "quote": "天祐五年二月二十一日，帝为全忠所害，时年十七",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8B",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -45,14 +53,22 @@
       "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B74",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷二十下·哀帝本纪",
+      "quote": "天祐五年二月二十一日，帝为全忠所害，时年十七",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "high",
-  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "confidence_reason": "两处正史纪/载记互见，合并为一条，双方互列参与方",
   "review_status": "pending",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": [],
+  "notes": ["原 later-liang/zhu-wen-shiaidi 与 tang/aidi-beihai 重复，合并为一条，参与方互列。"],
   "world_event": true
 }

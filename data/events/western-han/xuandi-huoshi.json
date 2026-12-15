@@ -5,14 +5,14 @@
   "type": "coup",
   "date": {
     "year_ce": -66,
-    "month": null,
+    "month": 7,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "地节四年（公元前 66 年）",
+    "display": "地节四年七月（公元前 66 年）",
     "note": "霍氏之诛据通行纪年。"
   },
   "end_date": null,

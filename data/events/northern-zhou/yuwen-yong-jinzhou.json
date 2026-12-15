@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "jiande-beizhou",
+    "era_year": 5,
     "ganzhi": null,
     "display": "建德五年（公元 576 年）"
   },

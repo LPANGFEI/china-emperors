@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 234,
-    "month": null,
+    "month": 8,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "魏青龙二年（公元 234 年）"
+    "display": "青龙二年八月（公元 234 年）"
   },
   "end_date": null,
   "location_ids": ["chanling-han"],

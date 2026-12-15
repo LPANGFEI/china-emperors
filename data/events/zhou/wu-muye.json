@@ -13,11 +13,14 @@
     "era_year": null,
     "ganzhi": null,
     "display": "武王十一年二月甲子（约公元前 1046 年）",
-    "note": "《史记》本纪内纪年有“十一年”“十二年”异文；克商年为通行约数。"
+    "note": "克商年取通行约公元前 1046 年。"
   },
   "end_date": null,
   "location_ids": ["muye-zhou"],
-  "parties": { "primary_party": "zhou-wu-wang", "participants": [] },
+  "parties": {
+    "primary_party": "zhou-wu-wang",
+    "participants": []
+  },
   "summary": "武王率诸侯之师陈于商郊牧野，誓师后与纣军战，纣师倒戈，武王遂克商。",
   "claims": [
     {
@@ -67,5 +70,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["本纪纪年“十一年”与“十二年”两见，本条并列存疑。"]
+  "notes": ["《史记·周本纪》克商作十一年；「十二年」出现在宣王十二年等，非克商纪年。"]
 }

@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["daxing-sui"],
-  "parties": { "primary_party": "sui-wendi", "participants": [] },
+  "parties": {
+    "primary_party": "sui-wendi",
+    "participants": []
+  },
   "summary": "文帝废皇太子杨勇及诸子为庶人，另立晋王杨广为太子。",
   "claims": [
     {

@@ -4,9 +4,16 @@
   "name_en": "King Wu of Zhou",
   "sort_name": "周武王",
   "aliases": ["姬发", "太子发"],
-  "names": { "family": "姬", "given": "发", "style": null },
+  "names": {
+    "family": "姬",
+    "given": "发",
+    "style": null
+  },
   "temple_name": null,
-  "posthumous_name": { "full": "武王", "short": "周武王" },
+  "posthumous_name": {
+    "full": "武王",
+    "short": "周武王"
+  },
   "regnal_names": [],
   "honorific": null,
   "tomb_name": null,
@@ -62,7 +69,7 @@
   },
   "death": {
     "date": {
-      "year_ce": -1043,
+      "year_ce": -1044,
       "month": null,
       "day": null,
       "precision": "year",
@@ -70,8 +77,8 @@
       "era_id": null,
       "era_year": null,
       "ganzhi": null,
-      "display": "克殷后二年（约公元前 1043 年）",
-      "note": "崩年无明确纪年，约数按克殷后二年推算。"
+      "display": "克殷后二年（约公元前 1044 年）",
+      "note": "《史记》称克殷后二年而崩；克商取约前 1046，后二年约前 1044；另有约前 1043 说，不取。"
     },
     "place_id": null,
     "sources": [

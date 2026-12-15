@@ -53,6 +53,9 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"],
+  "notes": [
+    "引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。",
+    "庆历二年闰九月，依 R4 month 记本数 9，闰九月见 display；引文作「是月」，据《宋史·卷十一》闰九月条。"
+  ],
   "world_event": true
 }

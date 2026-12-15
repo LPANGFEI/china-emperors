@@ -12,7 +12,7 @@
   "temple_name": "太宗",
   "posthumous_name": {
     "full": "孝文皇帝",
-    "short": "文"
+    "short": "孝文"
   },
   "regnal_names": [],
   "honorific": null,
@@ -70,10 +70,10 @@
   "death": {
     "date": {
       "year_ce": -157,
-      "month": null,
+      "month": 6,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": null,
       "era_year": null,
       "ganzhi": null,

@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 684,
-    "month": null,
+    "month": 2,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "sisheng-tang",
+    "era_year": 1,
     "ganzhi": null,
-    "display": "嗣圣元年（公元 684 年）"
+    "display": "嗣圣元年二月（公元 684 年）"
   },
   "end_date": null,
   "location_ids": ["luoyang-tang"],

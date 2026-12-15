@@ -29,7 +29,7 @@
       "end": 1126,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["yuanfu", "jianzhong-jingguo", "chongning", "daguan", "zhenghe", "chonghe", "xuanhe"],
+      "era_ids": ["jianzhong-jingguo", "chongning", "daguan", "zhenghe", "chonghe", "xuanhe"],
       "sources": [
         {
           "work": "宋史",
@@ -171,9 +171,9 @@
     "song-huizong-daojiao",
     "song-huizong-diji",
     "song-huizong-yanshan",
-    "song-huizong-chanshan",
     "song-huizong-beiqian",
-    "song-huizong-beng"
+    "song-huizong-beng",
+    "song-qinzong-jiwei"
   ],
   "relations": [
     {

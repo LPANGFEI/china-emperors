@@ -1,7 +1,7 @@
 {
   "id": "chai-zongxun-chenqiao",
   "regime_id": "houzhou",
-  "title": "陈桥军变",
+  "title": "陈桥兵变",
   "type": "coup",
   "date": {
     "year_ce": 960,
@@ -18,12 +18,12 @@
   "location_ids": ["chenqiao-houzhou"],
   "parties": {
     "primary_party": "chai-zongxun",
-    "participants": []
+    "participants": ["song-taizu"]
   },
-  "summary": "显德七年正月禁军北征，暮宿陈桥驿；未曙军变，将士大噪呼万岁，擐甲执刃，推戴赵匡胤升马，拥迫南行。",
+  "summary": "显德七年正月，禁军北征，暮宿陈桥驿；未曙军变，将士大噪呼万岁，擐甲执刃，推戴赵匡胤升马，拥迫南行；诸校露刃，以黄衣加太祖身，罗拜呼万岁。",
   "claims": [
     {
-      "claim_text": "显德七年正月禁军北征，暮宿陈桥驿；未曙军变，将士大噪呼万岁，擐甲执刃，推戴赵匡胤升马，拥迫南行。",
+      "claim_text": "显德七年正月，禁军北征，暮宿陈桥驿；未曙军变，将士大噪呼万岁，擐甲执刃，推戴赵匡胤升马，拥迫南行；诸校露刃，以黄衣加太祖身，罗拜呼万岁。",
       "disputed": false,
       "sources": [
         {
@@ -31,6 +31,14 @@
           "chapter": "卷一百二十·周书·恭帝纪",
           "quote": "未曙，军变，将士大噪呼万岁，擐甲将刃，推戴今上升大位",
           "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷一·太祖本纪一",
+          "quote": "诸校露刃列于庭，曰：“诸军无主，愿策太尉为天子。”未及对，有以黄衣加太祖身，众皆罗拜，呼万岁，即掖太祖乘马。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -45,13 +53,22 @@
       "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷一·太祖本纪一",
+      "quote": "诸校露刃列于庭，曰：“诸军无主，愿策太尉为天子。”未及对，有以黄衣加太祖身，众皆罗拜，呼万岁，即掖太祖乘马。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "high",
-  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "confidence_reason": "两处正史纪/载记互见，合并为一条，双方互列参与方",
   "review_status": "pending",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": ["原 houzhou/chai-zongxun-chenqiao 与 northern-song/song-chenqiao 重复，合并为一条，参与方互列。"],
+  "world_event": true
 }

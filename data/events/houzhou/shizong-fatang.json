@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "zhou-shizong", "participants": [] },
+  "parties": {
+    "primary_party": "zhou-shizong",
+    "participants": []
+  },
   "summary": "世宗以李谷为淮南道行营都部署，出兵伐南唐。",
   "claims": [
     {

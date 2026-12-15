@@ -93,14 +93,14 @@
   "death": {
     "date": {
       "year_ce": 552,
-      "month": null,
+      "month": 12,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": null,
       "era_year": null,
       "ganzhi": null,
-      "display": "天保二年（公元 552 年）"
+      "display": "天保二年十二月（公元 552 年初）"
     },
     "place_id": "ye-dongwei",
     "sources": [

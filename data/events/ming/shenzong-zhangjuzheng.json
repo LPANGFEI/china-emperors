@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "ming-shenzong", "participants": [] },
+  "parties": {
+    "primary_party": "ming-shenzong",
+    "participants": []
+  },
   "summary": "首辅张居正卒。",
   "claims": [
     {

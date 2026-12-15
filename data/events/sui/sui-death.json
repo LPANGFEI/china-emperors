@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["renshengong-sui"],
-  "parties": { "primary_party": "sui-wendi", "participants": [] },
+  "parties": {
+    "primary_party": "sui-wendi",
+    "participants": []
+  },
   "summary": "文帝卧疾仁寿宫，七月丁未崩于大宝殿，年六十四；十月合葬太陵。",
   "claims": [
     {

@@ -12,7 +12,7 @@
   "temple_name": "太宗",
   "posthumous_name": {
     "full": "孝武惠文皇帝",
-    "short": "孝武"
+    "short": "惠文"
   },
   "regnal_names": ["天显", "会同", "大同"],
   "honorific": "嗣圣皇帝",
@@ -112,7 +112,7 @@
         {
           "work": "辽史",
           "chapter": "卷三·本纪第三·太宗上",
-          "quote": "太宗孝武惠文皇帝，讳德光，字德谨，小字尧骨。太祖第二子，母淳钦",
+          "quote": "太宗孝武惠文皇帝，讳德光，字德谨，小字尧骨。太祖第二子，母淳钦皇后萧氏。",
           "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B73",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -134,7 +134,7 @@
         {
           "work": "辽史",
           "chapter": "卷四·本纪第四·太宗下",
-          "quote": "辰，遣中台省右相耶律述兰迭烈哥使晋，临海军节度使赵思温副之，册晋帝为英武明义皇帝。",
+          "quote": "戊辰，遣中台省右相耶律述兰迭烈哥使晋，临海军节度使赵思温副之，册晋帝为英武明义皇帝。",
           "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -183,7 +183,7 @@
         {
           "work": "辽史",
           "chapter": "卷三·本纪第三·太宗上",
-          "quote": "太宗孝武惠文皇帝，讳德光，字德谨，小字尧骨。太祖第二子，母淳钦",
+          "quote": "太宗孝武惠文皇帝，讳德光，字德谨，小字尧骨。太祖第二子，母淳钦皇后萧氏。",
           "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B73",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -205,6 +205,22 @@
           "edition": "维基文库简体标点本"
         }
       ]
+    },
+    {
+      "type": "succeeded",
+      "person_id": "ye-luruan",
+      "person_name": "辽世宗",
+      "note": "太宗崩于栾城，梓宫次镇阳，世宗即皇帝位于柩前。",
+      "sources": [
+        {
+          "work": "辽史",
+          "chapter": "卷五·本纪第五·世宗",
+          "quote": "戊寅，梓宫次镇阳，即皇帝位于柩前。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
     }
   ],
   "images": [],
@@ -214,7 +230,6 @@
   "further_reading": [],
   "notes": [
     "尊谥累加：统和二十六年上「孝武皇帝」，重熙二十一年增「孝武惠文皇帝」。",
-    "太宗尊号「嗣圣皇帝」；「天授皇帝」为世宗尊号，不可混。",
     "太宗尊号「嗣圣皇帝」；「天授皇帝」为世宗尊号，不可混。"
   ],
   "confidence": "high",

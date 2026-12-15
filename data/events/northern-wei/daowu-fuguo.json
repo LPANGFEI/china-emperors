@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "dengguo-northern-wei",
+    "era_year": 1,
     "ganzhi": null,
     "display": "登国元年（公元 386 年）"
   },

@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 1211,
-    "month": null,
+    "month": 2,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "太祖六年（公元 1211 年）"
+    "display": "太祖六年二月（公元 1211 年）"
   },
   "end_date": null,
   "location_ids": ["yehuling-mongol"],

@@ -8,10 +8,10 @@
   "temple_name": "中宗",
   "posthumous_name": {
     "full": "大和大圣大昭孝皇帝",
-    "short": "孝和"
+    "short": "昭孝"
   },
   "regnal_names": ["嗣圣", "神龙", "景龙"],
-  "honorific": null,
+  "honorific": "应天神龙皇帝",
   "tomb_name": "定陵",
   "taboo": [],
   "title_type": "emperor",
@@ -110,13 +110,13 @@
       "type": "spouse",
       "person_id": null,
       "person_name": "韦皇后",
-      "note": "中宗皇后，中宗崩后临朝。",
+      "note": "中宗为太子时纳韦氏为妃，嗣圣元年立为皇后。",
       "sources": [
         {
           "work": "旧唐书",
-          "chapter": "卷七·中宗睿宗本纪",
-          "quote": "六月壬午，帝遇毒，崩于神龙殿，年五十五。",
-          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "chapter": "卷五十一·后妃传上",
+          "quote": "中宗韦庶人，京兆万年人也。……嗣圣元年，立为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B751",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -230,16 +230,30 @@
           "edition": "维基文库简体标点本"
         }
       ]
+    },
+    {
+      "label": "尊号",
+      "value": "景龙元年，上皇帝尊号曰应天神龙。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "庚子，上皇帝尊号曰应天神龙，皇后尊号曰顺天翊圣，大赦天下，改元为景龙。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
     }
   ],
   "events": [
     "zhongzong-jiwei",
     "zhongzong-feidi",
-    "zhongzong-shenlong",
     "zhongzong-fuguohao",
     "zhongzong-chongjun",
     "zhongzong-jinglong",
-    "zhongzong-beng"
+    "zhongzong-beng",
+    "wu-shenlong"
   ],
   "image_note": "无同时代画像传世；后世李显像皆出想象，本站主图位留空。",
   "confidence": "medium",

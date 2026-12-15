@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["gaixia-han"],
-  "parties": { "primary_party": "han-gaozu", "participants": [] },
+  "parties": {
+    "primary_party": "han-gaozu",
+    "participants": []
+  },
   "summary": "高祖与诸侯兵共击楚军，与项羽决胜垓下，楚军败。",
   "claims": [
     {

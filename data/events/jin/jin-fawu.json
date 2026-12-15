@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["luoyang-jin"],
-  "parties": { "primary_party": "jin-wudi", "participants": [] },
+  "parties": {
+    "primary_party": "jin-wudi",
+    "participants": []
+  },
   "summary": "武帝分遣诸军大举伐吴，东西凡二十余万，贾充为大都督。",
   "claims": [
     {

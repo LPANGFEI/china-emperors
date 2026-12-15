@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "tianjian-liang",
+    "era_year": 4,
     "ganzhi": null,
     "display": "天监四年（公元 505 年）"
   },

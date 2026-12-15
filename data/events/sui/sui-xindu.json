@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["daxing-sui"],
-  "parties": { "primary_party": "sui-wendi", "participants": [] },
+  "parties": {
+    "primary_party": "sui-wendi",
+    "participants": []
+  },
   "summary": "文帝诏高颎、刘龙等营建新都，即大兴城。",
   "claims": [
     {

@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": -141,
-    "month": null,
+    "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "景帝后三年（公元前 141 年）"
+    "display": "景帝后三年正月（公元前 141 年）"
   },
   "end_date": null,
   "location_ids": ["changan-han"],

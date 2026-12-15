@@ -1,7 +1,7 @@
 {
   "id": "xiao-ze-tangyuzhi",
   "regime_id": "southern-qi",
-  "title": "唐寓之起义",
+  "title": "唐㝢之起义",
   "type": "battle",
   "date": {
     "year_ce": 486,
@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "yongming-nanqi",
+    "era_year": 4,
     "ganzhi": null,
     "display": "永明四年（公元 486 年）"
   },
@@ -21,10 +21,10 @@
     "participants": []
   },
   "world_event": false,
-  "summary": "富阳人唐寓之聚众桐庐，破富阳、钱塘等县，杀东阳太守萧崇之；齐廷遣宿卫兵讨平之。",
+  "summary": "富阳人唐㝢之聚众桐庐，破富阳、钱塘等县，杀东阳太守萧崇之；齐廷遣宿卫兵讨平之。",
   "claims": [
     {
-      "claim_text": "富阳人唐寓之聚众桐庐，破富阳、钱塘等县，杀东阳太守萧崇之；齐廷遣宿卫兵讨平之。",
+      "claim_text": "富阳人唐㝢之聚众桐庐，破富阳、钱塘等县，杀东阳太守萧崇之；齐廷遣宿卫兵讨平之。",
       "disputed": false,
       "sources": [
         {

@@ -70,14 +70,14 @@
   "death": {
     "date": {
       "year_ce": 997,
-      "month": null,
+      "month": 3,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": "zhidao",
       "era_year": 3,
       "ganzhi": null,
-      "display": "至道三年（公元 997 年）",
+      "display": "至道三年三月（公元 997 年）",
       "note": "本纪书崩于万岁殿、年五十九、在位二十二年，与天福四年生年相合。"
     },
     "place_id": "bianjing-song",

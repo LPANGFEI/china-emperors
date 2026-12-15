@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["pei-han"],
-  "parties": { "primary_party": "han-gaozu", "participants": [] },
+  "parties": {
+    "primary_party": "han-gaozu",
+    "participants": []
+  },
   "summary": "沛父老杀沛令迎刘季，众推刘季为沛公，收沛子弟起兵。",
   "claims": [
     {

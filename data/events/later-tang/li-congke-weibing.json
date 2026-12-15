@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 935,
-    "month": 6,
+    "month": 7,
     "day": null,
     "precision": "month",
     "month_unknown": false,
     "era_id": "qingtai-houtang",
     "era_year": 2,
     "ganzhi": null,
-    "display": "清泰二年六月（公元 935 年）"
+    "display": "清泰二年七月（公元 935 年）"
   },
   "end_date": null,
   "location_ids": ["taiyuan-wudai"],
@@ -20,10 +20,10 @@
     "primary_party": "li-congke",
     "participants": []
   },
-  "summary": "清泰二年六月，以徐州节度使张敬达充北面行营副总管；时契丹入边，石敬瑭屡请益兵，朝廷分其军势，敬瑭由是益不自安。",
+  "summary": "清泰二年七月，以徐州节度使张敬达充北面行营副总管；时契丹入边，石敬瑭屡请益兵，朝廷分其军势，敬瑭由是益不自安。",
   "claims": [
     {
-      "claim_text": "清泰二年六月，以徐州节度使张敬达充北面行营副总管；时契丹入边，石敬瑭屡请益兵，朝廷分其军势，敬瑭由是益不自安。",
+      "claim_text": "清泰二年七月，以徐州节度使张敬达充北面行营副总管；时契丹入边，石敬瑭屡请益兵，朝廷分其军势，敬瑭由是益不自安。",
       "disputed": false,
       "sources": [
         {
@@ -53,5 +53,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["卷四十七系此命于清泰二年六月甲子朔之后；清泰三年张敬达改充西北面蕃汉马步都部署，遂进围晋阳（卷四十八）。"]
+  "notes": ["卷四十七系此命于秋七月丙申之后；清泰三年张敬达改充西北面蕃汉马步都部署，遂进围晋阳（卷四十八）。"]
 }

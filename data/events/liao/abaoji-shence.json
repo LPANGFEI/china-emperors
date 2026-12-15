@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "yeli-abaoji", "participants": [] },
+  "parties": {
+    "primary_party": "yeli-abaoji",
+    "participants": []
+  },
   "summary": "太祖在龙化州受尊号大圣大明天皇帝，大赦，建元神册。",
   "claims": [
     {

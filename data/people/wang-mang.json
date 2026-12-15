@@ -4,10 +4,14 @@
   "name_en": "Wang Mang",
   "sort_name": "王莽",
   "aliases": ["王巨君", "新都侯", "安汉公"],
-  "names": { "family": "王", "given": "莽", "style": "巨君" },
+  "names": {
+    "family": "王",
+    "given": "莽",
+    "style": "巨君"
+  },
   "temple_name": null,
   "posthumous_name": null,
-  "regnal_names": [],
+  "regnal_names": ["始建国", "天凤", "地皇"],
   "honorific": null,
   "tomb_name": null,
   "taboo": [],
@@ -174,8 +178,8 @@
     "wangmang-anhangong",
     "wangmang-daihan",
     "wangmang-wangtian",
-    "wangmang-kunyang",
-    "wangmang-death"
+    "wangmang-death",
+    "guangwu-kunyang"
   ],
   "relations": [
     {

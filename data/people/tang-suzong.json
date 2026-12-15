@@ -12,7 +12,7 @@
   "temple_name": "肃宗",
   "posthumous_name": {
     "full": "文明武德大圣大宣孝皇帝",
-    "short": "文明"
+    "short": "宣孝"
   },
   "regnal_names": ["至德", "乾元", "上元", "宝应"],
   "honorific": null,
@@ -149,7 +149,7 @@
       ]
     }
   ],
-  "events": ["suzong-lichu", "suzong-lingwu", "suzong-shoufu", "suzong-xiangzhou", "suzong-beng"],
+  "events": ["suzong-lichu", "suzong-lingwu", "suzong-shoufu", "suzong-xiangzhou", "suzong-beng", "xuanzong-xingshu"],
   "relations": [
     {
       "type": "father",

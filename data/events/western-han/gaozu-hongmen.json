@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["hongmen-han"],
-  "parties": { "primary_party": "han-gaozu", "participants": [] },
+  "parties": {
+    "primary_party": "han-gaozu",
+    "participants": []
+  },
   "summary": "刘邦从百余骑赴鸿门见谢项羽，赖樊哙、张良得脱归，立诛曹无伤。",
   "claims": [
     {

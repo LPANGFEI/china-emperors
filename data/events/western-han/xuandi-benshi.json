@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": -73,
-    "month": null,
+    "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "benshi",
     "era_year": 1,
     "ganzhi": null,
-    "display": "本始元年（公元前 73 年）"
+    "display": "本始元年正月（公元前 73 年）"
   },
   "end_date": null,
   "location_ids": [],

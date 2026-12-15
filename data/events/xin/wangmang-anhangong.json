@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "wang-mang", "participants": [] },
+  "parties": {
+    "primary_party": "wang-mang",
+    "participants": []
+  },
   "summary": "王莽为太傅，号安汉公，辅政。",
   "claims": [
     {

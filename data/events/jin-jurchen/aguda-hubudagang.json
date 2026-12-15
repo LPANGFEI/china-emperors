@@ -12,11 +12,15 @@
     "era_id": "shouguo",
     "era_year": 1,
     "ganzhi": null,
-    "display": "收国元年十二月（公元 1115 年）"
+    "display": "收国元年十二月（公元 1115 年）",
+    "note": "收国元年十二月，依 R4 month 记 12；十二月跨公历 1116 年初，year_ce 仍从年号换算记 1115。"
   },
   "end_date": null,
   "location_ids": ["hubudagang-jin"],
-  "parties": { "primary_party": "jin-taizu", "participants": [] },
+  "parties": {
+    "primary_party": "jin-taizu",
+    "participants": []
+  },
   "summary": "金军追及辽主于护步答冈，以二万之众破其中军。",
   "claims": [
     {

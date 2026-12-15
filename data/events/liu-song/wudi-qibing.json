@@ -15,16 +15,16 @@
     "display": "元兴三年（公元 404 年）"
   },
   "end_date": null,
-  "location_ids": ["jingkou-song", "jiankang-song"],
+  "location_ids": ["jingkou-song"],
   "parties": {
     "primary_party": "song-wudi",
     "participants": []
   },
   "world_event": false,
-  "summary": "桓玄篡晋，刘裕与何无忌等托辞游猎，收集义徒于京口起兵，入建康斩桓修。",
+  "summary": "桓玄篡晋，刘裕与何无忌等托辞游猎，收集义徒于京口起兵，斩徐州刺史桓修，济江进讨桓玄。",
   "claims": [
     {
-      "claim_text": "桓玄篡晋，刘裕与何无忌等托辞游猎，收集义徒于京口起兵，入建康斩桓修。",
+      "claim_text": "桓玄篡晋，刘裕与何无忌等托辞游猎，收集义徒于京口起兵，斩徐州刺史桓修，济江进讨桓玄。",
       "disputed": false,
       "sources": [
         {
@@ -40,6 +40,14 @@
           "chapter": "卷一·武帝纪上",
           "quote": "义众驰入，齐声大呼，吏士惊散，莫敢动，即斩修以徇。",
           "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷十·安帝纪",
+          "quote": "斩桓玄所署徐州刺史桓修于京口，青州刺史桓弘于广陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7010",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -60,6 +68,14 @@
       "chapter": "卷一·武帝纪上",
       "quote": "义众驰入，齐声大呼，吏士惊散，莫敢动，即斩修以徇。",
       "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "晋书",
+      "chapter": "卷十·安帝纪",
+      "quote": "斩桓玄所署徐州刺史桓修于京口，青州刺史桓弘于广陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7010",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
     }

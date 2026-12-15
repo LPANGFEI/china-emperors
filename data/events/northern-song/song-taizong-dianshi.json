@@ -5,14 +5,15 @@
   "type": "reform",
   "date": {
     "year_ce": 988,
-    "month": null,
+    "month": 5,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "duangong",
     "era_year": 1,
     "ganzhi": "壬寅",
-    "display": "端拱元年（公元 988 年）"
+    "display": "端拱元年闰五月（公元 988 年）",
+    "note": "端拱元年闰五月，依 R4 month 记本数 5，闰月见 display；《宋史·卷五》在闰五月条下。"
   },
   "end_date": null,
   "location_ids": ["bianjing-song"],
@@ -20,10 +21,10 @@
     "primary_party": "song-taizong",
     "participants": []
   },
-  "summary": "端拱元年御前亲试礼部进士及下第举人，殿试取士之制渐成。",
+  "summary": "端拱元年闰五月壬寅，亲试礼部进士及下第举人。",
   "claims": [
     {
-      "claim_text": "端拱元年御前亲试礼部进士及下第举人，殿试取士之制渐成。",
+      "claim_text": "端拱元年闰五月壬寅，亲试礼部进士及下第举人。",
       "disputed": false,
       "sources": [
         {

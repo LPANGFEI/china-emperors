@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 1022,
-    "month": null,
+    "month": 2,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "qianxing",
     "era_year": 1,
     "ganzhi": null,
-    "display": "乾兴元年（公元 1022 年）"
+    "display": "乾兴元年二月（公元 1022 年）"
   },
   "end_date": null,
   "location_ids": ["bianjing-song"],

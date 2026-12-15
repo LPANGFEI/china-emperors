@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 569,
-    "month": null,
+    "month": 12,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "tiantong-beiqi",
+    "era_year": 4,
     "ganzhi": null,
-    "display": "天统四年（公元 569 年）"
+    "display": "天统四年十二月（公元 569 年初）"
   },
   "end_date": null,
   "location_ids": ["jinyang-bei"],
@@ -54,5 +54,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": ["天统四年=568，十二月辛未跨公历 569 年 1 月，依 R4 说明；year_ce 记 569。"]
 }

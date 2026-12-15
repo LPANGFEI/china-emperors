@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "guangwu-di", "participants": [] },
+  "parties": {
+    "primary_party": "guangwu-di",
+    "participants": []
+  },
   "summary": "光武将宾客还舂陵，时其兄伯升已会众起兵。",
   "claims": [
     {

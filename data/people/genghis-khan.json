@@ -12,11 +12,11 @@
   "temple_name": "太祖",
   "posthumous_name": {
     "full": "法天启运圣武皇帝",
-    "short": "圣武皇帝"
+    "short": "圣武"
   },
   "regnal_names": [],
   "honorific": null,
-  "tomb_name": "起辇谷",
+  "tomb_name": null,
   "taboo": [],
   "title_type": "khan",
   "regime_id": "yuan",
@@ -72,7 +72,7 @@
       "era_id": null,
       "era_year": null,
       "ganzhi": null,
-      "display": "传统纪年 1162 年（《元史》未载生年）",
+      "display": "约公元 1162 年（传统纪年，《元史》未载生年）",
       "note": "生年无确载，1162 为通行传统纪年。"
     },
     "place_id": "onon-mongol",
@@ -92,12 +92,13 @@
       "year_ce": 1227,
       "month": 7,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": null,
       "era_year": null,
-      "ganzhi": null,
-      "display": "太祖二十二年七月（公元 1227 年）"
+      "ganzhi": "己丑",
+      "display": "太祖二十二年七月己丑（公元 1227 年）",
+      "note": "《元史·卷一》：秋七月壬午不豫，己丑崩于萨里川哈老徒之行宫；夏曾避暑六盘山，未可遽定卒地。"
     },
     "place_id": "liupanshan-mongol",
     "sources": [
@@ -155,12 +156,12 @@
     },
     {
       "label": "元朝追尊",
-      "value": "至元三年追谥圣武皇帝，庙号太祖",
+      "value": "至元三年追谥圣武皇帝，至大二年加谥法天启运圣武皇帝，庙号太祖。",
       "sources": [
         {
           "work": "元史",
           "chapter": "卷一·太祖本纪",
-          "quote": "二十二年丁亥春，帝留兵攻夏王城，自率师渡河攻积石州。……秋七月壬午，不豫。己丑，崩于萨里川哈老徒之行宫。",
+          "quote": "言讫而崩，寿六十六。葬起辇谷。至元三年冬十月，追谥圣武皇帝。至大二年冬十一月庚辰，加谥法天启运圣武皇帝。庙号太祖。",
           "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -239,5 +240,9 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["蒙古大汗与元太祖为两种身份，时间轴按角色分列。"]
+  "notes": [
+    "蒙古大汗与元太祖为两种身份，时间轴按角色分列。",
+    "《元史·卷一》载至元三年十月追谥圣武皇帝、至大二年加谥法天启运圣武皇帝、庙号太祖。",
+    "《元史·卷一》「葬起辇谷」，起辇谷为葬地（位置未确认），非陵号，故 tomb_name 留空。"
+  ]
 }

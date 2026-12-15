@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["pingcheng-northern-wei"],
-  "parties": { "primary_party": "xiaowen-di", "participants": [] },
+  "parties": {
+    "primary_party": "xiaowen-di",
+    "participants": []
+  },
   "summary": "孝文帝诏置官班禄，恢复百官俸禄之制。",
   "claims": [
     {

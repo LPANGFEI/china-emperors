@@ -5,14 +5,14 @@
   "type": "treaty",
   "date": {
     "year_ce": -33,
-    "month": null,
+    "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "jingning",
     "era_year": 1,
     "ganzhi": null,
-    "display": "竟宁元年（公元前 33 年）"
+    "display": "竟宁元年正月（公元前 33 年）"
   },
   "end_date": null,
   "location_ids": [],

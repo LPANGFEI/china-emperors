@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "ming-shenzong", "participants": [] },
+  "parties": {
+    "primary_party": "ming-shenzong",
+    "participants": []
+  },
   "summary": "穆宗崩后，朱翊钧即皇帝位，以明年为万历元年。",
   "claims": [
     {

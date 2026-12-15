@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["ningjiang-jin"],
-  "parties": { "primary_party": "jin-taizu", "participants": [] },
+  "parties": {
+    "primary_party": "jin-taizu",
+    "participants": []
+  },
   "summary": "阿骨打集诸路兵于来流水，得二千五百人，进军宁江州，起兵反辽。",
   "claims": [
     {

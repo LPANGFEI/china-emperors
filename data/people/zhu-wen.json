@@ -12,7 +12,7 @@
   "temple_name": "太祖",
   "posthumous_name": {
     "full": "神武元圣孝皇帝",
-    "short": "神武"
+    "short": "圣孝"
   },
   "regnal_names": ["开平", "乾化"],
   "honorific": null,
@@ -167,7 +167,14 @@
       ]
     }
   ],
-  "events": ["zhu-wen-xiangtang", "zhu-wen-jiwei", "zhu-wen-luzhou", "zhu-wen-shiaidi", "zhu-wen-beishi"],
+  "events": [
+    "zhu-wen-xiangtang",
+    "zhu-wen-luzhou",
+    "zhu-wen-shiaidi",
+    "zhu-wen-beishi",
+    "aidi-shanwei",
+    "zhu-wen-zhuizun"
+  ],
   "relations": [
     {
       "type": "father",

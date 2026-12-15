@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["pingcheng-northern-wei"],
-  "parties": { "primary_party": "xiaowen-di", "participants": [] },
+  "parties": {
+    "primary_party": "xiaowen-di",
+    "participants": []
+  },
   "summary": "献文帝崩后，拓跋宏即皇帝位于太华前殿，改元延兴。",
   "claims": [
     {

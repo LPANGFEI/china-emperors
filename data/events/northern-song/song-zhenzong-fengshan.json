@@ -41,6 +41,14 @@
           "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7007",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷七·真宗本纪二",
+          "quote": "壬子，禅社首，如封祀仪。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7007",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
         }
       ]
     }
@@ -58,6 +66,14 @@
       "work": "宋史",
       "chapter": "卷七·真宗本纪二",
       "quote": "夏四月甲午，诏以十月有事于泰山，遣官告天地、宗庙、岳渎诸祠。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7007",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷七·真宗本纪二",
+      "quote": "壬子，禅社首，如封祀仪。",
       "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7007",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"

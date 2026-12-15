@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "taiping-zhenjun",
+    "era_year": 11,
     "ganzhi": null,
     "display": "太平真君十一年（公元 450 年）"
   },

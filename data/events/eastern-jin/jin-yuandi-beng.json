@@ -5,14 +5,15 @@
   "type": "other",
   "date": {
     "year_ce": 322,
-    "month": null,
+    "month": 11,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yongchang-eastern-jin",
+    "era_year": 1,
     "ganzhi": null,
-    "display": "永昌元年闰十一月（公元 322 年）"
+    "display": "永昌元年闰十一月（公元 322 年）",
+    "note": "闰月依 R4：month 记本数 11，闰十一月见 display；《通鉴》系闰十一月。"
   },
   "end_date": null,
   "location_ids": ["jiankang-eastern-jin"],
@@ -54,5 +55,8 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["《晋书》仅云「闰月」，《通鉴》系闰十一月。"]
+  "notes": [
+    "《晋书》仅云「闰月」，《通鉴》系闰十一月。",
+    "闰月依 R4：month 记本数 11，闰十一月见 display；《通鉴》系闰十一月。"
+  ]
 }

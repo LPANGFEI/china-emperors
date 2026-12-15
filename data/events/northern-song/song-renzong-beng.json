@@ -33,6 +33,14 @@
           "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7012",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷十二·仁宗本纪四",
+          "quote": "十月甲午，葬永昭陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7012",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
         }
       ]
     }
@@ -42,6 +50,14 @@
       "work": "宋史",
       "chapter": "卷十二·仁宗本纪四",
       "quote": "辛未，帝崩于福宁殿，遗制皇子即皇帝位，皇后为皇太后，丧服以日易月，山陵制度务从俭约。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7012",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷十二·仁宗本纪四",
+      "quote": "十月甲午，葬永昭陵。",
       "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7012",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"

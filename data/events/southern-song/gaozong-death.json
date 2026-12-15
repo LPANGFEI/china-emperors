@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["linan-song"],
-  "parties": { "primary_party": "song-gaozong", "participants": [] },
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
   "summary": "太上皇高宗崩于德寿殿，年八十一。",
   "claims": [
     {

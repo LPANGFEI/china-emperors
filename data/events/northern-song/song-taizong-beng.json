@@ -33,6 +33,14 @@
           "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7005",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷五·太宗本纪二",
+          "quote": "十月己酉，葬永熙陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
         }
       ]
     }
@@ -42,6 +50,14 @@
       "work": "宋史",
       "chapter": "卷五·太宗本纪二",
       "quote": "癸巳，追班于万岁殿，宣诏令皇太子柩前即位。是日崩，年五十九。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷五·太宗本纪二",
+      "quote": "十月己酉，葬永熙陵。",
       "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7005",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"

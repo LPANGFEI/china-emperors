@@ -4,7 +4,7 @@
   "title": "武王崩",
   "type": "other",
   "date": {
-    "year_ce": -1043,
+    "year_ce": -1044,
     "month": null,
     "day": null,
     "precision": "year",
@@ -12,12 +12,15 @@
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "克殷后二年（约公元前 1043 年）",
-    "note": "《史记》称“武王已克殷，后二年”问箕子，又云“后而崩”；崩年取约数。"
+    "display": "克殷后二年（约公元前 1044 年）",
+    "note": "《史记》称「武王已克殷，后二年」问箕子，又云「后而崩」；克商取约前 1046，后二年约前 1044。"
   },
   "end_date": null,
   "location_ids": ["haojing-zhou"],
-  "parties": { "primary_party": "zhou-wu-wang", "participants": [] },
+  "parties": {
+    "primary_party": "zhou-wu-wang",
+    "participants": []
+  },
   "summary": "武王病，周公欲以身代；后崩，太子诵代立，是为成王。",
   "claims": [
     {
@@ -51,5 +54,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["崩年约数按克殷后二年推算，仅作定位。"]
+  "notes": ["崩年约数按克殷后二年推算，仅作定位；另有约前 1043 说，不取。"]
 }

@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 674,
-    "month": null,
+    "month": 8,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "上元元年（公元 674 年）"
+    "display": "上元元年八月（公元 674 年）"
   },
   "end_date": null,
   "location_ids": ["luoyang-tang"],

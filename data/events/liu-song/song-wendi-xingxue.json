@@ -5,14 +5,14 @@
   "type": "reform",
   "date": {
     "year_ce": 446,
-    "month": null,
+    "month": 9,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yuanjia",
+    "era_year": 23,
     "ganzhi": null,
-    "display": "元嘉二十三年（公元 446 年）"
+    "display": "元嘉二十三年九月（公元 446 年）"
   },
   "end_date": null,
   "location_ids": ["jiankang-song"],
@@ -21,10 +21,10 @@
     "participants": []
   },
   "world_event": false,
-  "summary": "文帝幸国子学，策试诸生五十九人，答问多可采，教授之官并加颁赉。",
+  "summary": "元嘉二十三年九月己卯，车驾幸国子学，策试诸生，答问凡五十九人。",
   "claims": [
     {
-      "claim_text": "文帝幸国子学，策试诸生五十九人，答问多可采，教授之官并加颁赉。",
+      "claim_text": "元嘉二十三年九月己卯，车驾幸国子学，策试诸生，答问凡五十九人。",
       "disputed": false,
       "sources": [
         {
@@ -54,5 +54,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": ["冬十月戊子诏另有「诸生答问，多可采览。教授之官，并宜沾赉」语，见《宋书·卷五》，本页不并入九月条。"]
 }

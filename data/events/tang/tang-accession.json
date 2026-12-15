@@ -7,10 +7,10 @@
     "year_ce": 626,
     "month": 8,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "wude-tang",
+    "era_year": 9,
     "ganzhi": null,
     "display": "武德九年八月（公元 626 年）"
   },
@@ -33,6 +33,14 @@
           "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B72",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷一·高祖本纪",
+          "quote": "八月癸亥，诏传位于皇太子。尊帝为太上皇，徙居弘义宫，改名太安宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
         }
       ]
     }
@@ -45,6 +53,14 @@
       "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B72",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷一·高祖本纪",
+      "quote": "八月癸亥，诏传位于皇太子。尊帝为太上皇，徙居弘义宫，改名太安宫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "high",
@@ -53,5 +69,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"],
+  "world_event": true
 }

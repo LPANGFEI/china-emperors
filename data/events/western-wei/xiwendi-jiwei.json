@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "datong-western-wei",
+    "era_year": 1,
     "ganzhi": null,
     "display": "大统元年（公元 535 年）"
   },

@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": -157,
-    "month": null,
+    "month": 6,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "文帝后七年（公元前 157 年）"
+    "display": "文帝后七年六月（公元前 157 年）"
   },
   "end_date": null,
   "location_ids": ["changan-han"],

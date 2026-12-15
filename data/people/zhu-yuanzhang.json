@@ -12,7 +12,7 @@
   "temple_name": "太祖",
   "posthumous_name": {
     "full": "开天行道肇纪立极大圣至神仁文义武俊德成功高皇帝",
-    "short": "高皇帝"
+    "short": "功高"
   },
   "regnal_names": ["洪武"],
   "honorific": null,
@@ -72,12 +72,13 @@
       "year_ce": 1398,
       "month": 5,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": "hongwu",
       "era_year": 31,
       "ganzhi": null,
-      "display": "洪武三十一年闰五月（公元 1398 年）"
+      "display": "洪武三十一年闰五月（公元 1398 年）",
+      "note": "闰月依 R4，month 记本数 5，闰五月见 display。"
     },
     "place_id": "yingtian-ming",
     "sources": [
@@ -112,7 +113,7 @@
         {
           "work": "明史",
           "chapter": "卷一·太祖本纪一",
-          "quote": "太祖开天行道肇纪立极大圣至神仁文义武俊德成功高皇帝，讳元璋，字国瑞，姓朱氏。",
+          "quote": "太祖开天行道肇纪立极大圣至神仁文义武俊德成功高皇帝，讳元璋，字国瑞，姓朱氏。先世家沛，徙句容，再徙泗州。父世珍，始徙濠州之钟离。生四子，太祖其季也。",
           "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B71",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -167,7 +168,7 @@
         {
           "work": "明史",
           "chapter": "卷一·太祖本纪一",
-          "quote": "太祖开天行道肇纪立极大圣至神仁文义武俊德成功高皇帝，讳元璋，字国瑞，姓朱氏。",
+          "quote": "太祖开天行道肇纪立极大圣至神仁文义武俊德成功高皇帝，讳元璋，字国瑞，姓朱氏。先世家沛，徙句容，再徙泗州。父世珍，始徙濠州之钟离。生四子，太祖其季也。",
           "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B71",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -183,7 +184,7 @@
         {
           "work": "明史",
           "chapter": "卷二·太祖本纪二",
-          "quote": "洪武元年春正月乙亥，祀天地于南郊，即皇帝位。定有天下之号曰明，建元洪武。",
+          "quote": "洪武元年春正月乙亥，祀天地于南郊，即皇帝位。定有天下之号曰明，建元洪武。……立妃马氏为皇后，世子标为皇太子。",
           "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B72",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -227,5 +228,8 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["生年据年龄推算，非本纪明载。"]
+  "notes": [
+    "生年据年龄推算，非本纪明载。",
+    "引文据《明史·卷一·太祖本纪一》《卷二·太祖本纪二》调整，分别覆盖籍贯、父世珍与立朱标事。"
+  ]
 }

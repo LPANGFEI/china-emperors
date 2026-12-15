@@ -12,7 +12,7 @@
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "咸和八年（公元 334 年）"
+    "display": "咸和九年（公元 334 年）"
   },
   "end_date": null,
   "location_ids": ["chengdu-chenghan"],
@@ -54,5 +54,7 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": [
+    "《晋书·卷一百二十一·李雄载记》作「咸和八年」（约当 333 年），与同卷「年六十一」逆推生年及玉衡末 334 不合；本页从公元 334 年说，年号纪年书咸和九年。"
+  ]
 }

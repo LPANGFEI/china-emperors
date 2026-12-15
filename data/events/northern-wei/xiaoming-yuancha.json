@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "zhengguang-northern-wei",
+    "era_year": 1,
     "ganzhi": null,
     "display": "正光元年（公元 520 年）"
   },

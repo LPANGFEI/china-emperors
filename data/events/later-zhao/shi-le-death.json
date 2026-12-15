@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "jianping-houzhao",
+    "era_year": 4,
     "ganzhi": null,
     "display": "建平四年（公元 333 年）"
   },
@@ -24,8 +24,9 @@
   "summary": "石勒卒，时年六十，在位十五年；遗令薄葬，夜瘗山谷，备文物虚葬，号高平陵，庙号高祖。",
   "claims": [
     {
-      "claim_text": "石勒卒，时年六十，在位十五年；遗令薄葬，夜瘗山谷，备文物虚葬，号高平陵，庙号高祖。",
-      "disputed": false,
+      "claim_text": "《晋书·载记》：石勒以咸和七年死（当公元 332 年），时年六十，在位十五年。",
+      "disputed": true,
+      "note": "《晋书》原文作咸和七年。",
       "sources": [
         {
           "work": "晋书",
@@ -34,11 +35,18 @@
           "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
-        },
+        }
+      ]
+    },
+    {
+      "claim_text": "本页从通行系年：石勒卒于建平四年（公元 333 年）。",
+      "disputed": true,
+      "note": "《晋书》记其改元建平，建平四年当 333；与咸和七年（332）相差一年。",
+      "sources": [
         {
           "work": "晋书",
           "chapter": "卷一百五·载记第五·石勒下",
-          "quote": "夜瘗山谷，莫知其所，备文物虚葬，号高平陵。",
+          "quote": "以咸和七年死，时年六十，在位十五年。",
           "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -65,10 +73,10 @@
     }
   ],
   "confidence": "medium",
-  "confidence_reason": "《晋书·载记》为后世正史记载；纪年与通鉴互证",
-  "review_status": "pending",
+  "confidence_reason": "《晋书》作咸和七年（332），与建平四年（333）通行系年相差一年，两说并存",
+  "review_status": "disputed",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["《晋书》原文作「咸和七年死」；咸和七年为公元 332 年，与建平四年（333）相差一年，此处从通行系年。"]
+  "notes": ["《晋书》原文作「咸和七年死」；咸和七年为公元 332 年，与建平四年（333）相差一年，此处并列两说，不裁断。"]
 }

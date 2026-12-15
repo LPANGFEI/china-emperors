@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["jiantai-xin"],
-  "parties": { "primary_party": "wang-mang", "participants": [] },
+  "parties": {
+    "primary_party": "wang-mang",
+    "participants": []
+  },
   "summary": "王莽走避渐台，兵围台，商人杜吴杀莽，新朝亡。",
   "claims": [
     {

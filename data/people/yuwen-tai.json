@@ -219,11 +219,11 @@
   "events": [
     "yuwen-tai-taoyue",
     "yuwen-tai-fengying",
-    "yuwen-tai-shayuan",
     "yuwen-tai-heqiao",
-    "yuwen-tai-mangshan",
     "yuwen-tai-liuguan",
-    "yuwen-tai-death"
+    "yuwen-tai-death",
+    "gao-huan-shayuan",
+    "gao-huan-mangshan"
   ],
   "image_note": "无同时代画像传世；后世宇文泰像皆出想象，本站主图位留空。",
   "confidence": "medium",

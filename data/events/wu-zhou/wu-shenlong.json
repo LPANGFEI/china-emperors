@@ -1,14 +1,14 @@
 {
   "id": "wu-shenlong",
   "regime_id": "wu-zhou",
-  "title": "神龙政变，退位",
+  "title": "神龙政变，中宗复位",
   "type": "coup",
   "date": {
     "year_ce": 705,
     "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "shenlong",
     "era_year": 1,
     "ganzhi": null,
@@ -18,12 +18,12 @@
   "location_ids": ["luoyang-wu-zhou"],
   "parties": {
     "primary_party": "wu-zetian",
-    "participants": []
+    "participants": ["tang-zhongzong"]
   },
-  "summary": "张柬之等率羽林兵入禁中诛张易之、张昌宗，武则天传位于皇太子，徙居上阳宫。",
+  "summary": "神龙元年正月，张柬之、崔玄𬀩、敬晖、桓彦范、袁恕己等率羽林兵诛张易之、张昌宗，迎皇太子监国；武则天传位于皇太子，徙居上阳宫；丙午，中宗即位于通天宫。",
   "claims": [
     {
-      "claim_text": "张柬之等率羽林兵入禁中诛张易之、张昌宗，武则天传位于皇太子，徙居上阳宫。",
+      "claim_text": "神龙元年正月，张柬之、崔玄𬀩、敬晖、桓彦范、袁恕己等率羽林兵诛张易之、张昌宗，迎皇太子监国；武则天传位于皇太子，徙居上阳宫；丙午，中宗即位于通天宫。",
       "disputed": false,
       "sources": [
         {
@@ -31,6 +31,22 @@
           "chapter": "卷六·则天皇后本纪",
           "quote": "癸亥，麟台监张易之与弟司仆卿昌宗反，皇太子率左右羽林军桓彦范、敬晖等，以羽林兵入禁中诛之。……是日，上传皇帝位于皇太子，徙居上阳宫。",
           "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "神龙元年正月，凤阁侍郎张柬之、鸾台侍郎崔玄𬀩、左羽林将军敬晖、右羽林将军桓彦范、司刑少卿袁恕己等定策率羽林兵诛易之、昌宗，迎皇太子监国，总司庶政。大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "乙巳，则天传位于皇太子。丙午，即皇帝位于通天宫，大赦天下",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -45,13 +61,30 @@
       "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷七·中宗睿宗本纪",
+      "quote": "神龙元年正月，凤阁侍郎张柬之、鸾台侍郎崔玄𬀩、左羽林将军敬晖、右羽林将军桓彦范、司刑少卿袁恕己等定策率羽林兵诛易之、昌宗，迎皇太子监国，总司庶政。大赦天下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷七·中宗睿宗本纪",
+      "quote": "乙巳，则天传位于皇太子。丙午，即皇帝位于通天宫，大赦天下",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "high",
-  "confidence_reason": "正史本纪直接记载",
+  "confidence_reason": "两处正史纪/载记互见，合并为一条，双方互列参与方",
   "review_status": "pending",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+  "notes": ["原 tang/zhongzong-shenlong 与 wu-zhou/wu-shenlong 重复，合并为一条，参与方互列。"],
+  "world_event": true
 }

@@ -17,7 +17,10 @@
   },
   "end_date": null,
   "location_ids": ["haojing-zhou"],
-  "parties": { "primary_party": "zhou-wu-wang", "participants": [] },
+  "parties": {
+    "primary_party": "zhou-wu-wang",
+    "participants": []
+  },
   "summary": "武王封功臣谋士，师尚父首封于齐，周公旦于鲁，召公奭于燕，叔鲜、叔度于管、蔡。",
   "claims": [
     {

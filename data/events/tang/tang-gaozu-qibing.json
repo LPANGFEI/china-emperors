@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 617,
-    "month": null,
+    "month": 5,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "大业十三年（公元 617 年）"
+    "display": "大业十三年五月（公元 617 年）"
   },
   "end_date": null,
   "location_ids": ["jinyang-bei"],

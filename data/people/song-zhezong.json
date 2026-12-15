@@ -29,7 +29,7 @@
       "end": 1100,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["yuanfeng", "yuanyou", "shaosheng", "yuanfu"],
+      "era_ids": ["yuanyou", "shaosheng", "yuanfu"],
       "sources": [
         {
           "work": "宋史",

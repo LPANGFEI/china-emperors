@@ -5,14 +5,14 @@
   "type": "tour",
   "date": {
     "year_ce": 824,
-    "month": 4,
+    "month": 3,
     "day": null,
     "precision": "month",
     "month_unknown": false,
     "era_id": "changqing-tang",
     "era_year": 4,
     "ganzhi": null,
-    "display": "长庆四年（公元 824 年）"
+    "display": "长庆四年三月（公元 824 年）"
   },
   "end_date": null,
   "location_ids": ["changan-tang"],

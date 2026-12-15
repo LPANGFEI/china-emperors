@@ -4,7 +4,11 @@
   "name_en": "Tang of Shang",
   "sort_name": "商汤",
   "aliases": ["成汤", "天乙", "武汤"],
-  "names": { "family": "子", "given": "天乙", "style": null },
+  "names": {
+    "family": "子",
+    "given": "天乙",
+    "style": null
+  },
   "temple_name": null,
   "posthumous_name": null,
   "regnal_names": [],

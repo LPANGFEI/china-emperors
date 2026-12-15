@@ -12,7 +12,7 @@
   "temple_name": null,
   "posthumous_name": {
     "full": "则天大圣皇帝",
-    "short": "武则天"
+    "short": "大圣"
   },
   "regnal_names": ["天授", "神龙"],
   "honorific": "圣神皇帝",
@@ -52,8 +52,8 @@
       "era_id": null,
       "era_year": null,
       "ganzhi": null,
-      "display": "约公元 624 年（据入宫年十四、崩年八十三推算）",
-      "note": "正史未载生年，据两条年龄记载推算。"
+      "display": "约公元 624 年（据入宫年十四推算；崩年八十三逆推约 623）",
+      "note": "正史未载生年：按崩年八十三（705）逆推约 623；按入宫年十四、贞观十一年（637）逆推约 624。本页取 624。"
     },
     "place_id": null,
     "sources": [
@@ -80,8 +80,8 @@
       "year_ce": 705,
       "month": 11,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": "shenlong",
       "era_year": 1,
       "ganzhi": null,
@@ -151,12 +151,12 @@
     },
     {
       "label": "称帝",
-      "value": "天授元年革唐命，改国号为周，称圣神皇帝",
+      "value": "天授元年革唐命，改国号为周，加尊号圣神皇帝",
       "sources": [
         {
           "work": "旧唐书",
           "chapter": "卷六·则天皇后本纪",
-          "quote": "九月九日壬午，革唐命，改国号为周。改元为天授，大赦天下，赐酺七日。",
+          "quote": "九月九日壬午，革唐命，改国号为周。改元为天授，大赦天下，赐酺七日。乙酉，加尊号曰圣神皇帝，降皇帝为皇嗣。",
           "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -178,7 +178,7 @@
       ]
     }
   ],
-  "events": ["wu-entry", "wu-empress", "wu-two-saints", "wu-zhou", "wu-shenlong", "wu-death"],
+  "events": ["wu-entry", "wu-two-saints", "wu-zhou", "wu-shenlong", "wu-death", "tang-gaozong-liwu"],
   "relations": [
     {
       "type": "spouse",
@@ -204,9 +204,9 @@
       "sources": [
         {
           "work": "旧唐书",
-          "chapter": "卷六·则天皇后本纪",
-          "quote": "帝自显庆已后，多苦风疾，百司表奏，皆委天后详决。自此内辅国政数十年，威势与帝无异，当时称为“二圣”。",
-          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "中宗大和圣昭孝皇帝讳显，高宗第七子，母曰则天顺圣皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -251,5 +251,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["生年、入宫年份均为据年龄推算，已标注。"]
+  "notes": ["生年从入宫年十四逆推为约 624 年；崩年八十三逆推约 623 年，两说并存，已见 birth.date.note。"]
 }

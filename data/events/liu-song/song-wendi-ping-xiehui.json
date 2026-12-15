@@ -1,0 +1,73 @@
+{
+  "id": "song-wendi-ping-xiehui",
+  "regime_id": "liu-song",
+  "title": "平谢晦",
+  "type": "battle",
+  "date": {
+    "year_ce": 426,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yuanjia",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "元嘉三年二月（公元 426 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-wendi",
+    "participants": []
+  },
+  "summary": "元嘉三年二月，到彦之、檀道济大破谢晦于隐矶；己卯，擒晦于延头，送京师伏诛。",
+  "claims": [
+    {
+      "claim_text": "元嘉三年二月，到彦之、檀道济大破谢晦于隐矶；己卯，擒晦于延头，送京师伏诛。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋书",
+          "chapter": "卷五·文帝纪",
+          "quote": "戊辰，到彦之、檀道济大破谢晦于隐矶。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋书",
+          "chapter": "卷五·文帝纪",
+          "quote": "己卯，擒晦于延头，送京师伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋书",
+      "chapter": "卷五·文帝纪",
+      "quote": "戊辰，到彦之、檀道济大破谢晦于隐矶。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋书",
+      "chapter": "卷五·文帝纪",
+      "quote": "己卯，擒晦于延头，送京师伏诛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋书·文帝纪》直接记载；年月有明文",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["二月乙卯条后戊辰破隐矶、己卯擒晦，见《宋书·卷五》。"]
+}

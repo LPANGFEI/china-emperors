@@ -183,22 +183,6 @@
       ]
     },
     {
-      "type": "usurped",
-      "person_id": "zhu-wen",
-      "person_name": "后梁太祖",
-      "note": "乾化二年六月弑太祖而自立。",
-      "sources": [
-        {
-          "work": "旧五代史",
-          "chapter": "卷七·梁书·太祖纪七",
-          "quote": "辛巳，丁昭溥还，闻友文已死，乃发丧，宣遗制，友珪即皇帝位。",
-          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B77",
-          "source_type": "official_history",
-          "edition": "维基文库简体标点本"
-        }
-      ]
-    },
-    {
       "type": "father",
       "person_id": "zhu-wen",
       "person_name": "后梁太祖",

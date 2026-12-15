@@ -1,7 +1,7 @@
 {
   "id": "li-congke-fen",
   "regime_id": "later-tang",
-  "title": "元武楼自燔",
+  "title": "元武楼自燔，后唐亡",
   "type": "other",
   "date": {
     "year_ce": 936,
@@ -18,12 +18,12 @@
   "location_ids": ["luoyang-houtang"],
   "parties": {
     "primary_party": "li-congke",
-    "participants": []
+    "participants": ["shi-jingtang"]
   },
-  "summary": "辛巳辰时，末帝举族与皇太后曹氏自燔于元武楼；晋高祖入洛，得其烬骨于火中，来年三月诏葬于徽陵之封中，在位二年，年五十二。",
+  "summary": "清泰三年（天福元年）闰十一月辛巳，末帝举族与皇太后曹氏自燔于元武楼；石敬瑭车驾入洛，后唐亡，得其烬骨于火中，来年三月诏葬于徽陵之封中。",
   "claims": [
     {
-      "claim_text": "辛巳辰时，末帝举族与皇太后曹氏自燔于元武楼；晋高祖入洛，得其烬骨于火中，来年三月诏葬于徽陵之封中，在位二年，年五十二。",
+      "claim_text": "清泰三年（天福元年）闰十一月辛巳，末帝举族与皇太后曹氏自燔于元武楼；石敬瑭车驾入洛，后唐亡，得其烬骨于火中，来年三月诏葬于徽陵之封中。",
       "disputed": false,
       "sources": [
         {
@@ -39,6 +39,14 @@
           "chapter": "卷四十八·唐书·末帝纪三",
           "quote": "帝在位共二年，年五十二。",
           "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B748",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷七十六·晋书·高祖纪二",
+          "quote": "辛巳，唐末帝聚其族，与亲将宋审虔等登元武楼，纵火自焚而死。至晚，车驾入洛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B776",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -61,13 +69,25 @@
       "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B748",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷七十六·晋书·高祖纪二",
+      "quote": "辛巳，唐末帝聚其族，与亲将宋审虔等登元武楼，纵火自焚而死。至晚，车驾入洛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B776",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "high",
-  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "confidence_reason": "《旧五代史》末帝纪、晋高祖纪两处互见，合并为一条",
   "review_status": "pending",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": [
+    "原 later-tang/li-congke-fen 与 later-jin/shi-jingtang-mietang 为同日同事两侧记载，合并为一条，参与方互列。",
+    "闰月依 R4：display 标闰十一月，month 记本数 11；《旧五代史·卷七十六》作「闰十一月甲子」。"
+  ],
+  "world_event": true
 }

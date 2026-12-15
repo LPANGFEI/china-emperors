@@ -5,15 +5,15 @@
   "type": "other",
   "date": {
     "year_ce": 534,
-    "month": null,
+    "month": 12,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yongxi-northern-wei",
+    "era_year": 3,
     "ganzhi": null,
     "display": "永熙三年闰十二月（公元 534 年）",
-    "note": "闰十二月，公历已入 535 年初。"
+    "note": "闰十二月，公历已入 535 年初；依 R4 month 记本数 12。"
   },
   "end_date": null,
   "location_ids": ["changan-beizhou"],
@@ -71,5 +71,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["《北史》云殡草堂佛寺，十馀年后葬云陵，非本年事。"]
+  "notes": ["《北史》云殡草堂佛寺，十馀年后葬云陵，非本年事。", "闰十二月，公历已入 535 年初；依 R4 month 记本数 12。"]
 }

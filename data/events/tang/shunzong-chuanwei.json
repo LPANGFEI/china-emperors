@@ -1,7 +1,7 @@
 {
   "id": "shunzong-chuanwei",
   "regime_id": "tang",
-  "title": "内禅宪宗",
+  "title": "顺宗内禅，宪宗即位",
   "type": "other",
   "date": {
     "year_ce": 805,
@@ -18,12 +18,12 @@
   "location_ids": ["changan-tang"],
   "parties": {
     "primary_party": "tang-shunzong",
-    "participants": []
+    "participants": ["tang-xianzong"]
   },
-  "summary": "永贞元年八月，顺宗自称太上皇，传位于皇太子李纯；宪宗即位于宣政殿。",
+  "summary": "永贞元年八月，顺宗自称太上皇，传位于皇太子李纯；宪宗受内禅，即皇帝位于宣政殿。",
   "claims": [
     {
-      "claim_text": "永贞元年八月，顺宗自称太上皇，传位于皇太子李纯；宪宗即位于宣政殿。",
+      "claim_text": "永贞元年八月，顺宗自称太上皇，传位于皇太子李纯；宪宗受内禅，即皇帝位于宣政殿。",
       "disputed": false,
       "sources": [
         {
@@ -48,11 +48,11 @@
     }
   ],
   "confidence": "high",
-  "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
+  "confidence_reason": "两处正史纪/载记互见，合并为一条，双方互列参与方",
   "review_status": "pending",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": [],
+  "notes": ["原 tang/shunzong-chuanwei 与 tang/xianzong-jiwei 引同一句，合并为一条，参与方互列。"],
   "world_event": true
 }

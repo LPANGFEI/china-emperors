@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "yanchang-northern-wei",
+    "era_year": 4,
     "ganzhi": null,
     "display": "延昌四年（公元 515 年）"
   },

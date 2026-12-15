@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["luoyang-jin"],
-  "parties": { "primary_party": "jin-wudi", "participants": [] },
+  "parties": {
+    "primary_party": "jin-wudi",
+    "participants": []
+  },
   "summary": "武帝崩于含章殿，年五十五，葬峻阳陵。",
   "claims": [
     {

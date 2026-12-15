@@ -5,14 +5,15 @@
   "type": "other",
   "date": {
     "year_ce": 72,
-    "month": null,
+    "month": 12,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yongping",
+    "era_year": 15,
     "ganzhi": null,
-    "display": "永平十五年（公元 72 年）"
+    "display": "永平十五年十二月（公元 72 年）",
+    "note": "永平十五年十二月跨公历 73 年初，依 R4 month 记 12；year_ce 仍从年号换算记 72。"
   },
   "end_date": null,
   "location_ids": [],

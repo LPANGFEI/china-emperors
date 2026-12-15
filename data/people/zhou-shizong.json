@@ -12,9 +12,9 @@
   "temple_name": "世宗",
   "posthumous_name": {
     "full": "睿武孝文皇帝",
-    "short": "周世宗"
+    "short": "孝文"
   },
-  "regnal_names": [],
+  "regnal_names": ["显德"],
   "honorific": null,
   "tomb_name": "庆陵",
   "taboo": [],
@@ -46,12 +46,12 @@
     "date": {
       "year_ce": 921,
       "month": 9,
-      "day": null,
-      "precision": "month",
+      "day": 24,
+      "precision": "day",
       "month_unknown": false,
       "era_id": null,
       "era_year": null,
-      "ganzhi": null,
+      "ganzhi": "丙午",
       "display": "天祐十八年九月二十四日丙午（公元 921 年）"
     },
     "place_id": "xingzhou-houzhou",

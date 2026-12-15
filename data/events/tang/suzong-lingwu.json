@@ -18,7 +18,7 @@
   "location_ids": ["lingwu-tang"],
   "parties": {
     "primary_party": "tang-suzong",
-    "participants": []
+    "participants": ["tang-xuanzong"]
   },
   "summary": "安禄山乱起、玄宗幸蜀后，李亨至灵武，为裴冕、杜鸿渐等所劝进，即皇帝位，遥尊玄宗为太上皇，改元至德。",
   "claims": [
@@ -69,5 +69,8 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["《旧唐书》系即位于是月甲子，即七月；制书改元至德。"]
+  "notes": [
+    "《旧唐书》系即位于是月甲子，即七月；制书改元至德。",
+    "玄宗于七月丁酉遥称上皇、己亥临轩册肃宗，另见 tang/xuanzong-xingshu；两事件互列参与方。"
+  ]
 }

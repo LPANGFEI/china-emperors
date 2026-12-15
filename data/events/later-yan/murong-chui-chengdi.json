@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "jianxing-houyan",
+    "era_year": 1,
     "ganzhi": null,
     "display": "建兴元年（公元 386 年）"
   },

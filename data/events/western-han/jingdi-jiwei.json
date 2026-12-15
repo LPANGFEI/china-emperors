@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": -157,
-    "month": null,
+    "month": 6,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "文帝后七年（公元前 157 年）"
+    "display": "文帝后七年六月（公元前 157 年）"
   },
   "end_date": null,
   "location_ids": [],
@@ -27,10 +27,10 @@
       "disputed": false,
       "sources": [
         {
-          "work": "史记",
-          "chapter": "卷十一·孝景本纪",
-          "quote": "孝景皇帝者，孝文之中子也。",
-          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7011",
+          "work": "汉书",
+          "chapter": "卷五·景帝纪",
+          "quote": "后七年六月，文帝崩。丁未，太子即皇帝位，尊皇太后薄氏曰太皇太后，皇后曰皇太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7005",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -39,10 +39,10 @@
   ],
   "sources": [
     {
-      "work": "史记",
-      "chapter": "卷十一·孝景本纪",
-      "quote": "孝景皇帝者，孝文之中子也。",
-      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7011",
+      "work": "汉书",
+      "chapter": "卷五·景帝纪",
+      "quote": "后七年六月，文帝崩。丁未，太子即皇帝位，尊皇太后薄氏曰太皇太后，皇后曰皇太后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7005",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
     }

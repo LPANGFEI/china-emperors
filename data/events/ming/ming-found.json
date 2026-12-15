@@ -5,10 +5,10 @@
   "type": "other",
   "date": {
     "year_ce": 1368,
-    "month": null,
+    "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "hongwu",
     "era_year": 1,
     "ganzhi": null,

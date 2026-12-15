@@ -12,7 +12,7 @@
   "temple_name": "太祖",
   "posthumous_name": {
     "full": "武皇帝",
-    "short": "魏武帝"
+    "short": "武"
   },
   "regnal_names": [],
   "honorific": null,
@@ -192,16 +192,7 @@
       ]
     }
   ],
-  "events": [
-    "cao-juxiaolian",
-    "cao-qibing",
-    "cao-ying-tianzi",
-    "cao-guandu",
-    "cao-wei-wang",
-    "cao-death",
-    "bei-chibi",
-    "xiandi-xudu"
-  ],
+  "events": ["cao-juxiaolian", "cao-qibing", "cao-guandu", "cao-wei-wang", "cao-death", "bei-chibi", "xiandi-xudu"],
   "relations": [
     {
       "type": "father",

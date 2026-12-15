@@ -72,8 +72,8 @@
       "year_ce": 976,
       "month": 10,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": "kaibao",
       "era_year": 9,
       "ganzhi": null,
@@ -166,12 +166,12 @@
   ],
   "events": [
     "song-taizu-dianjian",
-    "song-chenqiao",
-    "song-accession",
     "song-jinghu",
     "song-shu",
     "song-jiangnan",
-    "song-death"
+    "song-death",
+    "chai-zongxun-chenqiao",
+    "chai-zongxun-chanwei"
   ],
   "relations": [
     {

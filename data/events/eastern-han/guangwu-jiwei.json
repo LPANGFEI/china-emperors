@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["hao-eastern-han"],
-  "parties": { "primary_party": "guangwu-di", "participants": [] },
+  "parties": {
+    "primary_party": "guangwu-di",
+    "participants": []
+  },
   "summary": "光武即皇帝位于鄗，建元建武，改鄗为高邑。",
   "claims": [
     {

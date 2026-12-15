@@ -1,7 +1,7 @@
 {
   "id": "wu-zhou",
   "regime_id": "wu-zhou",
-  "title": "革唐命，改国号为周",
+  "title": "革唐命，改国号为周，降睿宗为皇嗣",
   "type": "other",
   "date": {
     "year_ce": 690,
@@ -18,12 +18,12 @@
   "location_ids": ["luoyang-wu-zhou"],
   "parties": {
     "primary_party": "wu-zetian",
-    "participants": []
+    "participants": ["tang-ruizong"]
   },
-  "summary": "武则天革唐命，改国号为周，改元天授，加尊号圣神皇帝。",
+  "summary": "天授元年九月九日壬午，武则天革唐命，改国号为周，改元天授，大赦天下，加尊号圣神皇帝；乙酉，降睿宗为皇嗣，令依旧名轮，徙居东宫。",
   "claims": [
     {
-      "claim_text": "武则天革唐命，改国号为周，改元天授，加尊号圣神皇帝。",
+      "claim_text": "天授元年九月九日壬午，武则天革唐命，改国号为周，改元天授，大赦天下，加尊号圣神皇帝；乙酉，降睿宗为皇嗣，令依旧名轮，徙居东宫。",
       "disputed": false,
       "sources": [
         {
@@ -31,6 +31,14 @@
           "chapter": "卷六·则天皇后本纪",
           "quote": "九月九日壬午，革唐命，改国号为周。改元为天授，大赦天下，赐酺七日。",
           "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷七·中宗睿宗本纪",
+          "quote": "及革命，改国号为周，降帝为皇嗣，令依旧名轮，徙居东宫，其具仪一比皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -45,6 +53,14 @@
       "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷七·中宗睿宗本纪",
+      "quote": "及革命，改国号为周，降帝为皇嗣，令依旧名轮，徙居东宫，其具仪一比皇太子。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "high",
@@ -53,5 +69,9 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+  "notes": [
+    "原 wu-zhou/wu-zhou 与 tang/ruizong-jiangwei 重复，合并为一条，参与方互列。",
+    "加尊号圣神皇帝在乙酉，与降皇嗣同日（《旧唐书·卷六》）。"
+  ],
+  "world_event": true
 }

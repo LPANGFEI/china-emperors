@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["luoyang-wei"],
-  "parties": { "primary_party": "cao-cao", "participants": [] },
+  "parties": {
+    "primary_party": "cao-cao",
+    "participants": []
+  },
   "summary": "曹操崩于洛阳，年六十六；遗令薄葬，谥曰武王，葬高陵。",
   "claims": [
     {

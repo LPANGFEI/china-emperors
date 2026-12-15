@@ -8,7 +8,7 @@
     "month": 3,
     "day": null,
     "precision": "month",
-    "month_unknown": true,
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,

@@ -12,9 +12,9 @@
   "temple_name": "高祖",
   "posthumous_name": {
     "full": "孝文皇帝",
-    "short": "北魏孝文帝"
+    "short": "孝文"
   },
-  "regnal_names": [],
+  "regnal_names": ["延兴", "承明", "太和"],
   "honorific": null,
   "tomb_name": "长陵",
   "taboo": [],

@@ -4,10 +4,17 @@
   "name_en": "Kublai Khan",
   "sort_name": "元世祖",
   "aliases": ["忽必烈", "薛禅汗", "元世祖"],
-  "names": { "family": "孛儿只斤", "given": "忽必烈", "style": null },
+  "names": {
+    "family": "孛儿只斤",
+    "given": "忽必烈",
+    "style": null
+  },
   "temple_name": "世祖",
-  "posthumous_name": { "full": "圣德神功文武皇帝", "short": "元世祖" },
-  "regnal_names": [],
+  "posthumous_name": {
+    "full": "圣德神功文武皇帝",
+    "short": "文武"
+  },
+  "regnal_names": ["中统", "至元"],
   "honorific": null,
   "tomb_name": null,
   "taboo": [],

@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["dongjing-houzhou"],
-  "parties": { "primary_party": "zhou-shizong", "participants": [] },
+  "parties": {
+    "primary_party": "zhou-shizong",
+    "participants": []
+  },
   "summary": "太祖郭威崩，遗制晋王柴荣于柩前即位。",
   "claims": [
     {

@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "longhua-beiqi",
+    "era_year": 1,
     "ganzhi": null,
     "display": "隆化元年（公元 576 年）"
   },

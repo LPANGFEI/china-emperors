@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["changan-tang"],
-  "parties": { "primary_party": "tang-xuanzong", "participants": [] },
+  "parties": {
+    "primary_party": "tang-xuanzong",
+    "participants": []
+  },
   "summary": "临淄王李隆基与太平公主等诛韦后及其党羽，拥立睿宗。",
   "claims": [
     {

@@ -5,14 +5,14 @@
   "type": "coup",
   "date": {
     "year_ce": 707,
-    "month": null,
+    "month": 7,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jinglong-tang",
+    "era_year": 1,
     "ganzhi": null,
-    "display": "景龙元年（公元 707 年）"
+    "display": "景龙元年七月（公元 707 年）"
   },
   "end_date": null,
   "location_ids": ["changan-tang"],

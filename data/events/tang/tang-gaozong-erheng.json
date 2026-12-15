@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 675,
-    "month": null,
+    "month": 3,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "上元二年（公元 675 年）"
+    "display": "上元二年三月（公元 675 年）"
   },
   "end_date": null,
   "location_ids": ["luoyang-tang"],

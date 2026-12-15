@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["ge-shang"],
-  "parties": { "primary_party": "shang-tang", "participants": [] },
+  "parties": {
+    "primary_party": "shang-tang",
+    "participants": []
+  },
   "summary": "葛伯不祀，汤始伐之，作《汤征》。",
   "claims": [
     {

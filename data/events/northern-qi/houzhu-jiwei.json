@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "tiantong-beiqi",
+    "era_year": 1,
     "ganzhi": null,
     "display": "天统元年（公元 565 年）"
   },

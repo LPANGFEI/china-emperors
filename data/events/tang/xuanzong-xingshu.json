@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["maweiyi-tang", "changan-tang"],
-  "parties": { "primary_party": "tang-xuanzong", "participants": [] },
+  "parties": {
+    "primary_party": "tang-xuanzong",
+    "participants": ["tang-suzong"]
+  },
   "summary": "潼关失守，玄宗谋幸蜀，经马嵬驿；肃宗即位灵武，玄宗称太上皇，临轩册命。",
   "claims": [
     {
@@ -26,7 +29,7 @@
         {
           "work": "旧唐书",
           "chapter": "卷九·玄宗纪下",
-          "quote": "甲午，将谋幸蜀，乃下诏亲征，仗下，从士庶恐骇，奔走于路。乙未，凌晨自延秋门出，微雨沾湿，扈从惟宰相杨国忠、韦见素、",
+          "quote": "甲午，将谋幸蜀，乃下诏亲征，仗下，从士庶恐骇，奔走于路。乙未，凌晨自延秋门出，微雨沾湿，扈从惟宰相杨国忠、韦见素、内侍高力士及太子，亲王，妃主、皇孙已下多从之不及。",
           "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -54,7 +57,7 @@
     {
       "work": "旧唐书",
       "chapter": "卷九·玄宗纪下",
-      "quote": "甲午，将谋幸蜀，乃下诏亲征，仗下，从士庶恐骇，奔走于路。乙未，凌晨自延秋门出，微雨沾湿，扈从惟宰相杨国忠、韦见素、",
+      "quote": "甲午，将谋幸蜀，乃下诏亲征，仗下，从士庶恐骇，奔走于路。乙未，凌晨自延秋门出，微雨沾湿，扈从惟宰相杨国忠、韦见素、内侍高力士及太子，亲王，妃主、皇孙已下多从之不及。",
       "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B79",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
@@ -82,5 +85,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["第一条引文截取至“韦见素、”为止。"]
+  "notes": ["幸蜀、马嵬在六月；七月丁酉遥称上皇，己亥临轩册肃宗。本条以七月册命系月，前二引为六月背景。"]
 }

@@ -8,7 +8,7 @@
   "temple_name": "高祖",
   "posthumous_name": {
     "full": "神尧大圣大光孝皇帝",
-    "short": "神尧"
+    "short": "光孝"
   },
   "regnal_names": ["武德"],
   "honorific": null,
@@ -216,10 +216,9 @@
     "tang-gaozu-xifeng",
     "tang-gaozu-qibing",
     "tang-gaozu-rucheng",
-    "tang-gaozu-shouchan",
     "tang-gaozu-pingqunxiong",
-    "tang-gaozu-xuanwumen",
-    "tang-gaozu-beng"
+    "tang-gaozu-beng",
+    "gongdi-shanwei"
   ],
   "image_note": "无同时代画像传世；后世李渊像皆出想象，本站主图位留空。",
   "confidence": "medium",

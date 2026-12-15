@@ -12,7 +12,7 @@
   "temple_name": "圣祖",
   "posthumous_name": {
     "full": "合天弘运文武睿哲恭俭宽裕孝敬诚信功德大成仁皇帝",
-    "short": "仁皇帝"
+    "short": "成仁"
   },
   "regnal_names": ["康熙"],
   "honorific": null,
@@ -74,8 +74,8 @@
       "year_ce": 1722,
       "month": 11,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": "kangxi",
       "era_year": 61,
       "ganzhi": null,
@@ -116,7 +116,7 @@
         {
           "work": "清史稿",
           "chapter": "卷六·圣祖本纪一",
-          "quote": "圣祖合天弘运文武睿哲恭俭宽裕孝敬诚信功德大成仁皇帝，讳玄烨，世祖第三子也。……顺治十一年三月戊申诞上于景仁宫。",
+          "quote": "圣祖合天弘运文武睿哲恭俭宽裕孝敬诚信功德大成仁皇帝，讳玄烨，世祖第三子也。母孝康章皇后佟佳氏，顺治十一年三月戊申诞上于景仁宫。",
           "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
           "source_type": "official_history",
           "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
@@ -187,15 +187,14 @@
       "type": "child",
       "person_id": null,
       "person_name": "雍正帝",
-      "note": "康熙崩前命皇四子胤禛恭代祀天。",
+      "note": "康熙六十一年十一月，圣祖不豫，命皇四子胤禛代祀圜丘。",
       "sources": [
         {
           "work": "清史稿",
-          "chapter": "卷八·圣祖本纪三",
-          "quote": "十一月戊子，上不豫，还驻畅春园。……甲午，上大渐，日加戌，上崩，年六十九。……九月丁丑，葬景陵。",
-          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B78",
+          "chapter": "卷九·世宗本纪",
+          "quote": "六十一年十一月，圣祖在畅春园不豫，命代祀圜丘。甲午，圣祖大渐，召于斋宫，宣诏嗣位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
           "source_type": "official_history",
-          "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
           "edition": "维基文库简体标点本"
         }
       ]

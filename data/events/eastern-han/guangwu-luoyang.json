@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["luoyang-eastern-han"],
-  "parties": { "primary_party": "guangwu-di", "participants": [] },
+  "parties": {
+    "primary_party": "guangwu-di",
+    "participants": []
+  },
   "summary": "光武车驾入洛阳，幸南宫却非殿，定都洛阳。",
   "claims": [
     {

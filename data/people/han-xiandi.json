@@ -12,7 +12,7 @@
   "temple_name": null,
   "posthumous_name": {
     "full": "孝献皇帝",
-    "short": "献"
+    "short": "孝献"
   },
   "regnal_names": ["初平", "兴平", "建安", "延康"],
   "honorific": null,
@@ -70,29 +70,21 @@
   "death": {
     "date": {
       "year_ce": 234,
-      "month": null,
+      "month": 3,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": null,
       "era_year": null,
       "ganzhi": null,
-      "display": "魏青龙二年（公元 234 年）"
+      "display": "魏青龙二年三月（公元 234 年）"
     },
     "place_id": null,
     "sources": [
       {
         "work": "后汉书",
         "chapter": "卷九·孝献帝纪",
-        "quote": "八月壬申，以汉天子礼仪葬于禅陵",
-        "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
-        "source_type": "official_history",
-        "edition": "维基文库简体标点本"
-      },
-      {
-        "work": "后汉书",
-        "chapter": "卷九·孝献帝纪",
-        "quote": "置园邑令丞。",
+        "quote": "魏青龙二年三月庚寅，山阳公薨。自逊位至薨，十有四年，年五十四，谥孝献皇帝。",
         "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
         "source_type": "official_history",
         "edition": "维基文库简体标点本"
@@ -151,7 +143,24 @@
     }
   ],
   "events": ["xiandi-jiwei", "xiandi-dongdou", "xiandi-xudu", "xiandi-yidaizhao", "pi-shouchan", "xiandi-burials"],
-  "relations": [],
+  "relations": [
+    {
+      "type": "abdicated_to",
+      "person_id": "cao-pi",
+      "person_name": "曹丕（魏文帝）",
+      "note": "建安二十五年（延康元年）十月乙卯逊位于魏王曹丕，降封山阳公（《后汉书·卷九》）。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷九·孝献帝纪",
+          "quote": "冬十月乙卯，皇帝逊位，魏王丕称天子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
   "images": [],
   "image_status": "no_reliable_portrait",
   "image_note": "无同时代画像传世；后世所绘汉献帝像皆出想象，本站主图位留空。",
@@ -162,6 +171,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["即位年岁《后汉书》未载，生年取通行换算。", "逊位后为山阳公，魏青龙二年崩。"],
+  "notes": ["即位年九岁、薨年五十四，生年由此推为 181 年。", "逊位后为山阳公，魏青龙二年崩。"],
   "confidence_reason": "《后汉书·孝献帝纪》为后世正史记载；纪年确切"
 }

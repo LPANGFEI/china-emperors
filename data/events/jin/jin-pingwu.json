@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["jianye-jin"],
-  "parties": { "primary_party": "jin-wudi", "participants": [] },
+  "parties": {
+    "primary_party": "jin-wudi",
+    "participants": []
+  },
   "summary": "王濬舟师至建邺石头，孙皓面缚舆榇出降，吴平；收图籍，克州四、郡四十三。",
   "claims": [
     {

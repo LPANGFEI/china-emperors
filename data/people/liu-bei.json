@@ -9,7 +9,7 @@
     "given": "备",
     "style": "玄德"
   },
-  "temple_name": "烈祖",
+  "temple_name": null,
   "posthumous_name": {
     "full": "昭烈皇帝",
     "short": "昭烈"
@@ -70,10 +70,10 @@
   "death": {
     "date": {
       "year_ce": 223,
-      "month": null,
+      "month": 4,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": null,
       "era_year": null,
       "ganzhi": null,
@@ -146,6 +146,9 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["生年由崩时年岁逆推。"],
+  "notes": [
+    "生年由崩时年岁逆推。",
+    "《三国志》先主传、后主传不载庙号；《晋书·载记》有「烈祖」之称，未据以立庙号，故 temple_name 留空。"
+  ],
   "confidence_reason": "《三国志·蜀书·先主传》为后世正史记载；纪年确切"
 }

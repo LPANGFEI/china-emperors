@@ -17,7 +17,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "shang-tang", "participants": [] },
+  "parties": {
+    "primary_party": "shang-tang",
+    "participants": []
+  },
   "summary": "汤胜夏后改正朔、易服色，尚白色，朝会以昼。",
   "claims": [
     {

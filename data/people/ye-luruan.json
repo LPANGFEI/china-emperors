@@ -12,7 +12,7 @@
   "temple_name": "世宗",
   "posthumous_name": {
     "full": "孝和庄宪皇帝",
-    "short": "孝和"
+    "short": "庄宪"
   },
   "regnal_names": ["天禄"],
   "honorific": "天授皇帝",
@@ -178,22 +178,6 @@
           "work": "辽史",
           "chapter": "卷五·本纪第五·世宗",
           "quote": "世宗孝和庄宪皇帝，讳阮，小字兀欲。让国皇帝长子，母柔贞皇后萧氏。",
-          "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B75",
-          "source_type": "official_history",
-          "edition": "维基文库简体标点本"
-        }
-      ]
-    },
-    {
-      "type": "succeeded",
-      "person_id": "yelu-deguang",
-      "person_name": "辽太宗",
-      "note": "太宗崩于栾城，梓宫次镇阳，世宗即皇帝位于柩前。",
-      "sources": [
-        {
-          "work": "辽史",
-          "chapter": "卷五·本纪第五·世宗",
-          "quote": "戊寅，梓宫次镇阳，即皇帝位于柩前。",
           "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B75",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"

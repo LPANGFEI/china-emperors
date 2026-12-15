@@ -1,18 +1,18 @@
 {
   "id": "xiandi-xudu",
   "regime_id": "eastern-han",
-  "title": "迁都许",
+  "title": "迁都许，曹操迎献帝",
   "type": "other",
   "date": {
     "year_ce": 196,
-    "month": null,
+    "month": 8,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "jianan",
     "era_year": 1,
     "ganzhi": null,
-    "display": "建安元年（公元 196 年）"
+    "display": "建安元年八月（公元 196 年）"
   },
   "end_date": null,
   "location_ids": ["xu-wei"],
@@ -20,10 +20,10 @@
     "primary_party": "han-xiandi",
     "participants": ["cao-cao"]
   },
-  "summary": "建安元年，车驾迁都许；献帝幸曹操营。",
+  "summary": "建安元年八月庚申，车驾迁都许；献帝幸曹操营；洛阳残破，董昭等劝曹操都许，车驾出轘辕而东，曹操为大将军，封武平侯。",
   "claims": [
     {
-      "claim_text": "建安元年，车驾迁都许；献帝幸曹操营。",
+      "claim_text": "建安元年八月庚申，车驾迁都许；献帝幸曹操营；洛阳残破，董昭等劝曹操都许，车驾出轘辕而东，曹操为大将军，封武平侯。",
       "disputed": false,
       "sources": [
         {
@@ -39,6 +39,14 @@
           "chapter": "卷九·孝献帝纪",
           "quote": "己巳，幸曹操营。",
           "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "三国志",
+          "chapter": "卷一·魏书·武帝纪",
+          "quote": "洛阳残破，董昭等劝太祖都许。九月，车驾出轘辕而东，以太祖为大将军，封武平侯。",
+          "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -61,14 +69,25 @@
       "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "三国志",
+      "chapter": "卷一·魏书·武帝纪",
+      "quote": "洛阳残破，董昭等劝太祖都许。九月，车驾出轘辕而东，以太祖为大将军，封武平侯。",
+      "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "medium",
-  "confidence_reason": "正史本纪记载；年代按通行换算",
+  "confidence_reason": "两处正史纪/载记互见，合并为一条，双方互列参与方",
   "review_status": "pending",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": [],
+  "notes": [
+    "原 eastern-han/xiandi-xudu 与 wei/cao-ying-tianzi 重复，合并为一条，参与方互列。",
+    "《后汉书·卷九》系庚申迁都许于八月条下。"
+  ],
   "world_event": true
 }

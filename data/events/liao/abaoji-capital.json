@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["linhuang-liao"],
-  "parties": { "primary_party": "yeli-abaoji", "participants": [] },
+  "parties": {
+    "primary_party": "yeli-abaoji",
+    "participants": []
+  },
   "summary": "太祖命筑皇都，以礼部尚书康默记为版筑使。",
   "claims": [
     {

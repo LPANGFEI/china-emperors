@@ -1,7 +1,7 @@
 {
   "id": "aidi-shanwei",
   "regime_id": "tang",
-  "title": "禅位于朱全忠",
+  "title": "禅位于朱全忠，梁受唐禅",
   "type": "other",
   "date": {
     "year_ce": 907,
@@ -18,12 +18,12 @@
   "location_ids": ["luoyang-tang"],
   "parties": {
     "primary_party": "tang-aidi",
-    "participants": []
+    "participants": ["zhu-wen"]
   },
-  "summary": "天祐四年四月，哀帝遣张文蔚等奉皇帝宝绶，禅位于朱全忠，唐亡。",
+  "summary": "天祐四年（开平元年）四月，哀帝遣张文蔚等奉皇帝宝绶，禅位于朱全忠，唐亡；朱温即皇帝位，改唐天祐四年为开平元年，国号大梁。",
   "claims": [
     {
-      "claim_text": "天祐四年四月，哀帝遣张文蔚等奉皇帝宝绶，禅位于朱全忠，唐亡。",
+      "claim_text": "天祐四年（开平元年）四月，哀帝遣张文蔚等奉皇帝宝绶，禅位于朱全忠，唐亡；朱温即皇帝位，改唐天祐四年为开平元年，国号大梁。",
       "disputed": false,
       "sources": [
         {
@@ -31,6 +31,22 @@
           "chapter": "卷二十下·哀帝本纪",
           "quote": "奉皇帝宝绶，敬逊于位。",
           "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷三·梁书·太祖纪三",
+          "quote": "戊辰，即位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B73",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧五代史",
+          "chapter": "卷三·梁书·太祖纪三",
+          "quote": "可改唐天祐四年为开平元年，国号大梁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B73",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -45,14 +61,30 @@
       "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8B",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷三·梁书·太祖纪三",
+      "quote": "戊辰，即位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷三·梁书·太祖纪三",
+      "quote": "可改唐天祐四年为开平元年，国号大梁。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "high",
-  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "confidence_reason": "两处正史纪/载记互见，合并为一条，双方互列参与方",
   "review_status": "pending",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": [],
+  "notes": ["原 tang/aidi-shanwei 与 later-liang/zhu-wen-jiwei 重复，合并为一条，参与方互列。"],
   "world_event": true
 }

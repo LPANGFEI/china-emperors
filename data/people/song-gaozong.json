@@ -12,10 +12,10 @@
   "temple_name": "高宗",
   "posthumous_name": {
     "full": "受命中兴全功至德圣神武文昭仁宪孝皇帝",
-    "short": "宋高宗"
+    "short": "宪孝"
   },
-  "regnal_names": [],
-  "honorific": null,
+  "regnal_names": ["建炎", "绍兴"],
+  "honorific": "光尧寿圣宪天体道性仁诚德经武纬文绍业兴统明谟盛烈太上皇帝",
   "tomb_name": "永思陵",
   "taboo": [],
   "title_type": "emperor",
@@ -154,6 +154,20 @@
           "work": "宋史",
           "chapter": "卷三十二·高宗纪九",
           "quote": "丙子，诏皇太子即皇帝位。帝称太上皇帝，退处德寿宫，皇后称太上皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "尊号",
+      "value": "淳熙十六年孝宗即位后，累上尊号为光尧寿圣宪天体道性仁诚德经武纬文绍业兴统明谟盛烈太上皇帝。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十二·高宗纪九",
+          "quote": "孝宗即位，累上尊号曰光尧寿圣宪天体道性仁诚德经武纬文绍业兴统明谟盛烈太上皇帝。",
           "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"

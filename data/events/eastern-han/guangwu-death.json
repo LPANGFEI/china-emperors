@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["luoyang-eastern-han"],
-  "parties": { "primary_party": "guangwu-di", "participants": [] },
+  "parties": {
+    "primary_party": "guangwu-di",
+    "participants": []
+  },
   "summary": "光武崩于南宫前殿，年六十二；遗诏务从约省。",
   "claims": [
     {

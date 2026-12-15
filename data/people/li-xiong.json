@@ -79,7 +79,10 @@
   "image_status": "no_reliable_portrait",
   "evaluations": [],
   "further_reading": [],
-  "notes": ["称成都王时建元建兴，年号实体未单列。"],
+  "notes": [
+    "称成都王时建元建兴，年号实体未单列。",
+    "卒年从公元 334 年说（咸和九年）；《晋书·载记》异文见 death.date.note。"
+  ],
   "id": "li-xiong",
   "name": "李雄",
   "name_en": "Li Xiong",
@@ -119,7 +122,8 @@
       "era_id": null,
       "era_year": null,
       "ganzhi": null,
-      "display": "咸和八年（公元 334 年）"
+      "display": "咸和九年（公元 334 年）",
+      "note": "《晋书·载记》作「咸和八年（约 333）」，与卒年六十一、玉衡末 334 不合，本页从 334 说。"
     },
     "place_id": "chengdu-chenghan",
     "sources": [

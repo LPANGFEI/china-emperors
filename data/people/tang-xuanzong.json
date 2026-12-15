@@ -12,9 +12,9 @@
   "temple_name": "玄宗",
   "posthumous_name": {
     "full": "至道大圣大明孝皇帝",
-    "short": "唐玄宗"
+    "short": "明孝"
   },
-  "regnal_names": [],
+  "regnal_names": ["开元", "天宝"],
   "honorific": null,
   "tomb_name": "泰陵",
   "taboo": [],
@@ -164,11 +164,12 @@
   ],
   "events": [
     "xuanzong-tanglong",
-    "xuanzong-jiwei",
     "xuanzong-fengshan",
     "xuanzong-anshi",
     "xuanzong-xingshu",
-    "xuanzong-death"
+    "xuanzong-death",
+    "ruizong-chuanwei",
+    "suzong-lingwu"
   ],
   "relations": [
     {

@@ -12,7 +12,7 @@
   "temple_name": "中宗",
   "posthumous_name": {
     "full": "孝宣皇帝",
-    "short": "宣"
+    "short": "孝宣"
   },
   "regnal_names": ["本始", "地节", "元康", "神爵", "五凤", "甘露", "黄龙"],
   "honorific": null,
@@ -70,14 +70,15 @@
   "death": {
     "date": {
       "year_ce": -49,
-      "month": null,
+      "month": 12,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": null,
       "era_year": null,
       "ganzhi": null,
-      "display": "黄龙元年（公元前 49 年）"
+      "display": "黄龙元年十二月（公元前 49 年）",
+      "note": "黄龙元年十二月当公元前 48 年初；依 R4 month 记 12，year_ce 仍从年号换算记 -49。"
     },
     "place_id": "changan-han",
     "sources": [

@@ -108,15 +108,15 @@
   "death": {
     "date": {
       "year_ce": 578,
-      "month": null,
+      "month": 6,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": null,
       "era_year": null,
       "ganzhi": null,
-      "display": "宣政元年（公元 578 年）",
-      "note": "《周书》云「还京。其夜，崩于乘舆」，崩于还京乘舆，地点史无确载。"
+      "display": "宣政元年六月（公元 578 年）",
+      "note": "《周书》云「六月丁酉，帝疾甚，还京。其夜，崩于乘舆」，崩于还京乘舆，地点史无确载。"
     },
     "place_id": null,
     "sources": [

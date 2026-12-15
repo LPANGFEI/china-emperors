@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "wang-mang", "participants": [] },
+  "parties": {
+    "primary_party": "wang-mang",
+    "participants": []
+  },
   "summary": "王莽率公侯卿士奉玺绂，顺符命，去汉号，建立新朝。",
   "claims": [
     {

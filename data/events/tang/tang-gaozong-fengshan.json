@@ -5,14 +5,14 @@
   "type": "sacrifice",
   "date": {
     "year_ce": 666,
-    "month": null,
+    "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "linde-tang",
+    "era_year": 3,
     "ganzhi": null,
-    "display": "麟德三年（乾封元年，公元 666 年）"
+    "display": "麟德三年正月（乾封元年，公元 666 年）"
   },
   "end_date": null,
   "location_ids": ["taishan"],

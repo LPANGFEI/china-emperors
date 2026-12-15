@@ -21,11 +21,12 @@
     "participants": ["han-xiandi"]
   },
   "world_event": true,
-  "summary": "汉帝遣张音奉玺绶禅位；庚午，曹丕升坛即阼，改延康为黄初。",
+  "summary": "汉献帝禅位，曹丕称帝；《三国志》系十一月庚午升坛即阼，《后汉书》系十月乙卯皇帝逊位、魏王丕称天子，两书月份相差一月。",
   "claims": [
     {
-      "claim_text": "汉帝遣张音奉玺绶禅位；庚午，曹丕升坛即阼，改延康为黄初。",
-      "disputed": false,
+      "claim_text": "《三国志·卷二·文帝纪》：汉帝遣张音奉玺绶禅位，十一月庚午曹丕升坛即阼。",
+      "disputed": true,
+      "note": "《三国志·文帝纪》系十一月。",
       "sources": [
         {
           "work": "三国志",
@@ -40,6 +41,21 @@
           "chapter": "卷二·魏书·文帝纪",
           "quote": "庚午，王升坛即阼，百官陪位。",
           "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "《后汉书·卷九·孝献帝纪》：冬十月乙卯，皇帝逊位，魏王丕称天子。",
+      "disputed": true,
+      "note": "《后汉书·献帝纪》系十月。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "chapter": "卷九·孝献帝纪",
+          "quote": "冬十月乙卯，皇帝逊位，魏王丕称天子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -62,13 +78,23 @@
       "link": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B702",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "后汉书",
+      "chapter": "卷九·孝献帝纪",
+      "quote": "冬十月乙卯，皇帝逊位，魏王丕称天子。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "medium",
-  "confidence_reason": "正史本纪记载；年代按通行换算",
-  "review_status": "pending",
+  "confidence_reason": "《三国志》《后汉书》所记受禅月份相差一月（十一月庚午/十月乙卯），并列存疑",
+  "review_status": "disputed",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": [
+    "《三国志·卷二·文帝纪》系癸卯、丙午、庚午于十一月；《后汉书·卷九·孝献帝纪》系皇帝逊位于冬十月乙卯。编者不判，两者并列。"
+  ]
 }

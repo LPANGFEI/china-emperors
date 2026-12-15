@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "huanglong-wu",
+    "era_year": 1,
     "ganzhi": null,
     "display": "黄龙元年（公元 229 年）"
   },

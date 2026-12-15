@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 635,
-    "month": null,
+    "month": 5,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "zhenguan",
+    "era_year": 9,
     "ganzhi": null,
-    "display": "贞观九年（公元 635 年）"
+    "display": "贞观九年五月（公元 635 年）"
   },
   "end_date": null,
   "location_ids": ["taian-gong-tang"],

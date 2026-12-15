@@ -5,26 +5,26 @@
   "type": "other",
   "date": {
     "year_ce": 655,
-    "month": null,
+    "month": 10,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yonghui-tang",
+    "era_year": 6,
     "ganzhi": null,
-    "display": "永徽六年（公元 655 年）"
+    "display": "永徽六年十月（公元 655 年）"
   },
   "end_date": null,
   "location_ids": ["changan-tang"],
   "parties": {
     "primary_party": "tang-gaozong",
-    "participants": []
+    "participants": ["wu-zetian"]
   },
   "world_event": true,
-  "summary": "高宗废皇后王氏为庶人，立昭仪武氏为皇后，大赦天下。",
+  "summary": "永徽六年十月己酉，高宗废皇后王氏为庶人，立昭仪武氏为皇后，大赦天下。",
   "claims": [
     {
-      "claim_text": "高宗废皇后王氏为庶人，立昭仪武氏为皇后，大赦天下。",
+      "claim_text": "永徽六年十月己酉，高宗废皇后王氏为庶人，立昭仪武氏为皇后，大赦天下。",
       "disputed": false,
       "sources": [
         {
@@ -32,6 +32,14 @@
           "chapter": "卷四·高宗本纪上",
           "quote": "冬十月己酉，废皇后王氏为庶人，立昭仪武氏为皇后，大赦天下。",
           "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B74",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷六·则天皇后本纪",
+          "quote": "永徽六年，废王皇后而立武宸妃为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -46,13 +54,21 @@
       "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B74",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷六·则天皇后本纪",
+      "quote": "永徽六年，废王皇后而立武宸妃为皇后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%97%A7%E5%94%90%E4%B9%A6/%E5%8D%B76",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
-  "confidence": "medium",
-  "confidence_reason": "正史本纪记载；纪年确切",
+  "confidence": "high",
+  "confidence_reason": "两处正史纪/载记互见，合并为一条，双方互列参与方",
   "review_status": "pending",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": ["原 tang/tang-gaozong-liwu 与 tang/wu-empress 重复，合并为一条，参与方互列。"]
 }

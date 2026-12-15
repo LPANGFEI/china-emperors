@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["kaiping-yuan"],
-  "parties": { "primary_party": "yuan-shizu", "participants": [] },
+  "parties": {
+    "primary_party": "yuan-shizu",
+    "participants": []
+  },
   "summary": "忽必烈会诸王大臣于开平，三让后即皇帝位。",
   "claims": [
     {

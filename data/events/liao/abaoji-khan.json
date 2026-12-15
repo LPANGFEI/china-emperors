@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "yeli-abaoji", "participants": [] },
+  "parties": {
+    "primary_party": "yeli-abaoji",
+    "participants": []
+  },
   "summary": "阿保机于如迂王集会埚设坛燔柴告天，即皇帝位，群臣上尊号天皇帝。",
   "claims": [
     {

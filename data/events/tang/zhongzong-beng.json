@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 710,
-    "month": null,
+    "month": 6,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jinglong-tang",
+    "era_year": 4,
     "ganzhi": null,
-    "display": "景龙四年（公元 710 年）"
+    "display": "景龙四年六月（公元 710 年）"
   },
   "end_date": null,
   "location_ids": ["shenlongdian-tang"],

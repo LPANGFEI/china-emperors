@@ -1,35 +1,35 @@
 {
-  "id": "aidi-beihai",
+  "id": "aidi-yuanshuai",
   "regime_id": "tang",
-  "title": "被害于曹州",
+  "title": "朱全忠充诸道兵马元帅",
   "type": "other",
   "date": {
-    "year_ce": 908,
-    "month": 2,
+    "year_ce": 905,
+    "month": 10,
     "day": null,
     "precision": "month",
     "month_unknown": false,
     "era_id": "tianyou-tang",
-    "era_year": 5,
+    "era_year": 2,
     "ganzhi": null,
-    "display": "天祐五年二月（公元 908 年）"
+    "display": "天祐二年十月（公元 905 年）"
   },
   "end_date": null,
-  "location_ids": ["caozhou-tang"],
+  "location_ids": ["luoyang-tang"],
   "parties": {
     "primary_party": "tang-aidi",
     "participants": []
   },
-  "summary": "哀帝禅位后被封济阴王，迁于曹州；天祐五年二月为朱全忠所害，年十七。",
+  "summary": "天祐二年十月，制梁王朱全忠可充诸道兵马元帅，别开府幕，加食邑。",
   "claims": [
     {
-      "claim_text": "哀帝禅位后被封济阴王，迁于曹州；天祐五年二月为朱全忠所害，年十七。",
+      "claim_text": "天祐二年十月，制梁王朱全忠可充诸道兵马元帅，别开府幕，加食邑。",
       "disputed": false,
       "sources": [
         {
           "work": "旧唐书",
           "chapter": "卷二十下·哀帝本纪",
-          "quote": "天祐五年二月二十一日，帝为全忠所害，时年十七",
+          "quote": "十月丙戌朔，制梁王全忠可充诸道兵马元帅，别开府幕，加食邑通前一万五千户，实封一千五百户。",
           "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8B",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -41,17 +41,17 @@
     {
       "work": "旧唐书",
       "chapter": "卷二十下·哀帝本纪",
-      "quote": "天祐五年二月二十一日，帝为全忠所害，时年十七",
+      "quote": "十月丙戌朔，制梁王全忠可充诸道兵马元帅，别开府幕，加食邑通前一万五千户，实封一千五百户。",
       "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8B",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "high",
-  "confidence_reason": "正史本纪为直接记载；纪年确切",
+  "confidence_reason": "《旧唐书·哀帝本纪》直接记载；年月有明文",
   "review_status": "pending",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": ["因合并重复事件后哀帝主事件不足 5 条，据本纪补此条。"]
 }

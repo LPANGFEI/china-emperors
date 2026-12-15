@@ -9,8 +9,8 @@
     "day": null,
     "precision": "year",
     "month_unknown": true,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "yongding-chen",
+    "era_year": 3,
     "ganzhi": null,
     "display": "永定三年（公元 559 年）"
   },

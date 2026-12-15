@@ -4,10 +4,17 @@
   "name_en": "Emperor Guangwu of Han",
   "sort_name": "光武帝",
   "aliases": ["刘秀", "文叔", "光武"],
-  "names": { "family": "刘", "given": "秀", "style": "文叔" },
+  "names": {
+    "family": "刘",
+    "given": "秀",
+    "style": "文叔"
+  },
   "temple_name": "世祖",
-  "posthumous_name": { "full": "光武皇帝", "short": "光武帝" },
-  "regnal_names": [],
+  "posthumous_name": {
+    "full": "光武皇帝",
+    "short": "光武"
+  },
+  "regnal_names": ["建武", "建武中元"],
   "honorific": null,
   "tomb_name": null,
   "taboo": [],

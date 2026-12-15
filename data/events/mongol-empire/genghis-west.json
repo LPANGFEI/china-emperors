@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 1219,
-    "month": null,
+    "month": 6,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "太祖十四年（公元 1219 年）"
+    "display": "太祖十四年六月（公元 1219 年）"
   },
   "end_date": null,
   "location_ids": ["otrar-mongol"],

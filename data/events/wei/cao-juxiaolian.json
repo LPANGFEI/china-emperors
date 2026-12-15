@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["luoyang-wei"],
-  "parties": { "primary_party": "cao-cao", "participants": [] },
+  "parties": {
+    "primary_party": "cao-cao",
+    "participants": []
+  },
   "summary": "曹操年二十举孝廉为郎，除洛阳北部尉，迁顿丘令。",
   "claims": [
     {

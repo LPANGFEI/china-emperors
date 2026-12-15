@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 1755,
-    "month": null,
+    "month": 5,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "qianlong",
     "era_year": 20,
     "ganzhi": null,
-    "display": "乾隆二十年（公元 1755 年）"
+    "display": "乾隆二十年五月（公元 1755 年）"
   },
   "end_date": null,
   "location_ids": ["yili-qing"],
@@ -55,5 +55,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+  "notes": ["待回查原文；默认缓存缺卷，verify:quotes 未纳入比对。"]
 }

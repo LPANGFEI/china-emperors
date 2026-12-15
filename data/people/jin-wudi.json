@@ -4,10 +4,17 @@
   "name_en": "Emperor Wu of Jin",
   "sort_name": "晋武帝",
   "aliases": ["司马炎", "司马安世", "晋武帝"],
-  "names": { "family": "司马", "given": "炎", "style": "安世" },
+  "names": {
+    "family": "司马",
+    "given": "炎",
+    "style": "安世"
+  },
   "temple_name": "世祖",
-  "posthumous_name": { "full": "武皇帝", "short": "晋武帝" },
-  "regnal_names": [],
+  "posthumous_name": {
+    "full": "武皇帝",
+    "short": "武"
+  },
+  "regnal_names": ["泰始", "咸宁", "太康", "太熙"],
   "honorific": null,
   "tomb_name": "峻阳陵",
   "taboo": [],

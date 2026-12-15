@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "wang-mang", "participants": [] },
+  "parties": {
+    "primary_party": "wang-mang",
+    "participants": []
+  },
   "summary": "王莽封新都侯，国于南阳新野之都乡。",
   "claims": [
     {

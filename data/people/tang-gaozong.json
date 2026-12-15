@@ -8,7 +8,7 @@
   "temple_name": "高宗",
   "posthumous_name": {
     "full": "天皇大圣大弘孝皇帝",
-    "short": "天皇"
+    "short": "弘孝"
   },
   "regnal_names": [
     "永徽",
@@ -26,7 +26,7 @@
     "永淳",
     "弘道"
   ],
-  "honorific": null,
+  "honorific": "天皇",
   "tomb_name": "乾陵",
   "taboo": [],
   "title_type": "emperor",
@@ -155,14 +155,14 @@
   "death": {
     "date": {
       "year_ce": 683,
-      "month": null,
+      "month": 12,
       "day": null,
-      "precision": "year",
-      "month_unknown": true,
+      "precision": "month",
+      "month_unknown": false,
       "era_id": null,
       "era_year": null,
       "ganzhi": null,
-      "display": "弘道元年（公元 683 年）"
+      "display": "弘道元年十二月（公元 683 年）"
     },
     "place_id": "luoyang-tang",
     "sources": [
@@ -228,6 +228,20 @@
           "work": "旧唐书",
           "chapter": "卷五·高宗本纪下",
           "quote": "时帝风疹不能听朝，政事皆决于天后。自诛上官仪后，上每视朝，天后垂帘于御座后，政事大小皆预闻之，内外称为“二圣”。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B75",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "尊号",
+      "value": "上元元年八月，皇帝称天皇，皇后称天后。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "chapter": "卷五·高宗本纪下",
+          "quote": "皇帝称天皇，皇后称天后。改咸亨五年为上元元年，大赦。",
           "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B75",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"

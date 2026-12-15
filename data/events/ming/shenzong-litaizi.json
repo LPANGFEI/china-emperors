@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "ming-shenzong", "participants": [] },
+  "parties": {
+    "primary_party": "ming-shenzong",
+    "participants": []
+  },
   "summary": "神宗立皇长子常洛为皇太子，封诸子为王。",
   "claims": [
     {
