@@ -1,0 +1,58 @@
+{
+  "id": "song-renzong-dingchuan",
+  "regime_id": "northern-song",
+  "title": "定川寨之败",
+  "type": "battle",
+  "date": {
+    "year_ce": 1042,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qingli",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "庆历二年闰九月（公元 1042 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-renzong",
+    "participants": []
+  },
+  "summary": "庆历二年闰九月，元昊寇定川砦，葛怀敏战没，诸将死者十四人。",
+  "claims": [
+    {
+      "claim_text": "庆历二年闰九月，元昊寇定川砦，葛怀敏战没，诸将死者十四人。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十一·仁宗本纪三",
+          "quote": "是月，元昊寇定川砦，泾原路马步军副都总管葛怀敏战没，诸将死者十四人，元昊大掠渭州而去。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7011",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷十一·仁宗本纪三",
+      "quote": "是月，元昊寇定川砦，泾原路马步军副都总管葛怀敏战没，诸将死者十四人，元昊大掠渭州而去。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7011",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"],
+  "world_event": true
+}

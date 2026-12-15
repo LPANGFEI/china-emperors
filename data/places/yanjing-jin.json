@@ -1,14 +1,20 @@
 {
   "id": "yanjing-jin",
   "name": "燕京",
-  "aliases": [],
-  "modern_name": "北京市",
-  "modern_coords": { "lat": 39.9, "lng": 116.4 },
-  "coords": { "lat": 39.9, "lng": 116.4 },
+  "aliases": ["燕山府", "析津府"],
+  "modern_name": "北京市西城区、丰台区一带",
+  "modern_coords": {
+    "lat": 39.9,
+    "lng": 116.4
+  },
+  "coords": {
+    "lat": 39.9,
+    "lng": 116.4
+  },
   "precision": "approx",
   "kind": "event",
   "period": "金",
-  "regime_ids": ["jin-jurchen"],
+  "regime_ids": ["jin-jurchen", "liao", "northern-song"],
   "sources": [
     {
       "work": "金史",
@@ -20,5 +26,5 @@
     }
   ],
   "alternate_sites": [],
-  "note": "天辅六年太祖伐燕京，辽臣奉表降。"
+  "note": "天辅六年太祖伐燕京，辽臣奉表降。 宋宣和四年得燕京，改为燕山府；辽称析津府，金称燕京，同一城址不按政权重复建点。"
 }

@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["luoyang-jin"],
-  "parties": { "primary_party": "jin-wudi", "participants": [] },
+  "parties": {
+    "primary_party": "jin-wudi",
+    "participants": []
+  },
   "summary": "司马炎设坛南郊，受魏禅，柴燎告天，礼毕幸洛阳宫太极前殿，大赦改元。",
   "claims": [
     {
@@ -50,5 +53,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": [],
+  "world_event": true
 }

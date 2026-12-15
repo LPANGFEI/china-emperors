@@ -1,0 +1,19 @@
+{
+  "id": "jingyou",
+  "name": "景祐",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-renzong"],
+  "start": {
+    "year_ce": 1034,
+    "month": null,
+    "day": null,
+    "display": "景祐元年（公元 1034 年）"
+  },
+  "end": {
+    "year_ce": 1038,
+    "month": null,
+    "day": null,
+    "display": "景祐末年（公元 1038 年）"
+  },
+  "note": "历五年，五年十一月改元宝元。"
+}

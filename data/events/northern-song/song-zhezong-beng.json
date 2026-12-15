@@ -1,0 +1,57 @@
+{
+  "id": "song-zhezong-beng",
+  "regime_id": "northern-song",
+  "title": "哲宗崩、端王继立",
+  "type": "other",
+  "date": {
+    "year_ce": 1100,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yuanfu",
+    "era_year": 3,
+    "ganzhi": "己卯",
+    "display": "元符三年正月（公元 1100 年）"
+  },
+  "end_date": null,
+  "location_ids": ["bianjing-song"],
+  "parties": {
+    "primary_party": "song-zhezong",
+    "participants": []
+  },
+  "summary": "元符三年正月崩；皇太后立弟端王于柩前，是为徽宗。",
+  "claims": [
+    {
+      "claim_text": "元符三年正月崩；皇太后立弟端王于柩前，是为徽宗。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十八·哲宗本纪二",
+          "quote": "己卯，帝崩。皇太后谕遗制，立弟端王即位于柩前，皇太后权同处分军国事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7018",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷十八·哲宗本纪二",
+      "quote": "己卯，帝崩。皇太后谕遗制，立弟端王即位于柩前，皇太后权同处分军国事。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7018",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

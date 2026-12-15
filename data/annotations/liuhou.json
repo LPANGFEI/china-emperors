@@ -1,0 +1,26 @@
+{
+  "id": "liuhou",
+  "term": "留后",
+  "aliases": ["观察留后", "节度留后"],
+  "category": "office",
+  "gloss": "留后本五代藩镇帅缺、军中自立以待命之称，宋初削藩镇后因其名置观察留后为武臣阶官，位在节度观察使下；夏州李继捧称「夏州留后」，即沿旧号。",
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四·太宗本纪一",
+      "quote": "夏州留后李继捧献其银、夏、绥、宥四州",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷一百七十·志第一百二十三·职官十",
+      "quote": "常侍、宾客、中丞、左右丞、侍郎、翰林学士至龙图阁直学士、给事中、谏议大夫、中书舍人、卿、监、祭酒、詹事、诸王传、大将军、都督、中都护、副都护、观察留后",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7170",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "「军中自立」之说本纪不载，此从五代以来事例与宋阶官之名目立说。"
+}

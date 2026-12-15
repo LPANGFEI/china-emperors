@@ -12,7 +12,7 @@
   "temple_name": "太祖",
   "posthumous_name": {
     "full": "启运立极英武睿文神德圣功至明大孝皇帝",
-    "short": "太祖"
+    "short": "大孝"
   },
   "regnal_names": ["建隆", "乾德", "开宝"],
   "honorific": null,
@@ -164,7 +164,15 @@
       ]
     }
   ],
-  "events": ["song-chenqiao", "song-accession", "song-jinghu", "song-shu", "song-jiangnan", "song-death"],
+  "events": [
+    "song-taizu-dianjian",
+    "song-chenqiao",
+    "song-accession",
+    "song-jinghu",
+    "song-shu",
+    "song-jiangnan",
+    "song-death"
+  ],
   "relations": [
     {
       "type": "father",
@@ -184,14 +192,14 @@
     },
     {
       "type": "sibling",
-      "person_id": null,
-      "person_name": "赵光义（宋太宗）",
-      "note": "太祖即位后赐皇弟匡义名光义。",
+      "person_id": "song-taizong",
+      "person_name": "宋太宗",
+      "note": "建隆元年正月赐皇弟匡义名光义；二人同为宣祖子，见《卷四》「宣祖第三子也」。",
       "sources": [
         {
           "work": "宋史",
           "chapter": "卷一·太祖本纪一",
-          "quote": "建隆元年春正月乙巳，大赦，改元，定有天下之号曰宋。",
+          "quote": "甲子，赐皇弟殿前都虞候匡义名光义",
           "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"

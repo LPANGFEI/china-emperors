@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["fanshui-han"],
-  "parties": { "primary_party": "han-gaozu", "participants": [] },
+  "parties": {
+    "primary_party": "han-gaozu",
+    "participants": []
+  },
   "summary": "诸侯将相共请尊汉王为皇帝，刘邦即皇帝位于氾水之阳。",
   "claims": [
     {
@@ -50,5 +53,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": [],
+  "world_event": true
 }

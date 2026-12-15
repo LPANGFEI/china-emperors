@@ -53,5 +53,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["数字据本纪所载制书。"]
+  "notes": ["数字据本纪所载制书。"],
+  "world_event": true
 }

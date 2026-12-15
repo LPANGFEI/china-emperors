@@ -1,0 +1,19 @@
+{
+  "id": "tiansheng",
+  "name": "天圣",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-renzong"],
+  "start": {
+    "year_ce": 1023,
+    "month": null,
+    "day": null,
+    "display": "天圣元年（公元 1023 年）"
+  },
+  "end": {
+    "year_ce": 1032,
+    "month": 11,
+    "day": null,
+    "display": "天圣末年（公元 1032 年）"
+  },
+  "note": "天圣元年正月改元；至明道元年十一月甲戌以修内成恭谢天地于天安殿大赦改元（本纪系于明道元年条下），故天圣十年即明道元年，end.year_ce 1032。"
+}

@@ -69,5 +69,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["后梁以西都洛阳为行都，本纪不系殿名；地点系据卷七五月西幸行文推定。"]
+  "notes": ["后梁以西都洛阳为行都，本纪不系殿名；地点系据卷七五月西幸行文推定。"],
+  "world_event": true
 }

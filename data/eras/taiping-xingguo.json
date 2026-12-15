@@ -1,0 +1,19 @@
+{
+  "id": "taiping-xingguo",
+  "name": "太平兴国",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-taizong"],
+  "start": {
+    "year_ce": 976,
+    "month": null,
+    "day": null,
+    "display": "太平兴国元年（公元 976 年）"
+  },
+  "end": {
+    "year_ce": 984,
+    "month": 11,
+    "day": null,
+    "display": "太平兴国末年（公元 984 年）"
+  },
+  "note": "开宝九年十二月大赦改是岁为太平兴国元年；至九年十一月丁巳祀天地于圜丘大赦改元（本纪系于雍熙元年条下），故 end.year_ce 取 984。"
+}

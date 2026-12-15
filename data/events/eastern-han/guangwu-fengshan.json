@@ -15,8 +15,11 @@
     "display": "建武中元元年二月（公元 56 年）"
   },
   "end_date": null,
-  "location_ids": ["taishan-eastern-han"],
-  "parties": { "primary_party": "guangwu-di", "participants": [] },
+  "location_ids": ["taishan"],
+  "parties": {
+    "primary_party": "guangwu-di",
+    "participants": []
+  },
   "summary": "光武柴望岱宗，登封太山，禅于梁父。",
   "claims": [
     {
@@ -50,5 +53,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": [],
+  "world_event": true
 }

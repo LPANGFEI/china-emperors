@@ -1,8 +1,8 @@
 {
   "id": "northern-song",
   "regime_id": "northern-song",
-  "title": "北宋",
-  "note": "本朝仅收录宋太祖一人；其余帝系待补，非完整世系。",
+  "title": "北宋（太祖至钦宗）",
+  "note": "太祖、太宗兄弟相继；真宗以下为一线父子，英宗以濮安懿王之子入继；神宗之后哲宗、徽宗为兄弟相继，钦宗为徽宗子。南宋高宗别为图。",
   "nodes": [
     {
       "id": "song-taizu",
@@ -12,7 +12,418 @@
       "reign_start": 960,
       "reign_end": 976,
       "note": null
+    },
+    {
+      "id": "zhao-hongyin",
+      "name": "赵弘殷",
+      "title": "宣祖（追尊）",
+      "person_id": null,
+      "reign_start": null,
+      "reign_end": null,
+      "note": "宋宣祖，太祖、太宗之父。"
+    },
+    {
+      "id": "song-taizong",
+      "name": "赵炅",
+      "title": "宋太宗",
+      "person_id": "song-taizong",
+      "reign_start": 976,
+      "reign_end": 997,
+      "note": "初名匡乂，改赐光义，即位之二年改今讳。"
+    },
+    {
+      "id": "song-zhenzong",
+      "name": "赵恒",
+      "title": "宋真宗",
+      "person_id": "song-zhenzong",
+      "reign_start": 997,
+      "reign_end": 1022,
+      "note": "初名德昌，端拱元年改元侃。"
+    },
+    {
+      "id": "song-renzong",
+      "name": "赵祯",
+      "title": "宋仁宗",
+      "person_id": "song-renzong",
+      "reign_start": 1022,
+      "reign_end": 1063,
+      "note": "初名受益；章献皇后取为己子养之。"
+    },
+    {
+      "id": "zhao-yunrang",
+      "name": "赵允让",
+      "title": "濮安懿王",
+      "person_id": null,
+      "reign_start": null,
+      "reign_end": null,
+      "note": "濮安懿王，英宗生父。"
+    },
+    {
+      "id": "song-yingzong",
+      "name": "赵曙",
+      "title": "宋英宗",
+      "person_id": "song-yingzong",
+      "reign_start": 1063,
+      "reign_end": 1067,
+      "note": "濮安懿王第十三子，嘉祐七年立为皇子。"
+    },
+    {
+      "id": "song-shenzong",
+      "name": "赵顼",
+      "title": "宋神宗",
+      "person_id": "song-shenzong",
+      "reign_start": 1067,
+      "reign_end": 1085,
+      "note": "初名仲鍼，治平三年立为皇太子。"
+    },
+    {
+      "id": "song-zhezong",
+      "name": "赵煦",
+      "title": "宋哲宗",
+      "person_id": "song-zhezong",
+      "reign_start": 1085,
+      "reign_end": 1100,
+      "note": "初名佣，元丰八年立为皇太子，赐名煦。"
+    },
+    {
+      "id": "song-huizong",
+      "name": "赵佶",
+      "title": "宋徽宗",
+      "person_id": "song-huizong",
+      "reign_start": 1100,
+      "reign_end": 1126,
+      "note": "神宗第十一子；宣和七年内禅，称教主道君太上皇帝。"
+    },
+    {
+      "id": "song-qinzong",
+      "name": "赵桓",
+      "title": "宋钦宗",
+      "person_id": "song-qinzong",
+      "reign_start": 1126,
+      "reign_end": 1127,
+      "note": "徽宗长子；靖康二年北迁，北宋亡。"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "zhao-hongyin",
+      "to": "song-taizu",
+      "type": "father",
+      "note": "太祖为宣祖之子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷一·太祖本纪一",
+          "quote": "敬生弘殷，是为宣祖。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhao-hongyin",
+      "to": "song-taizong",
+      "type": "father",
+      "note": "太宗为宣祖第三子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四·太宗本纪一",
+          "quote": "宣祖第三子也，母曰昭宪皇后杜氏",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-taizu",
+      "to": "song-taizong",
+      "type": "sibling",
+      "note": "兄弟相继：开宝九年太祖崩而太宗立。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四·太宗本纪一",
+          "quote": "开宝九年冬十月癸丑，太祖崩，帝遂即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-taizong",
+      "to": "song-zhenzong",
+      "type": "father",
+      "note": "真宗为太宗第三子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷六·真宗本纪一",
+          "quote": "讳恒，太宗第三子也。母曰元德皇后李氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-taizong",
+      "to": "song-zhenzong",
+      "type": "succeeded",
+      "note": "至道三年三月太宗崩，真宗即位柩前。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷六·真宗本纪一",
+          "quote": "三年三月，太宗崩，奉遗制即皇帝位于柩前",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-zhenzong",
+      "to": "song-renzong",
+      "type": "father",
+      "note": "仁宗为真宗第六子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷九·仁宗本纪一",
+          "quote": "讳祯，初名受益，真宗第六子，母李宸妃也",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-zhenzong",
+      "to": "song-renzong",
+      "type": "succeeded",
+      "note": "乾兴元年二月真宗崩，仁宗即位。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷九·仁宗本纪一",
+          "quote": "乾兴元年二月戊午，真宗崩，遗诏太子即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-renzong",
+      "to": "song-yingzong",
+      "type": "adopted",
+      "note": "仁宗以英宗为皇子，入继大统。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十三·英宗本纪",
+          "quote": "四岁，仁宗养于内",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7013",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhao-yunrang",
+      "to": "song-yingzong",
+      "type": "father",
+      "note": "英宗为濮安懿王允让第十三子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十三·英宗本纪",
+          "quote": "濮安懿王允让第十三子，母曰仙游县君任氏",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7013",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-renzong",
+      "to": "song-yingzong",
+      "type": "succeeded",
+      "note": "嘉祐八年仁宗崩，皇后传遗诏命英宗嗣位。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十三·英宗本纪",
+          "quote": "夏四月壬申朔，皇后传遗诏，命帝嗣皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7013",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-taizu",
+      "to": "song-taizong",
+      "type": "succeeded",
+      "note": "开宝九年十月太祖崩，太宗即位；兄弟相继。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四·太宗本纪一",
+          "quote": "开宝九年冬十月癸丑，太祖崩，帝遂即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-yingzong",
+      "to": "song-shenzong",
+      "type": "father",
+      "note": "神宗为英宗长子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十四·神宗本纪一",
+          "quote": "讳顼，英宗长子，母曰宣仁圣烈皇后高氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7014",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-yingzong",
+      "to": "song-shenzong",
+      "type": "succeeded",
+      "note": "治平四年正月英宗崩，神宗即位。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十四·神宗本纪一",
+          "quote": "四年正月丁巳，英宗崩，帝即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7014",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-shenzong",
+      "to": "song-zhezong",
+      "type": "father",
+      "note": "哲宗为神宗第六子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十七·哲宗本纪一",
+          "quote": "讳煦，神宗第六子也，母曰钦圣皇后朱氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7017",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-shenzong",
+      "to": "song-zhezong",
+      "type": "succeeded",
+      "note": "元丰八年三月神宗崩，太子即位。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十七·哲宗本纪一",
+          "quote": "戊戌，神宗崩，太子即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7017",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-shenzong",
+      "to": "song-huizong",
+      "type": "father",
+      "note": "徽宗为神宗第十一子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十九·徽宗本纪一",
+          "quote": "讳佶，神宗第十一子也，母曰钦慈皇后陈氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7019",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-zhezong",
+      "to": "song-huizong",
+      "type": "sibling",
+      "note": "哲宗崩无嗣，皇太后以「皆神宗子，于次端王当立」立之。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十九·徽宗本纪一",
+          "quote": "皆神宗子，莫难如此分别，于次端王当立",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7019",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-zhezong",
+      "to": "song-huizong",
+      "type": "succeeded",
+      "note": "元符三年正月哲宗崩，端王即位柩前。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十八·哲宗本纪二",
+          "quote": "己卯，帝崩。皇太后谕遗制，立弟端王即位于柩前",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7018",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-huizong",
+      "to": "song-qinzong",
+      "type": "father",
+      "note": "钦宗为徽宗长子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十三·钦宗本纪",
+          "quote": "讳桓，徽宗皇帝长子，母曰恭显皇后王氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7023",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-huizong",
+      "to": "song-qinzong",
+      "type": "abdicated_to",
+      "note": "宣和七年十二月诏内禅，皇太子即皇帝位。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十二·徽宗本纪四",
+          "quote": "庚申，诏内禅，皇太子即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7022",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
 }

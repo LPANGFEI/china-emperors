@@ -13,8 +13,8 @@
   },
   "precision": "approx",
   "kind": "event",
-  "period": "五代",
-  "regime_ids": ["later-tang", "later-jin", "later-han", "houzhou"],
+  "period": "五代—北宋",
+  "regime_ids": ["later-tang", "later-jin", "later-han", "houzhou", "northern-song"],
   "sources": [
     {
       "work": "旧五代史",
@@ -23,8 +23,16 @@
       "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B727",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四·太宗本纪一",
+      "quote": "甲申，继元降，北汉平，凡得州十、县四十、户三万五千二百二十",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "alternate_sites": [],
-  "note": "晋阳/太原为沙陀集团根本；后唐庄宗生于晋阳宫，后晋、后汉皆自太原起兵。"
+  "note": "晋阳/太原为沙陀集团根本；后唐庄宗生于晋阳宫，后晋、后汉皆自太原起兵。太平兴国四年宋平北汉所攻即晋阳故城，其年后徙并州治唐明镇，故太原一事不再另立宋代条目。太平兴国四年宋平北汉所攻即晋阳故城，其年后徙并州治唐明镇，故太原一事不再另立宋代条目。太平兴国四年宋平北汉所攻即晋阳故城，其年后徙并州治唐明镇，故太原一事不再另立宋代条目。太平兴国四年宋平北汉所攻即晋阳故城，其年后徙并州治唐明镇，故太原一事不再另立宋代条目。"
 }

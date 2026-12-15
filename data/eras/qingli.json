@@ -1,0 +1,19 @@
+{
+  "id": "qingli",
+  "name": "庆历",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-renzong"],
+  "start": {
+    "year_ce": 1041,
+    "month": null,
+    "day": null,
+    "display": "庆历元年（公元 1041 年）"
+  },
+  "end": {
+    "year_ce": 1048,
+    "month": null,
+    "day": null,
+    "display": "庆历末年（公元 1048 年）"
+  },
+  "note": "历八年，皇祐元年改元。"
+}

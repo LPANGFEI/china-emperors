@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["daxing-sui"],
-  "parties": { "primary_party": "sui-wendi", "participants": [] },
+  "parties": {
+    "primary_party": "sui-wendi",
+    "participants": []
+  },
   "summary": "杨坚自相府入宫，即皇帝位于临光殿，设坛告天，大赦改元开皇。",
   "claims": [
     {
@@ -50,5 +53,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": [],
+  "world_event": true
 }

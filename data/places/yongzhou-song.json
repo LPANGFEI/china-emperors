@@ -1,0 +1,30 @@
+{
+  "id": "yongzhou-song",
+  "name": "邕州",
+  "aliases": [],
+  "modern_name": "广西壮族自治区南宁市青秀区一带",
+  "modern_coords": {
+    "lat": 22.82,
+    "lng": 108.32
+  },
+  "coords": {
+    "lat": 22.82,
+    "lng": 108.32
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "北宋",
+  "regime_ids": ["northern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷十二·仁宗本纪四",
+      "quote": "狄青败智高于邕州，斩首五千余级",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7012",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宋邕州；皇祐四年侬智高陷之，五年狄青复破之于城下。"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "yongyouling-song",
+  "name": "永祐陵",
+  "aliases": [],
+  "modern_name": "浙江省绍兴市越城区攒宫山一带",
+  "modern_coords": {
+    "lat": 29.98,
+    "lng": 120.63
+  },
+  "coords": {
+    "lat": 29.98,
+    "lng": 120.63
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "南宋",
+  "regime_ids": ["northern-song", "southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十二·徽宗本纪四",
+      "quote": "十月丙寅，权欑于永祐陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7022",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宋徽宗陵，属会稽宋六陵；帝属北宋而攒宫在南宋境，绍兴十二年梓宫南还后权攒。坐标取攒宫区示意点。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "xuanhe",
+  "name": "宣和",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-huizong", "song-qinzong"],
+  "start": {
+    "year_ce": 1119,
+    "month": 2,
+    "day": null,
+    "display": "宣和元年（公元 1119 年）"
+  },
+  "end": {
+    "year_ce": 1125,
+    "month": 12,
+    "day": null,
+    "display": "宣和末年（公元 1125 年）"
+  },
+  "note": "宣和元年二月改元；七年十二月内禅，钦宗沿用，是月丙寅诏改元靖康，故 end.year_ce 取 1126。"
+}

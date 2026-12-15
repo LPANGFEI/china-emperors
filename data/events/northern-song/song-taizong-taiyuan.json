@@ -1,0 +1,73 @@
+{
+  "id": "song-taizong-taiyuan",
+  "regime_id": "northern-song",
+  "title": "平北汉",
+  "type": "battle",
+  "date": {
+    "year_ce": 979,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "taiping-xingguo",
+    "era_year": 4,
+    "ganzhi": "甲申",
+    "display": "太平兴国四年五月（公元 979 年）"
+  },
+  "end_date": null,
+  "location_ids": ["taiyuan-wudai"],
+  "parties": {
+    "primary_party": "song-taizong",
+    "participants": []
+  },
+  "summary": "太平兴国四年五月，北汉主刘继元出降，河东平；宋废太原故城，徙并州于榆次。",
+  "claims": [
+    {
+      "claim_text": "太平兴国四年五月，北汉主刘继元出降，河东平；宋废太原故城，徙并州于榆次。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四·太宗本纪一",
+          "quote": "甲申，继元降，北汉平，凡得州十、县四十、户三万五千二百二十。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四·太宗本纪一",
+          "quote": "辛未，幸太原城，诏谕北汉主刘继元使降。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四·太宗本纪一",
+      "quote": "甲申，继元降，北汉平，凡得州十、县四十、户三万五千二百二十。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四·太宗本纪一",
+      "quote": "辛未，幸太原城，诏谕北汉主刘继元使降。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

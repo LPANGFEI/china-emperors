@@ -1,0 +1,19 @@
+{
+  "id": "huangyou",
+  "name": "皇祐",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-renzong"],
+  "start": {
+    "year_ce": 1049,
+    "month": null,
+    "day": null,
+    "display": "皇祐元年（公元 1049 年）"
+  },
+  "end": {
+    "year_ce": 1054,
+    "month": null,
+    "day": null,
+    "display": "皇祐末年（公元 1054 年）"
+  },
+  "note": "历六年，六年三月改元至和。"
+}

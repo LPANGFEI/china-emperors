@@ -1,0 +1,19 @@
+{
+  "id": "yuanfeng",
+  "name": "元丰",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-shenzong", "song-zhezong"],
+  "start": {
+    "year_ce": 1078,
+    "month": null,
+    "day": null,
+    "display": "元丰元年（公元 1078 年）"
+  },
+  "end": {
+    "year_ce": 1085,
+    "month": null,
+    "day": null,
+    "display": "元丰末年（公元 1085 年）"
+  },
+  "note": "元丰元年正月改元；八年三月崩，哲宗沿用，元祐元年正月改元。"
+}

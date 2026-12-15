@@ -1,0 +1,19 @@
+{
+  "id": "zhenghe",
+  "name": "政和",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-huizong"],
+  "start": {
+    "year_ce": 1111,
+    "month": null,
+    "day": null,
+    "display": "政和元年（公元 1111 年）"
+  },
+  "end": {
+    "year_ce": 1118,
+    "month": 11,
+    "day": null,
+    "display": "政和末年（公元 1118 年）"
+  },
+  "note": "政和八年十一月己酉改元重和，故 end.year_ce 与重和元年同为 1118。"
+}

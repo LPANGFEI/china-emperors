@@ -1,0 +1,57 @@
+{
+  "id": "song-shenzong-qingmiao",
+  "regime_id": "northern-song",
+  "title": "青苗法行",
+  "type": "reform",
+  "date": {
+    "year_ce": 1070,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xining",
+    "era_year": 3,
+    "ganzhi": "乙卯",
+    "display": "熙宁三年正月（公元 1070 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-shenzong",
+    "participants": []
+  },
+  "summary": "熙宁三年正月，诏诸路散青苗钱，仍禁抑配。",
+  "claims": [
+    {
+      "claim_text": "熙宁三年正月，诏诸路散青苗钱，仍禁抑配。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十五·神宗本纪二",
+          "quote": "乙卯，诏诸路散青苗钱禁抑配。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7015",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷十五·神宗本纪二",
+      "quote": "乙卯，诏诸路散青苗钱禁抑配。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7015",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

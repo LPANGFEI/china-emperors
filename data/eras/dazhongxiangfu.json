@@ -1,0 +1,19 @@
+{
+  "id": "dazhongxiangfu",
+  "name": "大中祥符",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-zhenzong"],
+  "start": {
+    "year_ce": 1008,
+    "month": null,
+    "day": null,
+    "display": "大中祥符元年（公元 1008 年）"
+  },
+  "end": {
+    "year_ce": 1016,
+    "month": null,
+    "day": null,
+    "display": "大中祥符末年（公元 1016 年）"
+  },
+  "note": "历九年，天禧元年改元。"
+}

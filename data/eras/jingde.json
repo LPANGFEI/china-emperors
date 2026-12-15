@@ -1,0 +1,19 @@
+{
+  "id": "jingde",
+  "name": "景德",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-zhenzong"],
+  "start": {
+    "year_ce": 1004,
+    "month": null,
+    "day": null,
+    "display": "景德元年（公元 1004 年）"
+  },
+  "end": {
+    "year_ce": 1007,
+    "month": null,
+    "day": null,
+    "display": "景德末年（公元 1007 年）"
+  },
+  "note": "景德元年正月改元；至大中祥符元年正月戊辰大赦改元。"
+}

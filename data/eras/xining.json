@@ -1,0 +1,19 @@
+{
+  "id": "xining",
+  "name": "熙宁",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-shenzong"],
+  "start": {
+    "year_ce": 1068,
+    "month": null,
+    "day": null,
+    "display": "熙宁元年（公元 1068 年）"
+  },
+  "end": {
+    "year_ce": 1077,
+    "month": 12,
+    "day": null,
+    "display": "熙宁末年（公元 1077 年）"
+  },
+  "note": "熙宁十年十二月诏改明年为元丰，故 end.year_ce 取 1077。"
+}

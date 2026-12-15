@@ -1,0 +1,57 @@
+{
+  "id": "song-renzong-qingli",
+  "regime_id": "northern-song",
+  "title": "范仲淹富弼并命",
+  "type": "reform",
+  "date": {
+    "year_ce": 1043,
+    "month": 8,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qingli",
+    "era_year": 3,
+    "ganzhi": "丁未",
+    "display": "庆历三年八月（公元 1043 年）"
+  },
+  "end_date": null,
+  "location_ids": ["bianjing-song"],
+  "parties": {
+    "primary_party": "song-renzong",
+    "participants": []
+  },
+  "summary": "庆历三年八月，以范仲淹参知政事、富弼枢密副使。",
+  "claims": [
+    {
+      "claim_text": "庆历三年八月，以范仲淹参知政事、富弼枢密副使。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十一·仁宗本纪三",
+          "quote": "丁未，以范仲淹参知政事，富弼为枢密副使。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7011",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷十一·仁宗本纪三",
+      "quote": "丁未，以范仲淹参知政事，富弼为枢密副使。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7011",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

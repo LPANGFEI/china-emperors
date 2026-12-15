@@ -1,0 +1,34 @@
+{
+  "id": "konghe-du-zhihuishi",
+  "term": "控鹤都指挥使",
+  "aliases": ["控鹤", "控鹤都将"],
+  "category": "office",
+  "gloss": "控鹤为五代禁军军号，后梁已有左右控鹤、控鹤都将；显德中简阅禁军后，控鹤与散员、内殿直、散都头、铁骑同为殿前诸班之一，其军设都指挥使、都虞候等职。",
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷七·梁书·太祖纪七",
+      "quote": "次郢王友珪，其母亳州营倡也，为左右控鹤都指挥使。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B77",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷十·梁书·末帝纪下",
+      "quote": "帝召控鹤都将皇甫麟，谓之曰：“吾与晋人世仇，不可俟彼刀锯，卿可尽我命，无令落仇人之手。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百一十四·周书·世宗纪一",
+      "quote": "以控鹤第一军都指挥使赵鼎为虎捷右厢都指挥使，并遥授团练使",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7114",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}

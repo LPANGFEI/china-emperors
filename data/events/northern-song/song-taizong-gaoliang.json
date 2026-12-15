@@ -1,0 +1,57 @@
+{
+  "id": "song-taizong-gaoliang",
+  "regime_id": "northern-song",
+  "title": "高梁河败绩",
+  "type": "battle",
+  "date": {
+    "year_ce": 979,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "taiping-xingguo",
+    "era_year": 4,
+    "ganzhi": "癸未",
+    "display": "太平兴国四年（公元 979 年）"
+  },
+  "end_date": null,
+  "location_ids": ["gaolianghe-song"],
+  "parties": {
+    "primary_party": "song-taizong",
+    "participants": []
+  },
+  "summary": "太平兴国四年乘胜攻幽州，与契丹战于高梁河，宋军败绩。",
+  "claims": [
+    {
+      "claim_text": "太平兴国四年乘胜攻幽州，与契丹战于高梁河，宋军败绩。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四·太宗本纪一",
+          "quote": "癸未，帝督诸军及契丹大战于高梁河，败绩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7004",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四·太宗本纪一",
+      "quote": "癸未，帝督诸军及契丹大战于高梁河，败绩。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7004",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "chunhua",
+  "name": "淳化",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-taizong"],
+  "start": {
+    "year_ce": 990,
+    "month": null,
+    "day": null,
+    "display": "淳化元年（公元 990 年）"
+  },
+  "end": {
+    "year_ce": 994,
+    "month": null,
+    "day": null,
+    "display": "淳化末年（公元 994 年）"
+  },
+  "note": "历五年，至道元年改元。"
+}

@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["huanglongfu-jin"],
-  "parties": { "primary_party": "jin-taizu", "participants": [] },
+  "parties": {
+    "primary_party": "jin-taizu",
+    "participants": []
+  },
   "summary": "太祖亲征黄龙府，渡混同江，遂克之。",
   "claims": [
     {
@@ -50,5 +53,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["克黄龙府详见同卷后续记载。"]
+  "notes": ["克黄龙府详见同卷后续记载。"],
+  "world_event": true
 }

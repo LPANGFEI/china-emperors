@@ -2,8 +2,17 @@
   "id": "southern-song",
   "regime_id": "southern-song",
   "title": "南宋",
-  "note": "本朝仅收录宋高宗一人；其余帝系待补，非完整世系。",
+  "note": "南宋（高宗起）；徽宗一行只作统绪追述，北宋诸帝见《北宋》图。",
   "nodes": [
+    {
+      "id": "song-huizong",
+      "name": "赵佶",
+      "title": "宋徽宗（追述）",
+      "person_id": "song-huizong",
+      "reign_start": 1100,
+      "reign_end": 1126,
+      "note": "南宋开国之君高宗之父，本图列之以明统绪；其在位事迹见北宋图。"
+    },
     {
       "id": "song-gaozong",
       "name": "宋高宗",
@@ -14,5 +23,22 @@
       "note": null
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "from": "song-huizong",
+      "to": "song-gaozong",
+      "type": "father",
+      "note": "高宗为徽宗第九子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十四·高宗纪一",
+          "quote": "徽宗第九子，母曰显仁皇后韦氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ]
 }

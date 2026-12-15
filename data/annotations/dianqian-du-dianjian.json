@@ -1,0 +1,34 @@
+{
+  "id": "dianqian-du-dianjian",
+  "term": "殿前都点检",
+  "aliases": ["殿前诸班"],
+  "category": "office",
+  "gloss": "殿前都点检为殿前司长官，掌殿前诸班直禁军。周世宗因高平之战诸军退却，命简阅禁军，选武艺超绝者署为殿前诸班；显德六年以赵匡胤充是职，恭帝禅位制词犹称「归德军节度使、殿前都点检」。",
+  "sources": [
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百一十四·周书·世宗纪一",
+      "quote": "帝自高平之役，睹诸军未甚严整，遂有退却，至是命今上一概简阅，选武艺超绝者，署为殿前诸班，因是有散员、散指挥使、内殿直、散都头、铁骑、控鹤之号。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7114",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百一十九·周书·世宗纪六",
+      "quote": "以今上为殿前都点检，加检校太傅，依前忠武军节度使。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7119",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧五代史",
+      "chapter": "卷一百二十·周书·恭帝纪",
+      "quote": "咨尔归德军节度使、殿前都点检赵",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7120",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "宋初建隆以后不复除授一节，本次未取到可逐字核对的原文，故不写入释义。"
+}

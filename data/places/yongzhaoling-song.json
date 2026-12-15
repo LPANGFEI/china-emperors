@@ -1,0 +1,30 @@
+{
+  "id": "yongzhaoling-song",
+  "name": "永昭陵",
+  "aliases": [],
+  "modern_name": "河南省郑州市巩义市孝义街道一带",
+  "modern_coords": {
+    "lat": 34.75,
+    "lng": 113.02
+  },
+  "coords": {
+    "lat": 34.75,
+    "lng": 113.02
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "北宋",
+  "regime_ids": ["northern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷十二·仁宗本纪四",
+      "quote": "十月甲午，葬永昭陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7012",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宋仁宗陵，巩义宋陵孝义陵区，今在市区。坐标取陵区示意点。"
+}

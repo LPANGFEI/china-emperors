@@ -1,0 +1,60 @@
+{
+  "id": "song-zhezong-yuanyou",
+  "regime_id": "northern-song",
+  "title": "司马光除门下侍郎",
+  "type": "other",
+  "date": {
+    "year_ce": 1086,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "yuanfeng",
+    "era_year": 8,
+    "ganzhi": "戊午",
+    "display": "元丰八年十二月（公元 1086 年）"
+  },
+  "end_date": null,
+  "location_ids": ["bianjing-song"],
+  "parties": {
+    "primary_party": "song-zhezong",
+    "participants": []
+  },
+  "summary": "元丰八年十二月，以蔡确为左仆射、司马光为门下侍郎。",
+  "claims": [
+    {
+      "claim_text": "元丰八年十二月，以蔡确为左仆射、司马光为门下侍郎。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十七·哲宗本纪一",
+          "quote": "戊午，以蔡确为尚书左仆射兼门下侍郎，韩缜为尚书右仆射兼中书侍郎，章惇知枢密院，司马光为门下侍郎。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7017",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷十七·哲宗本纪一",
+      "quote": "戊午，以蔡确为尚书左仆射兼门下侍郎，韩缜为尚书右仆射兼中书侍郎，章惇知枢密院，司马光为门下侍郎。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7017",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。",
+    "本条农历十二月跨公元年，依补充规则 R4 记 year_ce 1086。"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "wugucheng-jin",
+  "name": "五国城",
+  "aliases": [],
+  "modern_name": "黑龙江省哈尔滨市依兰县一带",
+  "modern_coords": {
+    "lat": 46.4,
+    "lng": 129.57
+  },
+  "coords": {
+    "lat": 46.4,
+    "lng": 129.57
+  },
+  "precision": "approx",
+  "kind": "death",
+  "period": "金",
+  "regime_ids": ["jin-jurchen"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十二·徽宗本纪四",
+      "quote": "绍兴五年四月甲子，崩于五国城，年五十有四。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7022",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "金置五国部会城，宋徽宗绍兴五年崩于此；通行说今地在黑龙江依兰县一带，另有异说，故只作示意点。"
+}

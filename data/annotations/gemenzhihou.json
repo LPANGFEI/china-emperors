@@ -1,0 +1,18 @@
+{
+  "id": "gemenzhihou",
+  "term": "阁门祗候",
+  "aliases": ["合门祗候", "阁门通事舍人"],
+  "category": "office",
+  "gloss": "阁门祗候属东西上阁门，掌供奉赞相、使客导引之选，自内职入品；宋初多选初任武臣与有劳使者为之，其差遣由审官西院总领。",
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷一百六十二·志第一百十五·职官二",
+      "quote": "神宗初政，迺省其务之细者归之有司，而增置审官西院，专领阁门祗候以上至诸司使差遣",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7162",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "景德元年曹利用以阁门祗候奉使契丹，还除东上阁门使，见《宋史·真宗本纪》。"
+}

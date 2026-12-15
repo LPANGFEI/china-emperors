@@ -1,0 +1,19 @@
+{
+  "id": "jiayou",
+  "name": "嘉祐",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-renzong", "song-yingzong"],
+  "start": {
+    "year_ce": 1056,
+    "month": null,
+    "day": null,
+    "display": "嘉祐元年（公元 1056 年）"
+  },
+  "end": {
+    "year_ce": 1063,
+    "month": null,
+    "day": null,
+    "display": "嘉祐末年（公元 1063 年）"
+  },
+  "note": "嘉祐元年正月改元；八年三月仁宗崩，英宗沿用是年，治平元年正月改元。"
+}

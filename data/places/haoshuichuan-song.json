@@ -1,0 +1,30 @@
+{
+  "id": "haoshuichuan-song",
+  "name": "好水川",
+  "aliases": [],
+  "modern_name": "宁夏回族自治区固原市隆德县一带",
+  "modern_coords": {
+    "lat": 35.6,
+    "lng": 106.1
+  },
+  "coords": {
+    "lat": 35.6,
+    "lng": 106.1
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "北宋",
+  "regime_ids": ["northern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷十一·仁宗本纪三",
+      "quote": "环庆路马步军副总管任福败于好水川",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7011",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "庆历元年任福败绩处。今地通行说好水川在固原东北，一说系隆德县境，故只取州县示意点，不作精确比定。"
+}

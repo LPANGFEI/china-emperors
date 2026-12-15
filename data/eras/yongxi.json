@@ -1,0 +1,19 @@
+{
+  "id": "yongxi",
+  "name": "雍熙",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-taizong"],
+  "start": {
+    "year_ce": 984,
+    "month": null,
+    "day": null,
+    "display": "雍熙元年（公元 984 年）"
+  },
+  "end": {
+    "year_ce": 987,
+    "month": null,
+    "day": null,
+    "display": "雍熙末年（公元 987 年）"
+  },
+  "note": "历四年，端拱元年改元。"
+}

@@ -1,0 +1,234 @@
+{
+  "id": "song-zhezong",
+  "name": "宋哲宗",
+  "name_en": "Emperor Zhezong of Song",
+  "sort_name": "煦",
+  "aliases": ["佣"],
+  "names": {
+    "family": "赵",
+    "given": "煦",
+    "style": null
+  },
+  "temple_name": "哲宗",
+  "posthumous_name": {
+    "full": "宪元继道显德定功钦文睿武齐圣昭孝皇帝",
+    "short": "昭孝"
+  },
+  "regnal_names": ["元祐", "绍圣", "元符"],
+  "honorific": null,
+  "tomb_name": "永泰陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "northern-song",
+  "roles": [
+    {
+      "regime_id": "northern-song",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1085,
+      "end": 1100,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["yuanfeng", "yuanyou", "shaosheng", "yuanfu"],
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十七·哲宗本纪一",
+          "quote": "戊戌，神宗崩，太子即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7017",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1077,
+      "month": 12,
+      "day": 7,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": "xining",
+      "era_year": 9,
+      "ganzhi": null,
+      "display": "熙宁九年十二月七日（公元 1077 年初）",
+      "note": "熙宁九年农历十二月七日已入公元 1077 年初，故 year_ce 取 1077；本纪不书哲宗寿数，故不作推算。"
+    },
+    "place_id": "bianjing-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷十七·哲宗本纪一",
+        "quote": "熙宁九年十二月七日己丑生于宫中，赤光照室",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7017",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1100,
+      "month": 1,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "yuanfu",
+      "era_year": 3,
+      "ganzhi": "己卯",
+      "display": "元符三年正月（公元 1100 年）",
+      "note": "本纪只书「己卯，帝崩」，正文与纪赞均不书寿数，故 death 不填年岁。"
+    },
+    "place_id": "bianjing-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷十八·哲宗本纪二",
+        "quote": "己卯，帝崩。皇太后谕遗制，立弟端王即位于柩前",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7018",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yongtailing-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷十八·哲宗本纪二",
+        "quote": "八月壬寅，葬于永泰陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7018",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "神宗第六子，母钦圣皇后朱氏；初封延安郡王，元丰八年三月立为皇太子，赐名煦。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十七·哲宗本纪一",
+          "quote": "哲宗宪元继道显德定功钦文睿武齐圣昭孝皇帝，讳煦，神宗第六子也，母曰钦圣皇后朱氏",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7017",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷十六·神宗本纪三",
+          "quote": "三月甲午朔，立延安郡王佣为皇太子，赐名煦",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7016",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "在位",
+      "value": "元丰八年三月即位，元符三年正月崩，历元祐、绍圣、元符三号；初以太皇太后同听政，亲政后复熙丰之法。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十八·哲宗本纪二",
+          "quote": "己卯，帝崩。皇太后谕遗制",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7018",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "陵墓",
+      "value": "葬永泰陵，在巩义宋陵八陵陵区。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十八·哲宗本纪二",
+          "quote": "八月壬寅，葬于永泰陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7018",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "song-zhezong-jiwei",
+    "song-zhezong-yuanyou",
+    "song-zhezong-xuanren",
+    "song-zhezong-shaosheng",
+    "song-zhezong-pingxia",
+    "song-zhezong-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "song-shenzong",
+      "person_name": "宋神宗",
+      "note": "本纪称神宗第六子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十七·哲宗本纪一",
+          "quote": "讳煦，神宗第六子也",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7017",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "钦圣皇后朱氏",
+      "note": "本纪称母曰钦圣皇后朱氏。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十七·哲宗本纪一",
+          "quote": "母曰钦圣皇后朱氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7017",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": "song-huizong",
+      "person_name": "宋徽宗",
+      "note": "哲宗崩而无嗣，皇太后以「皆神宗子」立其弟端王。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十九·徽宗本纪一",
+          "quote": "皆神宗子，莫难如此分别，于次端王当立",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7019",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世画像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": [
+    "本纪初谥「钦文睿武昭孝皇帝」，崇宁三年加上、政和三年改谥作此；两卷所记月次与字面小异，见《卷十八》《卷十九》，全称见《卷十七》卷首。",
+    "本纪不书哲宗受尊号之事，故不填。",
+    "元祐、绍圣两朝政事之更张，本纪各书其事；本页不作「党争」定性。"
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪为直接记载；生卒、葬地、谥号多有明文，缺项已如实标注。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

@@ -1,0 +1,244 @@
+{
+  "id": "song-yingzong",
+  "name": "宋英宗",
+  "name_en": "Emperor Yingzong of Song",
+  "sort_name": "曙",
+  "aliases": ["宗实"],
+  "names": {
+    "family": "赵",
+    "given": "曙",
+    "style": null
+  },
+  "temple_name": "英宗",
+  "posthumous_name": {
+    "full": "体干应历隆功盛德宪文肃武睿神宣孝皇帝",
+    "short": "宣孝"
+  },
+  "regnal_names": ["治平"],
+  "honorific": "体干膺历文武圣孝皇帝",
+  "tomb_name": "永厚陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "northern-song",
+  "roles": [
+    {
+      "regime_id": "northern-song",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1063,
+      "end": 1067,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["zhiping"],
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十三·英宗本纪",
+          "quote": "夏四月壬申朔，皇后传遗诏，命帝嗣皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7013",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1032,
+      "month": 1,
+      "day": 3,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": "mingdao",
+      "era_year": 1,
+      "ganzhi": null,
+      "display": "明道元年正月三日（公元 1032 年）",
+      "note": "本纪明载生年月日与宣平坊第；宣平坊在开封府城内，故系于东京。"
+    },
+    "place_id": "bianjing-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷十三·英宗本纪",
+        "quote": "明道元年正月三日生于宣平坊第",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7013",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1067,
+      "month": 1,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "zhiping",
+      "era_year": 4,
+      "ganzhi": "丁巳",
+      "display": "治平四年正月（公元 1067 年）",
+      "note": "本纪书崩于福宁殿、寿三十六，与明道元年生年相合。"
+    },
+    "place_id": "bianjing-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷十三·英宗本纪",
+        "quote": "丁巳，帝崩于福甯殿，寿三十六",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7013",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yonghouling-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷十四·神宗本纪一",
+        "quote": "癸酉，葬英宗于永厚陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7014",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "濮安懿王赵允让第十三子，母仙游县君任氏；四岁养于仁宗宫，宝元二年豫王生乃归濮邸，景祐三年赐名宗实，嘉祐七年八月立为皇子、癸未改今名。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十三·英宗本纪",
+          "quote": "英宗体干应历隆功盛德宪文肃武睿圣宣孝皇帝，讳曙，濮安懿王允让第十三子，母曰仙游县君任氏",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7013",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷十三·英宗本纪",
+          "quote": "景祐三年，赐名宗实",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7013",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "在位",
+      "value": "嘉祐八年四月嗣位，治平元年正月改元，治平四年正月崩，在位首尾四年。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十三·英宗本纪",
+          "quote": "夏四月壬申朔，皇后传遗诏，命帝嗣皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7013",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷十三·英宗本纪",
+          "quote": "治平元年春正月丁酉朔，改元",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7013",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "陵墓",
+      "value": "葬永厚陵，在巩义宋陵孝义陵区。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十四·神宗本纪一",
+          "quote": "癸酉，葬英宗于永厚陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7014",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "song-yingzong-lishi",
+    "song-yingzong-jiwei",
+    "song-yingzong-tingzheng",
+    "song-yingzong-huanzheng",
+    "song-yingzong-zhiping",
+    "song-yingzong-puyi",
+    "song-yingzong-litaizi",
+    "song-yingzong-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "赵允让（濮安懿王）",
+      "note": "本纪称濮安懿王允让第十三子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十三·英宗本纪",
+          "quote": "濮安懿王允让第十三子，母曰仙游县君任氏",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7013",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "adopted",
+      "person_id": "song-renzong",
+      "person_name": "宋仁宗",
+      "note": "四岁仁宗养于内，嘉祐七年立为皇子，入继大统。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十三·英宗本纪",
+          "quote": "四岁，仁宗养于内",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7013",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "song-shenzong",
+      "person_name": "宋神宗",
+      "note": "神宗为英宗长子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十四·神宗本纪一",
+          "quote": "讳顼，英宗长子，母曰宣仁圣烈皇后高氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7014",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世画像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": [
+    "本纪初谥「宪文肃武宣孝皇帝」，元丰六年十二月加上此尊谥；《宋史·卷十三》卷首作「睿圣宣孝皇帝」，《卷十六》加上谥诏作「睿神宣孝皇帝」，本字段从卷十六。",
+    "濮议之争本纪只书皇太后下书一段，台谏往复之议未取。",
+    "本纪福宁殿作「福甯殿」，引文原样照录。"
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪为直接记载；生卒、葬地、谥号、尊号均有本纪明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

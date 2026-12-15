@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["changan-tang"],
-  "parties": { "primary_party": "tang-xuanzong", "participants": [] },
+  "parties": {
+    "primary_party": "tang-xuanzong",
+    "participants": []
+  },
   "summary": "睿宗传位于太子李隆基，玄宗居武德殿视事。",
   "claims": [
     {
@@ -50,5 +53,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["次年改元开元。"]
+  "notes": ["次年改元开元。"],
+  "world_event": true
 }

@@ -1,0 +1,30 @@
+{
+  "id": "yongle-song",
+  "name": "永乐城",
+  "aliases": ["永乐砦"],
+  "modern_name": "陕西省榆林市米脂县一带",
+  "modern_coords": {
+    "lat": 37.75,
+    "lng": 110.18
+  },
+  "coords": {
+    "lat": 37.75,
+    "lng": 110.18
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "北宋",
+  "regime_ids": ["northern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷十六·神宗本纪三",
+      "quote": "九月丁亥，夏人三十万众寇永乐，曲珍战不利，裨将寇伟等死之，夏人遂围城。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7016",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "元丰五年宋城永乐以逼夏境，九月夏人来攻，城陷；具体城址诸说不一，此取州县示意点。"
+}

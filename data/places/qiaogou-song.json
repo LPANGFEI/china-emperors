@@ -1,0 +1,30 @@
+{
+  "id": "qiaogou-song",
+  "name": "岐沟关",
+  "aliases": [],
+  "modern_name": "河北省涿州市西南一带",
+  "modern_coords": {
+    "lat": 39.42,
+    "lng": 115.92
+  },
+  "coords": {
+    "lat": 39.42,
+    "lng": 115.92
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "北宋",
+  "regime_ids": ["northern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷五·太宗本纪二",
+      "quote": "曹彬之师大败于岐沟关，收众夜渡拒马河，退屯易州，知幽州行府事刘保勋死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "雍熙三年北伐军败退处。"
+}

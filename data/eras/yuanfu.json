@@ -1,0 +1,19 @@
+{
+  "id": "yuanfu",
+  "name": "元符",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-zhezong", "song-huizong"],
+  "start": {
+    "year_ce": 1098,
+    "month": 6,
+    "day": null,
+    "display": "元符元年（公元 1098 年）"
+  },
+  "end": {
+    "year_ce": 1100,
+    "month": 11,
+    "day": null,
+    "display": "元符末年（公元 1100 年）"
+  },
+  "note": "元符元年六月改元；三年正月哲宗崩，徽宗沿用，十一月诏改明年元，故 end.year_ce 取 1100。"
+}

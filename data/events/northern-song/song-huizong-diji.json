@@ -1,0 +1,58 @@
+{
+  "id": "song-huizong-diji",
+  "regime_id": "northern-song",
+  "title": "改公主称帝姬",
+  "type": "reform",
+  "date": {
+    "year_ce": 1113,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "zhenghe",
+    "era_year": 3,
+    "ganzhi": "丙辰",
+    "display": "政和三年闰四月（公元 1113 年）"
+  },
+  "end_date": null,
+  "location_ids": ["bianjing-song"],
+  "parties": {
+    "primary_party": "song-huizong",
+    "participants": []
+  },
+  "summary": "政和三年闰四月，改公主之称曰帝姬。",
+  "claims": [
+    {
+      "claim_text": "政和三年闰四月，改公主之称曰帝姬。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十一·徽宗本纪三",
+          "quote": "闰月丙辰，改公主为帝姬。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7021",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十一·徽宗本纪三",
+      "quote": "闰月丙辰，改公主为帝姬。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7021",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"],
+  "world_event": true
+}

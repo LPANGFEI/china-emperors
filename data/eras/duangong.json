@@ -1,0 +1,19 @@
+{
+  "id": "duangong",
+  "name": "端拱",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-taizong"],
+  "start": {
+    "year_ce": 988,
+    "month": null,
+    "day": null,
+    "display": "端拱元年（公元 988 年）"
+  },
+  "end": {
+    "year_ce": 989,
+    "month": null,
+    "day": null,
+    "display": "端拱末年（公元 989 年）"
+  },
+  "note": "历二年，淳化元年改元。"
+}

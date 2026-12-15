@@ -1,0 +1,19 @@
+{
+  "id": "shaosheng",
+  "name": "绍圣",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-zhezong"],
+  "start": {
+    "year_ce": 1094,
+    "month": 4,
+    "day": null,
+    "display": "绍圣元年（公元 1094 年）"
+  },
+  "end": {
+    "year_ce": 1098,
+    "month": null,
+    "day": null,
+    "display": "绍圣末年（公元 1098 年）"
+  },
+  "note": "绍圣元年四月癸丑改元；五年六月改元元符。"
+}

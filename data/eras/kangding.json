@@ -1,0 +1,19 @@
+{
+  "id": "kangding",
+  "name": "康定",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-renzong"],
+  "start": {
+    "year_ce": 1040,
+    "month": null,
+    "day": null,
+    "display": "康定元年（公元 1040 年）"
+  },
+  "end": {
+    "year_ce": 1041,
+    "month": 11,
+    "day": null,
+    "display": "康定末年（公元 1041 年）"
+  },
+  "note": "康定元年二月改元；至庆历元年十一月丙寅祀天地于圜丘大赦改元（本纪系于庆历元年条下），故康定实历至十一月，end.year_ce 与庆历元年同为 1041。"
+}

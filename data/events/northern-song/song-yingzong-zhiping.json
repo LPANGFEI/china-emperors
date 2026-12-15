@@ -1,0 +1,57 @@
+{
+  "id": "song-yingzong-zhiping",
+  "regime_id": "northern-song",
+  "title": "治平改元",
+  "type": "other",
+  "date": {
+    "year_ce": 1064,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "zhiping",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "治平元年正月（公元 1064 年）"
+  },
+  "end_date": null,
+  "location_ids": ["bianjing-song"],
+  "parties": {
+    "primary_party": "song-yingzong",
+    "participants": []
+  },
+  "summary": "治平元年正月丁酉朔改元。",
+  "claims": [
+    {
+      "claim_text": "治平元年正月丁酉朔改元。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十三·英宗本纪",
+          "quote": "治平元年春正月丁酉朔，改元。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7013",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷十三·英宗本纪",
+      "quote": "治平元年春正月丁酉朔，改元。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7013",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

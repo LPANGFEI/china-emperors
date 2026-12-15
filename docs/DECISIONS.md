@@ -26,9 +26,9 @@
 | 19 | 现代学术研究 | 已确认 | 第一版只做 `further_reading`（作者、书名/篇名、出版机构、年份、ISBN/DOI、链接 + 一句中性说明，不摘录结论）；`scholarship_notes`（具名观点 + 页码）留接口、不实做；禁止大段摘抄。**例外**：疆域多边形数据不适用本条，来源按第 22 条的 `territory_source` 单独标注 |
 | 20 | 核验流程 | 已确认 | **分级校验**：`pending` 条目只要求 `id`/`name`/`regime_id` 齐全、`sources` 显式写 `null`；`verified` 条目强制全字段（work/chapter/quote/link/edition、confidence_reason、verified_by/date）。CI 必查 Schema、`source_type` 枚举、日期格式、图片字段 + `file_hash`；`link` 可达检查放独立 job 并 `continue-on-error`（ctext、馆藏页会限流或被墙），只告警不阻断。人工：录入时回查原文逐字核对并填 `verified_by`/`verified_date`。社区 PR 须非提交者复核；单人阶段允许自验并标 `self_verified: true`。勘误 issue = 错在哪 + 出处 + 建议改法。`quote` 与线上文本的自动比对留到后期 |
 | 21 | 外部数据 | 已确认 | Wikidata（CC0）生成骨架（姓名、生卒、在位、世系），无许可传染；维基百科只作线索、不抄表述；CBDB 只做交叉核对、不导入；ctext / 维基文库取原文并遵守 robots.txt 与限速。导入骨架先落 `data/_staging/`，`review_status: pending`，不参与主校验 |
-| 22 | 疆域与地图点位 | 已确认 | B：点 + 示意性疆域层。点 6 类：`capital` 都城（含陪都）、`birth` 出生地、`death` 卒地、`tomb` 陵墓、`fief` 封地/藩邸、`event` 事件地点（子类见 `taxonomy/event-type.json`，与第 30 条共用）。疆域纪律：① 图例、图层名、悬浮提示三处永久标"示意"；② 底图只用自然地理、不画现代国界（见 23）；③ 每个多边形记 `source` + `note`；④ 分裂时期多政权叠加、色彩区分、不合并；⑤ 仅做 2–3 个试点政权（秦/西汉/唐，**自 v0.2 起**），元/清暂缓，其余留空；⑥ 多边形来源用独立的 `territory_source`（`scholarly_map` / `public_dataset` / `self_drawn`），**不属于**第 13 条史源、不参与 `confidence`。预留 `territory`（面）与 `route`（线）接口。底图范围覆盖到中亚 |
+| 22 | 疆域与地图点位 | 已确认 | B：点 + 示意性疆域层。点 6 类：`capital` 都城（含陪都）、`birth` 出生地、`death` 卒地、`tomb` 陵墓、`fief` 封地/藩邸、`event` 事件地点（子类见 `taxonomy/event-type.json`，与第 30 条共用）。疆域纪律：① 图例、图层名、悬浮提示三处永久标"示意"；② 底图只用自然地理、不画现代国界（见 23）；③ 每个多边形记 `source` + `note`；④ 分裂时期多政权叠加、色彩区分、不合并；⑤ 试点政权 5 幅（秦/西汉/唐 自 v0.2 起，后唐/辽 自 2026-12-13 起，见修订记录 D3），元/清暂缓，其余留空；⑥ 多边形来源用独立的 `territory_source`（`scholarly_map` / `public_dataset` / `self_drawn`），**不属于**第 13 条史源、不参与 `confidence`。预留 `territory`（面）与 `route`（线）接口。底图范围覆盖到中亚 |
 | 23 | 底图 | 已确认 | 只画自然地理：海岸线、主要河流、主要山脉、主要湖泊；不画现代国界/省界/城市边界。数据源 Natural Earth（公有领域）。不自建瓦片服务、也不用第三方瓦片服务；简化 GeoJSON（≤2MB）随站点静态打包、Leaflet 矢量渲染。投影 Web Mercator。"今地参照点"（灰色小点，可开关）由 `places[].modern_coords` 生成，不单独维护图层 |
-| 24 | 古今地名 | 已确认 | 地名绑定时代/政权：`places[]` 每条 = 某时代某政权下的某地，同一名字不同时代可多条。字段：`id`（规则 `{古名}-{政权}`，如 `changan-tang`、`luoyang-northern-wei`）、`name`、`aliases[]`、`modern_name`、`modern_coords`、`coords`、`precision`、`period`、`source`、`note`。先按第一批 10 位帝王的事件地点反推建库（预计 50–80 个），不预设名单。**批 8–9 补注**：跨数朝沿用之地用 `{古名}-wudai`（`taiyuan-wudai`、`chanzhou-wudai`、`yedu-wudai`），同一地不再按政权分条重复建点；陵墓类用 `{陵名}-{政权}`，同名异主时改用 `{陵名}-{帝}`（`xianling-houjin` 与 `xianling-liao`、`jianling-yizong` 与 `jianling-tang` 并存） |
+| 24 | 古今地名 | 已确认 | 地名绑定时代/政权：`places[]` 每条 = 某时代某政权下的某地，同一名字不同时代可多条。字段：`id`（规则 `{古名}-{政权}`，如 `changan-tang`、`luoyang-northern-wei`）、`name`、`aliases[]`、`modern_name`、`modern_coords`、`coords`、`precision`、`period`、`source`、`note`。先按第一批 10 位帝王的事件地点反推建库（预计 50–80 个），不预设名单。**批 8–9 补注**：跨数朝沿用之地用 `{古名}-wudai`（`taiyuan-wudai`、`chanzhou-wudai`、`yedu-wudai`），同一地不再按政权重复建点（山岳等自然地理同一址跨朝亦并条，如 `taishan`，`regime_ids` 兼收东汉、唐、北宋）；陵墓类用 `{陵名}-{政权}`，同名异主时改用 `{陵名}-{帝}`（`xianling-houjin` 与 `xianling-liao`、`jianling-yizong` 与 `jianling-tang` 并存） |
 | 25 | 坐标精度 | 已确认 | `precision` 三档：exact（遗址确认）/ approx（学界大致定位）/ unknown（无法可靠定位）；另加 `alternate_sites[]` 并列候选位置，各带 `source`，把"有争议"与"不知道"分开 |
 | 26 | 纪年展示 | 已确认 | 年号为主、公元括注（R1 格式）；无年号时期写"秦王政二十六年（公元前 221 年）"；数据存 `year_ce`（负数表公元前）、`era_id`（引用 `data/eras/{id}.json`，见第 45 条）+ 第几年、`ganzhi`；干支默认不显示，仅在详情页或可开关处出现 |
 | 27 | 时间精度 | 已确认 | 日期双层存储：农历原值（年/闰月/日）+ 换算公历（标"换算近似"；先秦各国历法不一，只能记原文纪年 + 公历近似值）；精度 `day`/`month`/`year`；只知年份的事件排当年末尾并标 `month_unknown: true`，同精度内按史书原文顺序；跨年事件用 `start`/`end` 区间不拆分 |
@@ -37,7 +37,7 @@
 | 30 | 个人时间轴 | 已确认 | 7 类固定节点：`birth`、`accession`（含藩王入继）、`era_change`、`family`（立后/立储/影响政局的子女）、`event`（子类见 `taxonomy/event-type.json`，与第 22 条共用：battle/coup/treaty/reform/tour/sacrifice/exile/other）、`abdication`、`death`（死亡 + 葬地合并显示）；个人页底部加一条细的"时代背景"轨（同期天下大事） |
 | 31 | 时间轴形式 | 已确认 | 总览 = 横向卷轴，左→右；个人页 = 纵向列表，顶部固定在位区间与年号；移动端默认切纵向列表并留切换按钮；缩放为线性比例 + "跳到某朝"快捷导航；传说时代折叠成一块且不按比例绘制 |
 | 32 | 关系图谱 | 已确认 | 边类型：`father`/`mother`/`spouse`/`child`/`sibling`/`adopted`（过继双线）/`succeeded`/`usurped`/`abdicated_to`/`marriage_alliance`。v1 只做"朝代世系树"，"以某帝王为中心的关系图"留接口 |
-| 33 | 仓库结构 | 已确认 | monorepo：`data/regimes/{id}.json`、`data/people/{id}.json`、`data/eras/{id}.json`（年号）、`data/events/{regime-id}/{event-id}.json`（**跨政权事件存放在 `primary_party` 的目录下**）、`data/places/{id}.json`、`data/images/{id}.json`、`data/appendix/`（争议与附录）、`data/_staging/`（未核验骨架，不参与主校验）、`data/schema/*.schema.json`、`data/taxonomy/*.json`；`scripts/`；`site/` Astro；`public/images/`（Git LFS）；`docs/`。id 用人工指定的小写拼音 slug（如 `qin-shi-huang`），不用汉字文件名、不自动生成 |
+| 33 | 仓库结构 | 已确认 | monorepo：`data/regimes/{id}.json`、`data/people/{id}.json`、`data/eras/{id}.json`（年号）、`data/genealogy/{regime-id}.json`（世系）、`data/annotations/{id}.json`（弹注）、`data/territories/{regime-id}.json`（疆域示意）、`data/events/{regime-id}/{event-id}.json`（**事件按发生政权归档：所在目录须与 `regime_id` 一致，校验脚本强制**；主要人物属另一政权时仍不复制条目，参与方用 `parties.participants[]` 表列，如 `houzhou/song-taizu-dianjian`、`tang/wu-empress`、`mongol-empire/genghis-khan`）、`data/places/{id}.json`、`data/images/{id}.json`、`data/appendix/`（争议与附录）、`data/_staging/`（未核验骨架，不参与主校验）、`data/schema/*.schema.json`、`data/taxonomy/*.json`；`scripts/`（validate、build-site-data、check-links、verify-quotes）；`site/` Astro；`public/images/`（Git LFS）；`docs/`。id 用人工指定的小写拼音 slug（如 `qin-shi-huang`），不用汉字文件名、不自动生成 |
 | 34 | 数据格式 | 已确认 | 纯 JSON（不用 JSONC/JSON5，注释进 `docs/`）；JSON Schema draft 2020-12 + ajv；UTF-8 且汉字不转义（`ensure_ascii=false`）；prettier 统一格式化（2 空格）、字段按 schema 顺序；每文件一个顶层对象 |
 | 35 | 前端与部署 | 已确认 | Astro（静态生成、零 JS 优先）；Leaflet（不加载瓦片，只画 GeoJSON 线与点）；时间轴自绘 SVG + d3-scale；检索先上 Pagefind，实测中文效果差则换 MiniSearch + `Intl.Segmenter`，检索封装为独立模块；GitHub Actions → Pages 项目页，自定义域名后议 |
 | 36 | 图片存储 | 已确认 | 只存压缩后的展示图：WebP、长边 ≤1600px、质量 80；原图不入库，仅记录原始图源 URL；用 Git LFS 存 `public/images/`（按远期 1000+ 统治者规模提前用，避免重写历史）。注意：公开仓库的 **clone 会消耗 LFS 带宽**（Free 账号 1GB/月），超限 clone 会失败，README 需提示并预留镜像方案；Pages 由构建产物直出图片，页面浏览不消耗 LFS 带宽 |
@@ -46,11 +46,11 @@
 | 39 | 开放贡献 | 已确认 | 开 Issues + Discussions（Discussions 承接学术争论），Wiki 关闭；Issue 模板 3 个；PR 模板 2 个；`CONTRIBUTING.md` 写清加人、核验、复核规则；不要求 CLA；加简短 CoC |
 | 40 | 争议内容政策 | 已确认 | ① 有出处的分歧不删除，并列 + `disputed`，编者不下结论；② 不做现代定性（不贴民族英雄/汉奸/明君昏君标签，不写"功大于过"）；③ 涉及当代敏感的史实照史书写，用中性制度性表述 + 出处，在现代政治断言处停笔；④ 争议升级先冻结讨论、由维护者按政策裁定，只加说明不删数据。禁用清单写进 CONTRIBUTING。**清单只约束编者自述，不约束引用原文**——史评原文出现"昏君"不算违规，但必须具名并给出处 |
 | 41 | 免责声明 | 已确认 | 放三处（README 顶部、站点页脚、CONTRIBUTING），四条：非学术权威、以古籍原文为准、数据含已知错误与未解争议、图片与底图版权见 `ATTRIBUTION.md`；另加 AI 辅助诚实声明 |
-| 42 | 里程碑 | 已确认 | **v0.1（管线可跑）**：5 个 Schema（person/regime/event/place/image）+ taxonomy、校验脚本 + CI、10 位帝王完整数据（profile + ≥5 条事件、100% 带引文 + 图片或"无可靠画像"标记 + 地点）、站点（总览时间轴 + 个人页 + 地图点位 + 检索）、README/CONTRIBUTING/ATTRIBUTION/LICENSE/免责声明、部署到 Pages；**v0.2**：26 人 + 疆域试点（秦/西汉/唐）+ 世系树 + 弹注；**v0.3**：人物持续扩充，不设人数上限（每批 10 人，按大众知名度与二级政权覆盖优先；单人标准沿用 v0.1）+ 跨政权事件 + 天下大事轨。v0.1 验收标准写死：`validate` 全绿、CI 通过、站点构建成功、10 个页面可访问、每人 ≥5 条事件且 100% 带引文、每人 ≥1 张图或明确"无可靠画像" |
+| 42 | 里程碑 | 已确认 | **v0.1（管线可跑）**：5 个 Schema（person/regime/event/place/image）+ taxonomy、校验脚本 + CI、10 位帝王完整数据（profile + ≥5 条事件、100% 带引文 + 图片或"无可靠画像"标记 + 地点）、站点（总览时间轴 + 个人页 + 地图点位 + 检索）、README/CONTRIBUTING/ATTRIBUTION/LICENSE/免责声明、部署到 Pages；**v0.2**：26 人 + 疆域试点（秦/西汉/唐）+ 世系树 + 弹注；**v0.3**：人物持续扩充，不设人数上限（每批 4–10 人，按史料卷次体量与单批可审质量切分，兼顾大众知名度与二级政权覆盖；单人标准沿用 v0.1）+ 跨政权事件 + 天下大事轨。v0.1 验收标准写死：`validate` 全绿、CI 通过、站点构建成功、10 个页面可访问、每人 ≥5 条事件且 100% 带引文、每人 ≥1 张图或明确"无可靠画像" |
 | 43 | 建仓库方式 | 已确认 | 用户手动创建空仓库并授权推送；元信息：描述"中国古代历代帝王的生平、事迹、画像、时间轴与地图，每条事实均标注史料出处"；Topics：chinese-history、emperors、timeline、maps、open-data、astro。**后续推送改用本地凭据，不再通过对话传递 token** |
-| 44 | 人物称号体系 | 已确认 | 一人多称，字段分开：`names`（名、字）、`temple_name` 庙号、`posthumous_name` 谥号（全称 + 简称）、`regnal_names[]` 年号、`honorific` 尊号、`tomb_name` 陵号、`aliases[]`（俗称、史书异称如"祖龙"）、`taboo` 避讳字。页面标题用"通行称谓（庙号/谥号）+ 名"，不混用 |
+| 44 | 人物称号体系 | 已确认 | 一人多称，字段分开：`names`（名、字）、`temple_name` 庙号、`posthumous_name` 谥号（全称 + 简称；简称取全称去“皇帝”后的末二字，单字谥取末字，批 10 起统一口径）、`regnal_names[]` 年号、`honorific` 尊号、`tomb_name` 陵号、`aliases[]`（俗称、史书异称如"祖龙"）、`taboo` 避讳字。页面标题用"通行称谓（庙号/谥号）+ 名"，不混用 |
 | 45 | 年号实体 | 已确认 | `data/eras/{id}.json`：`name`、`regime_id`、`ruler_ids[]`（可多人共用，如"建元"汉武帝/晋康帝/苻坚）、`start` / `end`（含改元月日）、`note`。人物与日期只引用年号 id + 第几年，不存裸字符串。**批 8–9 补注**：改元月日只在本纪明文时写入 `start.month` / `end.month`，否则只到年；`end.year_ce` 按「元年 + 末年序数 − 1」口径与 display 互证（如咸通元年 860、十四年终 873）；沿用前朝年号者自该年号初改元年起算，另设本政权条目并在 `note` 写明沿用范围（后晋天福与后汉天福两条并存） |
-| 46 | 跨政权事件与天下大事轨 | 已确认 | 事件仍按 `primary_party` 存放在其政权目录，**不复制**；参与方写入 `parties.participants[]`，其人物 `events` 列表须列入该事件。前端在参与方个人页以「外部事件」区块区分并链接主方，总览时间轴在参与方帝王行画空心菱形标记。`world_event: true`（事件可选字段，缺省 false）的事件进入全局「天下大事」轨（总览页显示/隐藏开关）；个人页「时代背景」轨只显示生卒年区间内的 `world_event` 事件，不再按年份窗口硬凑。参与方须为已收录人物才能写入 `participants`；未收录者在正文与出处中具名叙述 |
+| 46 | 跨政权事件与天下大事轨 | 已确认 | 事件仍按 `primary_party` 存放在其政权目录，**不复制**；参与方写入 `parties.participants[]`，其人物 `events` 列表须列入该事件。前端在参与方个人页以「外部事件」区块区分并链接主方，总览时间轴在参与方帝王行画空心菱形标记。`world_event: true`（事件可选字段，缺省 false；置真判据为有跨政权参与，或属禅代、统一、灭国、和议会盟、迁都、封禅、北伐南征、河决、更制等转折性事件，批 10 起共 190 条）的事件进入全局「天下大事」轨（总览页显示/隐藏开关）；个人页「时代背景」轨只显示生卒年区间内的 `world_event` 事件，不再按年份窗口硬凑。参与方须为已收录人物才能写入 `participants`；未收录者在正文与出处中具名叙述 |
 
 ## 补充规则
 
@@ -64,6 +64,49 @@
 
 ## 修订记录
 
+**2026-12-14 · 批 10a（北宋太宗至英宗）**
+
+| 代号 | 问题 | 落点 |
+|------|------|------|
+| F1 | 宋史本纪卷次此前只凭记忆：实测卷 4–5 太宗、6–8 真宗、9–12 仁宗、13 英宗、14–16 神宗、17–18 哲宗、19–22 徽宗、23 钦宗、24–32 高宗，页名一律三位补零 | 仓外 `fetch14.mjs` 按卷抓取；引文 `chapter` 依此命名 |
+| F2 | 事件年份此前人工推定，易与本纪脱节；点校本正文有「雍熙三年[编辑]」式纪年标题，且年号只在该号首见时写全 | 仓外新增 `era-headings.mjs` 纪年标题链定年：锚点向前找最近标题、年号随标题继承，推不出即报错，禁止手填年份 |
+| F3 | 逐字复验两类假未命中：点校本残留脚注标记（渲染成 `[1]` 或未解码的 `&#91;1&#93;`）；个别段落（《宋史·卷三十二》末段）未做简体转换 | `verify-quotes.mjs` 比对前剥除脚注标记；未转换段落按第 13 条「原样照录」改回繁体本文（`song-gaozong` 葬、`yongsiling-song`） |
+| F4 | 年号 `ruler_ids` 至少一项，但分批入库时后继君主尚未存在 | 本批只列已入库君主，后继补（`zhiping` 暂只英宗，神宗入库后回填） |
+| F5 | 政权条目 `person_ids` 未随人物扩充，而 README 人物表按它生成，导致新帝漏列 | `data/regimes/northern-song.json` 补太宗、真宗、仁宗、英宗；列为每批收尾必查项 |
+| F6 | 纪年标题正则贪婪匹配把「宝元元年」读成「元元年」，定年失败即跳过，致使宝元一节整段继承景祐——元昊表请称帝被系成景祐四年 | `era-headings.mjs` 改为先整体试、再退到末字解析纪年；该条改系宝元二年正月（1039） |
+| F7 | 澶州、太原按政权重复建点，与第 24 条批 8–9 补注「同一地不再重复建点」冲突；五国城误归辽 | 删 `chanzhou-song`、`taiyuan-song`，并入 `chanzhou-wudai`、`taiyuan-wudai`（`regime_ids` 兼收北宋）；`wugucheng-liao` 改 `wugucheng-jin`，`period` 金 |
+| F8 | 评审查出两类体例病：摘要越出引文（曹利用除官写成奉使、封禅系于四月、平北汉系于诏谕日），以及本纪明载月份被降为年精度 | 事件一律改取本纪正文原句为据并补月份：平北汉取「甲申，继元降，北汉平」、东封取「辛亥享圜台／壬子禅社首」、祀汾阴取「辛酉，祀后土地祗」、曹利用取「戊寅，使契丹还」；新增契丹誓书、皇太后还政、定川寨三条，闰月按 R4 只书 `display` |
+
+**2026-12-15 · 批 10b（北宋神宗至钦宗）**
+
+| 代号 | 问题 | 落点 |
+|------|------|------|
+| G1 | 钦宗崩地、葬地与哲宗寿数在本纪无明文，易被顺手补成推算值 | 依 R5 将 `death.place_id`、`burial.place_id`、`tomb_name` 置 `null`；「永献陵」之说无逐字正史明文，只写入 `profile`「陵墓」与 `notes`；哲宗本纪正文与纪赞均不书寿数，故不作推算 |
+| G2 | 神宗朝群臣累上尊号本纪明书「不许」，填入 `honorific` 即虚增 | 神宗、哲宗 `honorific` 置 `null` 并在 `notes` 记「三上尊号不许」；徽宗取实受之「教主道君皇帝」，内禅后之称「教主道君太上皇帝」另注 |
+| G3 | 五国城为金置五国部会城，此前随地点误归辽；宋陵永裕、永泰与徽宗攒宫今地分属巩义八陵村、绍兴攒宫 | `wugucheng-liao` 改 `wugucheng-jin`（period 金、regime_ids 金），宋陵四座今地按陵区改写并补 `yongle-song`；仍循第 24 条与 F7 |
+
+**2026-12-15 · 批 10b 评审修正**
+
+| 代号 | 问题 | 落点 |
+|------|------|------|
+| H1 | 我在哲宗 `birth`/`death` 注与 G1 里写了「本纪又书崩时年十七」「年十七见于纪赞」——查《卷十七》《卷十八》正文与纪赞均无此语，属凭空史文 | 两处 note 改「本纪与纪赞均不书寿数，不作推算」；G1 同句删「纪赞」二字 |
+| H2 | 摘要越出引文与月份降精度成规模复发（神宗「始定变法之议」「台省制度为之一变」、钦宗「政和间封嘉王」「宋亡于中原」、7 条本纪明载月份被记为年精度、闰四月未按 R4 落 `display`） | 事件全部改取本纪原句并补月份：官制条改系元丰五年四月「癸酉，官制成」、帝姬条系政和三年闰四月、内禅条延长引文含「尊帝为教主道君太上皇帝」；钦宗封王改「大观二年进封定王、政和五年立皇太子」 |
+| H3 | 三处体例回归：康王即位与既有 `gaozong-jiwei` 重出、燕山府另立条目与 `yanjing-jin` 同城重复、徽宗禅位误用 `succeeded` | 删 `song-qinzong-kangwang` 并将钦宗本纪句并入 `gaozong-jiwei` 为旁证；删 `yanshanfu-song` 并入 `yanjing-jin`（`aliases` 收燕山府、析津府）；世系边改 `abdicated_to`，徽宗在位终点按 R4 改 1126 |
+| H4 | 四条 `notes` 挂着「农历四/五月跨公元年，依 R4 记 year_ce」的模板句，实为假注（代入「元年+序数−1」与所记年份相等，根本不跨年） | 删除假 R4 注；确属跨年的四条（内禅、钦宗即位、围太原、宣仁上谥）保留 |
+| H5 | 神宗 profile 引文的 `chapter` 生成为「卷十三·undefined」（篇名表缺卷 13） | 篇名表补卷十三，profile 世系句改用《卷十四》「英宗即位…封淮阳郡王…立为皇太子」整段 |
+
+**2026-12-15 · 遗留项清账**
+
+| 代号 | 问题 | 落点 |
+|------|------|------|
+| I1 | 宋九帝 `posthumous_name.short` 被填成庙号，与第 44 条「short 为谥号简称、庙号另有 `temple_name`」不符，个人页因此显示「太宗 / 太宗」 | 九条改为全称去「皇帝」后的末二字（太祖「大孝」、太宗「广孝」、真宗「元孝」、仁宗「明孝」、英宗「宣孝」、神宗「圣孝」、哲宗「昭孝」、徽宗「显孝」、钦宗「仁孝」）；余 102 条原本已合规 |
+| I2 | 泰山按东汉、唐、北宋分列三条同址条目，违第 24 条批 8–9 补注「同一地不按政权重复建点」 | 并为 `data/places/taishan.json`（`regime_ids` 三国、三条封禅引文并列），四条封禅事件的 `location_ids` 改指新 id |
+| I3 | 徽宗—高宗父子在世系上断线：南宋图只有高宗一个节点，徽宗条目也只列子钦宗 | `song-huizong` 补 `child: song-gaozong`（引《卷二十四》「徽宗第九子，母曰显仁皇后韦氏」），南宋图增徽宗「统绪追述」节点与 father 边 |
+| I4 | 「天下大事」轨的 `world_event` 标注口径此前只在批 6–7 定过一次，批 8–10 未跟进，导致新入库的澶渊、庆历、熙丰诸事不在轨上 | 按同一判据（跨政权参与、或禅代/统一/灭国/和议/会盟/迁都/封禅/北伐南征/河决/更化等转折性事件）补置 72 条；轨上事件由 118 条增至 190 条。此前我在批次报告里写「全库未置真」是错的——批 6–7 已置 118 条，未先核就转述了评审结论 |
+| I5 | `honorific` 字段自 v0.2 起只存不渲，个人页「庙号 / 谥号」项之外无尊号 | `site/src/pages/people/[id].astro` 在谥号项后追加「尊号」项，仅有值时输出；现 13 人有尊号可见（含批 9 辽初三帝、批 10 宋四帝、唐太宗「天可汗」、武则天「圣神皇帝」） |
+| I6 | 宋代制度名物无一条弹注，第 17 条要求官名、名物带出处释义 | 补《宋史·职官志》九条：枢密院、三司、殿前司、都部署、阁门祗候、留守、留后、总管、太尉；术语一律取数据正文已出现者，故页上可点。补抓职官志八卷（《宋史》卷 161–167、170），弹注由 23 条增至 32 条 |
+| I7 | 对账查出四处文档落后于数据：站点称「review_status 均为 pending」（实有 1 条 `disputed`）、I6 记「职官志六卷」（实为八卷）、第 42 条「每批 10 人」（实际 4–10）、第 44、46、24 条缺谥号简称取法 / `world_event` 置真判据 / 山岳并条例 | 四处文案与三条决策正文已就地补齐；数据规模数字不写死在站点正文，改用「除 1 条外」这类不随批次失效的说法 |
+
 **2026-12-13 · 批 8–9 口径审查**
 
 | 代号 | 问题 | 落点 |
@@ -74,7 +117,18 @@
 | B4 | `usurped` 方向各条相反，禅位无固定关系类型 | 补充规则 R6 |
 | B5 | 尊号被并入 `aliases`，与第 44 条字段分工不符 | 补充规则 R7；`yelu-deguang`、`ye-luruan` 数据改写 |
 | B6 | 第 24 条地名 id 规则未覆盖跨朝沿用地与同名陵墓 | 第 24 条补注 |
-| B7 | 引文逐字复验脚本只在仓外使用，仓库内无口径说明 | CONTRIBUTING「本地校验」补注（脚本暂未入库） |
+| B7 | 引文逐字复验脚本只在仓外使用，仓库内无口径说明 | CONTRIBUTING「本地校验」补注；现已入库，见下方 D1 |
+
+**2026-12-13 · 复核脚本入库与弹注、疆域层扩面**
+
+| 代号 | 问题 | 落点 |
+|------|------|------|
+| D1 | 复验脚本与 PAGE 表只存在于仓外临时目录，每批重造、清盘即失；且链接侧简体书名与缓存繁体卷名不匹配，史记等早批引文整批不参与比对 | `scripts/verify-quotes.mjs` + `npm run verify:quotes`（缓存目录默认 `../ce-src-cache`，可用参数或 `CE_SRC_CACHE` 覆盖；缺目录以退出码 2 报错）；书名简繁归一后可核对条数 2219 → 2637 |
+| D2 | 五代、辽官名无释义，弹注停在 15 条 | 新增 8 条（殿前都点检、控鹤都指挥使、侍卫亲军、惕隐、夷离堇、详稳、皮室、横渡），为此补抓《辽史》卷四十五百官志一、卷一百一十六国语解 |
+| D3 | 第 22 条 ⑤ 只允许 2–3 个试点，五代十国与辽初无疆域层 | 第 22 条 ⑤ 改为 5 幅试点（秦 / 西汉 / 唐 / 后唐 / 辽），新增 `data/territories/later-tang.json`、`liao.json` |
+| D4 | 辽 `#5c6547` 与后唐 `#6f7a4a` 同为橄榄绿，两幅叠加时图层无法区分（违反第 22 条 ④ 色彩区分） | `data/regimes/liao.json` 配色改 `#6f4a6b` |
+| D5 | 站点文案仍写「秦、西汉、唐三朝」疆域层，且 about 页称「不做疆域多边形」 | `site/src/pages/about.astro`、`site/src/pages/map.astro` 改为五幅并列出后唐、辽 |
+| D6 | 第 33 条写「跨政权事件存放在 `primary_party` 的目录下」，与 10 条既有条目实际归档方式相反；结构清单亦漏 `genealogy/`、`annotations/`、`territories/` | 第 33 条改为「按发生政权归档 + 目录须与 `regime_id` 一致」并补三目录、补 `scripts/` 清单；README「快速开始」补 `npm run verify:quotes` |
 
 **2026-12-12 · v0.3 开工审查**
 

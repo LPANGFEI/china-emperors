@@ -1,0 +1,60 @@
+{
+  "id": "song-qinzong-taiyuan",
+  "regime_id": "northern-song",
+  "title": "粘罕围太原",
+  "type": "battle",
+  "date": {
+    "year_ce": 1126,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xuanhe",
+    "era_year": 7,
+    "ganzhi": "甲子",
+    "display": "宣和七年十二月（公元 1126 年）"
+  },
+  "end_date": null,
+  "location_ids": ["taiyuan-wudai"],
+  "parties": {
+    "primary_party": "song-qinzong",
+    "participants": []
+  },
+  "summary": "宣和七年十二月，金人已分道犯境，斡离不陷信德府，粘罕围太原。",
+  "claims": [
+    {
+      "claim_text": "宣和七年十二月，金人已分道犯境，斡离不陷信德府，粘罕围太原。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十三·钦宗本纪",
+          "quote": "甲子，斡离不陷信德府，粘罕围太原。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7023",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十三·钦宗本纪",
+      "quote": "甲子，斡离不陷信德府，粘罕围太原。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7023",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。",
+    "本条农历十二月跨公元年，依补充规则 R4 记 year_ce 1126。"
+  ]
+}

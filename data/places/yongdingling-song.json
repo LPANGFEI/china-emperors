@@ -1,0 +1,30 @@
+{
+  "id": "yongdingling-song",
+  "name": "永定陵",
+  "aliases": [],
+  "modern_name": "河南省郑州市巩义市芝田镇蔡庄北岭一带",
+  "modern_coords": {
+    "lat": 34.75,
+    "lng": 112.95
+  },
+  "coords": {
+    "lat": 34.75,
+    "lng": 112.95
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "北宋",
+  "regime_ids": ["northern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷八·真宗本纪三",
+      "quote": "十月己酉，葬永定陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宋真宗陵，巩义宋陵蔡庄（芝田）陵区，章献明肃皇后等附葬。坐标取陵区示意点。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "xianping",
+  "name": "咸平",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-zhenzong"],
+  "start": {
+    "year_ce": 998,
+    "month": null,
+    "day": null,
+    "display": "咸平元年（公元 998 年）"
+  },
+  "end": {
+    "year_ce": 1003,
+    "month": null,
+    "day": null,
+    "display": "咸平末年（公元 1003 年）"
+  },
+  "note": "历六年，景德元年改元。"
+}

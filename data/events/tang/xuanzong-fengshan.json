@@ -15,8 +15,11 @@
     "display": "开元十三年（公元 725 年）"
   },
   "end_date": null,
-  "location_ids": ["taishan-tang"],
-  "parties": { "primary_party": "tang-xuanzong", "participants": [] },
+  "location_ids": ["taishan"],
+  "parties": {
+    "primary_party": "tang-xuanzong",
+    "participants": []
+  },
   "summary": "玄宗东封泰山，封泰山神为天齐王。",
   "claims": [
     {

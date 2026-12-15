@@ -1,0 +1,19 @@
+{
+  "id": "zhidao",
+  "name": "至道",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-taizong", "song-zhenzong"],
+  "start": {
+    "year_ce": 995,
+    "month": null,
+    "day": null,
+    "display": "至道元年（公元 995 年）"
+  },
+  "end": {
+    "year_ce": 997,
+    "month": null,
+    "day": null,
+    "display": "至道末年（公元 997 年）"
+  },
+  "note": "历三年；真宗即位沿用，次年改元咸平。"
+}

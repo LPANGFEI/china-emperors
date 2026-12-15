@@ -1,0 +1,19 @@
+{
+  "id": "mingdao",
+  "name": "明道",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-renzong"],
+  "start": {
+    "year_ce": 1032,
+    "month": null,
+    "day": null,
+    "display": "明道元年（公元 1032 年）"
+  },
+  "end": {
+    "year_ce": 1033,
+    "month": null,
+    "day": null,
+    "display": "明道末年（公元 1033 年）"
+  },
+  "note": "历二年，景祐元年改元。"
+}

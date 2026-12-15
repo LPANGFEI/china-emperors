@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": [],
-  "parties": { "primary_party": "jin-taizu", "participants": [] },
+  "parties": {
+    "primary_party": "jin-taizu",
+    "participants": []
+  },
   "summary": "群臣奉上尊号，阿骨打即皇帝位，国号大金，改元收国。",
   "claims": [
     {
@@ -50,5 +53,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": [],
+  "world_event": true
 }

@@ -1,0 +1,73 @@
+{
+  "id": "song-huizong-beng",
+  "regime_id": "northern-song",
+  "title": "徽宗崩于五国城",
+  "type": "other",
+  "date": {
+    "year_ce": 1135,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 5,
+    "ganzhi": "甲子",
+    "display": "绍兴五年四月（公元 1135 年）"
+  },
+  "end_date": null,
+  "location_ids": ["wugucheng-jin"],
+  "parties": {
+    "primary_party": "song-huizong",
+    "participants": []
+  },
+  "summary": "绍兴五年四月崩于五国城，年五十四；后梓宫南还，权攒永祐陵。",
+  "claims": [
+    {
+      "claim_text": "绍兴五年四月崩于五国城，年五十四；后梓宫南还，权攒永祐陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十二·徽宗本纪四",
+          "quote": "绍兴五年四月甲子，崩于五国城，年五十有四。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7022",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷二十二·徽宗本纪四",
+          "quote": "十二年八月乙酉，梓宫还临安。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7022",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十二·徽宗本纪四",
+      "quote": "绍兴五年四月甲子，崩于五国城，年五十有四。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7022",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十二·徽宗本纪四",
+      "quote": "十二年八月乙酉，梓宫还临安。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7022",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

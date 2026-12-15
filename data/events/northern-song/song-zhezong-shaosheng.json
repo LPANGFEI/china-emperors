@@ -1,0 +1,57 @@
+{
+  "id": "song-zhezong-shaosheng",
+  "regime_id": "northern-song",
+  "title": "绍复熙丰之法",
+  "type": "reform",
+  "date": {
+    "year_ce": 1094,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaosheng",
+    "era_year": 1,
+    "ganzhi": "丁卯",
+    "display": "绍圣元年四月（公元 1094 年）"
+  },
+  "end_date": null,
+  "location_ids": ["bianjing-song"],
+  "parties": {
+    "primary_party": "song-zhezong",
+    "participants": []
+  },
+  "summary": "绍圣元年四月，诏诸路复元丰免役法。",
+  "claims": [
+    {
+      "claim_text": "绍圣元年四月，诏诸路复元丰免役法。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十八·哲宗本纪二",
+          "quote": "丁卯，诏诸路复元丰免役法。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7018",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷十八·哲宗本纪二",
+      "quote": "丁卯，诏诸路复元丰免役法。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7018",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["luoyang-northern-wei"],
-  "parties": { "primary_party": "xiaowen-di", "participants": [] },
+  "parties": {
+    "primary_party": "xiaowen-di",
+    "participants": []
+  },
   "summary": "孝文帝借南伐之名定迁都之计，告行庙以迁都之意；十月幸金墉城，诏经始洛京。",
   "claims": [
     {
@@ -66,5 +69,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": [],
+  "world_event": true
 }

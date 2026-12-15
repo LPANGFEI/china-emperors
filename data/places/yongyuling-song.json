@@ -1,0 +1,30 @@
+{
+  "id": "yongyuling-song",
+  "name": "永裕陵",
+  "aliases": [],
+  "modern_name": "河南省郑州市巩义市芝田镇八陵村东南一带",
+  "modern_coords": {
+    "lat": 34.71,
+    "lng": 112.95
+  },
+  "coords": {
+    "lat": 34.71,
+    "lng": 112.95
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "北宋",
+  "regime_ids": ["northern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷十六·神宗本纪三",
+      "quote": "十月乙酉，葬于永裕陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7016",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宋神宗陵，巩义宋陵八陵陵区，钦圣宪肃、钦慈、钦成、靖和等皇后附葬。坐标取陵区示意点。"
+}

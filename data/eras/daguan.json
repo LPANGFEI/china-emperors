@@ -1,0 +1,19 @@
+{
+  "id": "daguan",
+  "name": "大观",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-huizong"],
+  "start": {
+    "year_ce": 1107,
+    "month": null,
+    "day": null,
+    "display": "大观元年（公元 1107 年）"
+  },
+  "end": {
+    "year_ce": 1110,
+    "month": 11,
+    "day": null,
+    "display": "大观末年（公元 1110 年）"
+  },
+  "note": "大观四年十一月改明年元，政和元年正月改元。"
+}

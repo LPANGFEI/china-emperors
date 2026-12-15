@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["wajiaguan-houzhou"],
-  "parties": { "primary_party": "zhou-shizong", "participants": [] },
+  "parties": {
+    "primary_party": "zhou-shizong",
+    "participants": []
+  },
   "summary": "世宗北伐契丹，驻跸瓦桥关，取瀛州及益津、瓦桥等关，关南平定。",
   "claims": [
     {
@@ -66,5 +69,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["《旧五代史》称“得州三”，《新五代史》分记益津、瓦桥置霸州、雄州。"]
+  "notes": ["《旧五代史》称“得州三”，《新五代史》分记益津、瓦桥置霸州、雄州。"],
+  "world_event": true
 }

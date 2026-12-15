@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["huihan-liao"],
-  "parties": { "primary_party": "yeli-abaoji", "participants": [] },
+  "parties": {
+    "primary_party": "yeli-abaoji",
+    "participants": []
+  },
   "summary": "太祖围忽汗城，渤海王諲譔出降；改渤海国为东丹，忽汗城为天福。",
   "claims": [
     {
@@ -66,5 +69,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": [],
+  "world_event": true
 }

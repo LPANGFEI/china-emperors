@@ -1,0 +1,252 @@
+{
+  "id": "song-shenzong",
+  "name": "宋神宗",
+  "name_en": "Emperor Shenzong of Song",
+  "sort_name": "顼",
+  "aliases": ["仲鍼"],
+  "names": {
+    "family": "赵",
+    "given": "顼",
+    "style": null
+  },
+  "temple_name": "神宗",
+  "posthumous_name": {
+    "full": "绍天法古运德建功英文烈武钦仁圣孝皇帝",
+    "short": "圣孝"
+  },
+  "regnal_names": ["熙宁", "元丰"],
+  "honorific": null,
+  "tomb_name": "永裕陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "northern-song",
+  "roles": [
+    {
+      "regime_id": "northern-song",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1067,
+      "end": 1085,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["zhiping", "xining", "yuanfeng"],
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十四·神宗本纪一",
+          "quote": "四年正月丁巳，英宗崩，帝即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7014",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1048,
+      "month": 4,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "qingli",
+      "era_year": 8,
+      "ganzhi": null,
+      "display": "庆历八年四月戊寅（公元 1048 年）",
+      "note": "本纪书生于濮王宫，其日为四月戊寅，不书该月朔日，故只系至月，不作日推算。"
+    },
+    "place_id": "bianjing-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷十四·神宗本纪一",
+        "quote": "庆历八年四月戊寅生于濮王宫",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7014",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1085,
+      "month": 3,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "yuanfeng",
+      "era_year": 8,
+      "ganzhi": "戊戌",
+      "display": "元丰八年三月（公元 1085 年）",
+      "note": "本纪书崩于福宁殿、年三十八，与庆历八年生年相合。"
+    },
+    "place_id": "bianjing-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷十六·神宗本纪三",
+        "quote": "戊戌，上崩于福宁殿，年三十有八",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7016",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yongyuling-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷十六·神宗本纪三",
+        "quote": "十月乙酉，葬于永裕陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7016",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "英宗长子，母宣仁圣烈皇后高氏；初名仲鍼，嘉祐八年封光国公，旋封淮阳郡王并改今讳，治平元年六月进封颍王，三年十二月立为皇太子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十四·神宗本纪一",
+          "quote": "神宗绍天法古运德建功英文烈武钦仁圣孝皇帝，讳顼，英宗长子，母曰宣仁圣烈皇后高氏",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7014",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷十四·神宗本纪一",
+          "quote": "英宗即位，授安州观察使，封光国公。是年五月壬戌，受经于东宫。\n　　帝隆准龙颜，动止皆有常度。而天性好学，请问至日晏忘食，英宗常遣内侍止之。帝正衣冠拱手，虽大暑，未尝用扇。侍讲王陶入侍，帝率弟颢拜之。\n　　九月，加忠武军节度使、同中书门下平章事，封淮阳郡王，改今讳。治平元年六月，进封颍王。三年三月，纳故相向敏中孙女为夫人。十月，英宗不豫，帝引仁宗故事，请两日一御迩英阁讲读，以安人心。十二月壬寅，立为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7014",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "在位",
+      "value": "治平四年正月即位，元丰八年三月崩，历熙宁、元丰二号；熙丰新法与元丰官制皆成于其朝。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十六·神宗本纪三",
+          "quote": "戊戌，上崩于福宁殿，年三十有八",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7016",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "陵墓",
+      "value": "葬永裕陵，在巩义宋陵八陵陵区。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十六·神宗本纪三",
+          "quote": "十月乙酉，葬于永裕陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7016",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "song-shenzong-jiwei",
+    "song-shenzong-anshi",
+    "song-shenzong-qingmiao",
+    "song-shenzong-xihe",
+    "song-shenzong-yongle",
+    "song-shenzong-guanzhi",
+    "song-shenzong-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "song-yingzong",
+      "person_name": "宋英宗",
+      "note": "本纪称英宗长子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十四·神宗本纪一",
+          "quote": "讳顼，英宗长子",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7014",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "宣仁圣烈皇后高氏",
+      "note": "本纪称母曰宣仁圣烈皇后高氏。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十四·神宗本纪一",
+          "quote": "母曰宣仁圣烈皇后高氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7014",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "song-zhezong",
+      "person_name": "宋哲宗",
+      "note": "哲宗为神宗第六子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十七·哲宗本纪一",
+          "quote": "讳煦，神宗第六子也",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7017",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "song-huizong",
+      "person_name": "宋徽宗",
+      "note": "徽宗为神宗第十一子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十九·徽宗本纪一",
+          "quote": "讳佶，神宗第十一子也",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7019",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世画像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": [
+    "本纪初谥「英文烈武圣孝皇帝」，元丰八年九月上的即此；哲宗、徽宗朝再有所加，本字段从《宋史·卷十四》卷首所书。",
+    "本纪书群臣累上尊号（「绍天法古文武仁孝皇帝」等）皆「不许」，故不填尊号。",
+    "熙丰新法的条目本纪多书「某法行」，本页只取青苗、熙河、永乐、官制四事为骨架，不作总体评价。",
+    "永乐城陷在本纪同月连书：「戊戌，永乐陷，给事中徐禧、内侍李舜举、陕西转运判官李稷死之。」"
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪为直接记载；生卒、葬地、谥号多有明文，缺项已如实标注。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

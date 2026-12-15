@@ -1,0 +1,82 @@
+{
+  "id": "song-huizong-beiqian",
+  "regime_id": "northern-song",
+  "title": "金人胁上皇北行",
+  "type": "exile",
+  "date": {
+    "year_ce": 1127,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jingkang",
+    "era_year": 2,
+    "ganzhi": "丁卯",
+    "display": "靖康二年二月（公元 1127 年）"
+  },
+  "end_date": null,
+  "location_ids": ["bianjing-song"],
+  "parties": {
+    "primary_party": "song-huizong",
+    "participants": []
+  },
+  "summary": "靖康二年二月，金人胁上皇北行。",
+  "claims": [
+    {
+      "claim_text": "靖康二年二月，金人胁上皇北行。",
+      "disputed": true,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十二·徽宗本纪四",
+          "quote": "明年二月丁卯，金人胁帝北行。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7022",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "《宋史·钦宗本纪》系此事于靖康二年三月丁巳，作「金人胁上皇北行」。",
+      "disputed": true,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十三·钦宗本纪",
+          "quote": "丁巳，金人胁上皇北行",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7023",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十二·徽宗本纪四",
+      "quote": "明年二月丁卯，金人胁帝北行。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7022",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十三·钦宗本纪",
+      "quote": "丁巳，金人胁上皇北行",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7023",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。",
+    "《徽宗本纪》系于二月丁卯，《钦宗本纪》系于三月丁巳，两卷互斥，故并列不裁决。"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "song-yingzong-puyi",
+  "regime_id": "northern-song",
+  "title": "濮议：称亲之请",
+  "type": "other",
+  "date": {
+    "year_ce": 1066,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "zhiping",
+    "era_year": 3,
+    "ganzhi": "丁丑",
+    "display": "治平三年正月（公元 1066 年）"
+  },
+  "end_date": null,
+  "location_ids": ["bianjing-song"],
+  "parties": {
+    "primary_party": "song-yingzong",
+    "participants": []
+  },
+  "summary": "治平三年正月，皇太后下书中书门下，请如前代故事封濮安懿王、帝得称亲。",
+  "claims": [
+    {
+      "claim_text": "治平三年正月，皇太后下书中书门下，请如前代故事封濮安懿王、帝得称亲。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十三·英宗本纪",
+          "quote": "丁丑，皇太后下书中书门下：“封濮安懿王宜如前代故事，王夫人王氏、韩氏、任氏，皇帝可称亲。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7013",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷十三·英宗本纪",
+      "quote": "丁丑，皇太后下书中书门下：“封濮安懿王宜如前代故事，王夫人王氏、韩氏、任氏，皇帝可称亲。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7013",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

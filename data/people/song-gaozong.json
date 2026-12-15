@@ -4,7 +4,11 @@
   "name_en": "Emperor Gaozong of Song",
   "sort_name": "宋高宗",
   "aliases": ["赵构", "康王", "宋高宗"],
-  "names": { "family": "赵", "given": "构", "style": "德基" },
+  "names": {
+    "family": "赵",
+    "given": "构",
+    "style": "德基"
+  },
   "temple_name": "高宗",
   "posthumous_name": {
     "full": "受命中兴全功至德圣神武文昭仁宪孝皇帝",
@@ -92,7 +96,7 @@
       {
         "work": "宋史",
         "chapter": "卷三十二·高宗纪九",
-        "quote": "十六年三月丙寅，欑于会稽之永思陵。",
+        "quote": "十六年三月丙寅，欑於會稽之永思陵。",
         "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
         "source_type": "official_history",
         "edition": "维基文库简体标点本"
@@ -161,8 +165,8 @@
   "relations": [
     {
       "type": "father",
-      "person_id": null,
-      "person_name": "赵佶（宋徽宗）",
+      "person_id": "song-huizong",
+      "person_name": "宋徽宗",
       "note": "《宋史》称高宗为徽宗第九子。",
       "sources": [
         {

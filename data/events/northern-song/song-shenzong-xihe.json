@@ -1,0 +1,57 @@
+{
+  "id": "song-shenzong-xihe",
+  "regime_id": "northern-song",
+  "title": "置熙河路",
+  "type": "other",
+  "date": {
+    "year_ce": 1072,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xining",
+    "era_year": 5,
+    "ganzhi": "戊戌",
+    "display": "熙宁五年十月（公元 1072 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-shenzong",
+    "participants": []
+  },
+  "summary": "熙宁五年十月，升镇洮军为熙州、镇洮军节度，置熙河路。",
+  "claims": [
+    {
+      "claim_text": "熙宁五年十月，升镇洮军为熙州、镇洮军节度，置熙河路。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十五·神宗本纪二",
+          "quote": "冬十月戊戌，升镇洮军为熙州、镇洮军节度，置熙河路。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7015",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷十五·神宗本纪二",
+      "quote": "冬十月戊戌，升镇洮军为熙州、镇洮军节度，置熙河路。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7015",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

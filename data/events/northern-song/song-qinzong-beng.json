@@ -1,0 +1,57 @@
+{
+  "id": "song-qinzong-beng",
+  "regime_id": "northern-song",
+  "title": "钦宗崩问至",
+  "type": "other",
+  "date": {
+    "year_ce": 1161,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 31,
+    "ganzhi": "辛卯",
+    "display": "绍兴三十一年五月（公元 1161 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-qinzong",
+    "participants": []
+  },
+  "summary": "绍兴三十一年五月，钦宗崩问至行在。",
+  "claims": [
+    {
+      "claim_text": "绍兴三十一年五月，钦宗崩问至行在。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十三·钦宗本纪",
+          "quote": "绍兴三十一年五月辛卯，帝崩问至。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7023",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十三·钦宗本纪",
+      "quote": "绍兴三十一年五月辛卯，帝崩问至。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7023",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["linan-song"],
-  "parties": { "primary_party": "song-gaozong", "participants": [] },
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
   "summary": "高宗诏皇太子即皇帝位，自称太上皇帝，退处德寿宫。",
   "claims": [
     {
@@ -50,5 +53,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": [],
+  "world_event": true
 }

@@ -69,5 +69,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["宝历二年十二月辛丑，公历已入 827 年 1 月。", "《旧唐书》书‘殂于室内’；《通鉴》明言刘克明等弑逆。"]
+  "notes": ["宝历二年十二月辛丑，公历已入 827 年 1 月。", "《旧唐书》书‘殂于室内’；《通鉴》明言刘克明等弑逆。"],
+  "world_event": true
 }

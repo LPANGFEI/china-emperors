@@ -1,0 +1,19 @@
+{
+  "id": "chonghe",
+  "name": "重和",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-huizong"],
+  "start": {
+    "year_ce": 1118,
+    "month": 11,
+    "day": null,
+    "display": "重和元年（公元 1118 年）"
+  },
+  "end": {
+    "year_ce": 1119,
+    "month": 2,
+    "day": null,
+    "display": "重和末年（公元 1119 年）"
+  },
+  "note": "重和元年十一月改元，二年二月改元宣和，故 start.year_ce 取 1118、end.year_ce 取 1119。"
+}

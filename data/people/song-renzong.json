@@ -1,0 +1,238 @@
+{
+  "id": "song-renzong",
+  "name": "宋仁宗",
+  "name_en": "Emperor Renzong of Song",
+  "sort_name": "祯",
+  "aliases": ["受益"],
+  "names": {
+    "family": "赵",
+    "given": "祯",
+    "style": null
+  },
+  "temple_name": "仁宗",
+  "posthumous_name": {
+    "full": "体天法道极功全德神文圣武睿哲明孝皇帝",
+    "short": "明孝"
+  },
+  "regnal_names": ["天圣", "明道", "景祐", "宝元", "康定", "庆历", "皇祐", "至和", "嘉祐"],
+  "honorific": "圣文睿武仁明孝德皇帝",
+  "tomb_name": "永昭陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "northern-song",
+  "roles": [
+    {
+      "regime_id": "northern-song",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1022,
+      "end": 1063,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["tiansheng", "mingdao", "jingyou", "baoyuan", "kangding", "qingli", "huangyou", "zhihe", "jiayou"],
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷九·仁宗本纪一",
+          "quote": "乾兴元年二月戊午，真宗崩，遗诏太子即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1010,
+      "month": 4,
+      "day": 14,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": "dazhongxiangfu",
+      "era_year": 3,
+      "ganzhi": null,
+      "display": "大中祥符三年四月十四日（公元 1010 年）",
+      "note": "本纪明书生年月日，不书生处；是时真宗在东京、后妃产育禁中，故系于东京。章献皇后无子，取为己子养之。"
+    },
+    "place_id": "bianjing-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷九·仁宗本纪一",
+        "quote": "大中祥符三年四月十四日生",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7009",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1063,
+      "month": 3,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "jiayou",
+      "era_year": 8,
+      "ganzhi": "辛未",
+      "display": "嘉祐八年三月（公元 1063 年）",
+      "note": "本纪书崩于福宁殿，无子，遗制皇子即皇帝位。"
+    },
+    "place_id": "bianjing-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷十二·仁宗本纪四",
+        "quote": "辛未，帝崩于福宁殿，遗制皇子即皇帝位",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7012",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yongzhaoling-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷十二·仁宗本纪四",
+        "quote": "十月甲午，葬永昭陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7012",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "真宗第六子，母李宸妃；初名受益，章献皇后取为己子养之。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷九·仁宗本纪一",
+          "quote": "讳祯，初名受益，真宗第六子，母李宸妃也。大中祥符三年四月十四日生。章献皇后无子，取为己子养之",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "在位",
+      "value": "乾兴元年二月即位，嘉祐八年三月崩，在位四十二年，历九号；无子，以濮安懿王子为后。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十二·仁宗本纪四",
+          "quote": "辛未，帝崩于福宁殿，遗制皇子即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7012",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷十二·仁宗本纪四",
+          "quote": "在位四十二年之间，吏治若偷惰，而任事蔑残刻之人",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7012",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "陵墓",
+      "value": "葬永昭陵，在巩义宋陵孝义陵区，今在市区。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十二·仁宗本纪四",
+          "quote": "十月甲午，葬永昭陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7012",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "song-renzong-jiwei",
+    "song-renzong-jishi",
+    "song-renzong-yuanhao",
+    "song-renzong-dingchuan",
+    "song-renzong-haoshui",
+    "song-renzong-fubi",
+    "song-renzong-qingli",
+    "song-renzong-shanghu",
+    "song-renzong-zhigao",
+    "song-renzong-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "song-zhenzong",
+      "person_name": "宋真宗",
+      "note": "本纪称真宗第六子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷九·仁宗本纪一",
+          "quote": "讳祯，初名受益，真宗第六子",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "李宸妃",
+      "note": "本纪称母李宸妃；章献皇后取而养之。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷九·仁宗本纪一",
+          "quote": "真宗第六子，母李宸妃也",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "adopted",
+      "person_id": null,
+      "person_name": "章献明肃皇后刘氏",
+      "note": "章献皇后无子，取仁宗为己子养之。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷九·仁宗本纪一",
+          "quote": "章献皇后无子，取为己子养之",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7009",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世画像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": [
+    "本纪初谥「神文圣武明孝皇帝」，元丰年间加上此尊谥。",
+    "本纪不书仁宗寿数，生年据卷首「大中祥符三年四月十四日生」明文；「在位四十二年」出《卷十二》纪赞。",
+    "庆历更张、侬智高之役、商胡决河诸条均取本纪本文，不采笔记异说。"
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪为直接记载；生卒、葬地、谥号、尊号均有本纪明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

@@ -1,0 +1,30 @@
+{
+  "id": "yongtailing-song",
+  "name": "永泰陵",
+  "aliases": [],
+  "modern_name": "河南省郑州市巩义市芝田镇八陵村一带",
+  "modern_coords": {
+    "lat": 34.71,
+    "lng": 112.93
+  },
+  "coords": {
+    "lat": 34.71,
+    "lng": 112.93
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "北宋",
+  "regime_ids": ["northern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷十八·哲宗本纪二",
+      "quote": "八月壬寅，葬于永泰陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7018",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宋哲宗陵，巩义宋陵八陵陵区，与永裕陵东西相邻；昭怀皇后附葬。坐标取陵区示意点。"
+}

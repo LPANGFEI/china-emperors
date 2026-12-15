@@ -1,0 +1,46 @@
+{
+  "id": "taishan",
+  "name": "泰山",
+  "aliases": ["岱宗", "岱岳"],
+  "modern_name": "山东省泰安市泰山区一带",
+  "modern_coords": {
+    "lat": 36.25,
+    "lng": 117.1
+  },
+  "coords": {
+    "lat": 36.25,
+    "lng": 117.1
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "东汉—北宋",
+  "regime_ids": ["eastern-han", "tang", "northern-song"],
+  "sources": [
+    {
+      "work": "后汉书",
+      "chapter": "卷一下·光武帝纪下",
+      "quote": "辛卯，柴望岱宗，登封太山；甲午，禅于梁父。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷八·玄宗纪上",
+      "quote": "辛酉，东封泰山，发自东都。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B78",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷七·真宗本纪二",
+      "quote": "壬子，禅社首，如封祀仪",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7007",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "泰山为历代封禅之所；东汉光武中元元年、唐高宗麟德二年、真宗大中祥符元年皆至此，同一山岳不按政权重复建点，故三条并一。坐标取山麓示意点。"
+}

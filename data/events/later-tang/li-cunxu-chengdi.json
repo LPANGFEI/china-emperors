@@ -69,5 +69,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["魏州未单立地点。"]
+  "notes": ["魏州未单立地点。"],
+  "world_event": true
 }

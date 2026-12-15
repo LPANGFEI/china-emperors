@@ -1,0 +1,30 @@
+{
+  "id": "qianling-liao",
+  "name": "乾陵",
+  "aliases": [],
+  "modern_name": "辽宁省锦州市北镇市一带",
+  "modern_coords": {
+    "lat": 41.4,
+    "lng": 121.55
+  },
+  "coords": {
+    "lat": 41.4,
+    "lng": 121.55
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "辽",
+  "regime_ids": ["liao"],
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷十·本纪第十·圣宗一",
+      "quote": "甲午，葬景宗皇帝于乾陵，以近幸朗、掌饮伶人挞鲁为殉。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B710",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "辽景宗陵，在医巫闾山；承天皇太后后来亦葬此。坐标取陵区示意点。"
+}

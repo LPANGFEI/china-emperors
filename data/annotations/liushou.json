@@ -1,0 +1,18 @@
+{
+  "id": "liushou",
+  "term": "留守",
+  "aliases": ["东京留守", "西京留守"],
+  "category": "office",
+  "gloss": "留守掌宫钥及京城守卫、修葺、弹压之事，畿内钱谷、兵民之政皆属焉；皇帝亲征或巡幸，以重臣充之。",
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷一百六十七·志第一百二十·职官七",
+      "quote": "留守管掌宫钥及京城守卫、修葺、弹压之事，畿内钱穀、兵民之政皆属焉",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7167",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "景德元年契丹入寇，以李沆为东京留守，见《宋史·真宗本纪》。"
+}

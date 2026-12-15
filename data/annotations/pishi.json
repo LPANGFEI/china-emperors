@@ -1,0 +1,26 @@
+{
+  "id": "pishi",
+  "term": "皮室",
+  "aliases": [],
+  "category": "term",
+  "gloss": "皮室为契丹亲军之号，《国语解》谓军制有南、北、左、右皮室及黄皮室，皆掌精兵；本纪又有阅皮室、拽剌、墨离三军之文。",
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷一百一十六·国语解",
+      "quote": "皮室　军制，有南、北、左、右皮室及黄皮室，皆掌精兵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B7116",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "辽史",
+      "chapter": "卷三·本纪第三·太宗上",
+      "quote": "丁巳，阅皮室、拽剌、墨离三军。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B73",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}

@@ -53,5 +53,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["《旧唐书·代宗纪》系于宝应元年末；《通鉴》系宝应二年正月（763）。"]
+  "notes": ["《旧唐书·代宗纪》系于宝应元年末；《通鉴》系宝应二年正月（763）。"],
+  "world_event": true
 }

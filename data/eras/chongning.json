@@ -1,0 +1,19 @@
+{
+  "id": "chongning",
+  "name": "崇宁",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-huizong"],
+  "start": {
+    "year_ce": 1102,
+    "month": null,
+    "day": null,
+    "display": "崇宁元年（公元 1102 年）"
+  },
+  "end": {
+    "year_ce": 1106,
+    "month": 7,
+    "day": null,
+    "display": "崇宁末年（公元 1106 年）"
+  },
+  "note": "崇宁五年七月诏改明年元，大观元年正月改元。"
+}

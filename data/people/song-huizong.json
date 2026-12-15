@@ -1,0 +1,277 @@
+{
+  "id": "song-huizong",
+  "name": "宋徽宗",
+  "name_en": "Emperor Huizong of Song",
+  "sort_name": "佶",
+  "aliases": ["端王", "道君皇帝"],
+  "names": {
+    "family": "赵",
+    "given": "佶",
+    "style": null
+  },
+  "temple_name": "徽宗",
+  "posthumous_name": {
+    "full": "体神合道骏烈逊功圣文仁德宪慈显孝皇帝",
+    "short": "显孝"
+  },
+  "regnal_names": ["建中靖国", "崇宁", "大观", "政和", "重和", "宣和"],
+  "honorific": "教主道君皇帝",
+  "tomb_name": "永祐陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "northern-song",
+  "roles": [
+    {
+      "regime_id": "northern-song",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1100,
+      "end": 1126,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["yuanfu", "jianzhong-jingguo", "chongning", "daguan", "zhenghe", "chonghe", "xuanhe"],
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十九·徽宗本纪一",
+          "quote": "乃召端王入，即皇帝位，皇太后权同处分军国事",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7019",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1082,
+      "month": 10,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "yuanfeng",
+      "era_year": 5,
+      "ganzhi": null,
+      "display": "元丰五年十月丁巳（公元 1082 年）",
+      "note": "本纪只书「生于宫中」，不书殿名；宫中谓东京禁中，故系于东京。"
+    },
+    "place_id": "bianjing-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷十九·徽宗本纪一",
+        "quote": "元丰五年十月丁巳生于宫中",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7019",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1135,
+      "month": 4,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "shaoxing",
+      "era_year": 5,
+      "ganzhi": "甲子",
+      "display": "绍兴五年四月（公元 1135 年）",
+      "note": "本纪书崩于五国城、年五十有四，与元丰五年生年相合；其时已为金所囚。"
+    },
+    "place_id": "wugucheng-jin",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷二十二·徽宗本纪四",
+        "quote": "绍兴五年四月甲子，崩于五国城，年五十有四",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7022",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yongyouling-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷二十二·徽宗本纪四",
+        "quote": "十月丙寅，权欑于永祐陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7022",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "神宗第十一子，母钦慈皇后陈氏；元丰五年生于宫中，哲宗崩无嗣，皇太后立之。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十九·徽宗本纪一",
+          "quote": "徽宗体神合道骏烈逊功圣文仁德宪慈显孝皇帝，讳佶，神宗第十一子也，母曰钦慈皇后陈氏",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7019",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷十九·徽宗本纪一",
+          "quote": "皆神宗子，莫难如此分别，于次端王当立",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7019",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "在位",
+      "value": "元符三年正月即位，宣和七年十二月内禅于皇太子，历建中靖国至宣和六号；在囚中崩于绍兴五年。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十二·徽宗本纪四",
+          "quote": "庚申，诏内禅，皇太子即皇帝位",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7022",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "陵墓",
+      "value": "绍兴十二年梓宫南还，权攒会稽永祐陵。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十二·徽宗本纪四",
+          "quote": "十二年八月乙酉，梓宫还临安",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7022",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷二十二·徽宗本纪四",
+          "quote": "十月丙寅，权欑于永祐陵",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7022",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "song-huizong-jiwei",
+    "song-huizong-dangren",
+    "song-huizong-daojiao",
+    "song-huizong-diji",
+    "song-huizong-yanshan",
+    "song-huizong-chanshan",
+    "song-huizong-beiqian",
+    "song-huizong-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "song-shenzong",
+      "person_name": "宋神宗",
+      "note": "本纪称神宗第十一子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十九·徽宗本纪一",
+          "quote": "讳佶，神宗第十一子也",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7019",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "钦慈皇后陈氏",
+      "note": "本纪称母曰钦慈皇后陈氏。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十九·徽宗本纪一",
+          "quote": "母曰钦慈皇后陈氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7019",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": "song-zhezong",
+      "person_name": "宋哲宗",
+      "note": "哲宗之弟，以次当立。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷十九·徽宗本纪一",
+          "quote": "于次端王当立",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7019",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "song-qinzong",
+      "person_name": "宋钦宗",
+      "note": "钦宗为徽宗长子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十三·钦宗本纪",
+          "quote": "讳桓，徽宗皇帝长子",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7023",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "song-gaozong",
+      "person_name": "宋高宗",
+      "note": "高宗为徽宗第九子，母显仁皇后韦氏；建炎以后别为南宋。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十四·高宗本纪一",
+          "quote": "徽宗第九子，母曰显仁皇后韦氏",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世画像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "notes": [
+    "绍兴七年遥上尊谥「圣文仁德显孝皇帝」，绍兴十三年正月加上作此；全称见《宋史·卷十九》卷首，加上之文见《卷二十二》。",
+    "内禅后称「教主道君太上皇帝」，居龙德宫。",
+    "「花石纲」「丰亨豫大」等语多出笔记与它书，本纪无明文者不入本页。",
+    "本纪于北狩事只书「金人胁帝北行」，其行程细节不取。"
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪为直接记载；生卒、葬地、谥号多有明文，缺项已如实标注。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false
+}

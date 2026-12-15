@@ -53,5 +53,6 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": ["会盟盟文见于唐蕃双方石刻，本志据《旧唐书》本纪系年。"]
+  "notes": ["会盟盟文见于唐蕃双方石刻，本志据《旧唐书》本纪系年。"],
+  "world_event": true
 }

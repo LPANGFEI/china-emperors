@@ -9,7 +9,17 @@
   "render": true,
   "color": "#2f5d62",
   "capital_ids": ["bianjing-song"],
-  "person_ids": ["song-taizu"],
+  "person_ids": [
+    "song-taizu",
+    "song-taizong",
+    "song-zhenzong",
+    "song-renzong",
+    "song-yingzong",
+    "song-shenzong",
+    "song-zhezong",
+    "song-huizong",
+    "song-qinzong"
+  ],
   "description": "赵匡胤建立的王朝，都东京开封府。",
   "sources": [
     {

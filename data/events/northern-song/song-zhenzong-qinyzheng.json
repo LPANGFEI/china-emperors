@@ -1,0 +1,57 @@
+{
+  "id": "song-zhenzong-qinyzheng",
+  "regime_id": "northern-song",
+  "title": "召宰相议亲征",
+  "type": "other",
+  "date": {
+    "year_ce": 1004,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "jingde",
+    "era_year": 1,
+    "ganzhi": "丁酉",
+    "display": "景德元年（公元 1004 年）"
+  },
+  "end_date": null,
+  "location_ids": ["bianjing-song"],
+  "parties": {
+    "primary_party": "song-zhenzong",
+    "participants": []
+  },
+  "summary": "景德元年九月，契丹兵至定州一带，真宗召宰相议亲征。",
+  "claims": [
+    {
+      "claim_text": "景德元年九月，契丹兵至定州一带，真宗召宰相议亲征。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷七·真宗本纪二",
+          "quote": "丁酉，召宰相议亲征。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7007",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷七·真宗本纪二",
+      "quote": "丁酉，召宰相议亲征。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7007",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

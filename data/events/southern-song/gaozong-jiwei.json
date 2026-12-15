@@ -16,7 +16,10 @@
   },
   "end_date": null,
   "location_ids": ["yingtianfu-song"],
-  "parties": { "primary_party": "song-gaozong", "participants": [] },
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
   "summary": "靖康之变后，康王赵构登坛受命，即位于南京应天府，改元建炎。",
   "claims": [
     {
@@ -28,6 +31,14 @@
           "chapter": "卷二十四·高宗纪一",
           "quote": "五月庚寅朔，帝登坛受命，礼毕恸哭，遥谢二帝，即位于府治。改元建炎。",
           "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷二十三·钦宗本纪",
+          "quote": "五月庚寅朔，康王即位于南京，遥上尊号曰孝慈渊圣皇帝",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7023",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -42,6 +53,14 @@
       "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十三·钦宗本纪",
+      "quote": "五月庚寅朔，康王即位于南京，遥上尊号曰孝慈渊圣皇帝",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7023",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "high",
@@ -50,5 +69,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": ["《宋史·钦宗本纪》亦书康王即位于南京，与本纪并记，不另立重复事件。"]
 }

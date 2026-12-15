@@ -1,0 +1,19 @@
+{
+  "id": "zhiping",
+  "name": "治平",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-yingzong", "song-shenzong"],
+  "start": {
+    "year_ce": 1064,
+    "month": null,
+    "day": null,
+    "display": "治平元年（公元 1064 年）"
+  },
+  "end": {
+    "year_ce": 1067,
+    "month": null,
+    "day": null,
+    "display": "治平末年（公元 1067 年）"
+  },
+  "note": "历四年；英宗崩于四年正月，神宗沿用，熙宁元年改元。"
+}

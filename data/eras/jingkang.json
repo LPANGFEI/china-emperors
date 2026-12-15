@@ -1,0 +1,19 @@
+{
+  "id": "jingkang",
+  "name": "靖康",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-qinzong"],
+  "start": {
+    "year_ce": 1126,
+    "month": 1,
+    "day": null,
+    "display": "靖康元年（公元 1126 年）"
+  },
+  "end": {
+    "year_ce": 1127,
+    "month": null,
+    "day": null,
+    "display": "靖康末年（公元 1127 年）"
+  },
+  "note": "靖康元年正月改元；二年二月汴京城破，本纪至绍兴三十一年书崩问而止，其后帝在金，不复有纪年。"
+}

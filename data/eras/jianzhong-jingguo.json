@@ -1,0 +1,19 @@
+{
+  "id": "jianzhong-jingguo",
+  "name": "建中靖国",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-huizong"],
+  "start": {
+    "year_ce": 1101,
+    "month": null,
+    "day": null,
+    "display": "建中靖国元年（公元 1101 年）"
+  },
+  "end": {
+    "year_ce": 1101,
+    "month": 11,
+    "day": null,
+    "display": "建中靖国末年（公元 1101 年）"
+  },
+  "note": "建中靖国元年十一月改明年元，故 end.year_ce 取 1101。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "zhihe",
+  "name": "至和",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-renzong"],
+  "start": {
+    "year_ce": 1054,
+    "month": null,
+    "day": null,
+    "display": "至和元年（公元 1054 年）"
+  },
+  "end": {
+    "year_ce": 1056,
+    "month": 9,
+    "day": null,
+    "display": "至和末年（公元 1056 年）"
+  },
+  "note": "至和元年改元；至嘉祐元年九月辛卯恭谢天地于大庆殿大赦改元（本纪系于嘉祐元年条下），故至和三年即嘉祐元年，end.year_ce 1056。"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "yonghouling-song",
+  "name": "永厚陵",
+  "aliases": [],
+  "modern_name": "河南省郑州市巩义市孝义街道一带",
+  "modern_coords": {
+    "lat": 34.76,
+    "lng": 113.03
+  },
+  "coords": {
+    "lat": 34.76,
+    "lng": 113.03
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "北宋",
+  "regime_ids": ["northern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷十四·神宗本纪一",
+      "quote": "癸酉，葬英宗于永厚陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7014",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宋英宗陵，巩义宋陵孝义陵区，宣仁圣烈皇后附葬。坐标取陵区示意点。"
+}

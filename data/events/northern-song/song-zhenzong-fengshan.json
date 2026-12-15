@@ -1,0 +1,73 @@
+{
+  "id": "song-zhenzong-fengshan",
+  "regime_id": "northern-song",
+  "title": "东封泰山",
+  "type": "sacrifice",
+  "date": {
+    "year_ce": 1008,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "dazhongxiangfu",
+    "era_year": 1,
+    "ganzhi": "辛亥",
+    "display": "大中祥符元年十月（公元 1008 年）"
+  },
+  "end_date": null,
+  "location_ids": ["taishan"],
+  "parties": {
+    "primary_party": "song-zhenzong",
+    "participants": []
+  },
+  "summary": "大中祥符元年十月辛亥享昊天上帝于圜台，壬子禅社首，行东封之礼。",
+  "claims": [
+    {
+      "claim_text": "大中祥符元年十月辛亥享昊天上帝于圜台，壬子禅社首，行东封之礼。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷七·真宗本纪二",
+          "quote": "辛亥，享昊天上帝于圜台，陈天书于左，以太祖、太宗配。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7007",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷七·真宗本纪二",
+          "quote": "夏四月甲午，诏以十月有事于泰山，遣官告天地、宗庙、岳渎诸祠。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7007",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷七·真宗本纪二",
+      "quote": "辛亥，享昊天上帝于圜台，陈天书于左，以太祖、太宗配。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7007",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷七·真宗本纪二",
+      "quote": "夏四月甲午，诏以十月有事于泰山，遣官告天地、宗庙、岳渎诸祠。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7007",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

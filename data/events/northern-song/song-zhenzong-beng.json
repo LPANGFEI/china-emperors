@@ -1,0 +1,57 @@
+{
+  "id": "song-zhenzong-beng",
+  "regime_id": "northern-song",
+  "title": "真宗崩",
+  "type": "other",
+  "date": {
+    "year_ce": 1022,
+    "month": null,
+    "day": null,
+    "precision": "year",
+    "month_unknown": true,
+    "era_id": "qianxing",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "乾兴元年（公元 1022 年）"
+  },
+  "end_date": null,
+  "location_ids": ["bianjing-song"],
+  "parties": {
+    "primary_party": "song-zhenzong",
+    "participants": []
+  },
+  "summary": "乾兴元年二月崩于延庆殿，年五十五；十月葬永定陵。",
+  "claims": [
+    {
+      "claim_text": "乾兴元年二月崩于延庆殿，年五十五；十月葬永定陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷八·真宗本纪三",
+          "quote": "帝是日崩于延庆殿，年五十五，在位二十六年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7008",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷八·真宗本纪三",
+      "quote": "帝是日崩于延庆殿，年五十五，在位二十六年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7008",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。"]
+}

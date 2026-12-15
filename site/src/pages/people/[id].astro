@@ -161,6 +161,14 @@ const backgroundEvents =
               }
             </dd>
           </div>
+          {
+            person.honorific ? (
+              <div>
+                <dt>尊号</dt>
+                <dd>{person.honorific}</dd>
+              </div>
+            ) : null
+          }
         </dl>
       </div>
     </header>

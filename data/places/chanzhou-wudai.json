@@ -13,8 +13,8 @@
   },
   "precision": "approx",
   "kind": "event",
-  "period": "后周",
-  "regime_ids": ["houzhou"],
+  "period": "五代—北宋",
+  "regime_ids": ["houzhou", "northern-song"],
   "sources": [
     {
       "work": "旧五代史",
@@ -23,8 +23,16 @@
       "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B7110",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷十一·仁宗本纪三",
+      "quote": "丙子，河决澶州商胡埽",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7011",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "alternate_sites": [],
-  "note": "乾祐三年十二月，郭威自魏州南下至澶州，为军士拥立，裂黄旗加身。"
+  "note": "乾祐三年十二月，郭威自魏州南下至澶州，为军士拥立，裂黄旗加身。宋亦为澶州，景德元年真宗驻跸处、庆历八年河决商胡埽即此；不再按政权重复建点。宋亦为澶州，景德元年真宗驻跸处、庆历八年河决商胡埽即此；不再按政权重复建点。宋亦为澶州，景德元年真宗驻跸处、庆历八年河决商胡埽即此；不再按政权重复建点。宋亦为澶州，景德元年真宗驻跸处、庆历八年河决商胡埽即此；不再按政权重复建点。"
 }

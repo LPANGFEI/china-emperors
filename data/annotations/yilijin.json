@@ -1,0 +1,26 @@
+{
+  "id": "yilijin",
+  "term": "夷离堇",
+  "aliases": [],
+  "category": "office",
+  "gloss": "夷离堇为契丹部族长官，掌本部兵事与部务。太祖分迭剌部夷离堇为北、南二院，太宗会同元年改诸部夷离堇称大王。",
+  "sources": [
+    {
+      "work": "辽史",
+      "chapter": "卷四十五·志第十五·百官志一",
+      "quote": "初名迭剌部夷离堇，太祖分北、南院，太宗会同元年改夷离堇为大王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B745",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "辽史",
+      "chapter": "卷四·本纪第四·太宗下",
+      "quote": "升北、南二院及乙室夷离堇为王",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%81%BC%E5%8F%B2/%E5%8D%B74",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}

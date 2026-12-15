@@ -1,0 +1,19 @@
+{
+  "id": "qianxing",
+  "name": "乾兴",
+  "regime_id": "northern-song",
+  "ruler_ids": ["song-zhenzong", "song-renzong"],
+  "start": {
+    "year_ce": 1022,
+    "month": null,
+    "day": null,
+    "display": "乾兴元年（公元 1022 年）"
+  },
+  "end": {
+    "year_ce": 1022,
+    "month": null,
+    "day": null,
+    "display": "乾兴末年（公元 1022 年）"
+  },
+  "note": "乾兴元年正月改元；真宗崩于是年二月，仁宗沿用，天圣元年正月改元。"
+}

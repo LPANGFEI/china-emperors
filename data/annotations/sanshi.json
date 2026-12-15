@@ -1,0 +1,26 @@
+{
+  "id": "sanshi",
+  "term": "三司",
+  "aliases": ["三司使", "计省", "计相"],
+  "category": "office",
+  "gloss": "三司总国计，盐铁、度支、户部三案通隶焉，位亚执政，目为计相；四方贡赋之入，朝廷不预，一归三司；所掌兼盐铁、度支、戸部，号曰计省。",
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷一百六十二·志第一百十五·职官二",
+      "quote": "三司之职，国初沿五代之制，置使以总国计，应四方贡赋之入，朝廷之预，一归三司。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7162",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷一百六十二·志第一百十五·职官二",
+      "quote": "通管盐铁、度支、戸部，号曰计省，位亚执政，目为计相。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7162",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "天圣元年别立计置司核算内外经费，见《宋史·仁宗本纪》。"
+}

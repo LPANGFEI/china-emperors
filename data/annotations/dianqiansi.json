@@ -1,0 +1,26 @@
+{
+  "id": "dianqiansi",
+  "term": "殿前司",
+  "aliases": ["殿前都校", "殿前诸班", "三衙"],
+  "category": "office",
+  "gloss": "殿前司掌殿前诸班直及步骑诸指挥之名籍，统制、训练、番卫、戍守、迁补、赏罚皆总其政令；与侍卫马军司、侍卫步军司合称三衙。其长官有都指挥使、副都指挥使、都虞候，殿前都校以下在官品中别为「军职」。",
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷一百六十六·志第一百十九·职官六",
+      "quote": "掌殿前诸班直及步骑诸指挥之名籍，凡统製、训练、番卫、戍守、迁补、赏罚，皆总其政令。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7166",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷一百六十一·志第一百十四·职官一",
+      "quote": "枢密、宣徽、三司使副、学士、诸司而下，谓之“内职”；殿前都校以下，谓之“军职”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7161",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "周世宗高平败后简阅禁军立殿前诸班，宋因之；「三衙」之称见于职官志绍兴臣僚奏议。"
+}
