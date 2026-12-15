@@ -8,6 +8,7 @@
   ],
   "scripts": {
     "validate": "node scripts/validate.mjs",
+    "verify": "npm run validate && npm run verify:quotes",
     "check:links": "node scripts/check-links.mjs",
     "verify:quotes": "node scripts/verify-quotes.mjs",
     "data:build": "node scripts/build-site-data.mjs",
