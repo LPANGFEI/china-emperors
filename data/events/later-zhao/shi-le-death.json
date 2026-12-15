@@ -41,13 +41,13 @@
     {
       "claim_text": "本页从通行系年：石勒卒于建平四年（公元 333 年）。",
       "disputed": true,
-      "note": "《晋书》记其改元建平，建平四年当 333；与咸和七年（332）相差一年。",
+      "note": "《晋书》记其改元建平，建平四年当 333；《通鉴》则系于咸和八年（333）七月戊辰，与晋书咸和七年（332）说相差一年。",
       "sources": [
         {
-          "work": "晋书",
-          "chapter": "卷一百五·载记第五·石勒下",
-          "quote": "以咸和七年死，时年六十，在位十五年。",
-          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+          "work": "资治通鉴",
+          "chapter": "卷九十五·晋纪十七",
+          "quote": "秋，七月，勒疾笃……戊辰，勒卒。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7095",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -68,6 +68,14 @@
       "chapter": "卷一百五·载记第五·石勒下",
       "quote": "夜瘗山谷，莫知其所，备文物虚葬，号高平陵。",
       "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "资治通鉴",
+      "chapter": "卷九十五·晋纪十七",
+      "quote": "秋，七月，勒疾笃……戊辰，勒卒。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7095",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
     }

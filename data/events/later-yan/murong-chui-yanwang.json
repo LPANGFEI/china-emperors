@@ -41,13 +41,13 @@
     {
       "claim_text": "《通鉴》系慕容垂称燕王于太元九年（384）。",
       "disputed": true,
-      "note": "本页 date 从《通鉴》384 说，晋书异文并列。",
+      "note": "本页 date 从《通鉴》384 说，晋书 383 异文并列。",
       "sources": [
         {
-          "work": "晋书",
-          "chapter": "卷一百二十三·载记第二十三·慕容垂",
-          "quote": "垂引兵至荥阳，乙太元八年自称大将军、大都督、燕王，承制行事，建元曰燕元。",
-          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+          "work": "资治通鉴",
+          "chapter": "卷一百五·晋纪二十七",
+          "quote": "垂至荥阳，群下固请上尊号，垂乃依晋中宗故事，称大将军、大都督、燕王，承制行事……庚戌，燕王垂至邺，改秦建元二十年为燕元年",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7105",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -60,6 +60,14 @@
       "chapter": "卷一百二十三·载记第二十三·慕容垂",
       "quote": "垂引兵至荥阳，乙太元八年自称大将军、大都督、燕王，承制行事，建元曰燕元。",
       "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7123",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "资治通鉴",
+      "chapter": "卷一百五·晋纪二十七",
+      "quote": "垂至荥阳，群下固请上尊号，垂乃依晋中宗故事，称大将军、大都督、燕王，承制行事……庚戌，燕王垂至邺，改秦建元二十年为燕元年",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7105",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
     }

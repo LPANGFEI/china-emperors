@@ -340,9 +340,12 @@ for (const { file, regimeDir, doc } of events) {
     }
   }
   checkCitations(doc.sources, file);
+  // 「两说并列、各引一书」是 disputed 条目的预期形态，仅对孤证 claim 告警：
+  // 事件层有来源的 claims 不足 2 条时，才可能是缺并列。
+  const sourcedClaims = doc.claims.filter((claim) => claim.sources.length > 0).length;
   for (const [index, claim] of doc.claims.entries()) {
     checkCitations(claim.sources, `${file} claims[${index}]`);
-    if (claim.disputed && claim.sources.length < 2) {
+    if (claim.disputed && claim.sources.length < 2 && sourcedClaims < 2) {
       warn(`${file} claims[${index}]`, "disputed=true 但只有一条来源，请确认是否需要并列");
     }
   }
