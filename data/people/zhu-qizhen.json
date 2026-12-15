@@ -3,11 +3,7 @@
   "name": "明英宗",
   "name_en": "Emperor Yingzong of Ming",
   "sort_name": "明英宗",
-  "aliases": [
-    "朱祁镇",
-    "正统帝",
-    "天顺帝"
-  ],
+  "aliases": ["朱祁镇", "正统帝", "天顺帝"],
   "names": {
     "family": "朱",
     "given": "祁镇",
@@ -18,10 +14,7 @@
     "full": "法天立道仁明诚敬昭文宪武至德广孝睿皇帝",
     "short": "孝睿"
   },
-  "regnal_names": [
-    "正统",
-    "天顺"
-  ],
+  "regnal_names": ["正统", "天顺"],
   "honorific": null,
   "tomb_name": "裕陵",
   "taboo": [],
@@ -36,9 +29,7 @@
       "end": 1449,
       "posthumous": false,
       "reigned": true,
-      "era_ids": [
-        "zhengtong"
-      ],
+      "era_ids": ["zhengtong"],
       "sources": [
         {
           "work": "明史",
@@ -58,9 +49,7 @@
       "end": 1464,
       "posthumous": false,
       "reigned": true,
-      "era_ids": [
-        "tianshun"
-      ],
+      "era_ids": ["tianshun"],
       "sources": [
         {
           "work": "明史",
@@ -419,9 +408,7 @@
       ]
     }
   ],
-  "images": [
-    "zhu-qizhen-portrait"
-  ],
+  "images": ["zhu-qizhen-portrait"],
   "image_status": "available",
   "image_note": "明英宗坐像轴，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
   "evaluations": [

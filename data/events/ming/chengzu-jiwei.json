@@ -16,9 +16,7 @@
     "display": "建文四年六月己巳（公元 1402 年）"
   },
   "end_date": null,
-  "location_ids": [
-    "yingtian-ming"
-  ],
+  "location_ids": ["yingtian-ming"],
   "parties": {
     "primary_party": "zhu-di",
     "participants": []
@@ -70,7 +68,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": [
-    "《明史·成祖纪一》又载：即位后「大索齐泰、黄子澄、方孝孺等五十馀人，榜其姓名曰奸臣」，旋杀之并夷其族。"
-  ]
+  "notes": ["《明史·成祖纪一》又载：即位后「大索齐泰、黄子澄、方孝孺等五十馀人，榜其姓名曰奸臣」，旋杀之并夷其族。"]
 }

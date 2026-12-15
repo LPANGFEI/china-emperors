@@ -16,9 +16,7 @@
     "display": "宣德三年九月乙卯（公元 1428 年）"
   },
   "end_date": null,
-  "location_ids": [
-    "kuanhe-ming"
-  ],
+  "location_ids": ["kuanhe-ming"],
   "parties": {
     "primary_party": "zhu-zhanji",
     "participants": []

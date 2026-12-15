@@ -3,10 +3,7 @@
   "name": "明宣宗",
   "name_en": "Emperor Xuanzong of Ming",
   "sort_name": "明宣宗",
-  "aliases": [
-    "朱瞻基",
-    "宣德帝"
-  ],
+  "aliases": ["朱瞻基", "宣德帝"],
   "names": {
     "family": "朱",
     "given": "瞻基",
@@ -17,9 +14,7 @@
     "full": "宪天崇道英明神圣钦文昭武宽仁纯孝章皇帝",
     "short": "孝章"
   },
-  "regnal_names": [
-    "宣德"
-  ],
+  "regnal_names": ["宣德"],
   "honorific": null,
   "tomb_name": "景陵",
   "taboo": [],
@@ -34,9 +29,7 @@
       "end": 1435,
       "posthumous": false,
       "reigned": true,
-      "era_ids": [
-        "xuande"
-      ],
+      "era_ids": ["xuande"],
       "sources": [
         {
           "work": "明史",
@@ -372,9 +365,7 @@
       ]
     }
   ],
-  "images": [
-    "zhu-zhanji-portrait"
-  ],
+  "images": ["zhu-zhanji-portrait"],
   "image_status": "available",
   "image_note": "明宣宗坐像轴，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
   "evaluations": [

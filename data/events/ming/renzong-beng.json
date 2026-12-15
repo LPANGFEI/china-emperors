@@ -68,7 +68,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": [
-    "崩于钦安殿（紫禁城），本批未单列宫殿地点，place_id 留空。"
-  ]
+  "notes": ["崩于钦安殿（紫禁城），本批未单列宫殿地点，place_id 留空。"]
 }

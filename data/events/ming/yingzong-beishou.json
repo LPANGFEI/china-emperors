@@ -16,14 +16,10 @@
     "display": "景泰元年八月丙戌（公元 1450 年）"
   },
   "end_date": null,
-  "location_ids": [
-    "beijing-ming"
-  ],
+  "location_ids": ["beijing-ming"],
   "parties": {
     "primary_party": "zhu-qizhen",
-    "participants": [
-      "zhu-qiyu"
-    ]
+    "participants": ["zhu-qiyu"]
   },
   "summary": "景泰元年八月，杨善至瓦剌，也先许上皇归；上皇自瓦剌发还，入居南宫，景泰帝帅百官朝谒。",
   "claims": [

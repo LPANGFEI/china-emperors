@@ -2,9 +2,7 @@
   "id": "jingtai",
   "name": "景泰",
   "regime_id": "ming",
-  "ruler_ids": [
-    "zhu-qiyu"
-  ],
+  "ruler_ids": ["zhu-qiyu"],
   "start": {
     "year_ce": 1450,
     "month": null,

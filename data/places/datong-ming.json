@@ -14,9 +14,7 @@
   "precision": "approx",
   "kind": "event",
   "period": "明",
-  "regime_ids": [
-    "ming"
-  ],
+  "regime_ids": ["ming"],
   "sources": [
     {
       "work": "明史",

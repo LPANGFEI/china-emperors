@@ -16,14 +16,10 @@
     "display": "天顺元年正月壬午（公元 1457 年）"
   },
   "end_date": null,
-  "location_ids": [
-    "beijing-ming"
-  ],
+  "location_ids": ["beijing-ming"],
   "parties": {
     "primary_party": "zhu-qizhen",
-    "participants": [
-      "zhu-qiyu"
-    ]
+    "participants": ["zhu-qiyu"]
   },
   "summary": "天顺元年正月壬午，石亨、徐有贞、曹吉祥等以兵迎英宗于南宫复位，御奉天殿即位，诏改景泰八年为天顺元年；旋下于谦、王文于狱。",
   "claims": [
@@ -58,7 +54,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": [
-    "同日下兵部尚书于谦、大学士王文锦衣卫狱，后杀之。"
-  ]
+  "notes": ["同日下兵部尚书于谦、大学士王文锦衣卫狱，后杀之。"]
 }

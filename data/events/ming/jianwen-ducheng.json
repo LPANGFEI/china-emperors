@@ -16,14 +16,10 @@
     "display": "建文四年六月乙丑（公元 1402 年）"
   },
   "end_date": null,
-  "location_ids": [
-    "yingtian-ming"
-  ],
+  "location_ids": ["yingtian-ming"],
   "parties": {
     "primary_party": "zhu-yunwen",
-    "participants": [
-      "zhu-di"
-    ]
+    "participants": ["zhu-di"]
   },
   "summary": "建文四年六月燕兵至金川门，谷王橞、李景隆等开门纳降，都城陷落，宫中火起，建文帝不知所终。",
   "claims": [

@@ -3,11 +3,7 @@
   "name": "明建文帝",
   "name_en": "Emperor Jianwen of Ming",
   "sort_name": "明建文帝",
-  "aliases": [
-    "朱允炆",
-    "恭闵帝",
-    "惠帝"
-  ],
+  "aliases": ["朱允炆", "恭闵帝", "惠帝"],
   "names": {
     "family": "朱",
     "given": "允炆",
@@ -18,9 +14,7 @@
     "full": "恭闵惠皇帝",
     "short": "闵惠"
   },
-  "regnal_names": [
-    "建文"
-  ],
+  "regnal_names": ["建文"],
   "honorific": null,
   "tomb_name": null,
   "taboo": [],
@@ -35,9 +29,7 @@
       "end": 1402,
       "posthumous": false,
       "reigned": true,
-      "era_ids": [
-        "jianwen"
-      ],
+      "era_ids": ["jianwen"],
       "sources": [
         {
           "work": "明史",

@@ -1,10 +1,7 @@
 {
   "id": "beijing-ming",
   "name": "北京",
-  "aliases": [
-    "顺天府",
-    "京师"
-  ],
+  "aliases": ["顺天府", "京师"],
   "modern_name": "北京市",
   "modern_coords": {
     "lat": 39.92,
@@ -17,9 +14,7 @@
   "precision": "approx",
   "kind": "capital",
   "period": "明",
-  "regime_ids": [
-    "ming"
-  ],
+  "regime_ids": ["ming"],
   "sources": [
     {
       "work": "明史",

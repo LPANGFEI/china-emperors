@@ -2,9 +2,7 @@
   "id": "jianwen",
   "name": "建文",
   "regime_id": "ming",
-  "ruler_ids": [
-    "zhu-yunwen"
-  ],
+  "ruler_ids": ["zhu-yunwen"],
   "start": {
     "year_ce": 1399,
     "month": null,

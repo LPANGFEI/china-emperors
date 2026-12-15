@@ -19,9 +19,7 @@
   "location_ids": [],
   "parties": {
     "primary_party": "zhu-qiyu",
-    "participants": [
-      "zhu-qizhen"
-    ]
+    "participants": ["zhu-qizhen"]
   },
   "summary": "景泰八年正月英宗复位，二月废景泰帝为郕王，迁西内；癸丑薨于西宫，年三十，谥曰戾，毁所营寿陵，以亲王礼葬西山。成化十一年复皇帝号，缮陵寝。",
   "claims": [
@@ -70,7 +68,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": [
-    "景帝纪以景泰年号系事，故 date 记景泰八年二月；英宗后纪作天顺元年二月。"
-  ]
+  "notes": ["景帝纪以景泰年号系事，故 date 记景泰八年二月；英宗后纪作天顺元年二月。"]
 }

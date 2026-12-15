@@ -3,10 +3,7 @@
   "name": "明仁宗",
   "name_en": "Emperor Renzong of Ming",
   "sort_name": "明仁宗",
-  "aliases": [
-    "朱高炽",
-    "洪熙帝"
-  ],
+  "aliases": ["朱高炽", "洪熙帝"],
   "names": {
     "family": "朱",
     "given": "高炽",
@@ -17,9 +14,7 @@
     "full": "敬天体道纯诚至德弘文钦武章圣达孝昭皇帝",
     "short": "孝昭"
   },
-  "regnal_names": [
-    "洪熙"
-  ],
+  "regnal_names": ["洪熙"],
   "honorific": null,
   "tomb_name": "献陵",
   "taboo": [],
@@ -34,9 +29,7 @@
       "end": 1425,
       "posthumous": false,
       "reigned": true,
-      "era_ids": [
-        "hongxi"
-      ],
+      "era_ids": ["hongxi"],
       "sources": [
         {
           "work": "明史",
@@ -363,9 +356,7 @@
       ]
     }
   ],
-  "images": [
-    "zhu-gaochi-portrait"
-  ],
+  "images": ["zhu-gaochi-portrait"],
   "image_status": "available",
   "image_note": "明仁宗坐像轴，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
   "evaluations": [
@@ -390,8 +381,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": [
-    "本纪不载生年，birth 年据崩时年四十八逆推。",
-    "崩于钦安殿（紫禁城），本批未单列宫殿地点，place_id 留空。"
-  ]
+  "notes": ["本纪不载生年，birth 年据崩时年四十八逆推。", "崩于钦安殿（紫禁城），本批未单列宫殿地点，place_id 留空。"]
 }

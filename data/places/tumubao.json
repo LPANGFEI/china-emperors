@@ -1,9 +1,7 @@
 {
   "id": "tumubao",
   "name": "土木堡",
-  "aliases": [
-    "土木"
-  ],
+  "aliases": ["土木"],
   "modern_name": "河北省怀来县土木镇一带",
   "modern_coords": {
     "lat": 40.35,
@@ -16,9 +14,7 @@
   "precision": "approx",
   "kind": "event",
   "period": "明",
-  "regime_ids": [
-    "ming"
-  ],
+  "regime_ids": ["ming"],
   "sources": [
     {
       "work": "明史",

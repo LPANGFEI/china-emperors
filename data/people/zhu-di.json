@@ -3,11 +3,7 @@
   "name": "明成祖",
   "name_en": "Emperor Chengzu of Ming",
   "sort_name": "明成祖",
-  "aliases": [
-    "朱棣",
-    "永乐帝",
-    "明太宗"
-  ],
+  "aliases": ["朱棣", "永乐帝", "明太宗"],
   "names": {
     "family": "朱",
     "given": "棣",
@@ -18,9 +14,7 @@
     "full": "启天弘道高明肇运圣武神功纯仁至孝文皇帝",
     "short": "孝文"
   },
-  "regnal_names": [
-    "永乐"
-  ],
+  "regnal_names": ["永乐"],
   "honorific": null,
   "tomb_name": "长陵",
   "taboo": [],
@@ -35,9 +29,7 @@
       "end": 1424,
       "posthumous": false,
       "reigned": true,
-      "era_ids": [
-        "yongle"
-      ],
+      "era_ids": ["yongle"],
       "sources": [
         {
           "work": "明史",
@@ -436,9 +428,7 @@
       ]
     }
   ],
-  "images": [
-    "zhu-di-portrait"
-  ],
+  "images": ["zhu-di-portrait"],
   "image_status": "available",
   "image_note": "明成祖坐像轴，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
   "evaluations": [

@@ -16,9 +16,7 @@
     "display": "永乐二十二年七月辛卯（公元 1424 年）"
   },
   "end_date": null,
-  "location_ids": [
-    "yumuchuan"
-  ],
+  "location_ids": ["yumuchuan"],
   "parties": {
     "primary_party": "zhu-di",
     "participants": []
@@ -70,7 +68,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": [
-    "本纪载成祖崩后太监马云与杨荣、金幼孜谋，以六军在外秘不发丧，镕锡为椑以敛。"
-  ]
+  "notes": ["本纪载成祖崩后太监马云与杨荣、金幼孜谋，以六军在外秘不发丧，镕锡为椑以敛。"]
 }

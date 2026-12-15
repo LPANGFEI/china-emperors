@@ -16,9 +16,7 @@
     "display": "宣德元年八月壬戌（公元 1426 年）"
   },
   "end_date": null,
-  "location_ids": [
-    "lean-ming"
-  ],
+  "location_ids": ["lean-ming"],
   "parties": {
     "primary_party": "zhu-zhanji",
     "participants": []

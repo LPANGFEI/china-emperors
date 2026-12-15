@@ -16,14 +16,10 @@
     "display": "建文元年七月癸酉（公元 1399 年）"
   },
   "end_date": null,
-  "location_ids": [
-    "beiping-ming"
-  ],
+  "location_ids": ["beiping-ming"],
   "parties": {
     "primary_party": "zhu-di",
-    "participants": [
-      "zhu-yunwen"
-    ]
+    "participants": ["zhu-yunwen"]
   },
   "summary": "建文元年七月癸酉，燕王朱棣诱杀北平布政使张昺、都指挥使谢贵，夺九门，上书指齐泰、黄子澄为奸臣，遂举兵，自署官属，称其师曰「靖难」。",
   "claims": [
@@ -58,7 +54,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": [
-    "《明史·恭闵帝纪》系此事于建文元年秋七月癸酉：「燕王棣举兵反，杀布政使张昺、都司谢贵。」两纪互证。"
-  ]
+  "notes": ["《明史·恭闵帝纪》系此事于建文元年秋七月癸酉：「燕王棣举兵反，杀布政使张昺、都司谢贵。」两纪互证。"]
 }

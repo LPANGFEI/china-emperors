@@ -16,9 +16,7 @@
     "display": "建文元年十月（公元 1399 年）"
   },
   "end_date": null,
-  "location_ids": [
-    "beiping-ming"
-  ],
+  "location_ids": ["beiping-ming"],
   "parties": {
     "primary_party": "zhu-gaochi",
     "participants": []

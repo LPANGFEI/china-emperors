@@ -1,9 +1,7 @@
 {
   "id": "lean-ming",
   "name": "乐安",
-  "aliases": [
-    "武定州"
-  ],
+  "aliases": ["武定州"],
   "modern_name": "山东省惠民县",
   "modern_coords": {
     "lat": 37.49,
@@ -16,9 +14,7 @@
   "precision": "approx",
   "kind": "event",
   "period": "明",
-  "regime_ids": [
-    "ming"
-  ],
+  "regime_ids": ["ming"],
   "sources": [
     {
       "work": "明史",

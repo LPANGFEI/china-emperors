@@ -16,9 +16,7 @@
     "display": "正统十四年八月壬戌（公元 1449 年）"
   },
   "end_date": null,
-  "location_ids": [
-    "tumubao"
-  ],
+  "location_ids": ["tumubao"],
   "parties": {
     "primary_party": "zhu-qizhen",
     "participants": []
@@ -70,7 +68,5 @@
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": [
-    "王振于宣德十年九月掌司礼监，正统间专权；土木之败死事者见本纪所列张辅、邝埜、王佐等数十人。"
-  ]
+  "notes": ["王振于宣德十年九月掌司礼监，正统间专权；土木之败死事者见本纪所列张辅、邝埜、王佐等数十人。"]
 }

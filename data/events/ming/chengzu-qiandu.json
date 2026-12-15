@@ -16,9 +16,7 @@
     "display": "永乐十八年十一月戊辰（公元 1420 年）"
   },
   "end_date": null,
-  "location_ids": [
-    "beijing-ming"
-  ],
+  "location_ids": ["beijing-ming"],
   "parties": {
     "primary_party": "zhu-di",
     "participants": []

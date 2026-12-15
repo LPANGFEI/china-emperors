@@ -3,12 +3,7 @@
   "name": "明景帝",
   "name_en": "Emperor Jingtai of Ming",
   "sort_name": "明景帝",
-  "aliases": [
-    "朱祁钰",
-    "景泰帝",
-    "郕王",
-    "明代宗"
-  ],
+  "aliases": ["朱祁钰", "景泰帝", "郕王", "明代宗"],
   "names": {
     "family": "朱",
     "given": "祁钰",
@@ -19,9 +14,7 @@
     "full": "恭仁康定景皇帝",
     "short": "定景"
   },
-  "regnal_names": [
-    "景泰"
-  ],
+  "regnal_names": ["景泰"],
   "honorific": null,
   "tomb_name": null,
   "taboo": [],
@@ -36,9 +29,7 @@
       "end": 1457,
       "posthumous": false,
       "reigned": true,
-      "era_ids": [
-        "jingtai"
-      ],
+      "era_ids": ["jingtai"],
       "sources": [
         {
           "work": "明史",

@@ -16,9 +16,7 @@
     "display": "正统十四年十月壬戌（公元 1449 年）"
   },
   "end_date": null,
-  "location_ids": [
-    "beijing-ming"
-  ],
+  "location_ids": ["beijing-ming"],
   "parties": {
     "primary_party": "zhu-qiyu",
     "participants": []

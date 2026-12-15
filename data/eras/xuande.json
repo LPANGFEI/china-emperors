@@ -2,9 +2,7 @@
   "id": "xuande",
   "name": "宣德",
   "regime_id": "ming",
-  "ruler_ids": [
-    "zhu-zhanji"
-  ],
+  "ruler_ids": ["zhu-zhanji"],
   "start": {
     "year_ce": 1426,
     "month": null,

@@ -2,9 +2,7 @@
   "id": "zhengtong",
   "name": "正统",
   "regime_id": "ming",
-  "ruler_ids": [
-    "zhu-qizhen"
-  ],
+  "ruler_ids": ["zhu-qizhen"],
   "start": {
     "year_ce": 1436,
     "month": null,

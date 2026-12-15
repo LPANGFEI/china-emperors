@@ -2,9 +2,7 @@
   "id": "yongle",
   "name": "永乐",
   "regime_id": "ming",
-  "ruler_ids": [
-    "zhu-di"
-  ],
+  "ruler_ids": ["zhu-di"],
   "start": {
     "year_ce": 1403,
     "month": null,
