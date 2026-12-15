@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 376,
-    "month": null,
+    "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "taiyuan-eastern-jin",
     "era_year": 1,
     "ganzhi": null,
-    "display": "太元元年（公元 376 年）"
+    "display": "太元元年正月（公元 376 年）"
   },
   "end_date": null,
   "location_ids": ["jiankang-eastern-jin"],

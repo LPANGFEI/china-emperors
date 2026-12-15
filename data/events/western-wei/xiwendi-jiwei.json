@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 535,
-    "month": null,
+    "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "datong-western-wei",
     "era_year": 1,
     "ganzhi": null,
-    "display": "大统元年（公元 535 年）"
+    "display": "大统元年正月（公元 535 年）"
   },
   "end_date": null,
   "location_ids": ["changan-beizhou"],

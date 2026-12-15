@@ -5,14 +5,14 @@
   "type": "coup",
   "date": {
     "year_ce": -74,
-    "month": null,
+    "month": 7,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "元平元年（公元前 74 年）"
+    "display": "元平元年七月（公元前 74 年）"
   },
   "end_date": null,
   "location_ids": [],
@@ -29,7 +29,7 @@
         {
           "work": "汉书",
           "chapter": "卷八·宣帝纪",
-          "quote": "元平元年四月，昭帝崩，毋嗣。",
+          "quote": "元平元年四月，昭帝崩，毋嗣。……秋七月，光奏议曰：……庚申，入未央宫，见皇太后，封为阳武侯。已而群臣奉上玺绶，即皇帝位，谒高庙。",
           "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7008",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -49,7 +49,7 @@
     {
       "work": "汉书",
       "chapter": "卷八·宣帝纪",
-      "quote": "元平元年四月，昭帝崩，毋嗣。",
+      "quote": "元平元年四月，昭帝崩，毋嗣。……秋七月，光奏议曰：……庚申，入未央宫，见皇太后，封为阳武侯。已而群臣奉上玺绶，即皇帝位，谒高庙。",
       "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7008",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"

@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 453,
-    "month": null,
+    "month": 2,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "yuanjia",
     "era_year": 30,
     "ganzhi": null,
-    "display": "元嘉三十年（公元 453 年）"
+    "display": "元嘉三十年二月（公元 453 年）"
   },
   "end_date": null,
   "location_ids": ["jiankang-song"],
@@ -30,7 +30,7 @@
         {
           "work": "宋书",
           "chapter": "卷五·文帝纪",
-          "quote": "甲子，上崩于含章殿。时年四十七。谥曰景皇帝，庙曰中宗。三月癸巳，葬长宁陵。",
+          "quote": "二月壬子，遣运部赈恤。甲子，上崩于含章殿。时年四十七。谥曰景皇帝，庙曰中宗。三月癸巳，葬长宁陵。",
           "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -42,7 +42,7 @@
     {
       "work": "宋书",
       "chapter": "卷五·文帝纪",
-      "quote": "甲子，上崩于含章殿。时年四十七。谥曰景皇帝，庙曰中宗。三月癸巳，葬长宁陵。",
+      "quote": "二月壬子，遣运部赈恤。甲子，上崩于含章殿。时年四十七。谥曰景皇帝，庙曰中宗。三月癸巳，葬长宁陵。",
       "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"

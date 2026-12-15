@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 386,
-    "month": null,
+    "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "dengguo-northern-wei",
     "era_year": 1,
     "ganzhi": null,
-    "display": "登国元年（公元 386 年）"
+    "display": "登国元年正月（公元 386 年）"
   },
   "end_date": null,
   "location_ids": [],

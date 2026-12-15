@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 531,
-    "month": null,
+    "month": 6,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "普泰元年（公元 531 年）"
+    "display": "普泰元年六月（公元 531 年）"
   },
   "end_date": null,
   "location_ids": [],

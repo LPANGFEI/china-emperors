@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 524,
-    "month": null,
+    "month": 3,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "zhengguang-northern-wei",
     "era_year": 5,
     "ganzhi": null,
-    "display": "正光五年（公元 524 年）"
+    "display": "正光五年三月（公元 524 年）"
   },
   "end_date": null,
   "location_ids": [],

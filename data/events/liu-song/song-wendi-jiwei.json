@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 424,
-    "month": null,
+    "month": 8,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "yuanjia",
     "era_year": 1,
     "ganzhi": null,
-    "display": "元嘉元年（公元 424 年）"
+    "display": "元嘉元年八月（公元 424 年）"
   },
   "end_date": null,
   "location_ids": ["jiankang-song"],
@@ -30,7 +30,7 @@
         {
           "work": "宋书",
           "chapter": "卷五·文帝纪",
-          "quote": "景平二年七月中，少帝废。百官备法驾奉迎，入奉皇统。",
+          "quote": "景平二年七月中，少帝废。百官备法驾奉迎，入奉皇统。……八月丙申，车驾至京城。丁酉，谒初宁陵，还于中堂即皇帝位。",
           "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -58,7 +58,7 @@
     {
       "work": "宋书",
       "chapter": "卷五·文帝纪",
-      "quote": "景平二年七月中，少帝废。百官备法驾奉迎，入奉皇统。",
+      "quote": "景平二年七月中，少帝废。百官备法驾奉迎，入奉皇统。……八月丙申，车驾至京城。丁酉，谒初宁陵，还于中堂即皇帝位。",
       "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E6%9B%B8/%E5%8D%B75",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"

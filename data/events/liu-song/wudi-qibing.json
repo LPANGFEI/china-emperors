@@ -5,14 +5,14 @@
   "type": "coup",
   "date": {
     "year_ce": 404,
-    "month": null,
+    "month": 2,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "元兴三年（公元 404 年）"
+    "display": "元兴三年二月（公元 404 年）"
   },
   "end_date": null,
   "location_ids": ["jingkou-song"],

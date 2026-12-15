@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 439,
-    "month": null,
+    "month": 9,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "taiyan",
     "era_year": 5,
     "ganzhi": null,
-    "display": "太延五年（公元 439 年）"
+    "display": "太延五年九月（公元 439 年）"
   },
   "end_date": null,
   "location_ids": ["guzang-northern-wei"],

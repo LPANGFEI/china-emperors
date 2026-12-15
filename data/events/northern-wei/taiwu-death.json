@@ -5,14 +5,14 @@
   "type": "coup",
   "date": {
     "year_ce": 452,
-    "month": null,
+    "month": 3,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "zhengping",
     "era_year": 2,
     "ganzhi": null,
-    "display": "正平二年（公元 452 年）"
+    "display": "正平二年三月（公元 452 年）"
   },
   "end_date": null,
   "location_ids": ["pingcheng-northern-wei"],

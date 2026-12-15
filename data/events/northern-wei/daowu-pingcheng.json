@@ -5,14 +5,14 @@
   "type": "reform",
   "date": {
     "year_ce": 398,
-    "month": null,
+    "month": 7,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "tianxing-northern-wei",
     "era_year": 1,
     "ganzhi": null,
-    "display": "天兴元年（公元 398 年）"
+    "display": "天兴元年七月（公元 398 年）"
   },
   "end_date": null,
   "location_ids": ["pingcheng-northern-wei"],

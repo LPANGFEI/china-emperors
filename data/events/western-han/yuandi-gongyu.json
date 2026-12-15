@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": -44,
-    "month": null,
+    "month": 12,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "chuyuan",
     "era_year": 5,
     "ganzhi": null,
-    "display": "初元五年（公元前 44 年）"
+    "display": "初元五年十二月（公元前 44 年）"
   },
   "end_date": null,
   "location_ids": [],

@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 417,
-    "month": null,
+    "month": 3,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "义熙十三年（公元 417 年）"
+    "display": "义熙十三年三月（公元 417 年）"
   },
   "end_date": null,
   "location_ids": [],

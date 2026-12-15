@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 550,
-    "month": null,
+    "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "大宝元年（公元 550 年）"
+    "display": "大宝元年正月（公元 550 年）"
   },
   "end_date": null,
   "location_ids": ["shixing-chen"],

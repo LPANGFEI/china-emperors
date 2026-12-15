@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 617,
-    "month": null,
+    "month": 11,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "yining-sui",
     "era_year": 1,
     "ganzhi": null,
-    "display": "义宁元年（公元 617 年）"
+    "display": "义宁元年十一月（公元 617 年）"
   },
   "end_date": null,
   "location_ids": ["daxing-sui"],

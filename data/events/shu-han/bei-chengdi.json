@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 221,
-    "month": null,
+    "month": 4,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "zhangwu",
     "era_year": 1,
     "ganzhi": null,
-    "display": "章武元年（公元 221 年）"
+    "display": "章武元年四月（公元 221 年）"
   },
   "end_date": null,
   "location_ids": ["chengdu-shu"],

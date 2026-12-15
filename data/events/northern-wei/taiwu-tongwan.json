@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 427,
-    "month": null,
+    "month": 6,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "shiguang",
     "era_year": 4,
     "ganzhi": null,
-    "display": "始光四年（公元 427 年）"
+    "display": "始光四年六月（公元 427 年）"
   },
   "end_date": null,
   "location_ids": ["tongwan-northern-wei"],

@@ -5,14 +5,14 @@
   "type": "reform",
   "date": {
     "year_ce": 556,
-    "month": null,
+    "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "恭帝三年（公元 556 年）"
+    "display": "恭帝三年正月（公元 556 年）"
   },
   "end_date": null,
   "location_ids": ["changan-beizhou"],

@@ -5,14 +5,14 @@
   "type": "coup",
   "date": {
     "year_ce": 559,
-    "month": null,
+    "month": 5,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "tianbao-beiqi",
     "era_year": 10,
     "ganzhi": null,
-    "display": "天保十年（公元 559 年）"
+    "display": "天保十年五月（公元 559 年）"
   },
   "end_date": null,
   "location_ids": ["ye-beiqi"],

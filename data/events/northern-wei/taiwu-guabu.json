@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 450,
-    "month": null,
+    "month": 10,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "taiping-zhenjun",
     "era_year": 11,
     "ganzhi": null,
-    "display": "太平真君十一年（公元 450 年）"
+    "display": "太平真君十一年十月（公元 450 年）"
   },
   "end_date": null,
   "location_ids": ["guabu-northern-wei"],

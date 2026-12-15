@@ -5,14 +5,15 @@
   "type": "coup",
   "date": {
     "year_ce": -180,
-    "month": null,
+    "month": 9,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "高后八年（公元前 180 年）"
+    "display": "高后八年闰九月（公元前 180 年）",
+    "note": "入代邸在闰月（后九月）己酉，即位亦在闰月内，据《汉书·文帝纪》；R4：闰月只书 display，month 记本数 9。"
   },
   "end_date": null,
   "location_ids": ["changan-han"],
@@ -29,16 +30,16 @@
         {
           "work": "史记",
           "chapter": "卷十·孝文本纪",
-          "quote": "九月，诸吕吕产等欲为乱，以危刘氏，大臣共诛之，谋召立代王，事在吕后语中。",
+          "quote": "九月，诸吕吕产等欲为乱，以危刘氏，大臣共诛之，谋召立代王，事在吕后语中。……遂即天子位。",
           "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7010",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         },
         {
-          "work": "史记",
-          "chapter": "卷十·孝文本纪",
-          "quote": "代王西乡让者三，南乡让者再。",
-          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7010",
+          "work": "汉书",
+          "chapter": "卷四·文帝纪",
+          "quote": "闰月己酉，入代邸。……遂即天子位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B74",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }
@@ -49,16 +50,16 @@
     {
       "work": "史记",
       "chapter": "卷十·孝文本纪",
-      "quote": "九月，诸吕吕产等欲为乱，以危刘氏，大臣共诛之，谋召立代王，事在吕后语中。",
+      "quote": "九月，诸吕吕产等欲为乱，以危刘氏，大臣共诛之，谋召立代王，事在吕后语中。……遂即天子位。",
       "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7010",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
     },
     {
-      "work": "史记",
-      "chapter": "卷十·孝文本纪",
-      "quote": "代王西乡让者三，南乡让者再。",
-      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7010",
+      "work": "汉书",
+      "chapter": "卷四·文帝纪",
+      "quote": "闰月己酉，入代邸。……遂即天子位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B74",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
     }

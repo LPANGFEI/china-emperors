@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 619,
-    "month": null,
+    "month": 5,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "武德二年（公元 619 年）"
+    "display": "武德二年五月（公元 619 年）"
   },
   "end_date": null,
   "location_ids": [],

@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 189,
-    "month": null,
+    "month": 9,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "中平六年（公元 189 年）"
+    "display": "中平六年九月（公元 189 年）"
   },
   "end_date": null,
   "location_ids": [],
@@ -29,7 +29,7 @@
         {
           "work": "后汉书",
           "chapter": "卷九·孝献帝纪",
-          "quote": "中平六年四月，少帝即位，封帝为勃海王，徙封陈留王。",
+          "quote": "中平六年四月，少帝即位，封帝为勃海王，徙封陈留王。九月甲戌，即皇帝位，年九岁。",
           "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
@@ -41,7 +41,7 @@
     {
       "work": "后汉书",
       "chapter": "卷九·孝献帝纪",
-      "quote": "中平六年四月，少帝即位，封帝为勃海王，徙封陈留王。",
+      "quote": "中平六年四月，少帝即位，封帝为勃海王，徙封陈留王。九月甲戌，即皇帝位，年九岁。",
       "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B79",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"

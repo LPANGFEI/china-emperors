@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 222,
-    "month": null,
+    "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "zhangwu",
     "era_year": 2,
     "ganzhi": null,
-    "display": "章武二年（公元 222 年）"
+    "display": "章武二年正月（公元 222 年）"
   },
   "end_date": null,
   "location_ids": ["yiling-shu"],

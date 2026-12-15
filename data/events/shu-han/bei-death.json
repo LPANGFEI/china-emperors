@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 223,
-    "month": null,
+    "month": 4,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "zhangwu",
     "era_year": 3,
     "ganzhi": null,
-    "display": "章武三年（公元 223 年）"
+    "display": "章武三年四月（公元 223 年）"
   },
   "end_date": null,
   "location_ids": ["yongan-shu"],

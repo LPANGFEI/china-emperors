@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 385,
-    "month": null,
+    "month": 8,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "taiyuan-eastern-jin",
     "era_year": 10,
     "ganzhi": null,
-    "display": "太元十年（公元 385 年）"
+    "display": "太元十年八月（公元 385 年）"
   },
   "end_date": null,
   "location_ids": ["jiankang-eastern-jin"],

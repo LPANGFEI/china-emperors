@@ -5,14 +5,14 @@
   "type": "reform",
   "date": {
     "year_ce": 605,
-    "month": null,
+    "month": 3,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "daye-sui",
     "era_year": 1,
     "ganzhi": null,
-    "display": "大业元年（公元 605 年）"
+    "display": "大业元年三月（公元 605 年）"
   },
   "end_date": null,
   "location_ids": ["luoyang-sui"],

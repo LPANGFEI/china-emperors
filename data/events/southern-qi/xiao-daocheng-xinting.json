@@ -5,14 +5,15 @@
   "type": "battle",
   "date": {
     "year_ce": 474,
-    "month": null,
+    "month": 5,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "元徽二年（公元 474 年）"
+    "display": "元徽二年五月（公元 474 年）",
+    "note": "五月为休范举兵；守新亭事续书于本纪五月条内，同属五月。"
   },
   "end_date": null,
   "location_ids": ["xinwuting-nanqi"],

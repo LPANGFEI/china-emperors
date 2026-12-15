@@ -5,14 +5,14 @@
   "type": "reform",
   "date": {
     "year_ce": -307,
-    "month": null,
+    "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "赵武灵王十九年（公元前 307 年）",
+    "display": "赵武灵王十九年正月（公元前 307 年）",
     "note": "《史记》记「十九年春正月，大朝信宫」。"
   },
   "end_date": null,

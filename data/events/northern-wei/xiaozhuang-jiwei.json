@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 528,
-    "month": null,
+    "month": 4,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "武泰元年（公元 528 年）"
+    "display": "武泰元年四月（公元 528 年）"
   },
   "end_date": null,
   "location_ids": ["heyang-northern-wei"],

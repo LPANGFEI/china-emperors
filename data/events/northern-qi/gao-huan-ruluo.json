@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 534,
-    "month": null,
+    "month": 7,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "永熙三年（公元 534 年）"
+    "display": "永熙三年七月（公元 534 年）"
   },
   "end_date": null,
   "location_ids": ["luoyang-northern-wei"],

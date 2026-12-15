@@ -5,14 +5,15 @@
   "type": "coup",
   "date": {
     "year_ce": 549,
-    "month": null,
+    "month": 7,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "武定七年（公元 549 年）"
+    "display": "武定七年七月（公元 549 年）",
+    "note": "《北齐书》卷三系七月辛卯王遇盗而殂；卷四作武定七年八月世宗遇害，同书异文，此处从卷三。"
   },
   "end_date": null,
   "location_ids": ["jinyang-bei"],

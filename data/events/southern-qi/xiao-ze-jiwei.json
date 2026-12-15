@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 482,
-    "month": null,
+    "month": 3,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "jianyuan-nanqi",
     "era_year": 4,
     "ganzhi": null,
-    "display": "建元四年（公元 482 年）"
+    "display": "建元四年三月（公元 482 年）"
   },
   "end_date": null,
   "location_ids": ["jiankang-nanqi"],

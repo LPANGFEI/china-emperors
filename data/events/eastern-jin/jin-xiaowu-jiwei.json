@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 372,
-    "month": null,
+    "month": 7,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "咸安二年（公元 372 年）"
+    "display": "咸安二年七月（公元 372 年）"
   },
   "end_date": null,
   "location_ids": ["jiankang-eastern-jin"],

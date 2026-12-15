@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 410,
-    "month": null,
+    "month": 2,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "义熙六年（公元 410 年）"
+    "display": "义熙六年二月（公元 410 年）"
   },
   "end_date": null,
   "location_ids": ["guanggu-song"],

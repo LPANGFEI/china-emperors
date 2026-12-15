@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 450,
-    "month": null,
+    "month": 7,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "yuanjia",
     "era_year": 27,
     "ganzhi": null,
-    "display": "元嘉二十七年（公元 450 年）"
+    "display": "元嘉二十七年七月（公元 450 年）"
   },
   "end_date": null,
   "location_ids": ["huatai-song", "xuyi-song"],

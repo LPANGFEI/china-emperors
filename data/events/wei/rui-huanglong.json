@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 237,
-    "month": null,
+    "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "jingchu",
     "era_year": 1,
     "ganzhi": null,
-    "display": "景初元年（公元 237 年）"
+    "display": "景初元年正月（公元 237 年）"
   },
   "end_date": null,
   "location_ids": [],

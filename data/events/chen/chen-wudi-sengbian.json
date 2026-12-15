@@ -5,14 +5,14 @@
   "type": "coup",
   "date": {
     "year_ce": 555,
-    "month": null,
+    "month": 9,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "承圣四年（公元 555 年）"
+    "display": "承圣四年九月（公元 555 年）"
   },
   "end_date": null,
   "location_ids": ["jiankang-chen"],

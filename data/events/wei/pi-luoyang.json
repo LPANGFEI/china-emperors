@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 220,
-    "month": null,
+    "month": 12,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "huangchu",
     "era_year": 1,
     "ganzhi": null,
-    "display": "黄初元年（公元 220 年）"
+    "display": "黄初元年十二月（公元 220 年）"
   },
   "end_date": null,
   "location_ids": ["luoyang-wei"],

@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 229,
-    "month": null,
+    "month": 9,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "huanglong-wu",
     "era_year": 1,
     "ganzhi": null,
-    "display": "黄龙元年（公元 229 年）"
+    "display": "黄龙元年九月（公元 229 年）"
   },
   "end_date": null,
   "location_ids": ["jianye-wu"],

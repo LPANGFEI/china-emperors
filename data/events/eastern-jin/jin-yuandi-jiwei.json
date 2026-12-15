@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 318,
-    "month": null,
+    "month": 3,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "daxing-eastern-jin",
     "era_year": 1,
     "ganzhi": null,
-    "display": "大兴元年（公元 318 年）"
+    "display": "大兴元年三月（公元 318 年）"
   },
   "end_date": null,
   "location_ids": ["jiankang-eastern-jin"],

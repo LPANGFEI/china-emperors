@@ -5,14 +5,14 @@
   "type": "coup",
   "date": {
     "year_ce": 530,
-    "month": null,
+    "month": 9,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "yongan-northern-wei",
     "era_year": 3,
     "ganzhi": null,
-    "display": "永安三年（公元 530 年）"
+    "display": "永安三年九月（公元 530 年）"
   },
   "end_date": null,
   "location_ids": ["luoyang-northern-wei"],

@@ -5,14 +5,14 @@
   "type": "reform",
   "date": {
     "year_ce": -140,
-    "month": null,
+    "month": 10,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "jianyuan",
     "era_year": 1,
     "ganzhi": null,
-    "display": "建元元年（公元前 140 年）"
+    "display": "建元元年十月（公元前 140 年）"
   },
   "end_date": null,
   "location_ids": ["changan-han"],

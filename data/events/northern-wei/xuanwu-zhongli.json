@@ -5,14 +5,14 @@
   "type": "battle",
   "date": {
     "year_ce": 507,
-    "month": null,
+    "month": 4,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "zhengshi",
     "era_year": 4,
     "ganzhi": null,
-    "display": "正始四年（公元 507 年）"
+    "display": "正始四年四月（公元 507 年）"
   },
   "end_date": null,
   "location_ids": ["zhongli-liang"],

@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 499,
-    "month": null,
+    "month": 4,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "taihe",
     "era_year": 23,
     "ganzhi": null,
-    "display": "太和二十三年（公元 499 年）"
+    "display": "太和二十三年四月（公元 499 年）"
   },
   "end_date": null,
   "location_ids": ["luyang-northern-wei"],

@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 420,
-    "month": null,
+    "month": 6,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "yongchu-song",
     "era_year": 1,
     "ganzhi": null,
-    "display": "永初元年（公元 420 年）"
+    "display": "永初元年六月（公元 420 年）"
   },
   "end_date": null,
   "location_ids": ["jiankang-song"],

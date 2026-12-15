@@ -5,14 +5,14 @@
   "type": "coup",
   "date": {
     "year_ce": 572,
-    "month": null,
+    "month": 7,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "wuping-beiqi",
     "era_year": 3,
     "ganzhi": null,
-    "display": "武平三年（公元 572 年）"
+    "display": "武平三年七月（公元 572 年）"
   },
   "end_date": null,
   "location_ids": ["ye-beiqi"],

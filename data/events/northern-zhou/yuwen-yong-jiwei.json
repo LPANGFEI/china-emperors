@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 560,
-    "month": null,
+    "month": 4,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "武成二年（公元 560 年）"
+    "display": "武成二年四月（公元 560 年）"
   },
   "end_date": null,
   "location_ids": ["changan-beizhou"],

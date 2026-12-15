@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 604,
-    "month": null,
+    "month": 7,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": "renshou",
     "era_year": 4,
     "ganzhi": null,
-    "display": "仁寿四年（公元 604 年）"
+    "display": "仁寿四年七月（公元 604 年）"
   },
   "end_date": null,
   "location_ids": ["renshengong-sui"],

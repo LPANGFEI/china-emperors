@@ -5,14 +5,14 @@
   "type": "other",
   "date": {
     "year_ce": 557,
-    "month": null,
+    "month": 1,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "周孝闵帝元年（公元 557 年）"
+    "display": "周孝闵帝元年正月（公元 557 年）"
   },
   "end_date": null,
   "location_ids": ["changan-beizhou"],

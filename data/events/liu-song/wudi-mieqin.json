@@ -5,14 +5,15 @@
   "type": "battle",
   "date": {
     "year_ce": 417,
-    "month": null,
+    "month": 8,
     "day": null,
-    "precision": "year",
-    "month_unknown": true,
+    "precision": "month",
+    "month_unknown": false,
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "义熙十三年（公元 417 年）"
+    "display": "义熙十三年八月（公元 417 年）",
+    "note": "首引「八月」系破蓝田、克长安；九月为刘裕至长安，属后续。"
   },
   "end_date": null,
   "location_ids": ["changan-liu-song"],
