@@ -1,0 +1,80 @@
+{
+  "id": "yingguo-jiwei",
+  "regime_id": "southern-song",
+  "title": "度宗崩，瀛国公奉遗诏即位，年四岁",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1274,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xianchun",
+    "era_year": 10,
+    "ganzhi": null,
+    "display": "咸淳十年七月（公元 1274 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song"],
+  "parties": {
+    "primary_party": "song-gongdi",
+    "participants": []
+  },
+  "summary": "咸淳十年七月癸未，度宗崩，瀛国公奉遗诏即皇帝位于柩前，年四岁，谢太后临朝称诏；十月甲子，诏以明年为德祐元年。",
+  "claims": [
+    {
+      "claim_text": "咸淳十年七月癸未，度宗崩，奉遗诏即皇帝位于柩前，年四岁，谢太后临朝称诏。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "十年七月癸未，度宗崩，奉遗诏即皇帝位于柩前，年四岁，谢太后临朝称诏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "咸淳十年十月甲子，诏以明年为德祐元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "甲子，诏以明年为德祐元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "十年七月癸未，度宗崩，奉遗诏即皇帝位于柩前，年四岁，谢太后临朝称诏。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "甲子，诏以明年为德祐元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·瀛国公本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

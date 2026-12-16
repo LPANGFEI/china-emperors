@@ -1,0 +1,58 @@
+{
+  "id": "duzong-chongjian",
+  "regime_id": "southern-song",
+  "title": "诏崇俭，禁宫禁珠翠销金为首饰服用",
+  "type": "reform",
+  "world_event": false,
+  "date": {
+    "year_ce": 1272,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xianchun",
+    "era_year": 8,
+    "ganzhi": null,
+    "display": "咸淳八年正月（公元 1272 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-duzong",
+    "participants": []
+  },
+  "summary": "咸淳八年正月庚申，诏：「朕惟崇俭必自宫禁始，自今宫禁敢以珠翠销金为首饰服用，必罚无贷。臣庶之家，咸宜体悉。工匠犯者，亦如景祐制，必从重典。」",
+  "claims": [
+    {
+      "claim_text": "咸淳八年正月庚申，诏：朕惟崇俭必自宫禁始，自今宫禁敢以珠翠销金为首饰服用，必罚无贷；工匠犯者，亦如景祐制，必从重典。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "朕惟崇俭必自宫禁始，自今宫禁敢以珠翠销金为首饰服用，必罚无贷。臣庶之家，咸宜体悉。工匠犯者，亦如景祐制，必从重典。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "朕惟崇俭必自宫禁始，自今宫禁敢以珠翠销金为首饰服用，必罚无贷。臣庶之家，咸宜体悉。工匠犯者，亦如景祐制，必从重典。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·度宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["同日又诏内外职官久任：郎曹、牧守以上「更不数易」。"]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "dibing-jiwei",
+  "regime_id": "southern-song",
+  "title": "众立卫王昺为主，改元祥兴",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1278,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jingyan",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "景炎三年四月（公元 1278 年）"
+  },
+  "end_date": {
+    "year_ce": 1278,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xiangxing",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "祥兴元年五月（公元 1278 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-dibing",
+    "participants": []
+  },
+  "summary": "景炎三年四月端宗崩，庚午，众立卫王昺为主，以陆秀夫为左丞相；五月癸未朔，改元祥兴。",
+  "claims": [
+    {
+      "claim_text": "景炎三年四月端宗崩后，庚午，众又立卫王昺为主，以陆秀夫为左丞相。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "庚午，众又立卫王昺为主，以陆秀夫为左丞相。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "五月癸未朔，改元祥兴。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "五月癸未朔，改元祥兴。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "庚午，众又立卫王昺为主，以陆秀夫为左丞相。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "五月癸未朔，改元祥兴。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·瀛国公本纪·二王附》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《宋史》系此事于至元十五年（公元 1278 年）；端宗四月戊辰崩，庚午立昺，五月改元祥兴。"]
+}

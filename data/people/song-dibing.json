@@ -1,0 +1,315 @@
+{
+  "id": "song-dibing",
+  "name": "宋帝昺",
+  "name_en": "Emperor Bing of Song",
+  "sort_name": "宋帝昺",
+  "aliases": ["赵昺", "永国公", "信王", "广王", "卫王"],
+  "names": {
+    "family": "赵",
+    "given": "昺",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": null,
+  "regnal_names": ["祥兴"],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "southern-song",
+  "roles": [
+    {
+      "regime_id": "southern-song",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1278,
+      "end": 1279,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["xiangxing"],
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "庚午，众又立卫王昺为主，以陆秀夫为左丞相。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1272,
+      "month": 1,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "xianchun",
+      "era_year": 8,
+      "ganzhi": null,
+      "display": "咸淳八年正月辛未（公元 1272 年）",
+      "note": "《宋史·度宗本纪》只书「辛未，子昺生」，不书地望；时度宗居临安大内，系于临安。"
+    },
+    "place_id": "linan-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷四十六·度宗本纪",
+        "quote": "辛未，子昺生。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1279,
+      "month": 2,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "xiangxing",
+      "era_year": 2,
+      "ganzhi": null,
+      "display": "祥兴二年二月（公元 1279 年）",
+      "note": "本纪书二月崖山兵败，陆秀夫负昺投海中，不书日与寿数。"
+    },
+    "place_id": "yashan-yuan",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷四十七·瀛国公本纪",
+        "quote": "世杰知事去，乃抽精兵入中军。诸军溃，翟国秀及团练使刘俊等解甲降。大军至中军，会暮，且风雨，昏雾四塞，咫尺不相辨。世杰乃与苏刘义断维，以十馀舟夺港而去，陆秀夫走卫王舟，王舟大，且诸舟环结，度不得出走，乃负昺投海中，后宫及诸臣多从死者，七日，浮尸出于海十馀万人。杨太后闻昺死，抚膺大恸曰：“我忍死艰关至此者，正为赵氏一块肉尔，今无望矣！”遂赴海死，世杰葬之海滨，已而世杰亦自溺死。宋遂亡。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷四十七·瀛国公本纪",
+        "quote": "世杰知事去，乃抽精兵入中军。诸军溃，翟国秀及团练使刘俊等解甲降。大军至中军，会暮，且风雨，昏雾四塞，咫尺不相辨。世杰乃与苏刘义断维，以十馀舟夺港而去，陆秀夫走卫王舟，王舟大，且诸舟环结，度不得出走，乃负昺投海中，后宫及诸臣多从死者，七日，浮尸出于海十馀万人。杨太后闻昺死，抚膺大恸曰：“我忍死艰关至此者，正为赵氏一块肉尔，今无望矣！”遂赴海死，世杰葬之海滨，已而世杰亦自溺死。宋遂亡。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "度宗季子，母修容俞氏，封永国公。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "二王者，度宗庶子也。长建国公昰，母淑妃杨氏；季永国公昺，母修容俞氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "封信",
+      "value": "景炎元年五月，封信王昺为卫王。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "封信王昺为卫王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "景炎三年四月端宗崩，庚午，众立卫王昺为主，以陆秀夫为左丞相；五月癸未朔，改元祥兴。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "庚午，众又立卫王昺为主，以陆秀夫为左丞相。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "五月癸未朔，改元祥兴。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崖山",
+      "value": "祥兴元年六月徙居崖山，升广州为翔龙府；张弘范、李恒征崖山。二年正月张弘范兵至崖山，张世杰结巨舰千馀艘自守，居昺其中。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "己未，昺徙居崖山，升广州为翔龙府。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "己卯，都元帅张弘范、李恒征崖山。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "十六年正月壬戌，张弘范兵至崖山。庚午，李恒兵亦来会。世杰以舟师碇海中，棋结巨舰千馀艘，中舻外舳，贯以大索，四周起楼棚如城堞，居昺其中。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "亡国",
+      "value": "祥兴二年二月崖山兵败，陆秀夫负昺投海，后宫诸臣多从死；杨太后赴海死，张世杰自溺，宋遂亡。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "世杰知事去，乃抽精兵入中军。诸军溃，翟国秀及团练使刘俊等解甲降。大军至中军，会暮，且风雨，昏雾四塞，咫尺不相辨。世杰乃与苏刘义断维，以十馀舟夺港而去，陆秀夫走卫王舟，王舟大，且诸舟环结，度不得出走，乃负昺投海中，后宫及诸臣多从死者，七日，浮尸出于海十馀万人。杨太后闻昺死，抚膺大恸曰：“我忍死艰关至此者，正为赵氏一块肉尔，今无望矣！”遂赴海死，世杰葬之海滨，已而世杰亦自溺死。宋遂亡。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "duanzong-jiwei",
+    "dibing-jiwei",
+    "dibing-yashan-xing",
+    "dibing-guangzhou",
+    "dibing-wuwupo",
+    "dibing-yashan-wei",
+    "yuan-shizu-yashan"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "song-duzong",
+      "person_name": "宋度宗",
+      "note": "帝昺为度宗季子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "二王者，度宗庶子也。长建国公昰，母淑妃杨氏；季永国公昺，母修容俞氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "修容俞氏",
+      "note": "本纪称母修容俞氏。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "二王者，度宗庶子也。长建国公昰，母淑妃杨氏；季永国公昺，母修容俞氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": "song-gongdi",
+      "person_name": "宋恭帝",
+      "note": "恭帝母全皇后，帝昺母修容俞氏，同父异母兄弟。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "二王者，度宗庶子也。长建国公昰，母淑妃杨氏；季永国公昺，母修容俞氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "瀛国公名㬎，度宗皇帝子也，母曰全皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": "song-duanzong",
+      "person_name": "宋端宗",
+      "note": "端宗、帝昺皆度宗庶子，异母兄弟。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "二王者，度宗庶子也。长建国公昰，母淑妃杨氏；季永国公昺，母修容俞氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世宋帝昺像为后世摹绘，本站主图位留空。",
+  "evaluations": [
+    {
+      "evaluator": "《宋史》赞",
+      "type": "later",
+      "quote": "赞曰：宋之亡征，已非一日。历数有归，真主御世，而宋之遗臣，区区奉二王为海上之谋，可谓不知天命也已。然人臣忠于所事而至于斯，其亦可悲也夫！",
+      "source": {
+        "work": "宋史",
+        "chapter": "卷四十七·瀛国公本纪·赞",
+        "quote": "赞曰：宋之亡征，已非一日。历数有归，真主御世，而宋之遗臣，区区奉二王为海上之谋，可谓不知天命也已。然人臣忠于所事而至于斯，其亦可悲也夫！",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《宋史·瀛国公本纪·二王附》为直接记载；生年见《度宗本纪》，即位、崖山事俱有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "端宗崩后，庚午众立卫王昺为主；五月癸未朔改元祥兴。",
+    "祥兴二年二月崖山兵败，陆秀夫负昺投海，宋亡；宋史不载寿数与葬地。",
+    "《宋史》本纪不书庙号、谥号，称卫王、帝昺；本页从二王附之文。",
+    "本纪底本作「𥐻洲」（端宗崩处、后升翔龙县），本页 notes 用通行字「碙洲」，引文照录。"
+  ]
+}

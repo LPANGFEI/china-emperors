@@ -1,0 +1,58 @@
+{
+  "id": "dibing-yashan-wei",
+  "regime_id": "southern-song",
+  "title": "张弘范、李恒会兵崖山，张世杰结舰自守",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1279,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xiangxing",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "祥兴二年正月（公元 1279 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yashan-yuan"],
+  "parties": {
+    "primary_party": "song-dibing",
+    "participants": []
+  },
+  "summary": "祥兴二年正月壬戌，张弘范兵至崖山；庚午，李恒兵亦来会。张世杰以舟师碇海中，结巨舰千馀艘，居昺其中。",
+  "claims": [
+    {
+      "claim_text": "祥兴二年正月壬戌，张弘范兵至崖山；庚午，李恒兵亦来会。世杰以舟师碇海中，棋结巨舰千馀艘，中舻外舳，贯以大索，四周起楼棚如城堞，居昺其中。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "十六年正月壬戌，张弘范兵至崖山。庚午，李恒兵亦来会。世杰以舟师碇海中，棋结巨舰千馀艘，中舻外舳，贯以大索，四周起楼棚如城堞，居昺其中。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "十六年正月壬戌，张弘范兵至崖山。庚午，李恒兵亦来会。世杰以舟师碇海中，棋结巨舰千馀艘，中舻外舳，贯以大索，四周起楼棚如城堞，居昺其中。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·瀛国公本纪·二王附》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

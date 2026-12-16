@@ -1,0 +1,442 @@
+{
+  "id": "song-duzong",
+  "name": "宋度宗",
+  "name_en": "Emperor Duzong of Song",
+  "sort_name": "宋度宗",
+  "aliases": ["赵禥", "孟启", "赵孜"],
+  "names": {
+    "family": "赵",
+    "given": "禥",
+    "style": "长源"
+  },
+  "temple_name": "度宗",
+  "posthumous_name": {
+    "full": "端文明武景孝皇帝",
+    "short": "景孝"
+  },
+  "regnal_names": ["咸淳"],
+  "honorific": null,
+  "tomb_name": "永绍陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "southern-song",
+  "roles": [
+    {
+      "regime_id": "southern-song",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1264,
+      "end": 1274,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["xianchun"],
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "五年十月丁卯，理宗崩。受遗诏，太子即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1240,
+      "month": 4,
+      "day": 9,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": "jiaxi",
+      "era_year": 4,
+      "ganzhi": null,
+      "display": "嘉熙四年四月九日（公元 1240 年）",
+      "note": "本纪明书嘉熙四年四月九日生于绍兴府荣邸。"
+    },
+    "place_id": "shanyin-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷四十六·度宗本纪",
+        "quote": "嘉熙四年四月九日生于绍兴府荣邸",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1274,
+      "month": 7,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "xianchun",
+      "era_year": 10,
+      "ganzhi": "癸未",
+      "display": "咸淳十年七月癸未（公元 1274 年）",
+      "note": "本纪只书「癸未，帝崩于福宁殿」，不书寿数。"
+    },
+    "place_id": "linan-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷四十六·度宗本纪",
+        "quote": "癸未，帝崩于福宁殿，遗诏太子㬎即皇帝位。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yongshaoling-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷四十六·度宗本纪",
+        "quote": "德祐元年正月壬午，葬于永绍陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "太祖十一世孙，父嗣荣王与芮（理宗母弟）；嘉熙四年四月九日生于绍兴府荣邸。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "度宗端文明武景孝皇帝，讳禥，太祖十一世孙。父嗣荣王与芮，理宗母弟也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "嘉熙四年四月九日生于绍兴府荣邸",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "立储",
+      "value": "宝祐元年正月立为皇子，改赐名禥；景定元年六月立为皇太子，赐字长源。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "宝祐元年正月庚辰，诏立为皇子，改赐今名。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "景定元年六月壬寅，立为皇太子，赐字长源",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "景定五年十月丁卯理宗崩，受遗诏以太子即皇帝位；十二月辛丑，诏改明年为咸淳元年。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "五年十月丁卯，理宗崩。受遗诏，太子即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "十二月辛丑，诏改明年为咸淳元年",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "权臣",
+      "value": "咸淳三年二月乙丑，诏贾似道太师、平章军国重事，一月三赴经筵，三日一朝，治事都堂。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "乙丑，诏贾似道太师、平章军国重事，一月三赴经筵，三日一朝，治事都堂。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "襄樊",
+      "value": "咸淳四年九月癸未，大元兵筑白河城，始围襄、樊；五年三月阿术围樊城、城鹿门；六年十二月筑万山城；七年六月会兵围襄阳；九年正月樊城破，二月吕文焕以襄阳府归大元，诏称「襄阳六年之守，一旦而失」。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "九月癸未，太白昼见。大元兵筑白河城，始围襄、樊。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "三月丙午，北帅阿术自白河以兵围樊城。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "大元兵城鹿门。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "大元兵筑万山城。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "大元会兵围襄阳。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "九年春正月乙丑，樊城破，范天顺、牛富死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "庚戌，吕文焕以襄阳府归大元。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "壬辰，诏：“襄阳六年之守，一旦而失，军民离散，痛切朕心。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "陵墓",
+      "value": "咸淳十年七月癸未崩于福宁殿，遗诏太子㬎即位；八月己酉谥曰端文明武景孝皇帝，庙号度宗；德祐元年正月壬午葬于永绍陵。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "癸未，帝崩于福宁殿，遗诏太子㬎即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "八月己酉，上大行皇帝谥曰端文明武景孝皇帝，庙号度宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "德祐元年正月壬午，葬于永绍陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "duzong-jiwei",
+    "duzong-jiashidao",
+    "duzong-xiangyang-wei",
+    "duzong-chongjian",
+    "duzong-xiangyang-shi",
+    "duzong-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "赵与芮（嗣荣王）",
+      "note": "本纪称父嗣荣王与芮，理宗母弟。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "度宗端文明武景孝皇帝，讳禥，太祖十一世孙。父嗣荣王与芮，理宗母弟也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "黄氏（齐国夫人）",
+      "note": "本纪叙齐国夫人黄氏梦龙入怀，已而有娠。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "是夕，齐国夫人黄氏亦梦神人采衣拥一龙纳怀中，已而有娠。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "adopted",
+      "person_id": "song-lizong",
+      "person_name": "宋理宗",
+      "note": "理宗在位久无子，属意托神器；淳祐六年以皇侄授官赐名孟启；宝祐元年正月立为皇子，改赐名禥。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "及在位岁久，无子，乃属意托神器焉。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "淳祐六年十月己丑，赐名孟启，以皇侄授贵州刺史，入内小学。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "宝祐元年正月庚辰，诏立为皇子，改赐今名。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "song-gongdi",
+      "person_name": "宋恭帝",
+      "note": "瀛国公赵㬎为度宗子，母全皇后。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "瀛国公名㬎，度宗皇帝子也，母曰全皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "song-duanzong",
+      "person_name": "宋端宗",
+      "note": "端宗为度宗庶长子，母淑妃杨氏。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "二王者，度宗庶子也。长建国公昰，母淑妃杨氏；季永国公昺，母修容俞氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "song-dibing",
+      "person_name": "宋帝昺",
+      "note": "帝昺为度宗季子，母修容俞氏。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "二王者，度宗庶子也。长建国公昰，母淑妃杨氏；季永国公昺，母修容俞氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世宋度宗像为后世摹绘，本站主图位留空。",
+  "evaluations": [
+    {
+      "evaluator": "《宋史》赞",
+      "type": "later",
+      "quote": "赞曰：宋至理宗，疆宇日蹙，贾似道执国命。度宗继统，虽无大失德，而拱手权奸，衰敝寝甚。考其当时事势，非有雄才睿略之主，岂能振起其坠绪哉！历数有归，宋祚寻讫，亡国不于其身，幸矣。",
+      "source": {
+        "work": "宋史",
+        "chapter": "卷四十六·度宗本纪·赞",
+        "quote": "赞曰：宋至理宗，疆宇日蹙，贾似道执国命。度宗继统，虽无大失德，而拱手权奸，衰敝寝甚。考其当时事势，非有雄才睿略之主，岂能振起其坠绪哉！历数有归，宋祚寻讫，亡国不于其身，幸矣。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《宋史·度宗本纪》为直接记载；世系、生卒、即位、襄樊战事与陵墓俱有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "本纪叙生于绍兴府荣邸；初名孟启，改赐名孜，立皇子后改赐名禥，字邦寿，后赐字长源（本页 style 取终赐长源）。",
+    "度宗朝襄樊之围见咸淳四年至九年条，本页分「围襄阳」「襄阳失」两条。",
+    "本纪不书度宗寿数；《宋史》赞称「度宗继统，虽无大失德，而拱手权奸，衰敝寝甚」。"
+  ]
+}

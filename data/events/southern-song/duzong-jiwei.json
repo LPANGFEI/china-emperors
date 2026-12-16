@@ -1,0 +1,80 @@
+{
+  "id": "duzong-jiwei",
+  "regime_id": "southern-song",
+  "title": "理宗崩，度宗受遗诏即位",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1264,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jingding",
+    "era_year": 5,
+    "ganzhi": null,
+    "display": "景定五年十月（公元 1264 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song"],
+  "parties": {
+    "primary_party": "song-duzong",
+    "participants": []
+  },
+  "summary": "景定五年十月丁卯，理宗崩，度宗受遗诏，以皇太子即皇帝位；十二月辛丑，诏改明年为咸淳元年。",
+  "claims": [
+    {
+      "claim_text": "景定五年十月丁卯，理宗崩。受遗诏，太子即皇帝位。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "五年十月丁卯，理宗崩。受遗诏，太子即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "景定五年十二月辛丑，诏改明年为咸淳元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "十二月辛丑，诏改明年为咸淳元年",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "五年十月丁卯，理宗崩。受遗诏，太子即皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "十二月辛丑，诏改明年为咸淳元年",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·度宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《宋史·理宗本纪五》景定五年十月丁卯亦书「帝崩。遗诏皇太子禥即皇帝位」。"]
+}

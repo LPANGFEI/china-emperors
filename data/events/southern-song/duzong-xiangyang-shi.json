@@ -1,0 +1,112 @@
+{
+  "id": "duzong-xiangyang-shi",
+  "regime_id": "southern-song",
+  "title": "樊城破，吕文焕以襄阳府归大元",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1273,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xianchun",
+    "era_year": 9,
+    "ganzhi": null,
+    "display": "咸淳九年正月（公元 1273 年）"
+  },
+  "end_date": {
+    "year_ce": 1273,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xianchun",
+    "era_year": 9,
+    "ganzhi": null,
+    "display": "咸淳九年四月（公元 1273 年）"
+  },
+  "location_ids": ["xiangyang-song", "fancheng-song"],
+  "parties": {
+    "primary_party": "song-duzong",
+    "participants": []
+  },
+  "summary": "咸淳九年正月乙丑，樊城破，范天顺、牛富死之；二月庚戌，吕文焕以襄阳府归大元；四月壬辰，诏称「襄阳六年之守，一旦而失，军民离散，痛切朕心」。",
+  "claims": [
+    {
+      "claim_text": "咸淳九年正月乙丑，樊城破，范天顺、牛富死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "九年春正月乙丑，樊城破，范天顺、牛富死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "咸淳九年二月庚戌，吕文焕以襄阳府归大元。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "庚戌，吕文焕以襄阳府归大元。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "四月壬辰，诏称襄阳六年之守，一旦而失，军民离散，痛切朕心。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "壬辰，诏：“襄阳六年之守，一旦而失，军民离散，痛切朕心。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "九年春正月乙丑，樊城破，范天顺、牛富死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "庚戌，吕文焕以襄阳府归大元。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "壬辰，诏：“襄阳六年之守，一旦而失，军民离散，痛切朕心。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·度宗本纪》分月直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《宋史·卷四十六》又载四月诏褒襄城死节：范天顺赠静江军承宣使，牛富赠金州观察使。"]
+}

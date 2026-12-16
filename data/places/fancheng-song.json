@@ -1,0 +1,30 @@
+{
+  "id": "fancheng-song",
+  "name": "樊城",
+  "aliases": [],
+  "modern_name": "湖北省襄阳市樊城区",
+  "modern_coords": {
+    "lat": 32.04,
+    "lng": 112.14
+  },
+  "coords": {
+    "lat": 32.04,
+    "lng": 112.14
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "九年春正月乙丑，樊城破，范天顺、牛富死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "咸淳九年正月樊城破，范天顺、牛富死之。"
+}

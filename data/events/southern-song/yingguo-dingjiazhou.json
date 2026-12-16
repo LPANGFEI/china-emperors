@@ -1,0 +1,80 @@
+{
+  "id": "yingguo-dingjiazhou",
+  "regime_id": "southern-song",
+  "title": "丁家洲之败：贾似道师溃，奔扬州",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1275,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "deyou",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "德祐元年二月（公元 1275 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gongdi",
+    "participants": []
+  },
+  "summary": "德祐元年正月，贾似道出师；二月庚申，孙虎臣与大元兵战于丁家洲，败绩，奔鲁港，夏贵不战而去；似道、虎臣以单舸奔扬州，诸军尽溃。",
+  "claims": [
+    {
+      "claim_text": "德祐元年正月，似道出师。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "似道出师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "德祐元年二月庚申，虎臣与大元兵战于丁家洲，败绩，奔鲁港，夏贵不战而去；似道、虎臣以单舸奔扬州，诸军尽溃，翁应龙以都督府印奔临安。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "庚申，虎臣与大元兵战于丁家洲，败绩，奔鲁港，夏贵不战而去。似道、虎臣以单舸奔扬州，诸军尽溃，翁应龙以都督府印奔临安。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "似道出师。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "庚申，虎臣与大元兵战于丁家洲，败绩，奔鲁港，夏贵不战而去。似道、虎臣以单舸奔扬州，诸军尽溃，翁应龙以都督府印奔临安。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·瀛国公本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

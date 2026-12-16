@@ -1,0 +1,62 @@
+{
+  "id": "duanzong-beng",
+  "regime_id": "southern-song",
+  "title": "殂于碙洲，臣号端宗",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1278,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jingyan",
+    "era_year": 3,
+    "ganzhi": "戊辰",
+    "display": "景炎三年四月戊辰（公元 1278 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-duanzong",
+    "participants": []
+  },
+  "summary": "景炎三年四月戊辰，端宗殂于碙洲，其臣号之曰端宗。",
+  "claims": [
+    {
+      "claim_text": "景炎三年四月戊辰，昰殂于碙洲，其臣号之曰端宗。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "四月戊辰，昰殂于𥐻洲，其臣号之曰端宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "四月戊辰，昰殂于𥐻洲，其臣号之曰端宗。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·瀛国公本纪·二王附》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "《宋史》系此事于至元十五年（公元 1278 年）四月；时帝昺尚未改元祥兴，仍称景炎三年。",
+    "本纪底本作「𥐻洲」，通行作「碙洲」，引文照录。",
+    "宋史不载端宗寿数与葬地。"
+  ]
+}

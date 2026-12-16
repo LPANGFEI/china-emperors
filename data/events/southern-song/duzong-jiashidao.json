@@ -1,0 +1,58 @@
+{
+  "id": "duzong-jiashidao",
+  "regime_id": "southern-song",
+  "title": "诏贾似道太师、平章军国重事",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1267,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xianchun",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "咸淳三年二月（公元 1267 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song"],
+  "parties": {
+    "primary_party": "song-duzong",
+    "participants": []
+  },
+  "summary": "咸淳三年二月乙丑，诏贾似道太师、平章军国重事，一月三赴经筵，三日一朝，治事都堂。",
+  "claims": [
+    {
+      "claim_text": "咸淳三年二月乙丑，诏贾似道太师、平章军国重事，一月三赴经筵，三日一朝，治事都堂。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "乙丑，诏贾似道太师、平章军国重事，一月三赴经筵，三日一朝，治事都堂。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "乙丑，诏贾似道太师、平章军国重事，一月三赴经筵，三日一朝，治事都堂。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·度宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["咸淳元年又载「戊午，贾似道特授太师」。"]
+}

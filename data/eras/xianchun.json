@@ -1,0 +1,19 @@
+{
+  "id": "xianchun",
+  "name": "咸淳",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-duzong", "song-gongdi"],
+  "start": {
+    "year_ce": 1265,
+    "month": null,
+    "day": null,
+    "display": "咸淳元年（公元 1265 年）"
+  },
+  "end": {
+    "year_ce": 1274,
+    "month": 10,
+    "day": null,
+    "display": "咸淳末年（公元 1274 年）"
+  },
+  "note": "《宋史·卷四十六》：景定五年十二月辛丑，诏改明年为咸淳元年；咸淳十年七月度宗崩，恭帝沿用是年；卷四十七：十年十月甲子，诏以明年为德祐元年。"
+}

@@ -1,0 +1,102 @@
+{
+  "id": "duzong-beng",
+  "regime_id": "southern-song",
+  "title": "崩于福宁殿，遗诏太子㬎即位",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1274,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xianchun",
+    "era_year": 10,
+    "ganzhi": "癸未",
+    "display": "咸淳十年七月癸未（公元 1274 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song"],
+  "parties": {
+    "primary_party": "song-duzong",
+    "participants": []
+  },
+  "summary": "咸淳十年七月癸未，度宗崩于福宁殿，遗诏太子㬎即皇帝位；八月己酉，上谥曰端文明武景孝皇帝，庙号度宗；德祐元年正月壬午，葬于永绍陵。",
+  "claims": [
+    {
+      "claim_text": "咸淳十年七月癸未，帝崩于福宁殿，遗诏太子㬎即皇帝位。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "癸未，帝崩于福宁殿，遗诏太子㬎即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "八月己酉，上大行皇帝谥曰端文明武景孝皇帝，庙号度宗。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "八月己酉，上大行皇帝谥曰端文明武景孝皇帝，庙号度宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "德祐元年正月壬午，葬于永绍陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "德祐元年正月壬午，葬于永绍陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "癸未，帝崩于福宁殿，遗诏太子㬎即皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "八月己酉，上大行皇帝谥曰端文明武景孝皇帝，庙号度宗。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "德祐元年正月壬午，葬于永绍陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·度宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["本纪不书度宗寿数。", "葬、谥系于度宗崩后，德祐元年正月葬于永绍陵。"]
+}

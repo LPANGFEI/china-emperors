@@ -1,0 +1,58 @@
+{
+  "id": "duanzong-ruhai",
+  "regime_id": "southern-song",
+  "title": "入海，福安府降",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1276,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jingyan",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "景炎元年十一月（公元 1276 年）"
+  },
+  "end_date": null,
+  "location_ids": ["fuzhou-song"],
+  "parties": {
+    "primary_party": "song-duanzong",
+    "participants": []
+  },
+  "summary": "景炎元年十一月乙巳，昰入海；癸丑，大军至福安府，知府王刚中以城降。",
+  "claims": [
+    {
+      "claim_text": "景炎元年十一月乙巳，昰入海；癸丑，大军至福安府，知府王刚中以城降。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "乙巳，昰入海。癸丑，大军至福安府，知府王刚中以城降。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "乙巳，昰入海。癸丑，大军至福安府，知府王刚中以城降。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·瀛国公本纪·二王附》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

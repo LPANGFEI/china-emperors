@@ -1,0 +1,68 @@
+{
+  "id": "yingguo-beiqian",
+  "regime_id": "southern-song",
+  "title": "入朝上都，降封瀛国公",
+  "type": "exile",
+  "world_event": true,
+  "date": {
+    "year_ce": 1276,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "deyou",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "德祐二年三月（公元 1276 年）"
+  },
+  "end_date": {
+    "year_ce": 1276,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "deyou",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "德祐二年五月（公元 1276 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gongdi",
+    "participants": []
+  },
+  "summary": "德祐二年三月丁丑，瀛国公入朝；五月丙申，朝于上都，降封开府仪同三司、瀛国公。",
+  "claims": [
+    {
+      "claim_text": "德祐二年三月丁丑，入朝；五月丙申，朝于上都，降封开府仪同三司、瀛国公。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "三月丁丑，入朝。五月丙申，朝于上都。降封开府仪同三司、瀛国公。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "三月丁丑，入朝。五月丙申，朝于上都。降封开府仪同三司、瀛国公。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·瀛国公本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《宋史·瀛国公本纪》止于降封瀛国公，不载其后卒年与葬地。"]
+}

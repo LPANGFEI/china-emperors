@@ -18,9 +18,9 @@
   "location_ids": ["yashan-yuan"],
   "parties": {
     "primary_party": "yuan-shizu",
-    "participants": []
+    "participants": ["song-dibing"]
   },
-  "summary": "张弘范追宋二王至崖山，败张世杰，宋广王昺赴海死。",
+  "summary": "张弘范追宋二王至崖山，败张世杰，宋广王昺赴海死；《宋史》载崖山兵败，陆秀夫负昺投海，后宫诸臣多从死，宋遂亡。",
   "claims": [
     {
       "claim_text": "至元十六年，元军破崖山，宋广王赴海死。",
@@ -35,6 +35,20 @@
           "edition": "维基文库简体标点本"
         }
       ]
+    },
+    {
+      "claim_text": "祥兴二年二月崖山兵败，世杰抽精兵入中军，诸军溃；陆秀夫走卫王舟，负昺投海中，后宫及诸臣多从死者，七日浮尸出于海十馀万人；杨太后赴海死，世杰亦自溺死，宋遂亡。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "世杰知事去，乃抽精兵入中军。诸军溃，翟国秀及团练使刘俊等解甲降。大军至中军，会暮，且风雨，昏雾四塞，咫尺不相辨。世杰乃与苏刘义断维，以十馀舟夺港而去，陆秀夫走卫王舟，王舟大，且诸舟环结，度不得出走，乃负昺投海中，后宫及诸臣多从死者，七日，浮尸出于海十馀万人。杨太后闻昺死，抚膺大恸曰：“我忍死艰关至此者，正为赵氏一块肉尔，今无望矣！”遂赴海死，世杰葬之海滨，已而世杰亦自溺死。宋遂亡。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
     }
   ],
   "sources": [
@@ -45,13 +59,22 @@
       "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7010",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "世杰知事去，乃抽精兵入中军。诸军溃，翟国秀及团练使刘俊等解甲降。大军至中军，会暮，且风雨，昏雾四塞，咫尺不相辨。世杰乃与苏刘义断维，以十馀舟夺港而去，陆秀夫走卫王舟，王舟大，且诸舟环结，度不得出走，乃负昺投海中，后宫及诸臣多从死者，七日，浮尸出于海十馀万人。杨太后闻昺死，抚膺大恸曰：“我忍死艰关至此者，正为赵氏一块肉尔，今无望矣！”遂赴海死，世杰葬之海滨，已而世杰亦自溺死。宋遂亡。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "high",
-  "confidence_reason": "《元史·世祖纪》直接记载",
+  "confidence_reason": "《元史·世祖纪》与《宋史·瀛国公本纪·二王附》并载崖山之战",
   "review_status": "pending",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": ["批 15 并入《宋史·卷四十七》崖山条（原 dibing-yashan-battle）；宋史系祥兴二年二月，元史系至元十六年正月。"],
+  "world_event": true
 }

@@ -1,0 +1,178 @@
+{
+  "id": "duzong-xiangyang-wei",
+  "regime_id": "southern-song",
+  "title": "大元兵始围襄、樊：城鹿门，筑万山城，会兵围襄阳",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1268,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xianchun",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "咸淳四年九月（公元 1268 年）"
+  },
+  "end_date": {
+    "year_ce": 1271,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xianchun",
+    "era_year": 7,
+    "ganzhi": null,
+    "display": "咸淳七年六月（公元 1271 年）"
+  },
+  "location_ids": ["xiangyang-song", "fancheng-song"],
+  "parties": {
+    "primary_party": "song-duzong",
+    "participants": []
+  },
+  "summary": "咸淳四年正月，吕文德言吕文焕、唐永坚蜡书报北帅于白河口、万山、鹿门山兴筑城堡，檄知郢州翟贵、两淮都统张世杰申严备御；九月癸未，大元兵筑白河城，始围襄、樊；五年三月丙午，北帅阿术自白河以兵围樊城，大元兵城鹿门；六年十二月，大元兵筑万山城；七年六月，大元会兵围襄阳。",
+  "claims": [
+    {
+      "claim_text": "咸淳四年正月己丑，吕文德言知襄阳府吕文焕、荆鄂都统制唐永坚蜡书报白河口、万山、鹿门山北帅兴筑城堡，檄知郢州翟贵、两淮都统张世杰申严备御。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "己丑，吕文德言知襄阳府兼京西安抚副使吕文焕、荆鄂都统制唐永坚蜡书报白河口、万山、鹿门山北帅兴筑城堡，檄知郢州翟贵、两淮都统张世杰申严备御。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "咸淳四年九月癸未，大元兵筑白河城，始围襄、樊。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "九月癸未，太白昼见。大元兵筑白河城，始围襄、樊。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "咸淳五年三月丙午，北帅阿术自白河以兵围樊城。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "三月丙午，北帅阿术自白河以兵围樊城。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "大元兵城鹿门。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "大元兵城鹿门。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "咸淳六年十二月，大元兵筑万山城。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "大元兵筑万山城。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "咸淳七年六月，大元会兵围襄阳。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "大元会兵围襄阳。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "己丑，吕文德言知襄阳府兼京西安抚副使吕文焕、荆鄂都统制唐永坚蜡书报白河口、万山、鹿门山北帅兴筑城堡，檄知郢州翟贵、两淮都统张世杰申严备御。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "九月癸未，太白昼见。大元兵筑白河城，始围襄、樊。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "三月丙午，北帅阿术自白河以兵围樊城。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "大元兵城鹿门。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "大元兵筑万山城。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "大元会兵围襄阳。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·度宗本纪》分年直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

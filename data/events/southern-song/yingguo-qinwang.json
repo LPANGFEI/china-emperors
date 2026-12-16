@@ -1,0 +1,58 @@
+{
+  "id": "yingguo-qinwang",
+  "regime_id": "southern-song",
+  "title": "文天祥起兵勤王",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1275,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "deyou",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "德祐元年二月（公元 1275 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gongdi",
+    "participants": []
+  },
+  "summary": "德祐元年二月，江西提刑文天祥起兵勤王；丙寅，以天祥为江西安抚副使、知赣州，趣入卫。",
+  "claims": [
+    {
+      "claim_text": "德祐元年二月，江西提刑文天祥起兵勤王；丙寅，以天祥为江西安抚副使、知赣州，趣入卫。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "江西提刑文天祥起兵勤王。丙寅，以天祥为江西安抚副使、知赣州，趣入卫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "江西提刑文天祥起兵勤王。丙寅，以天祥为江西安抚副使、知赣州，趣入卫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·瀛国公本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《宋史·卷四十七》又载湖南提刑李芾亦以兵勤王。"]
+}

@@ -2,7 +2,7 @@
   "id": "southern-song",
   "regime_id": "southern-song",
   "title": "南宋",
-  "note": "南宋（高宗至理宗）；徽宗一行只作统绪追述，北宋诸帝见《北宋》图。孝宗为太祖七世孙，以高宗养子入继；理宗亦太祖后裔，宁宗崩后奉遗诏即位。",
+  "note": "南宋（高宗至帝昺）；徽宗一行只作统绪追述，北宋诸帝见《北宋》图。孝宗为太祖七世孙，以高宗养子入继；理宗亦太祖后裔，宁宗崩后奉遗诏即位；理宗立皇侄禥为皇子，度宗以后恭帝、端宗、帝昺皆度宗子。",
   "nodes": [
     {
       "id": "song-huizong",
@@ -66,6 +66,51 @@
       "reign_start": 1224,
       "reign_end": 1264,
       "note": "太祖十世孙，父希瓐；嘉定十七年宁宗崩，史弥远传遗诏立为帝。"
+    },
+    {
+      "id": "zhao-yurui",
+      "name": "赵与芮",
+      "title": "嗣荣王（福王）",
+      "person_id": null,
+      "reign_start": null,
+      "reign_end": null,
+      "note": "理宗母弟，度宗生父；封嗣荣王，后进封福王。"
+    },
+    {
+      "id": "song-duzong",
+      "name": "赵禥",
+      "title": "宋度宗",
+      "person_id": "song-duzong",
+      "reign_start": 1264,
+      "reign_end": 1274,
+      "note": "太祖十一世孙，嗣荣王与芮之子；理宗立为皇子，景定元年立为皇太子。"
+    },
+    {
+      "id": "song-gongdi",
+      "name": "赵㬎",
+      "title": "宋恭帝",
+      "person_id": "song-gongdi",
+      "reign_start": 1274,
+      "reign_end": 1276,
+      "note": "度宗子，母全皇后；咸淳十年即位，年四岁，德祐二年降元，降封瀛国公。"
+    },
+    {
+      "id": "song-duanzong",
+      "name": "赵昰",
+      "title": "宋端宗",
+      "person_id": "song-duanzong",
+      "reign_start": 1276,
+      "reign_end": 1278,
+      "note": "度宗庶长子，母淑妃杨氏；德祐二年五月立于福州，改元景炎。"
+    },
+    {
+      "id": "song-dibing",
+      "name": "赵昺",
+      "title": "宋帝昺",
+      "person_id": "song-dibing",
+      "reign_start": 1278,
+      "reign_end": 1279,
+      "note": "度宗季子，母修容俞氏；景炎三年四月立，五月改元祥兴，祥兴二年崖山败，投海，宋亡。"
     }
   ],
   "edges": [
@@ -216,6 +261,182 @@
           "chapter": "卷四十·宁宗本纪四",
           "quote": "史弥远传遗诏，立侄贵诚为皇子，更名昀，即皇帝位。",
           "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7040",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhao-yurui",
+      "to": "song-duzong",
+      "type": "father",
+      "note": "度宗为嗣荣王与芮之子，太祖十一世孙。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "父嗣荣王与芮，理宗母弟也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-lizong",
+      "to": "song-duzong",
+      "type": "adopted",
+      "note": "理宗在位久无子，属意托神器；淳祐六年以皇侄授官赐名孟启；宝祐元年正月立为皇子，改赐名禥。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "及在位岁久，无子，乃属意托神器焉。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "淳祐六年十月己丑，赐名孟启，以皇侄授贵州刺史，入内小学。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "宝祐元年正月庚辰，诏立为皇子，改赐今名。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-lizong",
+      "to": "song-duzong",
+      "type": "succeeded",
+      "note": "景定五年十月丁卯理宗崩，受遗诏太子即皇帝位。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十六·度宗本纪",
+          "quote": "五年十月丁卯，理宗崩。受遗诏，太子即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-duzong",
+      "to": "song-gongdi",
+      "type": "father",
+      "note": "瀛国公为度宗子，母全皇后。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "瀛国公名㬎，度宗皇帝子也，母曰全皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-duzong",
+      "to": "song-gongdi",
+      "type": "succeeded",
+      "note": "咸淳十年七月度宗崩，奉遗诏即皇帝位于柩前，年四岁。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "十年七月癸未，度宗崩，奉遗诏即皇帝位于柩前，年四岁，谢太后临朝称诏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-duzong",
+      "to": "song-duanzong",
+      "type": "father",
+      "note": "端宗为度宗庶长子，母淑妃杨氏。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "二王者，度宗庶子也。长建国公昰，母淑妃杨氏；季永国公昺，母修容俞氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-duzong",
+      "to": "song-dibing",
+      "type": "father",
+      "note": "帝昺为度宗季子，母修容俞氏。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "二王者，度宗庶子也。长建国公昰，母淑妃杨氏；季永国公昺，母修容俞氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-gongdi",
+      "to": "song-duanzong",
+      "type": "succeeded",
+      "note": "德祐二年五月，陈宜中等立益王昰于福州，以为宋主，改元景炎。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "五月乙未朔，宜中等乃立昰于福州，以为宋主，改元景炎",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-duanzong",
+      "to": "song-dibing",
+      "type": "sibling",
+      "note": "端宗、帝昺皆度宗庶子，异母兄弟。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "二王者，度宗庶子也。长建国公昰，母淑妃杨氏；季永国公昺，母修容俞氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-duanzong",
+      "to": "song-dibing",
+      "type": "succeeded",
+      "note": "景炎三年四月端宗崩，众立卫王昺为主。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "庚午，众又立卫王昺为主，以陆秀夫为左丞相。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }

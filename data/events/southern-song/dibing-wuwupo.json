@@ -1,0 +1,59 @@
+{
+  "id": "dibing-wuwupo",
+  "regime_id": "southern-song",
+  "title": "文天祥被执于五坡岭",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1279,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "xiangxing",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "祥兴元年十二月（公元 1279 年）",
+    "note": "祥兴元年农历十二月已入公元 1279 年，year_ce 依公元纪年取 1279，与「元年＋序数−1」相差一年（R4）。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-dibing",
+    "participants": []
+  },
+  "summary": "祥兴元年十二月，文天祥走海丰，壬寅，被执于五坡岭。",
+  "claims": [
+    {
+      "claim_text": "祥兴元年十二月，文天祥走海丰，壬寅，被执于五坡岭。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "文天祥走海丰，壬寅，被执于五坡岭。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "文天祥走海丰，壬寅，被执于五坡岭。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·瀛国公本纪·二王附》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

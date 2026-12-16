@@ -1,0 +1,19 @@
+{
+  "id": "jingyan",
+  "name": "景炎",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-duanzong", "song-dibing"],
+  "start": {
+    "year_ce": 1276,
+    "month": 5,
+    "day": null,
+    "display": "景炎元年（公元 1276 年）"
+  },
+  "end": {
+    "year_ce": 1278,
+    "month": 5,
+    "day": null,
+    "display": "景炎末年（公元 1278 年）"
+  },
+  "note": "《宋史·卷四十七·二王附》：德祐二年五月乙未朔，宜中等立昰于福州，改元景炎；景炎三年四月端宗崩，众立卫王昺为主，沿用是年，五月癸未朔改元祥兴。"
+}

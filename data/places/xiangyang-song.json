@@ -1,0 +1,38 @@
+{
+  "id": "xiangyang-song",
+  "name": "襄阳",
+  "aliases": ["襄阳府"],
+  "modern_name": "湖北省襄阳市",
+  "modern_coords": {
+    "lat": 32.02,
+    "lng": 112.14
+  },
+  "coords": {
+    "lat": 32.02,
+    "lng": 112.14
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "大元会兵围襄阳。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十六·度宗本纪",
+      "quote": "庚戌，吕文焕以襄阳府归大元。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "咸淳四年至九年宋元襄樊之战；咸淳九年二月吕文焕以城降。"
+}

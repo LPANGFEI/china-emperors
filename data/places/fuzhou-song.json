@@ -1,0 +1,30 @@
+{
+  "id": "fuzhou-song",
+  "name": "福州",
+  "aliases": ["福安府"],
+  "modern_name": "福建省福州市",
+  "modern_coords": {
+    "lat": 26.08,
+    "lng": 119.3
+  },
+  "coords": {
+    "lat": 26.08,
+    "lng": 119.3
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "五月乙未朔，宜中等乃立昰于福州，以为宋主，改元景炎",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "景炎元年五月端宗即位于福州，改福州为福安府。"
+}

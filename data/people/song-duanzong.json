@@ -1,0 +1,286 @@
+{
+  "id": "song-duanzong",
+  "name": "宋端宗",
+  "name_en": "Emperor Duanzong of Song",
+  "sort_name": "宋端宗",
+  "aliases": ["赵昰", "建国公", "吉王", "益王"],
+  "names": {
+    "family": "赵",
+    "given": "昰",
+    "style": null
+  },
+  "temple_name": "端宗",
+  "posthumous_name": null,
+  "regnal_names": ["景炎"],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "southern-song",
+  "roles": [
+    {
+      "regime_id": "southern-song",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1276,
+      "end": 1278,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["jingyan"],
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "五月乙未朔，宜中等乃立昰于福州，以为宋主，改元景炎，册杨淑妃为太后，同听政。封信王昺为卫王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1269,
+      "month": 6,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "xianchun",
+      "era_year": 5,
+      "ganzhi": null,
+      "display": "咸淳五年六月甲申（公元 1269 年）",
+      "note": "《宋史·度宗本纪》只书「甲申，皇子昰生」，不书地望；时度宗居临安大内，系于临安。"
+    },
+    "place_id": "linan-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷四十六·度宗本纪",
+        "quote": "甲申，皇子昰生。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7046",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1278,
+      "month": 4,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "jingyan",
+      "era_year": 3,
+      "ganzhi": "戊辰",
+      "display": "景炎三年四月戊辰（公元 1278 年）",
+      "note": "本纪书「四月戊辰，昰殂于碙洲」，不书寿数；碙洲今地诸说不一，未建点。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷四十七·瀛国公本纪",
+        "quote": "四月戊辰，昰殂于𥐻洲，其臣号之曰端宗。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷四十七·瀛国公本纪",
+        "quote": "四月戊辰，昰殂于𥐻洲，其臣号之曰端宗。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "度宗庶长子，母淑妃杨氏，封建国公。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "二王者，度宗庶子也。长建国公昰，母淑妃杨氏；季永国公昺，母修容俞氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "封信",
+      "value": "德祐二年正月，升封吉王昰为益王，判福州、福建安抚大使。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "癸未，升封吉王昰为益王，判福州、福建安抚大使；信王昺为广王，判泉州兼判南外宗正事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "景炎元年五月乙未朔，陈宜中等立昰于福州，以为宋主，改元景炎，册杨淑妃为太后同听政，封信王昺为卫王。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "五月乙未朔，宜中等乃立昰于福州，以为宋主，改元景炎，册杨淑妃为太后，同听政。封信王昺为卫王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "播迁",
+      "value": "景炎元年十一月乙巳入海，福安府降；二年十二月丙子至井澳，飓风坏舟，几溺死，遂成疾。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "乙巳，昰入海。癸丑，大军至福安府，知府王刚中以城降。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "十二月丙子，昰至井澳，飓风坏舟，几溺死，遂成疾。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩",
+      "value": "景炎三年四月戊辰，殂于碙洲，其臣号之曰端宗。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "四月戊辰，昰殂于𥐻洲，其臣号之曰端宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["duanzong-jiwei", "duanzong-ruhai", "duanzong-kongkeng", "duanzong-jingao", "duanzong-beng"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "song-duzong",
+      "person_name": "宋度宗",
+      "note": "端宗为度宗庶长子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "二王者，度宗庶子也。长建国公昰，母淑妃杨氏；季永国公昺，母修容俞氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "淑妃杨氏",
+      "note": "本纪称母淑妃杨氏；即位后册杨淑妃为太后。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "二王者，度宗庶子也。长建国公昰，母淑妃杨氏；季永国公昺，母修容俞氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "五月乙未朔，宜中等乃立昰于福州，以为宋主，改元景炎，册杨淑妃为太后，同听政。封信王昺为卫王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": "song-gongdi",
+      "person_name": "宋恭帝",
+      "note": "恭帝母全皇后，端宗母淑妃杨氏，同父异母兄弟。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "二王者，度宗庶子也。长建国公昰，母淑妃杨氏；季永国公昺，母修容俞氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "瀛国公名㬎，度宗皇帝子也，母曰全皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": "song-dibing",
+      "person_name": "宋帝昺",
+      "note": "端宗、帝昺皆度宗庶子，异母兄弟。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "二王者，度宗庶子也。长建国公昰，母淑妃杨氏；季永国公昺，母修容俞氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世宋端宗像为后世摹绘，本站主图位留空。",
+  "evaluations": [],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《宋史·瀛国公本纪·二王附》为直接记载；生年见《度宗本纪》，卒年、即位俱有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "《宋史》二王附：端宗为度宗庶长子，母淑妃杨氏；即位后册为太后。",
+    "《宋史》称「其臣号之曰端宗」，非本纪所书庙号；temple_name 取通行称「端宗」并此注明。",
+    "宋史不载端宗寿数与葬地，故不系年岁、不建陵点。",
+    "本纪底本作「𥐻洲」，通行作「碙洲」，本页 claims/summary 用通行字，引文照录。",
+    "端宗崩后，众立卫王昺为主，五月改元祥兴（见帝昺条）。"
+  ]
+}

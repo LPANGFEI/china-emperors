@@ -1,0 +1,61 @@
+{
+  "id": "duanzong-jiwei",
+  "regime_id": "southern-song",
+  "title": "立于福州，改元景炎",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1276,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jingyan",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "景炎元年五月（公元 1276 年）"
+  },
+  "end_date": null,
+  "location_ids": ["fuzhou-song"],
+  "parties": {
+    "primary_party": "song-duanzong",
+    "participants": ["song-dibing"]
+  },
+  "summary": "景炎元年五月乙未朔，陈宜中等立昰于福州，以为宋主，改元景炎，册杨淑妃为太后同听政，封信王昺为卫王。",
+  "claims": [
+    {
+      "claim_text": "景炎元年五月乙未朔，宜中等乃立昰于福州，以为宋主，改元景炎，册杨淑妃为太后，同听政。封信王昺为卫王。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "五月乙未朔，宜中等乃立昰于福州，以为宋主，改元景炎，册杨淑妃为太后，同听政。封信王昺为卫王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "五月乙未朔，宜中等乃立昰于福州，以为宋主，改元景炎，册杨淑妃为太后，同听政。封信王昺为卫王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·瀛国公本纪·二王附》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "《宋史·卷四十七》德祐二年正月载「升封吉王昰为益王，判福州、福建安抚大使；信王昺为广王，判泉州兼判南外宗正事」。",
+    "宜中即陈宜中，时为左丞相兼都督。"
+  ]
+}

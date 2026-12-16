@@ -18,9 +18,9 @@
   "location_ids": ["linan-yuan"],
   "parties": {
     "primary_party": "yuan-shizu",
-    "participants": []
+    "participants": ["song-gongdi"]
   },
-  "summary": "至元十三年正月，宋主称臣降表送至军前。",
+  "summary": "至元十三年正月，宋主称臣降表送至军前；《宋史》载大元兵至皋亭山，宋遣监察御史杨应奎上传国玺降，表称削去帝号，以见存州郡悉上圣朝。",
   "claims": [
     {
       "claim_text": "至元十三年正月，宋主称臣降表送至军前。",
@@ -35,6 +35,20 @@
           "edition": "维基文库简体标点本"
         }
       ]
+    },
+    {
+      "claim_text": "德祐二年正月甲申，大元兵至皋亭山，遣监察御史杨应奎上传国玺降，其表称：宋国主臣㬎谨百拜奉表，谨奉太皇太后命，削去帝号，以两浙、福建、江东西、湖南、二广、两淮、四川见存州郡，悉上圣朝，为宗社生灵祈哀请命。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "甲申，大元兵至皋亭山，遣监察御史杨应奎上传国玺降，其表曰：“宋国主臣㬎谨百拜奉表言，臣眇然幼冲，遭家多难，权奸似道背盟误国，至勤兴师问罪。臣非不能迁避，以求苟全，今天命有归，臣将焉往。谨奉太皇太后命，削去帝号，以两浙、福建、江东西、湖南、二广、两淮、四川见存州郡，悉上圣朝，为宗社生灵祈哀请命。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
     }
   ],
   "sources": [
@@ -45,13 +59,25 @@
       "link": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7009",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "甲申，大元兵至皋亭山，遣监察御史杨应奎上传国玺降，其表曰：“宋国主臣㬎谨百拜奉表言，臣眇然幼冲，遭家多难，权奸似道背盟误国，至勤兴师问罪。臣非不能迁避，以求苟全，今天命有归，臣将焉往。谨奉太皇太后命，削去帝号，以两浙、福建、江东西、湖南、二广、两淮、四川见存州郡，悉上圣朝，为宗社生灵祈哀请命。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "high",
-  "confidence_reason": "《元史·世祖纪》直接记载",
+  "confidence_reason": "《元史·世祖纪》与《宋史·瀛国公本纪》并载宋降事",
   "review_status": "pending",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,
-  "notes": []
+  "notes": [
+    "批 15 并入《宋史·卷四十七》降表条（原 yingguo-xiangbiao）；宋史系德祐二年正月，元史系至元十三年正月。",
+    "《宋史》德祐二年正月丁卯朔：「大元兵自元年十月围潭州，湖南安抚兼知州李芾拒守三月，大小战数十合，力尽将破，芾阖门死。」"
+  ],
+  "world_event": true
 }

@@ -13,8 +13,8 @@
   },
   "precision": "approx",
   "kind": "event",
-  "period": "北宋",
-  "regime_ids": ["northern-song"],
+  "period": "北宋—南宋",
+  "regime_ids": ["northern-song", "southern-song"],
   "sources": [
     {
       "work": "宋史",
@@ -23,8 +23,16 @@
       "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7001",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "戊申，京湖宣抚朱禩孙、湖北制置副使高达以江陵降，京湖北路相继皆下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "alternate_sites": [],
-  "note": "荆南高继冲纳土之地。"
+  "note": "荆南高继冲纳土之地；德祐元年四月京湖宣抚朱禩孙、湖北制置副使高达以江陵降元。"
 }

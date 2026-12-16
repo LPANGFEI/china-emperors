@@ -1,0 +1,19 @@
+{
+  "id": "xiangxing",
+  "name": "祥兴",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-dibing"],
+  "start": {
+    "year_ce": 1278,
+    "month": 5,
+    "day": null,
+    "display": "祥兴元年（公元 1278 年）"
+  },
+  "end": {
+    "year_ce": 1279,
+    "month": 2,
+    "day": null,
+    "display": "祥兴末年（公元 1279 年）"
+  },
+  "note": "景炎三年五月癸未朔，改元祥兴；祥兴二年二月崖山兵败，陆秀夫负帝昺投海，宋亡。"
+}

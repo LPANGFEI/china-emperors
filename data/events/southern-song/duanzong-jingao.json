@@ -1,0 +1,59 @@
+{
+  "id": "duanzong-jingao",
+  "regime_id": "southern-song",
+  "title": "至井澳，飓风坏舟成疾",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1278,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jingyan",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "景炎二年十二月（公元 1278 年）",
+    "note": "景炎二年农历十二月已入公元 1278 年，year_ce 依公元纪年取 1278，与「元年＋序数−1」相差一年（R4）。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-duanzong",
+    "participants": []
+  },
+  "summary": "景炎二年十二月丙子，昰至井澳，飓风坏舟，几溺死，遂成疾。",
+  "claims": [
+    {
+      "claim_text": "景炎二年十二月丙子，昰至井澳，飓风坏舟，几溺死，遂成疾。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十七·瀛国公本纪",
+          "quote": "十二月丙子，昰至井澳，飓风坏舟，几溺死，遂成疾。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十七·瀛国公本纪",
+      "quote": "十二月丙子，昰至井澳，飓风坏舟，几溺死，遂成疾。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7047",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·瀛国公本纪·二王附》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}
