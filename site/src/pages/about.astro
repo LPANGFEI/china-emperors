@@ -35,7 +35,7 @@ const noPortrait = db.people.filter((person) => !person.image);
     <p>
       当前收录的 {db.events.length} 条事件均附逐字引文，全部来自《史记》《汉书》《旧唐书》《宋史》《元史》《明史》《清史稿》等正史，底本为维基文库简体标点本。录入后已用脚本与线上文本逐字比对；<strong
         >这不等于人工复核</strong
-      >，因此当前条目的 <code>review_status</code> 除 7 条事件为 <code>disputed</code> 外，其余均为 <code>pending</code
+      >，因此当前条目的 <code>review_status</code> 除 6 条事件为 <code>disputed</code> 外，其余均为 <code>pending</code
       >。
     </p>
 
@@ -50,7 +50,7 @@ const noPortrait = db.people.filter((person) => !person.image);
         >
         <tr
           ><td><code>review_status: pending</code></td><td
-            >已录入，尚未人工回查。当前除 7 条事件标 <code>disputed</code> 外，其余均处此状态。</td
+            >已录入，尚未人工回查。当前除 6 条事件标 <code>disputed</code> 外，其余均处此状态。</td
           ></tr
         >
         <tr><td><code>review_status: disputed</code></td><td>存在未解决的争议，相关说法并列呈现。</td></tr>

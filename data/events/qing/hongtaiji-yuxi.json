@@ -30,6 +30,15 @@
         {
           "work": "清史稿",
           "chapter": "卷二·太宗本纪一",
+          "quote": "八月庚辰，贝勒多尔衮、岳讬、萨哈廉、豪格以获传国玉玺闻。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二·太宗本纪一",
           "quote": "九月癸丑，贝勒多尔衮等师还，献玉玺，告天受之。",
           "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
           "source_type": "official_history",
@@ -40,6 +49,15 @@
     }
   ],
   "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二·太宗本纪一",
+      "quote": "八月庚辰，贝勒多尔衮、岳讬、萨哈廉、豪格以获传国玉玺闻。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
     {
       "work": "清史稿",
       "chapter": "卷二·太宗本纪一",

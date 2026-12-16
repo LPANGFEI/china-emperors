@@ -14,7 +14,7 @@
   "precision": "approx",
   "kind": "capital",
   "period": "清",
-  "regime_ids": ["qing"],
+  "regime_ids": ["qing", "houjin"],
   "sources": [
     {
       "work": "清史稿",

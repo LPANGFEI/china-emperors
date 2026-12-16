@@ -39,6 +39,21 @@
       ]
     },
     {
+      "claim_text": "丁卯，大学士和珅有罪，及尚书福长安俱下狱鞫讯。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "丁卯，大学士和珅有罪，及尚书福长安俱下狱鞫讯。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
       "claim_text": "丁丑，和珅赐死于狱，福长安论斩。",
       "disputed": false,
       "sources": [
@@ -59,6 +74,15 @@
       "work": "清史稿",
       "chapter": "卷十六·仁宗本纪",
       "quote": "四年己未春正月壬戌，太上皇帝崩，上始亲政。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷十六·仁宗本纪",
+      "quote": "丁卯，大学士和珅有罪，及尚书福长安俱下狱鞫讯。",
       "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
       "source_type": "official_history",
       "note": "《清史稿》为未定稿。",

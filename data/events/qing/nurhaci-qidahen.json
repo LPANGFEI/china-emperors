@@ -13,7 +13,8 @@
     "ganzhi": null,
     "year_ce": 1618,
     "precision": "month",
-    "display": "天命三年四月（公元 1618 年）"
+    "display": "天命三年四月（公元 1618 年）",
+    "note": "《清史稿·太祖本纪》系「壬寅」于天命三年二月；干支壬寅是年兼有二月十三与四月十三两值，通行纪年取四月十三，此处从四月。"
   },
   "end_date": null,
   "location_ids": [],

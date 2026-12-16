@@ -35,6 +35,15 @@
           "source_type": "official_history",
           "note": "《清史稿》为未定稿。",
           "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "风旋定，贼兵大溃，追奔四十馀里，自成遁还燕京。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
         }
       ]
     }
@@ -44,6 +53,15 @@
       "work": "清史稿",
       "chapter": "卷四·世祖本纪一",
       "quote": "戊寅，李自成率众围山海关，我军逆击之，败贼将唐通于一片石。己卯，师至山海关，三桂开关出迎，大军入关。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷四·世祖本纪一",
+      "quote": "风旋定，贼兵大溃，追奔四十馀里，自成遁还燕京。",
       "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
       "source_type": "official_history",
       "note": "《清史稿》为未定稿。",

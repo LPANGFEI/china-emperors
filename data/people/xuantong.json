@@ -113,7 +113,7 @@
         {
           "work": "清史稿",
           "chapter": "卷二十五·宣统皇帝本纪",
-          "quote": "宣统皇帝名溥仪，宣宗之曾孙",
+          "quote": "宣统皇帝名溥仪，宣宗之曾孙，醇贤亲王奕𫍽之孙",
           "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
           "source_type": "official_history",
           "note": "《清史稿》为未定稿。",
@@ -295,6 +295,40 @@
           "work": "清史稿",
           "chapter": "卷二十五·宣统皇帝本纪",
           "quote": "监国摄政王载沣之子也，于德宗为本生弟子。母摄政王嫡福晋苏完瓜尔佳氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "adopted",
+      "person_id": "tongzhi",
+      "person_name": "同治帝",
+      "note": "入承大统，嗣穆宗。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "奉太皇太后懿旨，入承大统，为嗣皇帝，嗣穆宗，兼承大行皇帝之祧，时年三岁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "adopted",
+      "person_id": "guangxu",
+      "person_name": "光绪帝",
+      "note": "兼承大行皇帝（德宗）之祧。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "奉太皇太后懿旨，入承大统，为嗣皇帝，嗣穆宗，兼承大行皇帝之祧，时年三岁。",
           "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
           "source_type": "official_history",
           "note": "《清史稿》为未定稿。",

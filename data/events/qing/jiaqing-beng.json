@@ -39,9 +39,18 @@
       ]
     },
     {
-      "claim_text": "十月甲辰，上尊谥曰受天兴运敷化绥猷崇文经武孝恭勤俭端敏英哲睿皇帝，庙号仁宗。道光元年三月癸酉，葬昌陵。",
+      "claim_text": "十月甲辰，恭上尊谥曰受天兴运敷化绥猷崇文经武孝恭勤俭端敏英哲睿皇帝，庙号仁宗。道光元年三月癸酉，葬昌陵。",
       "disputed": false,
       "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "十月甲辰，恭上尊谥曰受天兴运敷化绥猷崇文经武孝恭勤俭端敏英哲睿皇帝，庙号仁宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
         {
           "work": "清史稿",
           "chapter": "卷十六·仁宗本纪",
@@ -59,6 +68,15 @@
       "work": "清史稿",
       "chapter": "卷十六·仁宗本纪",
       "quote": "戊寅，驻跸避暑山庄。己卯，上不豫，乡夕大渐。宣诏立皇次子智亲王为皇太子。日加戌，上崩于行宫，年六十有一。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷十六·仁宗本纪",
+      "quote": "十月甲辰，恭上尊谥曰受天兴运敷化绥猷崇文经武孝恭勤俭端敏英哲睿皇帝，庙号仁宗。",
       "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
       "source_type": "official_history",
       "note": "《清史稿》为未定稿。",
