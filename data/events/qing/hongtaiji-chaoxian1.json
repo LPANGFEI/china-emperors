@@ -1,0 +1,84 @@
+{
+  "id": "hongtaiji-chaoxian1",
+  "regime_id": "qing",
+  "title": "命阿敏等率兵征朝鲜，克义州，盟而罢兵",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tiancong",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1627,
+    "precision": "month",
+    "display": "天聪元年正月（公元 1627 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "hongtaiji",
+    "participants": []
+  },
+  "summary": "天聪元年正月丙子，命二贝勒阿敏等率兵征朝鲜；三月阿敏等克朝鲜义州，进至平壤，朝鲜国王李倧遣使议和，与朝鲜盟，定议罢兵。",
+  "claims": [
+    {
+      "claim_text": "天聪元年春正月丙子，命二贝勒阿敏，贝勒济尔哈朗、阿济格、杜度等率兵征朝鲜。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二·太宗本纪一",
+          "quote": "天聪元年春正月丙子，命二贝勒阿敏，贝勒济尔哈朗、阿济格、杜度、岳言乇、硕托率兵征朝鲜。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "三月壬申，阿敏等克朝鲜义州；庚子，与朝鲜盟，定议罢兵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二·太宗本纪一",
+          "quote": "三月壬申，阿敏等克朝鲜义州，别遣兵捣铁山，明守将毛文龙遁走。又克安州，进至平壤城，渡大同江。朝鲜国王李倧遣使迎师。阿敏等数其七罪，仍遣使趣和。倧惧，率妻子遁江华岛，其长子李𣳫遁全州。阿敏复遣副将刘兴祚入岛面谕倧。倧遣其族弟原昌君李觉献马百匹、虎豹皮百、锦苎各四百、布一万五千。庚子，与朝鲜盟，定议罢兵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二·太宗本纪一",
+      "quote": "天聪元年春正月丙子，命二贝勒阿敏，贝勒济尔哈朗、阿济格、杜度、岳言乇、硕托率兵征朝鲜。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷二·太宗本纪一",
+      "quote": "三月壬申，阿敏等克朝鲜义州，别遣兵捣铁山，明守将毛文龙遁走。又克安州，进至平壤城，渡大同江。朝鲜国王李倧遣使迎师。阿敏等数其七罪，仍遣使趣和。倧惧，率妻子遁江华岛，其长子李𣳫遁全州。阿敏复遣副将刘兴祚入岛面谕倧。倧遣其族弟原昌君李觉献马百匹、虎豹皮百、锦苎各四百、布一万五千。庚子，与朝鲜盟，定议罢兵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·太宗本纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

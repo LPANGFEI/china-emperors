@@ -1,0 +1,31 @@
+{
+  "id": "changling-qing",
+  "name": "昌陵",
+  "aliases": [],
+  "modern_name": "河北省保定市易县",
+  "modern_coords": {
+    "lat": 39.36,
+    "lng": 115.34
+  },
+  "coords": {
+    "lat": 39.36,
+    "lng": 115.34
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "清",
+  "regime_ids": ["qing"],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷十六·仁宗本纪",
+      "quote": "道光元年三月癸酉，葬昌陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "清仁宗昌陵。"
+}

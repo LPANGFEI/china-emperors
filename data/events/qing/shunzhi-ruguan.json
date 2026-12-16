@@ -1,0 +1,60 @@
+{
+  "id": "shunzhi-ruguan",
+  "regime_id": "qing",
+  "title": "睿亲王多尔衮率师入山海关，大败李自成军",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 4,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "shunzhi",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1644,
+    "precision": "month",
+    "display": "顺治元年四月（公元 1644 年）"
+  },
+  "end_date": null,
+  "location_ids": ["shanhaiguan-qing"],
+  "parties": {
+    "primary_party": "shunzhi",
+    "participants": []
+  },
+  "summary": "顺治元年四月，李自成率众围山海关；睿亲王多尔衮师至山海关，三桂开关出迎，大军入关，李自成遁还燕京。",
+  "claims": [
+    {
+      "claim_text": "顺治元年四月，李自成率众围山海关，我军逆击之，败贼将唐通于一片石；己卯，师至山海关，三桂开关出迎，大军入关，自成遁还燕京。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "戊寅，李自成率众围山海关，我军逆击之，败贼将唐通于一片石。己卯，师至山海关，三桂开关出迎，大军入关。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷四·世祖本纪一",
+      "quote": "戊寅，李自成率众围山海关，我军逆击之，败贼将唐通于一片石。己卯，师至山海关，三桂开关出迎，大军入关。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·世祖本纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["本纪此条系于摄政王多尔衮率师之下，入关之役由多尔衮主持。"]
+}

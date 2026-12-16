@@ -1,0 +1,31 @@
+{
+  "id": "tianjin-qing",
+  "name": "天津",
+  "aliases": [],
+  "modern_name": "天津市",
+  "modern_coords": {
+    "lat": 39.13,
+    "lng": 117.2
+  },
+  "coords": {
+    "lat": 39.13,
+    "lng": 117.2
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "清",
+  "regime_ids": ["qing"],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十·文宗本纪",
+      "quote": "辛丑，英人陷天津。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "咸丰十年英人陷天津。"
+}

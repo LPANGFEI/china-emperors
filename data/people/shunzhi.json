@@ -1,0 +1,343 @@
+{
+  "id": "shunzhi",
+  "name": "顺治帝",
+  "name_en": "Shunzhi Emperor",
+  "sort_name": "顺治",
+  "aliases": ["福临", "清世祖", "顺治皇帝"],
+  "names": {
+    "family": "爱新觉罗",
+    "given": "福临",
+    "style": null
+  },
+  "temple_name": "世祖",
+  "posthumous_name": {
+    "full": "体天隆运定统建极英睿钦文显武大德弘功至仁纯孝章皇帝",
+    "short": "孝章"
+  },
+  "regnal_names": ["顺治"],
+  "honorific": null,
+  "tomb_name": "孝陵",
+  "taboo": ["福临"],
+  "title_type": "emperor",
+  "regime_id": "qing",
+  "roles": [
+    {
+      "regime_id": "qing",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1643,
+      "end": 1661,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["shunzhi"],
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "丁亥，上即皇帝位于笃恭殿。诏以明年为顺治元年，肆赦常所不原者。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1638,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 1638 年（据崩时年二十四推算）",
+      "note": "本纪不载生年，据崩于顺治十八年、年二十四逆推。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷五·世祖本纪二",
+        "quote": "十八年春正月壬子，上不豫。丙辰，大渐。赦死罪以下。丁巳，崩于养心殿，年二十四。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B75",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1661,
+      "month": 1,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "shunzhi",
+      "era_year": 18,
+      "ganzhi": null,
+      "display": "顺治十八年正月（公元 1661 年）"
+    },
+    "place_id": "beijing-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷五·世祖本纪二",
+        "quote": "十八年春正月壬子，上不豫。丙辰，大渐。赦死罪以下。丁巳，崩于养心殿，年二十四。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B75",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "xiaoling-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷五·世祖本纪二",
+        "quote": "三月癸酉，上尊谥曰体天隆运英睿钦文大德弘功至仁纯孝章皇帝，庙号世祖，葬孝陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B75",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "清太宗第九子，母孝庄文皇后",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "世祖体天隆运定统建极英睿钦文显武大德弘功至仁纯孝章皇帝，讳福临，太宗第九子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "崇德八年八月即皇帝位于笃恭殿，诏以明年为顺治元年",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "丁亥，上即皇帝位于笃恭殿。诏以明年为顺治元年，肆赦常所不原者。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "入关",
+      "value": "顺治元年四月多尔衮率师入山海关，败李自成军",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "戊寅，李自成率众围山海关，我军逆击之，败贼将唐通于一片石。己卯，师至山海关，三桂开关出迎，大军入关。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "迁都",
+      "value": "顺治元年七月定议建都燕京，八月车驾发盛京，九月入宫",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "丁卯，睿亲王多尔衮及诸王、贝勒、贝子、大臣定议建都燕京，遣辅国公屯齐喀、和托、固山额真何洛会奉迎车驾。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "乙亥，车驾发盛京。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "甲辰，上自正阳门入宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "定鼎",
+      "value": "顺治元年十月即皇帝位于南郊，定鼎燕京，纪元顺治",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "冬十月乙卯朔，上亲诣南郊告祭天地，即皇帝位，遣官告祭太庙、社稷。初颁时宪历。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "乃以今年十月乙卯朔，祗告天地宗庙社稷，定鼎燕京，仍建有天下之号曰大清，纪元顺治。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "亲政",
+      "value": "顺治八年正月亲政，御殿受贺，大赦天下",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷五·世祖本纪二",
+          "quote": "庚申，上亲政，御殿受贺，大赦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B75",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "顺治十八年正月崩于养心殿，年二十四；庙号世祖，葬孝陵",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷五·世祖本纪二",
+          "quote": "十八年春正月壬子，上不豫。丙辰，大渐。赦死罪以下。丁巳，崩于养心殿，年二十四。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B75",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷五·世祖本纪二",
+          "quote": "三月癸酉，上尊谥曰体天隆运英睿钦文大德弘功至仁纯孝章皇帝，庙号世祖，葬孝陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B75",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "shunzhi-jiwei",
+    "shunzhi-ruguan",
+    "shunzhi-qianjing",
+    "shunzhi-dingding",
+    "shunzhi-duoergun",
+    "shunzhi-qinzheng",
+    "shunzhi-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "hongtaiji",
+      "person_name": "皇太极",
+      "note": "清太宗。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "世祖体天隆运定统建极英睿钦文显武大德弘功至仁纯孝章皇帝，讳福临，太宗第九子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "孝庄文皇后",
+      "note": "《清史稿》本纪称母孝庄文皇后。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "世祖体天隆运定统建极英睿钦文显武大德弘功至仁纯孝章皇帝，讳福临，太宗第九子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "kangxi",
+      "person_name": "玄烨",
+      "note": "第三子，即康熙帝。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷六·圣祖本纪一",
+          "quote": "圣祖合天弘运文武睿哲恭俭宽裕孝敬诚信功德大成仁皇帝，讳玄烨，世祖第三子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["shunzhi-portrait"],
+  "image_status": "available",
+  "image_note": "清人画福临朝服像轴，清宫绘画。",
+  "evaluations": [
+    {
+      "evaluator": "《清史稿》论曰",
+      "type": "contemporary",
+      "quote": "论曰：顺治之初，睿王摄政。入关定鼎，奄宅区夏。然兵事方殷，休养生息，未遑及之也。迨帝亲总万几，勤政爱民，孜孜求治。清赋役以革横征，定律令以涤冤滥。蠲租贷赋，史不绝书。践阼十有八年，登水火之民于衽席。虽景命不融，而丕基已巩。",
+      "source": {
+        "work": "清史稿",
+        "chapter": "卷五·世祖本纪二·论曰",
+        "quote": "论曰：顺治之初，睿王摄政。入关定鼎，奄宅区夏。然兵事方殷，休养生息，未遑及之也。迨帝亲总万几，勤政爱民，孜孜求治。清赋役以革横征，定律令以涤冤滥。蠲租贷赋，史不绝书。践阼十有八年，登水火之民于衽席。虽景命不融，而丕基已巩。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B75",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·世祖本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["本纪不载生年，birth 年据崩时年二十四逆推。", "《清史稿》为未定稿，细节需与《清实录》互证。"]
+}

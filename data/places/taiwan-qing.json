@@ -1,0 +1,31 @@
+{
+  "id": "taiwan-qing",
+  "name": "台湾",
+  "aliases": [],
+  "modern_name": "台湾省",
+  "modern_coords": {
+    "lat": 23.7,
+    "lng": 121
+  },
+  "coords": {
+    "lat": 23.7,
+    "lng": 121
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "清",
+  "regime_ids": ["qing"],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十二·穆宗本纪二",
+      "quote": "丙戌，日本兵船抵台湾登岸，与生番寻衅。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B722",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "同治十三年日本兵船抵台湾。"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "guangxu-maguan",
+  "regime_id": "qing",
+  "title": "李鸿章与日本马关会议，和约成",
+  "type": "treaty",
+  "world_event": true,
+  "date": {
+    "month": 3,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "guangxu",
+    "era_year": 21,
+    "ganzhi": null,
+    "year_ce": 1895,
+    "precision": "month",
+    "display": "光绪二十一年三月（公元 1895 年）"
+  },
+  "end_date": null,
+  "location_ids": ["maguan-qing"],
+  "parties": {
+    "primary_party": "guangxu",
+    "participants": []
+  },
+  "summary": "光绪二十一年三月己亥，李鸿章与日本全权伊藤博文、陆奥宗光会于马关，和约成：定朝鲜为独立自主国，割辽南地、台湾、澎湖各岛，偿军费二万万，增通商口岸，暂行驻兵威海。",
+  "claims": [
+    {
+      "claim_text": "光绪二十一年三月己亥，李鸿章与日本全权伊藤博文、陆奥宗光马关会议。和约成，定朝鲜为独立自主国，割辽南地、台湾、澎湖各岛，偿军费二万万，增通商口岸，任日本商民从事工艺制造，暂行驻兵威海。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "己亥，李鸿章与日本全权伊藤博文、陆奥宗光马关会议。和约成，定朝鲜为独立自主国，割辽南地、台湾、澎湖各岛，偿军费二万万，增通商口岸，任日本商民从事工艺制造，暂行驻兵威海。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十四·德宗本纪二",
+      "quote": "己亥，李鸿章与日本全权伊藤博文、陆奥宗光马关会议。和约成，定朝鲜为独立自主国，割辽南地、台湾、澎湖各岛，偿军费二万万，增通商口岸，任日本商民从事工艺制造，暂行驻兵威海。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·德宗本纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

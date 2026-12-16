@@ -1,0 +1,19 @@
+{
+  "id": "shunzhi",
+  "name": "顺治",
+  "regime_id": "qing",
+  "ruler_ids": ["shunzhi"],
+  "start": {
+    "year_ce": 1644,
+    "month": null,
+    "day": null,
+    "display": "顺治元年（公元 1644 年）"
+  },
+  "end": {
+    "year_ce": 1661,
+    "month": null,
+    "day": null,
+    "display": "顺治十八年（公元 1661 年）"
+  },
+  "note": "崇德八年八月世祖即位，诏以明年为顺治元年；顺治十八年正月世祖崩。"
+}

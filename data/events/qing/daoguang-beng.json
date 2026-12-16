@@ -1,0 +1,84 @@
+{
+  "id": "daoguang-beng",
+  "regime_id": "qing",
+  "title": "崩于圆明园慎德堂，庙号宣宗，葬慕陵",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "daoguang",
+    "era_year": 30,
+    "ganzhi": null,
+    "year_ce": 1850,
+    "precision": "month",
+    "display": "道光三十年正月丁未（公元 1850 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yuanmingyuan-qing"],
+  "parties": {
+    "primary_party": "daoguang",
+    "participants": []
+  },
+  "summary": "道光三十年正月，宣宗不豫，大渐；是日崩于圆明园慎德堂苫次，宣示御书「皇四子立为皇太子」。四月上尊谥，庙号宣宗；咸丰二年二月葬慕陵。",
+  "claims": [
+    {
+      "claim_text": "道光三十年正月，上不豫，疾大渐，宣示御书「皇四子立为皇太子」；是日，上崩于圆明园慎德堂苫次。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十九·宣宗本纪三",
+          "quote": "丙午，上不豫。丁未，上疾大渐。召宗人府宗令载铨，御前大臣载垣、端华、僧格林沁，军机大臣穆彰阿、赛尚阿、何汝霖、陈孚恩、季芝昌，总管内务府大臣文庆公启𫔎匣，宣示御书“皇四子立为皇太子”。是日，上崩于圆明园慎德堂苫次。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B719",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "四月甲戌，上尊谥曰效天符运立中体正至文圣武智勇仁慈俭勤孝敏成皇帝，庙号宣宗；咸丰二年二月壬子，葬慕陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十九·宣宗本纪三",
+          "quote": "四月甲戌，上尊谥曰效天符运立中体正至文圣武智勇仁慈俭勤孝敏成皇帝，庙号宣宗。咸丰二年二月壬子，葬慕陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B719",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷十九·宣宗本纪三",
+      "quote": "丙午，上不豫。丁未，上疾大渐。召宗人府宗令载铨，御前大臣载垣、端华、僧格林沁，军机大臣穆彰阿、赛尚阿、何汝霖、陈孚恩、季芝昌，总管内务府大臣文庆公启𫔎匣，宣示御书“皇四子立为皇太子”。是日，上崩于圆明园慎德堂苫次。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B719",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷十九·宣宗本纪三",
+      "quote": "四月甲戌，上尊谥曰效天符运立中体正至文圣武智勇仁慈俭勤孝敏成皇帝，庙号宣宗。咸丰二年二月壬子，葬慕陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B719",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·宣宗本纪三》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

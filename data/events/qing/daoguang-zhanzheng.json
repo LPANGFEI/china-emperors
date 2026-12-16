@@ -1,0 +1,84 @@
+{
+  "id": "daoguang-zhanzheng",
+  "regime_id": "qing",
+  "title": "英船入浙洋，陷定海；次年寇广东虎门",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 6,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "daoguang",
+    "era_year": 20,
+    "ganzhi": null,
+    "year_ce": 1840,
+    "precision": "month",
+    "display": "道光二十年六月（公元 1840 年）"
+  },
+  "end_date": null,
+  "location_ids": ["dinghai-qing", "humen-qing"],
+  "parties": {
+    "primary_party": "daoguang",
+    "participants": []
+  },
+  "summary": "道光二十年六月，英船入浙洋，围定海县城，旋陷定海，知县姚怀祥等死之；二十一年正月，英人寇广东虎门。",
+  "claims": [
+    {
+      "claim_text": "道光二十年六月庚辰，英船入浙洋，围定海县城；甲申，英人陷定海县，知县姚怀祥等死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十八·宣宗本纪二",
+          "quote": "庚辰，英船入浙洋，围定海县城。命余步云会乌尔恭额等援之。甲申，英人陷定海县，知县姚怀祥等死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B718",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "道光二十一年正月己丑，英人寇广东虎门，副将陈连陛及其子举鹏死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十九·宣宗本纪三",
+          "quote": "己丑，英人寇广东虎门，副将陈连陛及其子举鹏死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B719",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷十八·宣宗本纪二",
+      "quote": "庚辰，英船入浙洋，围定海县城。命余步云会乌尔恭额等援之。甲申，英人陷定海县，知县姚怀祥等死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B718",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷十九·宣宗本纪三",
+      "quote": "己丑，英人寇广东虎门，副将陈连陛及其子举鹏死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B719",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·宣宗本纪二、三》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

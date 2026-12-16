@@ -2,15 +2,28 @@
   "id": "qing",
   "name": "清",
   "full_name": "清朝",
-  "sort": 54,
+  "sort": 55,
   "start_year": 1636,
   "end_year": 1912,
   "status": "active",
   "render": true,
   "color": "#2f4f6f",
   "capital_ids": ["beijing-qing"],
-  "person_ids": ["kangxi", "qianlong"],
-  "description": "满洲建立的王朝，都北京；康熙、乾隆两朝为本站首批收录。",
+  "person_ids": [
+    "nurhaci",
+    "hongtaiji",
+    "shunzhi",
+    "kangxi",
+    "yongzheng",
+    "qianlong",
+    "jiaqing",
+    "daoguang",
+    "xianfeng",
+    "tongzhi",
+    "guangxu",
+    "xuantong"
+  ],
+  "description": "满洲建立的王朝，都北京；太祖至宣统十二帝已收录。",
   "sources": [
     {
       "work": "清史稿",
@@ -19,6 +32,15 @@
       "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
       "source_type": "official_history",
       "note": "《清史稿》为未定稿，纪年与史实需与《清实录》等互证。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷四·世祖本纪一",
+      "quote": "乃以今年十月乙卯朔，祗告天地宗庙社稷，定鼎燕京，仍建有天下之号曰大清，纪元顺治。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
       "edition": "维基文库简体标点本"
     }
   ],

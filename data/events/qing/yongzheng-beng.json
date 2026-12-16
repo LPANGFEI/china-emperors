@@ -1,0 +1,93 @@
+{
+  "id": "yongzheng-beng",
+  "regime_id": "qing",
+  "title": "崩，传位皇四子弘历，庙号世宗，葬泰陵",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "yongzheng",
+    "era_year": 13,
+    "ganzhi": null,
+    "year_ce": 1735,
+    "precision": "month",
+    "display": "雍正十三年八月己丑（公元 1735 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "yongzheng",
+    "participants": []
+  },
+  "summary": "雍正十三年八月，世宗不豫，大渐，宣旨传位皇四子宝亲王弘历；己丑崩，年五十八。庙号世宗，乾隆二年三月葬泰陵。",
+  "claims": [
+    {
+      "claim_text": "雍正十三年八月丁亥，上不豫；戊子，大渐，宣旨传位皇四子宝亲王弘历；己丑，上崩，年五十八。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷九·世宗本纪",
+          "quote": "丁亥，上不豫。戊子，上大渐，宣旨传位皇四子宝亲王弘历。己丑，上崩，年五十八。是岁十一月丁未，恭上尊谥曰敬天昌运建中表正文武英明宽仁信毅睿圣大孝至诚宪皇帝，庙号世宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "是岁十一月丁未上尊谥，庙号世宗；乾隆二年三月，葬泰陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷九·世宗本纪",
+          "quote": "丁亥，上不豫。戊子，上大渐，宣旨传位皇四子宝亲王弘历。己丑，上崩，年五十八。是岁十一月丁未，恭上尊谥曰敬天昌运建中表正文武英明宽仁信毅睿圣大孝至诚宪皇帝，庙号世宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷九·世宗本纪",
+          "quote": "乾隆二年三月，葬泰陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷九·世宗本纪",
+      "quote": "丁亥，上不豫。戊子，上大渐，宣旨传位皇四子宝亲王弘历。己丑，上崩，年五十八。是岁十一月丁未，恭上尊谥曰敬天昌运建中表正文武英明宽仁信毅睿圣大孝至诚宪皇帝，庙号世宗。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷九·世宗本纪",
+      "quote": "乾隆二年三月，葬泰陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·世宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["崩地本纪未明书。"]
+}

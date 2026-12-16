@@ -1,0 +1,84 @@
+{
+  "id": "guangxu-beng",
+  "regime_id": "qing",
+  "title": "崩于瀛台涵元殿，庙号德宗，葬崇陵",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 10,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "guangxu",
+    "era_year": 34,
+    "ganzhi": null,
+    "year_ce": 1908,
+    "precision": "month",
+    "display": "光绪三十四年十月癸酉（公元 1908 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yingtai-qing"],
+  "parties": {
+    "primary_party": "guangxu",
+    "participants": []
+  },
+  "summary": "光绪三十四年十月壬申，上疾甚，懿旨命醇亲王载沣之子溥仪在宫中教养，载沣监国为摄政王；癸酉，上疾大渐，崩于瀛台涵元殿，年三十八。宣统元年正月上尊谥，庙号德宗，葬崇陵。",
+  "claims": [
+    {
+      "claim_text": "光绪三十四年十月壬申，上疾甚。癸酉，上疾大渐，崩于瀛台涵元殿，年三十有八。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "壬申，上疾甚。懿旨，醇亲王载沣之子溥仪在宫中教养，覆命载沣监国为摄政王。癸酉，上疾大渐，崩于瀛台涵元殿，年三十有八。遗诏摄政王载沣子溥仪入承大统，为嗣皇帝。皇太后懿旨，命嗣皇帝承继穆宗为嗣，兼承大行皇帝之祧。宣统元年正月己酉，上尊谥曰同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝，庙号德宗，葬崇陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "宣统元年正月己酉，上尊谥曰同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝，庙号德宗，葬崇陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "宣统元年正月己酉，上尊谥曰同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝，庙号德宗，葬崇陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十四·德宗本纪二",
+      "quote": "壬申，上疾甚。懿旨，醇亲王载沣之子溥仪在宫中教养，覆命载沣监国为摄政王。癸酉，上疾大渐，崩于瀛台涵元殿，年三十有八。遗诏摄政王载沣子溥仪入承大统，为嗣皇帝。皇太后懿旨，命嗣皇帝承继穆宗为嗣，兼承大行皇帝之祧。宣统元年正月己酉，上尊谥曰同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝，庙号德宗，葬崇陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷二十四·德宗本纪二",
+      "quote": "宣统元年正月己酉，上尊谥曰同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝，庙号德宗，葬崇陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·德宗本纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

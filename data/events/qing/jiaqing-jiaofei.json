@@ -1,0 +1,60 @@
+{
+  "id": "jiaqing-jiaofei",
+  "regime_id": "qing",
+  "title": "湖北枝江、宜都教匪起",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jiaqing",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1796,
+    "precision": "month",
+    "display": "嘉庆元年正月（公元 1796 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "jiaqing",
+    "participants": []
+  },
+  "summary": "嘉庆元年正月，湖北枝江、宜都教匪起。",
+  "claims": [
+    {
+      "claim_text": "嘉庆元年正月，湖北枝江、宜都教匪起。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "湖北枝江、宜都教匪起。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷十六·仁宗本纪",
+      "quote": "湖北枝江、宜都教匪起。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·仁宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

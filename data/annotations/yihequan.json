@@ -1,0 +1,28 @@
+{
+  "id": "yihequan",
+  "term": "义和拳",
+  "aliases": ["义和拳会"],
+  "category": "term",
+  "gloss": "清末山东一带民间拳会。光绪二十六年正月起山东，号「义和拳会」，假仇教为名，劫杀相寻，蔓延滋害；四月，义和拳入京师。",
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十四·德宗本纪二",
+      "quote": "是月，拳匪起山东，号“义和拳会”，假仇教为名，劫杀相寻，蔓延滋害。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷二十四·德宗本纪二",
+      "quote": "庚寅，义和拳入京师，诏步军统领等会议防禁以闻。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}

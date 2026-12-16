@@ -5,7 +5,7 @@
   "ruler_ids": ["tang-taizong"],
   "start": {
     "year_ce": 627,
-    "month": null,
+    "month": 1,
     "day": null,
     "display": "贞观元年（公元 627 年）"
   },
@@ -15,5 +15,5 @@
     "day": null,
     "display": "贞观末年（公元 649 年）"
   },
-  "note": "年号起讫按通行纪年；具体改元月日待补。"
+  "note": "贞观元年春正月乙酉，改元；二十三年五月己巳，太宗崩于含风殿，年五十二。"
 }

@@ -1,0 +1,60 @@
+{
+  "id": "xianfeng-fuju",
+  "regime_id": "qing",
+  "title": "抚局成，恭亲王奏请宣示中外如约遵行",
+  "type": "treaty",
+  "world_event": true,
+  "date": {
+    "month": 9,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "xianfeng",
+    "era_year": 10,
+    "ganzhi": null,
+    "year_ce": 1860,
+    "precision": "month",
+    "display": "咸丰十年九月（公元 1860 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "xianfeng",
+    "participants": []
+  },
+  "summary": "咸丰十年九月乙巳，抚局成，恭亲王奕䜣奏请宣示中外，如约遵行。",
+  "claims": [
+    {
+      "claim_text": "咸丰十年九月乙巳，抚局成。恭亲王奕䜣奏请宣示中外，如约遵行。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "乙巳，抚局成。恭亲王奕䜣奏请宣示中外，如约遵行。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十·文宗本纪",
+      "quote": "乙巳，抚局成。恭亲王奕䜣奏请宣示中外，如约遵行。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·文宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

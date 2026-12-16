@@ -176,7 +176,7 @@
   "relations": [
     {
       "type": "father",
-      "person_id": null,
+      "person_id": "yongzheng",
       "person_name": "雍正帝",
       "note": "《清史稿》称高宗为世宗第四子。",
       "sources": [
@@ -193,7 +193,7 @@
     },
     {
       "type": "child",
-      "person_id": null,
+      "person_id": "jiaqing",
       "person_name": "嘉庆帝",
       "note": "嘉庆元年正月戊申朔举行授受大典，立皇太子为皇帝，尊为太上皇帝。",
       "sources": [

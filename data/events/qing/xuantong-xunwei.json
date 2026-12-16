@@ -1,0 +1,157 @@
+{
+  "id": "xuantong-xunwei",
+  "regime_id": "qing",
+  "title": "袁世凯与南方议定优待条件，清帝逊位",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "month": 12,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "xuantong",
+    "era_year": 3,
+    "ganzhi": null,
+    "year_ce": 1911,
+    "precision": "month",
+    "display": "宣统三年十二月戊午（公元 1911 年）",
+    "note": "宣统三年十二月戊午跨公历 1912 年 2 月，依 R4 month 记 12；year_ce 仍从年号换算记 1911。"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "xuantong",
+    "participants": []
+  },
+  "summary": "宣统三年十二月戊午，袁世凯奏与南方代表伍廷芳议，赞成共和，并进皇室优待条件等十九条；皇太后命袁世凯以全权立临时共和政府。诏称率皇帝将统治权公诸全国，定为立宪共和国体；皇帝但卸政权，不废尊号。遂逊位。",
+  "claims": [
+    {
+      "claim_text": "宣统三年十二月己酉，皇太后懿旨，授袁世凯全权，与民军商酌条件奏闻。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "己酉，皇太后懿旨，授袁世凯全权，与民军商酌条件奏闻。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "戊午，袁世凯奏与南方代表伍廷芳议，赞成共和，并进皇室优待条件八，皇族待遇条件四，满、蒙、回、藏待遇条件七，凡十九条。皇太后命袁世凯以全权立临时共和政府，与民军商统一办法。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "戊午，袁世凯奏与南方代表伍廷芳议，赞成共和，并进皇室优待条件八，皇族待遇条件四，满、蒙、回、藏待遇条件七，凡十九条。皇太后命袁世凯以全权立临时共和政府，与民军商统一办法。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "诏曰：「是用外观大势，内审舆情，特率皇帝将统治权公诸全国，定为立宪共和国体。」",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "是用外观大势，内审舆情，特率皇帝将统治权公诸全国，定为立宪共和国体。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "诏曰：「皇帝但卸政权，不废尊号。」",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "皇帝但卸政权，不废尊号。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "遂逊位。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "遂逊位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十五·宣统皇帝本纪",
+      "quote": "己酉，皇太后懿旨，授袁世凯全权，与民军商酌条件奏闻。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷二十五·宣统皇帝本纪",
+      "quote": "戊午，袁世凯奏与南方代表伍廷芳议，赞成共和，并进皇室优待条件八，皇族待遇条件四，满、蒙、回、藏待遇条件七，凡十九条。皇太后命袁世凯以全权立临时共和政府，与民军商统一办法。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷二十五·宣统皇帝本纪",
+      "quote": "是用外观大势，内审舆情，特率皇帝将统治权公诸全国，定为立宪共和国体。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷二十五·宣统皇帝本纪",
+      "quote": "皇帝但卸政权，不废尊号。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷二十五·宣统皇帝本纪",
+      "quote": "遂逊位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·宣统皇帝本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["宣统三年十二月戊午跨公历 1912 年 2 月，依 R4 说明；year_ce 记 1911。"]
+}

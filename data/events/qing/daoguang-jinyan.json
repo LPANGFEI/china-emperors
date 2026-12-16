@@ -1,0 +1,60 @@
+{
+  "id": "daoguang-jinyan",
+  "regime_id": "qing",
+  "title": "命林则徐为钦差大臣，查办广东海口事件",
+  "type": "reform",
+  "world_event": false,
+  "date": {
+    "month": 11,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "daoguang",
+    "era_year": 18,
+    "ganzhi": null,
+    "year_ce": 1838,
+    "precision": "month",
+    "display": "道光十八年十一月（公元 1838 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "daoguang",
+    "participants": []
+  },
+  "summary": "道光十八年十一月癸丑，命林则徐为钦差大臣，查办广东海口事件，节制该省水师。",
+  "claims": [
+    {
+      "claim_text": "道光十八年十一月癸丑，命林则徐为钦差大臣，查办广东海口事件，节制该省水师。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十八·宣宗本纪二",
+          "quote": "癸丑，命林则徐为钦差大臣，查办广东海口事件，节制该省水师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B718",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷十八·宣宗本纪二",
+      "quote": "癸丑，命林则徐为钦差大臣，查办广东海口事件，节制该省水师。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B718",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·宣宗本纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

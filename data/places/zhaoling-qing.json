@@ -1,0 +1,31 @@
+{
+  "id": "zhaoling-qing",
+  "name": "昭陵",
+  "aliases": [],
+  "modern_name": "辽宁省沈阳市",
+  "modern_coords": {
+    "lat": 41.85,
+    "lng": 123.43
+  },
+  "coords": {
+    "lat": 41.85,
+    "lng": 123.43
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "清",
+  "regime_ids": ["qing", "houjin"],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷三·太宗本纪二",
+      "quote": "九月壬子，葬昭陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "清太宗昭陵（沈阳北陵）。"
+}

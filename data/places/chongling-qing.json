@@ -1,0 +1,31 @@
+{
+  "id": "chongling-qing",
+  "name": "崇陵",
+  "aliases": [],
+  "modern_name": "河北省保定市易县",
+  "modern_coords": {
+    "lat": 39.36,
+    "lng": 115.34
+  },
+  "coords": {
+    "lat": 39.36,
+    "lng": 115.34
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "清",
+  "regime_ids": ["qing"],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十四·德宗本纪二",
+      "quote": "宣统元年正月己酉，上尊谥曰同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝，庙号德宗，葬崇陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "清德宗崇陵。"
+}

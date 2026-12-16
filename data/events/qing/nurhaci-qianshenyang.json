@@ -1,0 +1,60 @@
+{
+  "id": "nurhaci-qianshenyang",
+  "regime_id": "qing",
+  "title": "迁都沈阳，是曰盛京",
+  "type": "reform",
+  "world_event": true,
+  "date": {
+    "month": 3,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianming",
+    "era_year": 10,
+    "ganzhi": null,
+    "year_ce": 1625,
+    "precision": "month",
+    "display": "天命十年三月（公元 1625 年）"
+  },
+  "end_date": null,
+  "location_ids": ["shengjing-qing"],
+  "parties": {
+    "primary_party": "nurhaci",
+    "participants": []
+  },
+  "summary": "天命十年三月庚午，太祖迁都沈阳，凡五迁乃定都焉，是曰盛京。",
+  "claims": [
+    {
+      "claim_text": "天命十年三月庚午，迁都沈阳，凡五迁乃定都焉，是曰盛京。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "三月庚午，迁都沈阳，凡五迁乃定都焉，是曰盛京。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷一·太祖本纪",
+      "quote": "三月庚午，迁都沈阳，凡五迁乃定都焉，是曰盛京。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·太祖本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,19 @@
+{
+  "id": "jiaqing",
+  "name": "嘉庆",
+  "regime_id": "qing",
+  "ruler_ids": ["jiaqing"],
+  "start": {
+    "year_ce": 1796,
+    "month": null,
+    "day": null,
+    "display": "嘉庆元年（公元 1796 年）"
+  },
+  "end": {
+    "year_ce": 1820,
+    "month": null,
+    "day": null,
+    "display": "嘉庆二十五年（公元 1820 年）"
+  },
+  "note": "嘉庆元年正月举行内禅，高宗授玺，仁宗即位；二十五年七月仁宗崩于行宫。"
+}

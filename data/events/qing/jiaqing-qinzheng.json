@@ -1,0 +1,84 @@
+{
+  "id": "jiaqing-qinzheng",
+  "regime_id": "qing",
+  "title": "太上皇帝崩，上始亲政；和珅下狱赐死",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jiaqing",
+    "era_year": 4,
+    "ganzhi": null,
+    "year_ce": 1799,
+    "precision": "month",
+    "display": "嘉庆四年正月（公元 1799 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "jiaqing",
+    "participants": []
+  },
+  "summary": "嘉庆四年正月壬戌，太上皇帝崩，上始亲政；丁卯，大学士和珅有罪下狱；丁丑，和珅赐死于狱，福长安论斩。",
+  "claims": [
+    {
+      "claim_text": "嘉庆四年正月壬戌，太上皇帝崩，上始亲政。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "四年己未春正月壬戌，太上皇帝崩，上始亲政。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "丁丑，和珅赐死于狱，福长安论斩。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "丁丑，和珅赐死于狱，福长安论斩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷十六·仁宗本纪",
+      "quote": "四年己未春正月壬戌，太上皇帝崩，上始亲政。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷十六·仁宗本纪",
+      "quote": "丁丑，和珅赐死于狱，福长安论斩。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·仁宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

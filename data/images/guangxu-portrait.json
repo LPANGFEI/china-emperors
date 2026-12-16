@@ -1,0 +1,22 @@
+{
+  "id": "guangxu-portrait",
+  "person_id": "guangxu",
+  "title": "光绪帝朝服像",
+  "kind": "portrait",
+  "reliability": "near_contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E5%85%89%E7%BB%AA%E5%B8%9D.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "清宫佚名摄/绘，故宫博物院藏（Wikimedia Commons 影印）",
+  "date": "清（19 世纪末）",
+  "collection": "故宫博物院",
+  "note": "光绪帝像，清宫旧藏，约摄于 1900 年前。",
+  "file": {
+    "path": "/images/guangxu.webp",
+    "width": 1145,
+    "height": 1600,
+    "bytes": 386758,
+    "sha256": "4bb82f8dca433d3318aa1405b5d1c91753e749c740f6b9665baeac7a48b05f6f",
+    "format": "webp"
+  }
+}

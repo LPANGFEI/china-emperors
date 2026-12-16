@@ -1,0 +1,60 @@
+{
+  "id": "tongzhi-xinyou",
+  "regime_id": "qing",
+  "title": "诏赐载垣、端华自尽，肃顺处斩（辛酉政变）",
+  "type": "coup",
+  "world_event": true,
+  "date": {
+    "month": 10,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "xianfeng",
+    "era_year": 11,
+    "ganzhi": null,
+    "year_ce": 1861,
+    "precision": "month",
+    "display": "咸丰十一年十月辛酉（公元 1861 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "tongzhi",
+    "participants": []
+  },
+  "summary": "咸丰十一年十月辛酉，恭亲王等拟请载垣、端华、肃顺照大逆律凌迟；诏赐载垣、端华自尽，肃顺处斩，褫景寿、穆荫、匡源、杜翰、焦佑瀛职。",
+  "claims": [
+    {
+      "claim_text": "咸丰十一年十月辛酉，恭亲王等拟请载垣、端华、肃顺照大逆律凌迟。诏赐载垣、端华自尽，肃顺处斩，褫景寿、穆荫、匡源、杜翰、焦佑瀛职，穆荫遣戍军台。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十一·穆宗本纪一",
+          "quote": "辛酉，恭亲王等拟请载垣、端华、肃顺照大逆律凌迟。诏赐载垣、端华自尽，肃顺处斩，褫景寿、穆荫、匡源、杜翰、焦佑瀛职，穆荫遣戍军台。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B721",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十一·穆宗本纪一",
+      "quote": "辛酉，恭亲王等拟请载垣、端华、肃顺照大逆律凌迟。诏赐载垣、端华自尽，肃顺处斩，褫景寿、穆荫、匡源、杜翰、焦佑瀛职，穆荫遣戍军台。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B721",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·穆宗本纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

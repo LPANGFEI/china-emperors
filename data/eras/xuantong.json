@@ -1,0 +1,19 @@
+{
+  "id": "xuantong",
+  "name": "宣统",
+  "regime_id": "qing",
+  "ruler_ids": ["xuantong"],
+  "start": {
+    "year_ce": 1909,
+    "month": null,
+    "day": null,
+    "display": "宣统元年（公元 1909 年）"
+  },
+  "end": {
+    "year_ce": 1911,
+    "month": null,
+    "day": null,
+    "display": "宣统三年（公元 1911 年）"
+  },
+  "note": "光绪三十四年十一月宣统帝即位，以明年为宣统元年；宣统三年十二月逊位，跨公历 1912 年 2 月。"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "tongzhi-portrait",
+  "person_id": "tongzhi",
+  "title": "清穆宗同治皇帝朝服像",
+  "kind": "portrait",
+  "reliability": "near_contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E4%BD%9A%E5%90%8D_%E3%80%8A%E6%B8%85%E7%A9%86%E5%AE%97%E5%90%8C%E6%B2%BB%E7%9A%87%E5%B8%9D%E6%9C%9D%E6%9C%8D%E5%83%8F%E3%80%8B.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "清宫佚名绘，故宫博物院藏（Wikimedia Commons 影印）",
+  "date": "清（19 世纪中叶）",
+  "collection": "故宫博物院",
+  "note": "清穆宗同治皇帝朝服像，清宫绘画。",
+  "file": {
+    "path": "/images/tongzhi.webp",
+    "width": 950,
+    "height": 1600,
+    "bytes": 378056,
+    "sha256": "ea968268fe44e76f08e8b85bad3b81891f7ef0a50bbe8464b7b5fedbcde0f20a",
+    "format": "webp"
+  }
+}

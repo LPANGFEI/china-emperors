@@ -1,0 +1,19 @@
+{
+  "id": "tiancong",
+  "name": "天聪",
+  "regime_id": "houjin",
+  "ruler_ids": ["hongtaiji"],
+  "start": {
+    "year_ce": 1627,
+    "month": null,
+    "day": null,
+    "display": "天聪元年（公元 1627 年）"
+  },
+  "end": {
+    "year_ce": 1636,
+    "month": null,
+    "day": null,
+    "display": "天聪十年（公元 1636 年）"
+  },
+  "note": "天命十一年九月太宗即位，诏以明年为天聪元年；天聪十年四月改元崇德。"
+}

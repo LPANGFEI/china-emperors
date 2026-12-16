@@ -1,0 +1,22 @@
+{
+  "id": "xianfeng-portrait",
+  "person_id": "xianfeng",
+  "title": "咸丰皇帝朝服像",
+  "kind": "portrait",
+  "reliability": "near_contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E3%80%8A%E5%92%B8%E4%B8%B0%E7%9A%87%E5%B8%9D%E6%9C%9D%E6%9C%8D%E5%83%8F%E3%80%8B.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "清宫佚名绘，故宫博物院藏（Wikimedia Commons 影印）",
+  "date": "清",
+  "collection": "故宫博物院",
+  "note": "咸丰皇帝朝服像，清宫绘画。",
+  "file": {
+    "path": "/images/xianfeng.webp",
+    "width": 976,
+    "height": 1600,
+    "bytes": 410764,
+    "sha256": "e2080eba81b64b9d24f36c9e8be3f3488523a04747407929d67e46d614cf4f07",
+    "format": "webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "guangxu",
+  "name": "光绪",
+  "regime_id": "qing",
+  "ruler_ids": ["guangxu"],
+  "start": {
+    "year_ce": 1875,
+    "month": null,
+    "day": null,
+    "display": "光绪元年（公元 1875 年）"
+  },
+  "end": {
+    "year_ce": 1908,
+    "month": null,
+    "day": null,
+    "display": "光绪三十四年（公元 1908 年）"
+  },
+  "note": "同治十三年十二月德宗入承大统，以明年为光绪元年；三十四年十月德宗崩。"
+}

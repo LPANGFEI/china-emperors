@@ -1,0 +1,60 @@
+{
+  "id": "guangxu-xinchou",
+  "regime_id": "qing",
+  "title": "奕劻、李鸿章与十一国公使议订和约十二款成",
+  "type": "treaty",
+  "world_event": true,
+  "date": {
+    "month": 7,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "guangxu",
+    "era_year": 27,
+    "ganzhi": null,
+    "year_ce": 1901,
+    "precision": "month",
+    "display": "光绪二十七年七月（公元 1901 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "guangxu",
+    "participants": []
+  },
+  "summary": "光绪二十七年七月戊子，全权大臣奕劻、李鸿章与十一国公使议订和约十二款成。",
+  "claims": [
+    {
+      "claim_text": "光绪二十七年七月戊子，全权大臣奕劻、李鸿章与十一国公使议订和约十二款成。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "戊子，全权大臣奕劻、李鸿章与十一国公使议订和约十二款成。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十四·德宗本纪二",
+      "quote": "戊子，全权大臣奕劻、李鸿章与十一国公使议订和约十二款成。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·德宗本纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

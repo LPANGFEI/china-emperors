@@ -1,0 +1,84 @@
+{
+  "id": "jiaqing-tianli",
+  "regime_id": "qing",
+  "title": "奸人陈爽等突入紫禁城，首逆林清就擒",
+  "type": "coup",
+  "world_event": true,
+  "date": {
+    "month": 9,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jiaqing",
+    "era_year": 18,
+    "ganzhi": null,
+    "year_ce": 1813,
+    "precision": "month",
+    "display": "嘉庆十八年九月（公元 1813 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "jiaqing",
+    "participants": []
+  },
+  "summary": "嘉庆十八年九月戊寅，奸人陈爽等数十人突入紫禁城，将逼内宫，皇次子用枪殪其一人，王大臣率兵尽捕斩之；辛巳，首逆林清就擒。",
+  "claims": [
+    {
+      "claim_text": "嘉庆十八年九月戊寅，奸人陈爽数十人突入紫禁城，将逼内宫，皇次子用枪殪其一人；王大臣率健锐、火器营兵入，尽捕斩之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "戊寅，上行次棽髻山。是日，奸人陈爽数十人突入紫禁城，将逼内宫，皇次子用枪殪其一人。一贼登月华门墙，执旗指挥，皇次子再用枪击之坠，贝勒绵志续殪其一。王大臣率健锐、火器营兵入，尽捕斩之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "辛巳，首逆林清就擒。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "辛巳，首逆林清就擒。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷十六·仁宗本纪",
+      "quote": "戊寅，上行次棽髻山。是日，奸人陈爽数十人突入紫禁城，将逼内宫，皇次子用枪殪其一人。一贼登月华门墙，执旗指挥，皇次子再用枪击之坠，贝勒绵志续殪其一。王大臣率健锐、火器营兵入，尽捕斩之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷十六·仁宗本纪",
+      "quote": "辛巳，首逆林清就擒。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·仁宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

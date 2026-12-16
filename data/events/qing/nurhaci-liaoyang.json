@@ -1,0 +1,60 @@
+{
+  "id": "nurhaci-liaoyang",
+  "regime_id": "qing",
+  "title": "大举攻明，入沈阳、辽阳",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 3,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianming",
+    "era_year": 6,
+    "ganzhi": null,
+    "year_ce": 1621,
+    "precision": "month",
+    "display": "天命六年三月（公元 1621 年）"
+  },
+  "end_date": null,
+  "location_ids": ["shengjing-qing"],
+  "parties": {
+    "primary_party": "nurhaci",
+    "participants": []
+  },
+  "summary": "天命六年三月，太祖大举攻明沈阳，乙卯入沈阳；乘胜趋辽阳，癸亥入辽阳，袁应泰自焚死。",
+  "claims": [
+    {
+      "claim_text": "天命六年三月壬子，上大举攻明沈阳；乙卯，入沈阳。庚申，乘胜趋辽阳。壬戌，我右翼军毁闸，左翼军毁桥……癸亥，入辽阳。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "三月壬子，上大举攻明沈阳，以舟载攻具，自浑河下。沈阳守御甚备，环濠植签，我军拔签猛进，明军殊死战，阵斩总兵贺世贤以下。乙卯，入沈阳。复败其援军总兵陈策等于浑河，败总兵李秉诚于白塔铺，援军尽走。庚申，乘胜趋辽阳。袁应泰引水注濠，环城列炮，督军出战，不支而退，守城楼。壬戌，我右翼军毁闸，左翼军毁桥，右翼傅西城升陴，左翼闻之，毕登。明军犹列炬巷战，达旦皆溃，袁应泰自焚死，御史张铨被执，不屈死。癸亥，入辽阳。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷一·太祖本纪",
+      "quote": "三月壬子，上大举攻明沈阳，以舟载攻具，自浑河下。沈阳守御甚备，环濠植签，我军拔签猛进，明军殊死战，阵斩总兵贺世贤以下。乙卯，入沈阳。复败其援军总兵陈策等于浑河，败总兵李秉诚于白塔铺，援军尽走。庚申，乘胜趋辽阳。袁应泰引水注濠，环城列炮，督军出战，不支而退，守城楼。壬戌，我右翼军毁闸，左翼军毁桥，右翼傅西城升陴，左翼闻之，毕登。明军犹列炬巷战，达旦皆溃，袁应泰自焚死，御史张铨被执，不屈死。癸亥，入辽阳。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·太祖本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["引文以「……」省略中间攻城细节。"]
+}

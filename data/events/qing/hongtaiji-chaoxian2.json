@@ -1,0 +1,60 @@
+{
+  "id": "hongtaiji-chaoxian2",
+  "regime_id": "qing",
+  "title": "朝鲜国王李倧出降于三田渡",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongde",
+    "era_year": 2,
+    "ganzhi": null,
+    "year_ce": 1637,
+    "precision": "month",
+    "display": "崇德二年正月（公元 1637 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "hongtaiji",
+    "participants": []
+  },
+  "summary": "崇德二年正月庚午，朝鲜国王李倧率其子及群臣朝服出降于汉江东岸三田渡，献明所给敕印。",
+  "claims": [
+    {
+      "claim_text": "崇德二年正月庚午，朝鲜国王李倧率其子及群臣朝服出降于汉江东岸三田渡，献明所给敕印。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷三·太宗本纪二",
+          "quote": "朝鲜国王李倧率其子𣳫及群臣朝服出降于汉江东岸三田渡，献明所给敕印。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷三·太宗本纪二",
+      "quote": "朝鲜国王李倧率其子𣳫及群臣朝服出降于汉江东岸三田渡，献明所给敕印。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·太宗本纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

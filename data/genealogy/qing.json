@@ -1,9 +1,36 @@
 {
   "id": "qing",
   "regime_id": "qing",
-  "title": "清（盛世三帝）",
-  "note": "仅示康熙、雍正、乾隆三帝衔接，非完整清帝系。",
+  "title": "清（太祖至宣统）",
+  "note": "太祖至宣统十二帝一线；太祖、太宗创业于后金，顺治入关；非完整清帝系。",
   "nodes": [
+    {
+      "id": "nurhaci",
+      "name": "努尔哈齐",
+      "title": "清太祖",
+      "person_id": "nurhaci",
+      "reign_start": 1616,
+      "reign_end": 1626,
+      "note": "天命元年建元称汗，国号金；崇德元年追尊太祖。"
+    },
+    {
+      "id": "hongtaiji",
+      "name": "皇太极",
+      "title": "清太宗",
+      "person_id": "hongtaiji",
+      "reign_start": 1626,
+      "reign_end": 1643,
+      "note": null
+    },
+    {
+      "id": "shunzhi",
+      "name": "顺治",
+      "title": "清世祖",
+      "person_id": "shunzhi",
+      "reign_start": 1643,
+      "reign_end": 1661,
+      "note": null
+    },
     {
       "id": "kangxi",
       "name": "康熙",
@@ -17,10 +44,10 @@
       "id": "yongzheng",
       "name": "雍正",
       "title": "清世宗",
-      "person_id": null,
-      "reign_start": 1723,
+      "person_id": "yongzheng",
+      "reign_start": 1722,
       "reign_end": 1735,
-      "note": "圣祖第四子；衔接人物，未单独立传。"
+      "note": null
     },
     {
       "id": "qianlong",
@@ -30,9 +57,131 @@
       "reign_start": 1735,
       "reign_end": 1796,
       "note": null
+    },
+    {
+      "id": "jiaqing",
+      "name": "嘉庆",
+      "title": "清仁宗",
+      "person_id": "jiaqing",
+      "reign_start": 1796,
+      "reign_end": 1820,
+      "note": null
+    },
+    {
+      "id": "daoguang",
+      "name": "道光",
+      "title": "清宣宗",
+      "person_id": "daoguang",
+      "reign_start": 1820,
+      "reign_end": 1850,
+      "note": null
+    },
+    {
+      "id": "xianfeng",
+      "name": "咸丰",
+      "title": "清文宗",
+      "person_id": "xianfeng",
+      "reign_start": 1850,
+      "reign_end": 1861,
+      "note": null
+    },
+    {
+      "id": "tongzhi",
+      "name": "同治",
+      "title": "清穆宗",
+      "person_id": "tongzhi",
+      "reign_start": 1861,
+      "reign_end": 1874,
+      "note": null
+    },
+    {
+      "id": "guangxu",
+      "name": "光绪",
+      "title": "清德宗",
+      "person_id": "guangxu",
+      "reign_start": 1874,
+      "reign_end": 1908,
+      "note": null
+    },
+    {
+      "id": "xuantong",
+      "name": "宣统",
+      "title": "清宣统帝",
+      "person_id": "xuantong",
+      "reign_start": 1908,
+      "reign_end": 1912,
+      "note": null
     }
   ],
   "edges": [
+    {
+      "from": "nurhaci",
+      "to": "hongtaiji",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二·太宗本纪一",
+          "quote": "太宗应天兴国弘德彰武宽温仁圣睿孝敬敏昭定隆道显功文皇帝，讳皇太极，太祖第八子，母孝慈高皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "nurhaci",
+      "to": "hongtaiji",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二·太宗本纪一",
+          "quote": "天命十一年丙寅九月庚午朔，即位于沈阳。诏以明年为天聪元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "hongtaiji",
+      "to": "shunzhi",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "世祖体天隆运定统建极英睿钦文显武大德弘功至仁纯孝章皇帝，讳福临，太宗第九子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "hongtaiji",
+      "to": "shunzhi",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "八年秋八月庚午，太宗崩，储嗣未定。和硕礼亲王代善会诸王、贝勒、贝子、文武群臣定议，奉上嗣大位，誓告天地，以和硕郑亲王济尔哈朗、和硕睿亲王多尔衮辅政。丙子，阿济格尼堪等率师防锦州。丁丑，多罗郡王阿达礼、固山贝子硕讬谋立和硕睿亲王多尔衮。礼亲王代善与多尔衮发其谋。阿达礼、硕讬伏诛。乙酉，诸王、贝勒、贝子、群臣以上嗣位期祭告太宗。丙戌，以即位期祭告郊庙。丁亥，上即皇帝位于笃恭殿。诏以明年为顺治元年，肆赦常所不原者。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
     {
       "from": "kangxi",
       "to": "yongzheng",
@@ -93,6 +242,210 @@
           "quote": "庄亲王允禄等启雍正元年立皇太子密封，宣诏即皇帝位。",
           "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B710",
           "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "shunzhi",
+      "to": "kangxi",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷六·圣祖本纪一",
+          "quote": "圣祖合天弘运文武睿哲恭俭宽裕孝敬诚信功德大成仁皇帝，讳玄烨，世祖第三子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "shunzhi",
+      "to": "kangxi",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷六·圣祖本纪一",
+          "quote": "顺治十八年正月丙辰，世祖崩，帝即位，年八岁，改元康熙。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "qianlong",
+      "to": "jiaqing",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "仁宗受天兴运敷化绥猷崇文经武孝恭勤俭端敏英哲睿皇帝，讳颙琰，高宗第十五子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "qianlong",
+      "to": "jiaqing",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "嘉庆元年丙辰春正月戊辰朔，举行内禅，上侍高宗遍礼于堂子、奉先殿、寿皇殿。高宗御太和殿，授玺。上即位，尊高宗为太上皇帝，训政。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "jiaqing",
+      "to": "daoguang",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十七·宣宗本纪一",
+          "quote": "宣宗效天符运立中体正至文圣武智勇仁慈俭勤孝敏宽定成皇帝，讳旻宁，仁宗次子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B717",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "jiaqing",
+      "to": "daoguang",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十七·宣宗本纪一",
+          "quote": "庚戌，上即皇帝位于太和殿，告祭天地、太庙、社稷，颁诏天下，以明年为道光元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B717",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "daoguang",
+      "to": "xianfeng",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "文宗协天翊运执中垂谟懋德振武圣孝渊恭端仁宽敏显皇帝，讳奕𬣞，宣宗第四子也",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "daoguang",
+      "to": "xianfeng",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "三十年正月丁未，宣宗不豫，宣召大臣示朱笔，立为皇太子。宣宗崩，己未，上即位，颁诏覃恩，以明年为咸丰元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "xianfeng",
+      "to": "tongzhi",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十一·穆宗本纪一",
+          "quote": "穆宗继天开运受中居正保大定功圣智诚孝信敏恭宽毅皇帝，讳载淳，文宗长子",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B721",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "xianfeng",
+      "to": "tongzhi",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十一·穆宗本纪一",
+          "quote": "甲子，上御太和殿即皇帝位，受朝。颁诏天下，以明年为同治元年，",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B721",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "tongzhi",
+      "to": "guangxu",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十三·德宗本纪一",
+          "quote": "十二月癸酉，穆宗崩，无嗣。……传懿旨，以上继文宗为子，入承大统，为嗣皇帝。俟嗣皇帝有子，即承继大行皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "guangxu",
+      "to": "xuantong",
+      "type": "succeeded",
+      "note": null,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "三十四年冬十月壬申，德宗疾大渐，太皇太后命教养宫内。癸酉，德宗崩，奉太皇太后懿旨，入承大统，为嗣皇帝，嗣穆宗，兼承大行皇帝之祧，时年三岁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
           "edition": "维基文库简体标点本"
         }
       ]

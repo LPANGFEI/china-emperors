@@ -1,0 +1,84 @@
+{
+  "id": "xianfeng-beng",
+  "regime_id": "qing",
+  "title": "崩于行宫，立皇长子为皇太子，葬定陵",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 7,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "xianfeng",
+    "era_year": 11,
+    "ganzhi": null,
+    "year_ce": 1861,
+    "precision": "month",
+    "display": "咸丰十一年七月癸卯（公元 1861 年）"
+  },
+  "end_date": null,
+  "location_ids": ["chengde-qing"],
+  "parties": {
+    "primary_party": "xianfeng",
+    "participants": []
+  },
+  "summary": "咸丰十一年七月，文宗不豫，大渐，召王大臣承写朱谕，立皇长子为皇太子；癸卯崩于行宫，年三十一。同治四年九月葬定陵。",
+  "claims": [
+    {
+      "claim_text": "咸丰十一年七月辛丑，上不豫；壬寅，上大渐，召王大臣承写朱谕，立皇长子为皇太子；癸卯，上崩于行宫，年三十一。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "上不豫。壬寅，上大渐，召王大臣承写朱谕，立皇长子为皇太子。癸卯，上崩于行宫，年三十一。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "同治四年九月，葬定陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "同治四年九月，葬定陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十·文宗本纪",
+      "quote": "上不豫。壬寅，上大渐，召王大臣承写朱谕，立皇长子为皇太子。癸卯，上崩于行宫，年三十一。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷二十·文宗本纪",
+      "quote": "同治四年九月，葬定陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·文宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["行宫即热河避暑山庄，location_ids 记承德。"]
+}

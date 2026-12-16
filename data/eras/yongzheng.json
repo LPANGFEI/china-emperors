@@ -1,0 +1,19 @@
+{
+  "id": "yongzheng",
+  "name": "雍正",
+  "regime_id": "qing",
+  "ruler_ids": ["yongzheng"],
+  "start": {
+    "year_ce": 1723,
+    "month": null,
+    "day": null,
+    "display": "雍正元年（公元 1723 年）"
+  },
+  "end": {
+    "year_ce": 1735,
+    "month": null,
+    "day": null,
+    "display": "雍正十三年（公元 1735 年）"
+  },
+  "note": "康熙六十一年十一月世宗即位，以明年为雍正元年；十三年八月世宗崩。"
+}

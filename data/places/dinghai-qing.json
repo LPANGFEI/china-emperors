@@ -1,0 +1,31 @@
+{
+  "id": "dinghai-qing",
+  "name": "定海",
+  "aliases": [],
+  "modern_name": "浙江省舟山市",
+  "modern_coords": {
+    "lat": 30,
+    "lng": 122.1
+  },
+  "coords": {
+    "lat": 30,
+    "lng": 122.1
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "清",
+  "regime_ids": ["qing"],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷十八·宣宗本纪二",
+      "quote": "甲申，英人陷定海县，知县姚怀祥等死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B718",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "道光二十年英人陷定海。"
+}

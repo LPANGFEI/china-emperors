@@ -1,0 +1,60 @@
+{
+  "id": "shunzhi-jiwei",
+  "regime_id": "qing",
+  "title": "即皇帝位于笃恭殿，诏以明年为顺治元年",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "year_ce": 1643,
+    "precision": "month",
+    "display": "崇德八年八月丁亥（公元 1643 年）"
+  },
+  "end_date": null,
+  "location_ids": ["shengjing-qing"],
+  "parties": {
+    "primary_party": "shunzhi",
+    "participants": []
+  },
+  "summary": "崇德八年八月，太宗崩，诸王群臣定议奉福临嗣位；丁亥，福临即皇帝位于笃恭殿，诏以明年为顺治元年。",
+  "claims": [
+    {
+      "claim_text": "崇德八年八月丁亥，福临即皇帝位于笃恭殿，诏以明年为顺治元年，肆赦常所不原者。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "八年秋八月庚午，太宗崩，储嗣未定。和硕礼亲王代善会诸王、贝勒、贝子、文武群臣定议，奉上嗣大位，誓告天地，以和硕郑亲王济尔哈朗、和硕睿亲王多尔衮辅政。丙子，阿济格尼堪等率师防锦州。丁丑，多罗郡王阿达礼、固山贝子硕讬谋立和硕睿亲王多尔衮。礼亲王代善与多尔衮发其谋。阿达礼、硕讬伏诛。乙酉，诸王、贝勒、贝子、群臣以上嗣位期祭告太宗。丙戌，以即位期祭告郊庙。丁亥，上即皇帝位于笃恭殿。诏以明年为顺治元年，肆赦常所不原者。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷四·世祖本纪一",
+      "quote": "八年秋八月庚午，太宗崩，储嗣未定。和硕礼亲王代善会诸王、贝勒、贝子、文武群臣定议，奉上嗣大位，誓告天地，以和硕郑亲王济尔哈朗、和硕睿亲王多尔衮辅政。丙子，阿济格尼堪等率师防锦州。丁丑，多罗郡王阿达礼、固山贝子硕讬谋立和硕睿亲王多尔衮。礼亲王代善与多尔衮发其谋。阿达礼、硕讬伏诛。乙酉，诸王、贝勒、贝子、群臣以上嗣位期祭告太宗。丙戌，以即位期祭告郊庙。丁亥，上即皇帝位于笃恭殿。诏以明年为顺治元年，肆赦常所不原者。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·世祖本纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

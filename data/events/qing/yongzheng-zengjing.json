@@ -1,0 +1,60 @@
+{
+  "id": "yongzheng-zengjing",
+  "regime_id": "qing",
+  "title": "曾静、张熙投书案，诏斥吕留良",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 5,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "yongzheng",
+    "era_year": 7,
+    "ganzhi": null,
+    "year_ce": 1729,
+    "precision": "month",
+    "display": "雍正七年五月（公元 1729 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "yongzheng",
+    "participants": []
+  },
+  "summary": "雍正七年五月，岳锺琪疏言湖南人张熙投递逆书，讯由其师曾静所使；命提曾静、张熙至京会讯，明诏斥责吕留良。",
+  "claims": [
+    {
+      "claim_text": "雍正七年五月乙丑，先是，岳锺琪疏言有湖南人张熙投递逆书，讯由其师曾静所使。命提曾静、张熙至京。九卿会讯，曾静供因读已故吕留良所著书，陷溺狂悖。至是，明诏斥责吕留良，并令中外臣工议罪。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷九·世宗本纪",
+          "quote": "乙丑，先是，岳锺琪疏言有湖南人张熙投递逆书，讯由其师曾静所使。命提曾静、张熙至京。九卿会讯，曾静供因读已故吕留良所著书，陷溺狂悖。至是，明诏斥责吕留良，并令中外臣工议罪。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷九·世宗本纪",
+      "quote": "乙丑，先是，岳锺琪疏言有湖南人张熙投递逆书，讯由其师曾静所使。命提曾静、张熙至京。九卿会讯，曾静供因读已故吕留良所著书，陷溺狂悖。至是，明诏斥责吕留良，并令中外臣工议罪。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·世宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

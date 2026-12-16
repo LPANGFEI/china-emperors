@@ -1,0 +1,342 @@
+{
+  "id": "daoguang",
+  "name": "道光帝",
+  "name_en": "Daoguang Emperor",
+  "sort_name": "道光",
+  "aliases": ["旻宁", "清宣宗", "道光皇帝"],
+  "names": {
+    "family": "爱新觉罗",
+    "given": "旻宁",
+    "style": null
+  },
+  "temple_name": "宣宗",
+  "posthumous_name": {
+    "full": "效天符运立中体正至文圣武智勇仁慈俭勤孝敏宽定成皇帝",
+    "short": "定成"
+  },
+  "regnal_names": ["道光"],
+  "honorific": null,
+  "tomb_name": "慕陵",
+  "taboo": ["旻宁"],
+  "title_type": "emperor",
+  "regime_id": "qing",
+  "roles": [
+    {
+      "regime_id": "qing",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1820,
+      "end": 1850,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["daoguang"],
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十七·宣宗本纪一",
+          "quote": "庚戌，上即皇帝位于太和殿，告祭天地、太庙、社稷，颁诏天下，以明年为道光元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B717",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1782,
+      "month": 8,
+      "day": 10,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "乾隆四十七年八月初十日（公元 1782 年）"
+    },
+    "place_id": "beijing-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷十七·宣宗本纪一",
+        "quote": "宣宗效天符运立中体正至文圣武智勇仁慈俭勤孝敏宽定成皇帝，讳旻宁，仁宗次子。母孝淑睿皇后，乾隆四十七年八月初十日，生上于撷芳殿。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B717",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1850,
+      "month": 1,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "daoguang",
+      "era_year": 30,
+      "ganzhi": null,
+      "display": "道光三十年正月（公元 1850 年）"
+    },
+    "place_id": "yuanmingyuan-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷十九·宣宗本纪三",
+        "quote": "丙午，上不豫。丁未，上疾大渐。召宗人府宗令载铨，御前大臣载垣、端华、僧格林沁，军机大臣穆彰阿、赛尚阿、何汝霖、陈孚恩、季芝昌，总管内务府大臣文庆公启𫔎匣，宣示御书“皇四子立为皇太子”。是日，上崩于圆明园慎德堂苫次。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B719",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "muling-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷十九·宣宗本纪三",
+        "quote": "四月甲戌，上尊谥曰效天符运立中体正至文圣武智勇仁慈俭勤孝敏成皇帝，庙号宣宗。咸丰二年二月壬子，葬慕陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B719",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "清仁宗次子，母孝淑睿皇后",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十七·宣宗本纪一",
+          "quote": "宣宗效天符运立中体正至文圣武智勇仁慈俭勤孝敏宽定成皇帝，讳旻宁，仁宗次子。母孝淑睿皇后，乾隆四十七年八月初十日，生上于撷芳殿。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B717",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "嘉庆二十五年八月即皇帝位于太和殿，以明年为道光元年",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十七·宣宗本纪一",
+          "quote": "庚戌，上即皇帝位于太和殿，告祭天地、太庙、社稷，颁诏天下，以明年为道光元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B717",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "平张格尔",
+      "value": "道光八年五月获张格尔，行献俘礼，御午门受俘，磔于市",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十七·宣宗本纪一",
+          "quote": "五月己酉，以获张格尔，遣官告祭太庙、社稷，行献俘礼。庚戌，御午门受俘。晋长龄太保。加杨芳太子太保。壬子，上廷讯张格尔罪，磔于市。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B717",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "禁烟",
+      "value": "道光十八年十一月命林则徐为钦差大臣查办广东海口事件；次年林则徐奏趸船呈缴烟土",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十八·宣宗本纪二",
+          "quote": "癸丑，命林则徐为钦差大臣，查办广东海口事件，节制该省水师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B718",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷十八·宣宗本纪二",
+          "quote": "乙卯，林则徐等奏趸船呈缴烟土，谕嘉之，予奖叙。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B718",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "海防",
+      "value": "道光二十年英船入浙洋陷定海；二十一年正月英人寇广东虎门",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十八·宣宗本纪二",
+          "quote": "庚辰，英船入浙洋，围定海县城。命余步云会乌尔恭额等援之。甲申，英人陷定海县，知县姚怀祥等死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B718",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷十九·宣宗本纪三",
+          "quote": "己丑，英人寇广东虎门，副将陈连陛及其子举鹏死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B719",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "定约",
+      "value": "道光二十二年与英国定约，五口通商",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十九·宣宗本纪三",
+          "quote": "癸亥，耆英等请与英兵官定约，钤御宝。谕“朕因亿万生灵所系”，允所请。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B719",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷十九·宣宗本纪三",
+          "quote": "八月戊寅，耆英奏广州、福州、厦门、宁波、上海各海口，与英国定议通商。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B719",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "道光三十年正月崩于圆明园慎德堂，庙号宣宗，咸丰二年二月葬慕陵",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十九·宣宗本纪三",
+          "quote": "丙午，上不豫。丁未，上疾大渐。召宗人府宗令载铨，御前大臣载垣、端华、僧格林沁，军机大臣穆彰阿、赛尚阿、何汝霖、陈孚恩、季芝昌，总管内务府大臣文庆公启𫔎匣，宣示御书“皇四子立为皇太子”。是日，上崩于圆明园慎德堂苫次。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B719",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷十九·宣宗本纪三",
+          "quote": "四月甲戌，上尊谥曰效天符运立中体正至文圣武智勇仁慈俭勤孝敏成皇帝，庙号宣宗。咸丰二年二月壬子，葬慕陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B719",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "daoguang-jiwei",
+    "daoguang-zhanggeer",
+    "daoguang-jinyan",
+    "daoguang-jiaoyan",
+    "daoguang-zhanzheng",
+    "daoguang-jiangning",
+    "daoguang-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "jiaqing",
+      "person_name": "嘉庆帝",
+      "note": "清仁宗。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十七·宣宗本纪一",
+          "quote": "宣宗效天符运立中体正至文圣武智勇仁慈俭勤孝敏宽定成皇帝，讳旻宁，仁宗次子。母孝淑睿皇后，乾隆四十七年八月初十日，生上于撷芳殿。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B717",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "孝淑睿皇后",
+      "note": "《清史稿》本纪称母孝淑睿皇后。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十七·宣宗本纪一",
+          "quote": "宣宗效天符运立中体正至文圣武智勇仁慈俭勤孝敏宽定成皇帝，讳旻宁，仁宗次子。母孝淑睿皇后，乾隆四十七年八月初十日，生上于撷芳殿。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B717",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "xianfeng",
+      "person_name": "奕詝",
+      "note": "第四子，即咸丰帝。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "文宗协天翊运执中垂谟懋德振武圣孝渊恭端仁宽敏显皇帝，讳奕𬣞，宣宗第四子也",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["daoguang-portrait"],
+  "image_status": "available",
+  "image_note": "清宣宗道光皇帝朝服像，清宫绘画。",
+  "evaluations": [
+    {
+      "evaluator": "《清史稿》论曰",
+      "type": "contemporary",
+      "quote": "论曰：宣宗恭俭之德，宽仁之量，守成之令辟也。远人贸易，构衅兴戎。其视前代戎狄之患，盖不侔矣。当事大臣先之以操切，继之以畏葸，遂遗宵旰之忧。所谓有君而无臣，能将顺而不能匡救。国步之濒，肇端于此。呜呼，悕矣！",
+      "source": {
+        "work": "清史稿",
+        "chapter": "卷十九·宣宗本纪三·论曰",
+        "quote": "论曰：宣宗恭俭之德，宽仁之量，守成之令辟也。远人贸易，构衅兴戎。其视前代戎狄之患，盖不侔矣。当事大臣先之以操切，继之以畏葸，遂遗宵旰之忧。所谓有君而无臣，能将顺而不能匡救。国步之濒，肇端于此。呜呼，悕矣！",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B719",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·宣宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《清史稿》为未定稿，细节需与《清实录》互证。"]
+}

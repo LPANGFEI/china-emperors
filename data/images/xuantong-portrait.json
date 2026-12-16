@@ -1,0 +1,22 @@
+{
+  "id": "xuantong-portrait",
+  "person_id": "xuantong",
+  "title": "宣统帝溥仪像（1909 年）",
+  "kind": "portrait",
+  "reliability": "contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:PuYi_1909.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "Illustrated London News / New York Tribune 刊布（Wikimedia Commons 影印）",
+  "date": "1909 年",
+  "collection": "Illustrated London News 等刊物",
+  "note": "宣统元年（1909）英美画报所刊清帝溥仪像，时为冲龄。",
+  "file": {
+    "path": "/images/xuantong.webp",
+    "width": 1239,
+    "height": 1600,
+    "bytes": 266530,
+    "sha256": "afef776b09e8ce7a7ce0adb98cf6e3da859e86c8554ab8e93df5849cbfd24547",
+    "format": "webp"
+  }
+}

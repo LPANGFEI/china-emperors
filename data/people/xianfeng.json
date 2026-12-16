@@ -1,0 +1,327 @@
+{
+  "id": "xianfeng",
+  "name": "咸丰帝",
+  "name_en": "Xianfeng Emperor",
+  "sort_name": "咸丰",
+  "aliases": ["奕詝", "清文宗", "咸丰皇帝"],
+  "names": {
+    "family": "爱新觉罗",
+    "given": "奕詝",
+    "style": null
+  },
+  "temple_name": "文宗",
+  "posthumous_name": {
+    "full": "协天翊运执中垂谟懋德振武圣孝渊恭端仁宽敏显皇帝",
+    "short": "敏显"
+  },
+  "regnal_names": ["咸丰"],
+  "honorific": null,
+  "tomb_name": "定陵",
+  "taboo": ["奕詝"],
+  "title_type": "emperor",
+  "regime_id": "qing",
+  "roles": [
+    {
+      "regime_id": "qing",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1850,
+      "end": 1861,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["xianfeng"],
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "三十年正月丁未，宣宗不豫，宣召大臣示朱笔，立为皇太子。宣宗崩，己未，上即位，颁诏覃恩，以明年为咸丰元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1831,
+      "month": 6,
+      "day": 9,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "道光十一年六月初九日（公元 1831 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷二十·文宗本纪",
+        "quote": "文宗协天翊运执中垂谟懋德振武圣孝渊恭端仁宽敏显皇帝，讳奕𬣞，宣宗第四子也，母孝全成皇后钮祜禄氏，道光十一年六月初九日生。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1861,
+      "month": 7,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "xianfeng",
+      "era_year": 11,
+      "ganzhi": null,
+      "display": "咸丰十一年七月（公元 1861 年）"
+    },
+    "place_id": "chengde-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷二十·文宗本纪",
+        "quote": "上不豫。壬寅，上大渐，召王大臣承写朱谕，立皇长子为皇太子。癸卯，上崩于行宫，年三十一。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "dingling-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷二十·文宗本纪",
+        "quote": "同治四年九月，葬定陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "清宣宗第四子，母孝全成皇后钮祜禄氏",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "文宗协天翊运执中垂谟懋德振武圣孝渊恭端仁宽敏显皇帝，讳奕𬣞，宣宗第四子也，母孝全成皇后钮祜禄氏，道光十一年六月初九日生。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "道光三十年正月宣宗崩，己未即位，以明年为咸丰元年",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "三十年正月丁未，宣宗不豫，宣召大臣示朱笔，立为皇太子。宣宗崩，己未，上即位，颁诏覃恩，以明年为咸丰元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "金田起事",
+      "value": "咸丰元年六月洪秀全在广西桂平县金田起事",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "是月，广东花县人洪秀全在广西桂平县金田起事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "江宁陷落",
+      "value": "咸丰三年二月太平军陷江宁，将军祥厚等死之",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "壬辰，贼陷江宁，将军祥厚、提督福珠洪阿等死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "英法之役",
+      "value": "咸丰十年七月大沽炮台失守，英人陷天津；八月上幸木兰，圆明园灾；九月抚局成",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "戊戌，大沽炮台失守，提督乐善死之，优恤建祠。庚子，僧格林沁退守通州。辛丑，英人陷天津。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "己巳，上幸木兰，自圆明园启銮。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "圆明园灾，常嫔薨，内务府大臣、尚书文丰死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "乙巳，抚局成。恭亲王奕䜣奏请宣示中外，如约遵行。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "咸丰十一年七月崩于行宫，年三十一；同治四年九月葬定陵",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "上不豫。壬寅，上大渐，召王大臣承写朱谕，立皇长子为皇太子。癸卯，上崩于行宫，年三十一。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "同治四年九月，葬定陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "xianfeng-jiwei",
+    "xianfeng-jintian",
+    "xianfeng-jiangning",
+    "xianfeng-dagu",
+    "xianfeng-yuanmingyuan",
+    "xianfeng-fuju",
+    "xianfeng-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "daoguang",
+      "person_name": "道光帝",
+      "note": "清宣宗。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "文宗协天翊运执中垂谟懋德振武圣孝渊恭端仁宽敏显皇帝，讳奕𬣞，宣宗第四子也，母孝全成皇后钮祜禄氏，道光十一年六月初九日生。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "孝全成皇后钮祜禄氏",
+      "note": "《清史稿》本纪称母孝全成皇后钮祜禄氏。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "文宗协天翊运执中垂谟懋德振武圣孝渊恭端仁宽敏显皇帝，讳奕𬣞，宣宗第四子也，母孝全成皇后钮祜禄氏，道光十一年六月初九日生。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "tongzhi",
+      "person_name": "载淳",
+      "note": "长子，即同治帝。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十一·穆宗本纪一",
+          "quote": "穆宗继天开运受中居正保大定功圣智诚孝信敏恭宽毅皇帝，讳载淳，文宗长子",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B721",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["xianfeng-portrait"],
+  "image_status": "available",
+  "image_note": "咸丰皇帝朝服像，清宫绘画。",
+  "evaluations": [
+    {
+      "evaluator": "《清史稿》论曰",
+      "type": "contemporary",
+      "quote": "论曰：文宗遭阳九之运，躬明夷之会。外强要盟，内孽竞作，奄忽一纪，遂无一日之安。而能任贤擢材，洞观肆应。赋民首杜烦苛，治军慎持驭索。辅弼充位，悉出庙算。乡使假年御宇，安有后来之伏患哉？",
+      "source": {
+        "work": "清史稿",
+        "chapter": "卷二十·文宗本纪·论曰",
+        "quote": "论曰：文宗遭阳九之运，躬明夷之会。外强要盟，内孽竞作，奄忽一纪，遂无一日之安。而能任贤擢材，洞观肆应。赋民首杜烦苛，治军慎持驭索。辅弼充位，悉出庙算。乡使假年御宇，安有后来之伏患哉？",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·文宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《清史稿》为未定稿，细节需与《清实录》互证。"]
+}

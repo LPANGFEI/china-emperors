@@ -168,7 +168,7 @@
   "relations": [
     {
       "type": "father",
-      "person_id": null,
+      "person_id": "shunzhi",
       "person_name": "顺治帝",
       "note": "《清史稿》称圣祖为世祖第三子。",
       "sources": [
@@ -185,7 +185,7 @@
     },
     {
       "type": "child",
-      "person_id": null,
+      "person_id": "yongzheng",
       "person_name": "雍正帝",
       "note": "康熙六十一年十一月，圣祖不豫，命皇四子胤禛代祀圜丘。",
       "sources": [

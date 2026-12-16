@@ -1,0 +1,60 @@
+{
+  "id": "tongzhi-tongwenguan",
+  "regime_id": "qing",
+  "title": "命徐继畬管新设同文馆事务",
+  "type": "reform",
+  "world_event": false,
+  "date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tongzhi",
+    "era_year": 6,
+    "ganzhi": null,
+    "year_ce": 1867,
+    "precision": "month",
+    "display": "同治六年正月（公元 1867 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "tongzhi",
+    "participants": []
+  },
+  "summary": "同治六年正月丙子，命徐继畬仍在总理各国事务衙门行走，管新设同文馆事务。",
+  "claims": [
+    {
+      "claim_text": "同治六年正月丙子，命徐继畬仍在总理各国事务衙门行走，管新设同文馆事务。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十二·穆宗本纪二",
+          "quote": "丙子，命徐继畬仍在总理各国事务衙门行走，管新设同文馆事务。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B722",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十二·穆宗本纪二",
+      "quote": "丙子，命徐继畬仍在总理各国事务衙门行走，管新设同文馆事务。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B722",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·穆宗本纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

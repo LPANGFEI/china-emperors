@@ -1,0 +1,60 @@
+{
+  "id": "shunzhi-duoergun",
+  "regime_id": "qing",
+  "title": "摄政王多尔衮薨于喀喇城",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 12,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "shunzhi",
+    "era_year": 7,
+    "ganzhi": null,
+    "year_ce": 1650,
+    "precision": "month",
+    "display": "顺治七年十二月戊子（公元 1650 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "shunzhi",
+    "participants": []
+  },
+  "summary": "顺治七年十二月戊子，摄政和硕睿亲王多尔衮薨于喀喇城。",
+  "claims": [
+    {
+      "claim_text": "顺治七年十二月戊子，摄政和硕睿亲王多尔衮薨于喀喇城。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "十二月戊子，摄政和硕睿亲王多尔衮薨于喀喇城。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷四·世祖本纪一",
+      "quote": "十二月戊子，摄政和硕睿亲王多尔衮薨于喀喇城。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·世祖本纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

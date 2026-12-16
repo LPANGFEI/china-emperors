@@ -1,0 +1,60 @@
+{
+  "id": "xianfeng-jiwei",
+  "regime_id": "qing",
+  "title": "即皇帝位，以明年为咸丰元年",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "daoguang",
+    "era_year": 30,
+    "ganzhi": null,
+    "year_ce": 1850,
+    "precision": "month",
+    "display": "道光三十年正月己未（公元 1850 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "xianfeng",
+    "participants": []
+  },
+  "summary": "道光三十年正月，宣宗宣召大臣示朱笔，立奕詝为皇太子；宣宗崩，己未，奕詝即位，以明年为咸丰元年。",
+  "claims": [
+    {
+      "claim_text": "道光三十年正月丁未，宣宗不豫，宣召大臣示朱笔，立为皇太子。宣宗崩，己未，上即位，颁诏覃恩，以明年为咸丰元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "三十年正月丁未，宣宗不豫，宣召大臣示朱笔，立为皇太子。宣宗崩，己未，上即位，颁诏覃恩，以明年为咸丰元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十·文宗本纪",
+      "quote": "三十年正月丁未，宣宗不豫，宣召大臣示朱笔，立为皇太子。宣宗崩，己未，上即位，颁诏覃恩，以明年为咸丰元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·文宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

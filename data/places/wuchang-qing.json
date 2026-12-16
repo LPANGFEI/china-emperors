@@ -1,0 +1,31 @@
+{
+  "id": "wuchang-qing",
+  "name": "武昌",
+  "aliases": [],
+  "modern_name": "湖北省武汉市武昌区",
+  "modern_coords": {
+    "lat": 30.55,
+    "lng": 114.3
+  },
+  "coords": {
+    "lat": 30.55,
+    "lng": 114.3
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "清",
+  "regime_ids": ["qing"],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十五·宣统皇帝本纪",
+      "quote": "乙卯，武昌新军变附于革命党，总督瑞澂弃城走，遂陷武昌。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宣统三年武昌新军起义。"
+}

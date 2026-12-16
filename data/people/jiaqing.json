@@ -1,0 +1,341 @@
+{
+  "id": "jiaqing",
+  "name": "嘉庆帝",
+  "name_en": "Jiaqing Emperor",
+  "sort_name": "嘉庆",
+  "aliases": ["颙琰", "清仁宗", "嘉庆皇帝"],
+  "names": {
+    "family": "爱新觉罗",
+    "given": "颙琰",
+    "style": null
+  },
+  "temple_name": "仁宗",
+  "posthumous_name": {
+    "full": "受天兴运敷化绥猷崇文经武孝恭勤俭端敏英哲睿皇帝",
+    "short": "哲睿"
+  },
+  "regnal_names": ["嘉庆"],
+  "honorific": null,
+  "tomb_name": "昌陵",
+  "taboo": ["颙琰"],
+  "title_type": "emperor",
+  "regime_id": "qing",
+  "roles": [
+    {
+      "regime_id": "qing",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1796,
+      "end": 1820,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["jiaqing"],
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "嘉庆元年丙辰春正月戊辰朔，举行内禅，上侍高宗遍礼于堂子、奉先殿、寿皇殿。高宗御太和殿，授玺。上即位，尊高宗为太上皇帝，训政。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1760,
+      "month": 10,
+      "day": 6,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "乾隆二十五年十月初六日（公元 1760 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷十六·仁宗本纪",
+        "quote": "仁宗受天兴运敷化绥猷崇文经武孝恭勤俭端敏英哲睿皇帝，讳颙琰，高宗第十五子也。母魏佳氏，追尊孝仪皇后。乾隆二十五年十月初六日生。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1820,
+      "month": 7,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "jiaqing",
+      "era_year": 25,
+      "ganzhi": null,
+      "display": "嘉庆二十五年七月（公元 1820 年）"
+    },
+    "place_id": "chengde-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷十六·仁宗本纪",
+        "quote": "己卯，上不豫，乡夕大渐。宣诏立皇次子智亲王为皇太子。日加戌，上崩于行宫，年六十有一。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "changling-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷十六·仁宗本纪",
+        "quote": "道光元年三月癸酉，葬昌陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "清高宗第十五子，母魏佳氏，追尊孝仪皇后",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "仁宗受天兴运敷化绥猷崇文经武孝恭勤俭端敏英哲睿皇帝，讳颙琰，高宗第十五子也。母魏佳氏，追尊孝仪皇后。乾隆二十五年十月初六日生。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "封爵",
+      "value": "乾隆五十四年封嘉亲王；六十年九月策立为皇太子，高宗将传位",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "五十四年，封嘉亲王。六十年九月，策立为皇太子，高宗将传位焉，以明年为嘉庆元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "嘉庆元年正月举行内禅，高宗授玺，上即位，尊高宗为太上皇帝，训政",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "嘉庆元年丙辰春正月戊辰朔，举行内禅，上侍高宗遍礼于堂子、奉先殿、寿皇殿。高宗御太和殿，授玺。上即位，尊高宗为太上皇帝，训政。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "亲政",
+      "value": "嘉庆四年正月太上皇帝崩，上始亲政；和珅下狱赐死",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "四年己未春正月壬戌，太上皇帝崩，上始亲政。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "丁丑，和珅赐死于狱，福长安论斩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "禁烟",
+      "value": "十五年二月诏以鸦片烟戕生，通饬督抚断其来源；十八年七月申严贩运鸦片烟律",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "丙子，诏以鸦片烟戕生，通饬督抚断其来源。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "秋七月甲戌，申严贩运鸦片烟律，食者并罪之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "禁城之变",
+      "value": "十八年九月奸人陈爽数十人突入紫禁城，尽捕斩之；首逆林清就擒",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "戊寅，上行次棽髻山。是日，奸人陈爽数十人突入紫禁城，将逼内宫，皇次子用枪殪其一人。一贼登月华门墙，执旗指挥，皇次子再用枪击之坠，贝勒绵志续殪其一。王大臣率健锐、火器营兵入，尽捕斩之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "辛巳，首逆林清就擒。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "二十五年七月崩于行宫，年六十一；庙号仁宗，道光元年三月葬昌陵",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "己卯，上不豫，乡夕大渐。宣诏立皇次子智亲王为皇太子。日加戌，上崩于行宫，年六十有一。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "道光元年三月癸酉，葬昌陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "jiaqing-jiwei",
+    "jiaqing-jiaofei",
+    "jiaqing-qinzheng",
+    "jiaqing-yapian",
+    "jiaqing-tianli",
+    "jiaqing-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "qianlong",
+      "person_name": "乾隆帝",
+      "note": "清高宗。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "仁宗受天兴运敷化绥猷崇文经武孝恭勤俭端敏英哲睿皇帝，讳颙琰，高宗第十五子也。母魏佳氏，追尊孝仪皇后。乾隆二十五年十月初六日生。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "魏佳氏",
+      "note": "《清史稿》本纪称母魏佳氏，追尊孝仪皇后。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十六·仁宗本纪",
+          "quote": "仁宗受天兴运敷化绥猷崇文经武孝恭勤俭端敏英哲睿皇帝，讳颙琰，高宗第十五子也。母魏佳氏，追尊孝仪皇后。乾隆二十五年十月初六日生。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "daoguang",
+      "person_name": "旻宁",
+      "note": "次子，即道光帝。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十七·宣宗本纪一",
+          "quote": "宣宗效天符运立中体正至文圣武智勇仁慈俭勤孝敏宽定成皇帝，讳旻宁，仁宗次子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B717",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["jiaqing-portrait"],
+  "image_status": "available",
+  "image_note": "清仁宗嘉庆皇帝朝服像，清宫绘画。",
+  "evaluations": [
+    {
+      "evaluator": "《清史稿》论曰",
+      "type": "contemporary",
+      "quote": "论曰：仁宗初逢训政，恭谨无违。迨躬莅万几，锄奸登善。削平逋寇，捕治海盗，力握要枢，崇俭勤事，辟地移民，皆为治之大原也。诏令数下，谆切求言。而吁咈之风，未遽睹焉，是可嘅已。",
+      "source": {
+        "work": "清史稿",
+        "chapter": "卷十六·仁宗本纪·论曰",
+        "quote": "论曰：仁宗初逢训政，恭谨无违。迨躬莅万几，锄奸登善。削平逋寇，捕治海盗，力握要枢，崇俭勤事，辟地移民，皆为治之大原也。诏令数下，谆切求言。而吁咈之风，未遽睹焉，是可嘅已。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B716",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·仁宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《清史稿》为未定稿，细节需与《清实录》互证。"]
+}

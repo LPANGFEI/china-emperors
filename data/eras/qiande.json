@@ -5,15 +5,15 @@
   "ruler_ids": ["song-taizu"],
   "start": {
     "year_ce": 963,
-    "month": null,
+    "month": 11,
     "day": null,
     "display": "乾德元年（公元 963 年）"
   },
   "end": {
     "year_ce": 968,
-    "month": null,
+    "month": 11,
     "day": null,
     "display": "乾德末年（公元 968 年）"
   },
-  "note": "年号起讫按通行纪年；具体改元月日待补。"
+  "note": "乾德元年十一月甲子，有事南郊，大赦，改元乾德；开宝元年十一月癸卯，日南至，有事南郊，改元开宝。"
 }

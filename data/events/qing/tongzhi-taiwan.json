@@ -1,0 +1,84 @@
+{
+  "id": "tongzhi-taiwan",
+  "regime_id": "qing",
+  "title": "日本兵船抵台湾寻衅，旋议定退兵",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 4,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tongzhi",
+    "era_year": 13,
+    "ganzhi": null,
+    "year_ce": 1874,
+    "precision": "month",
+    "display": "同治十三年四月（公元 1874 年）"
+  },
+  "end_date": null,
+  "location_ids": ["taiwan-qing"],
+  "parties": {
+    "primary_party": "tongzhi",
+    "participants": []
+  },
+  "summary": "同治十三年四月，日本兵船抵台湾登岸，与生番寻衅；命沈葆桢办海防。九月，王大臣与日使成议，退兵回国，给日本难民恤金及台湾军费共五十万。",
+  "claims": [
+    {
+      "claim_text": "同治十三年四月丙戌，日本兵船抵台湾登岸，与生番寻衅。命沈葆桢办海防，兼理各国事务大臣，江、广沿海各口轮船，以时调遣。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十二·穆宗本纪二",
+          "quote": "丙戌，日本兵船抵台湾登岸，与生番寻衅。命沈葆桢办海防，兼理各国事务大臣，江、广沿海各口轮船，以时调遣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B722",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "同治十三年九月辛酉，王大臣与日使成议，退兵回国，给日本难民恤金及台湾军费共五十万。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十二·穆宗本纪二",
+          "quote": "辛酉，王大臣与日使成议，退兵回国，给日本难民恤金及台湾军费共五十万。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B722",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十二·穆宗本纪二",
+      "quote": "丙戌，日本兵船抵台湾登岸，与生番寻衅。命沈葆桢办海防，兼理各国事务大臣，江、广沿海各口轮船，以时调遣。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B722",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷二十二·穆宗本纪二",
+      "quote": "辛酉，王大臣与日使成议，退兵回国，给日本难民恤金及台湾军费共五十万。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B722",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·穆宗本纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

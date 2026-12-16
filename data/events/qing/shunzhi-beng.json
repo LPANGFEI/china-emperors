@@ -1,0 +1,84 @@
+{
+  "id": "shunzhi-beng",
+  "regime_id": "qing",
+  "title": "崩于养心殿，庙号世祖，葬孝陵",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "shunzhi",
+    "era_year": 18,
+    "ganzhi": null,
+    "year_ce": 1661,
+    "precision": "month",
+    "display": "顺治十八年正月丁巳（公元 1661 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "shunzhi",
+    "participants": []
+  },
+  "summary": "顺治十八年正月，世祖不豫，大渐；丁巳崩于养心殿，年二十四。三月上尊谥，庙号世祖，葬孝陵。",
+  "claims": [
+    {
+      "claim_text": "顺治十八年正月壬子，上不豫；丙辰，大渐；丁巳，崩于养心殿，年二十四。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷五·世祖本纪二",
+          "quote": "十八年春正月壬子，上不豫。丙辰，大渐。赦死罪以下。丁巳，崩于养心殿，年二十四。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B75",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "三月癸酉，上尊谥曰体天隆运英睿钦文大德弘功至仁纯孝章皇帝，庙号世祖，葬孝陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷五·世祖本纪二",
+          "quote": "三月癸酉，上尊谥曰体天隆运英睿钦文大德弘功至仁纯孝章皇帝，庙号世祖，葬孝陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B75",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷五·世祖本纪二",
+      "quote": "十八年春正月壬子，上不豫。丙辰，大渐。赦死罪以下。丁巳，崩于养心殿，年二十四。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B75",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷五·世祖本纪二",
+      "quote": "三月癸酉，上尊谥曰体天隆运英睿钦文大德弘功至仁纯孝章皇帝，庙号世祖，葬孝陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B75",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·世祖本纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["本纪不载生年，birth 年据崩时年二十四逆推。"]
+}

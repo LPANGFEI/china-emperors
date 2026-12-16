@@ -1,0 +1,31 @@
+{
+  "id": "humen-qing",
+  "name": "虎门",
+  "aliases": [],
+  "modern_name": "广东省东莞市",
+  "modern_coords": {
+    "lat": 22.8,
+    "lng": 113.6
+  },
+  "coords": {
+    "lat": 22.8,
+    "lng": 113.6
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "清",
+  "regime_ids": ["qing"],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷十九·宣宗本纪三",
+      "quote": "己丑，英人寇广东虎门，副将陈连陛及其子举鹏死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B719",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "道光二十一年英人寇虎门。"
+}

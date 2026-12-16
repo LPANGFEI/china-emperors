@@ -1,0 +1,19 @@
+{
+  "id": "xianfeng",
+  "name": "咸丰",
+  "regime_id": "qing",
+  "ruler_ids": ["xianfeng"],
+  "start": {
+    "year_ce": 1851,
+    "month": null,
+    "day": null,
+    "display": "咸丰元年（公元 1851 年）"
+  },
+  "end": {
+    "year_ce": 1861,
+    "month": null,
+    "day": null,
+    "display": "咸丰十一年（公元 1861 年）"
+  },
+  "note": "道光三十年正月文宗即位，以明年为咸丰元年；十一年七月文宗崩于行宫。"
+}

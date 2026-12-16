@@ -1,0 +1,60 @@
+{
+  "id": "nurhaci-jiubu",
+  "regime_id": "qing",
+  "title": "大破叶赫等九部联军",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 9,
+    "day": null,
+    "month_unknown": false,
+    "era_id": null,
+    "era_year": null,
+    "ganzhi": null,
+    "year_ce": 1593,
+    "precision": "month",
+    "display": "万历二十一年九月（公元 1593 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "nurhaci",
+    "participants": []
+  },
+  "summary": "万历二十一年九月，叶赫纠约扈伦三部、蒙古三部、长白二部，凡九部之兵三万来犯；太祖大败之，擒乌拉贝勒之弟布占泰以归。",
+  "claims": [
+    {
+      "claim_text": "万历二十一年九月，叶赫等九部之兵三万来犯，太祖大败之，敌大溃，俘获无算，擒乌拉贝勒之弟布占泰以归。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "癸巳夏六月，叶赫、哈达、辉发、乌拉四部合兵侵戸布察，遣兵击败之。秋九月，叶赫以不得志于我也，乃纠约扈伦三部乌拉、哈达、辉发，蒙古三部科尔沁、锡伯、卦尔察，长白二部讷殷、朱舍里，凡九部之兵三万来犯。太祖使武里堪侦敌，至浑河，将以夜渡河，逾岭驰以告。太祖曰：“叶赫兵果至耶？其语诸将以旦日战。”及旦，引兵出，谕于众曰：“解尔蔽手，去尔护项，毋自拘絷，不便于奋击。”又申令曰：“乌合之众，其志不一，败其前军，军必反走，我师乘之，靡弗胜矣。”众皆奋。太祖令额亦都以百人挑战。叶赫贝勒布斋策马拒战，马触木而踣，我兵吴谈斩之。科尔沁贝勒明安马陷淖中，易骣马而遁。敌大溃，我军逐北，俘获无算，擒乌拉贝勒之弟布占泰以归。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷一·太祖本纪",
+      "quote": "癸巳夏六月，叶赫、哈达、辉发、乌拉四部合兵侵戸布察，遣兵击败之。秋九月，叶赫以不得志于我也，乃纠约扈伦三部乌拉、哈达、辉发，蒙古三部科尔沁、锡伯、卦尔察，长白二部讷殷、朱舍里，凡九部之兵三万来犯。太祖使武里堪侦敌，至浑河，将以夜渡河，逾岭驰以告。太祖曰：“叶赫兵果至耶？其语诸将以旦日战。”及旦，引兵出，谕于众曰：“解尔蔽手，去尔护项，毋自拘絷，不便于奋击。”又申令曰：“乌合之众，其志不一，败其前军，军必反走，我师乘之，靡弗胜矣。”众皆奋。太祖令额亦都以百人挑战。叶赫贝勒布斋策马拒战，马触木而踣，我兵吴谈斩之。科尔沁贝勒明安马陷淖中，易骣马而遁。敌大溃，我军逐北，俘获无算，擒乌拉贝勒之弟布占泰以归。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·太祖本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

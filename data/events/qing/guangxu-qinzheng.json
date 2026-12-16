@@ -1,0 +1,84 @@
+{
+  "id": "guangxu-qinzheng",
+  "regime_id": "qing",
+  "title": "上始亲政；越二年皇太后归政",
+  "type": "reform",
+  "world_event": false,
+  "date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "guangxu",
+    "era_year": 13,
+    "ganzhi": null,
+    "year_ce": 1887,
+    "precision": "month",
+    "display": "光绪十三年正月癸卯（公元 1887 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "guangxu",
+    "participants": []
+  },
+  "summary": "光绪十三年正月癸卯，穆宗亲政（原文作「上始亲政」），颁诏天下；十五年二月己卯，皇太后归政，上御太和殿受贺，颁诏天下。",
+  "claims": [
+    {
+      "claim_text": "光绪十三年正月癸卯，上始亲政，颁诏天下，覃恩有差。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十三·德宗本纪一",
+          "quote": "癸卯，上始亲政，颁诏天下，覃恩有差。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "光绪十五年二月己卯，皇太后归政。上御太和殿受贺，颁诏天下。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十三·德宗本纪一",
+          "quote": "己卯，皇太后归政。上御太和殿受贺，颁诏天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十三·德宗本纪一",
+      "quote": "癸卯，上始亲政，颁诏天下，覃恩有差。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷二十三·德宗本纪一",
+      "quote": "己卯，皇太后归政。上御太和殿受贺，颁诏天下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·德宗本纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "daoguang-portrait",
+  "person_id": "daoguang",
+  "title": "清宣宗道光皇帝朝服像",
+  "kind": "portrait",
+  "reliability": "near_contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E4%BD%9A%E5%90%8D_%E3%80%8A%E6%B8%85%E5%AE%A3%E5%AE%97%E9%81%93%E5%85%89%E7%9A%87%E5%B8%9D%E6%9C%9D%E6%9C%8D%E5%83%8F%E3%80%8B.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "清宫佚名绘，故宫博物院藏（Wikimedia Commons 影印）",
+  "date": "清（道光朝）",
+  "collection": "故宫博物院",
+  "note": "清宣宗道光皇帝朝服像，清宫绘画。",
+  "file": {
+    "path": "/images/daoguang.webp",
+    "width": 993,
+    "height": 1600,
+    "bytes": 390072,
+    "sha256": "070bbfa2703c6a60e5c9825e0d83a9f7be2bd5e7ba754b4bcd00321a1c10afcf",
+    "format": "webp"
+  }
+}

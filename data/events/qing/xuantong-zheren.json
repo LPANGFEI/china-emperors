@@ -1,0 +1,60 @@
+{
+  "id": "xuantong-zheren",
+  "regime_id": "qing",
+  "title": "诏改立责任内阁，以奕劻为内阁总理大臣",
+  "type": "reform",
+  "world_event": false,
+  "date": {
+    "month": 4,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "xuantong",
+    "era_year": 3,
+    "ganzhi": null,
+    "year_ce": 1911,
+    "precision": "month",
+    "display": "宣统三年四月（公元 1911 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "xuantong",
+    "participants": []
+  },
+  "summary": "宣统三年四月戊寅，诏改立责任内阁，颁内阁官制，授庆亲王奕劻为内阁总理大臣，那桐、徐世昌为协理大臣。",
+  "claims": [
+    {
+      "claim_text": "宣统三年四月戊寅，诏改立责任内阁。颁内阁官制。授庆亲王奕劻为内阁总理大臣，大学士那桐、徐世昌俱为协理大臣。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "戊寅，诏改立责任内阁。颁内阁官制。授庆亲王奕劻为内阁总理大臣，大学士那桐、徐世昌俱为协理大臣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十五·宣统皇帝本纪",
+      "quote": "戊寅，诏改立责任内阁。颁内阁官制。授庆亲王奕劻为内阁总理大臣，大学士那桐、徐世昌俱为协理大臣。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·宣统皇帝本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -8,8 +8,8 @@
   "status": "active",
   "render": true,
   "color": "#793479",
-  "capital_ids": [],
-  "person_ids": [],
+  "capital_ids": ["shengjing-qing"],
+  "person_ids": ["nurhaci", "hongtaiji"],
   "description": "努尔哈赤于天命元年（1616）建元称汗，定国号曰金，史称后金；崇德元年（1636）皇太极改国号大清。",
   "sources": [
     {

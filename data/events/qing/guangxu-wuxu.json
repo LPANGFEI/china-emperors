@@ -1,0 +1,108 @@
+{
+  "id": "guangxu-wuxu",
+  "regime_id": "qing",
+  "title": "诏定国是；八月皇太后复垂帘训政（戊戌变法）",
+  "type": "reform",
+  "world_event": false,
+  "date": {
+    "month": 4,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "guangxu",
+    "era_year": 24,
+    "ganzhi": null,
+    "year_ce": 1898,
+    "precision": "month",
+    "display": "光绪二十四年四月（公元 1898 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "guangxu",
+    "participants": []
+  },
+  "summary": "光绪二十四年四月乙巳，诏定国是，诏设京师大学堂等新政；八月丁亥，皇太后复垂帘于便殿训政，诏以康有为结党营私，逮其党羽；甲午，杨深秀、杨锐、林旭、刘光第、谭嗣同、康广仁俱处斩。",
+  "claims": [
+    {
+      "claim_text": "光绪二十四年四月乙巳，诏定国是，谕中外大小诸臣发愤为雄，博采西学，京师大学堂为行省倡，尤应首先举办。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "乙巳，诏定国是，谕：“中外大小诸臣，自王公至于士庶，各宜发愤为雄。以圣贤义理之学植其根本，兼博采西学之切时势者，实力讲求，以成通达济变之才。京师大学堂为行省倡，尤应首先举办。军机大臣、王大臣妥速会议以闻。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "八月丁亥，皇太后复垂帘于便殿训政。诏以康有为结党营私，莠言乱政，褫其职；有为走免。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "丁亥，皇太后复垂帘于便殿训政。诏以康有为结党营私，莠言乱政，褫其职，与其弟广仁皆逮下狱。有为走免。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "甲午，杨深秀、杨锐、林旭、刘光第、谭嗣同、康广仁俱处斩。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "甲午，杨深秀、杨锐、林旭、刘光第、谭嗣同、康广仁俱处斩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十四·德宗本纪二",
+      "quote": "乙巳，诏定国是，谕：“中外大小诸臣，自王公至于士庶，各宜发愤为雄。以圣贤义理之学植其根本，兼博采西学之切时势者，实力讲求，以成通达济变之才。京师大学堂为行省倡，尤应首先举办。军机大臣、王大臣妥速会议以闻。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷二十四·德宗本纪二",
+      "quote": "丁亥，皇太后复垂帘于便殿训政。诏以康有为结党营私，莠言乱政，褫其职，与其弟广仁皆逮下狱。有为走免。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷二十四·德宗本纪二",
+      "quote": "甲午，杨深秀、杨锐、林旭、刘光第、谭嗣同、康广仁俱处斩。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·德宗本纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

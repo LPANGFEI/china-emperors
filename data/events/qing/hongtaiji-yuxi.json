@@ -1,0 +1,60 @@
+{
+  "id": "hongtaiji-yuxi",
+  "regime_id": "qing",
+  "title": "多尔衮等献传国玉玺，告天受之",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "month": 9,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tiancong",
+    "era_year": 9,
+    "ganzhi": null,
+    "year_ce": 1635,
+    "precision": "month",
+    "display": "天聪九年九月（公元 1635 年）"
+  },
+  "end_date": null,
+  "location_ids": ["shengjing-qing"],
+  "parties": {
+    "primary_party": "hongtaiji",
+    "participants": []
+  },
+  "summary": "天聪九年九月癸丑，贝勒多尔衮等师还，献传国玉玺，告天受之。",
+  "claims": [
+    {
+      "claim_text": "天聪九年九月癸丑，贝勒多尔衮等师还，献玉玺，告天受之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二·太宗本纪一",
+          "quote": "九月癸丑，贝勒多尔衮等师还，献玉玺，告天受之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二·太宗本纪一",
+      "quote": "九月癸丑，贝勒多尔衮等师还，献玉玺，告天受之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·太宗本纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

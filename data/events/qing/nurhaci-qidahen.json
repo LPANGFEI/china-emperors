@@ -1,0 +1,60 @@
+{
+  "id": "nurhaci-qidahen",
+  "regime_id": "qing",
+  "title": "以七大恨告天伐明，下抚顺",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 4,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianming",
+    "era_year": 3,
+    "ganzhi": null,
+    "year_ce": 1618,
+    "precision": "month",
+    "display": "天命三年四月（公元 1618 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "nurhaci",
+    "participants": []
+  },
+  "summary": "天命三年四月壬寅，太祖以七大恨告天，祭堂子而行，伐明；明抚顺游击李永芳降，毁其城；明总兵张承胤等来追，回军击斩之。",
+  "claims": [
+    {
+      "claim_text": "天命三年四月壬寅，上伐明，以七大恨告天，祭堂子而行。上帅右四旗兵趋抚顺，明抚顺游击李永芳降。明总兵张承胤等来追，回军击斩承胤等，班师。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "三年戊午二月，诏将士简军实，颁兵法。壬寅，上伐明，以七大恨告天，祭堂子而行。分兵左四旗趋东州、马根单二城，下之。上帅右四旗兵趋抚顺。明抚顺游击李永芳降，以为总兵官，辖辑降人，毁其城。明总兵张承胤等来追，回军击斩承胤等，班师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷一·太祖本纪",
+      "quote": "三年戊午二月，诏将士简军实，颁兵法。壬寅，上伐明，以七大恨告天，祭堂子而行。分兵左四旗趋东州、马根单二城，下之。上帅右四旗兵趋抚顺。明抚顺游击李永芳降，以为总兵官，辖辑降人，毁其城。明总兵张承胤等来追，回军击斩承胤等，班师。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·太祖本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

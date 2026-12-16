@@ -1,0 +1,60 @@
+{
+  "id": "xianfeng-jiangning",
+  "regime_id": "qing",
+  "title": "太平军陷江宁，将军祥厚等死之",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 2,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "xianfeng",
+    "era_year": 3,
+    "ganzhi": null,
+    "year_ce": 1853,
+    "precision": "month",
+    "display": "咸丰三年二月（公元 1853 年）"
+  },
+  "end_date": null,
+  "location_ids": ["jiangning-qing"],
+  "parties": {
+    "primary_party": "xianfeng",
+    "participants": []
+  },
+  "summary": "咸丰三年二月壬辰，太平军陷江宁，将军祥厚、提督福珠洪阿等死之。",
+  "claims": [
+    {
+      "claim_text": "咸丰三年二月壬辰，贼陷江宁，将军祥厚、提督福珠洪阿等死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "壬辰，贼陷江宁，将军祥厚、提督福珠洪阿等死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十·文宗本纪",
+      "quote": "壬辰，贼陷江宁，将军祥厚、提督福珠洪阿等死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·文宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

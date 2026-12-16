@@ -1,0 +1,31 @@
+{
+  "id": "shanhaiguan-qing",
+  "name": "山海关",
+  "aliases": [],
+  "modern_name": "河北省秦皇岛市山海关区",
+  "modern_coords": {
+    "lat": 40.01,
+    "lng": 119.75
+  },
+  "coords": {
+    "lat": 40.01,
+    "lng": 119.75
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "清",
+  "regime_ids": ["qing"],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷四·世祖本纪一",
+      "quote": "戊寅，李自成率众围山海关，我军逆击之，败贼将唐通于一片石。己卯，师至山海关，三桂开关出迎，大军入关。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "顺治元年四月清军入关处。"
+}

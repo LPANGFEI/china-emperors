@@ -1,0 +1,108 @@
+{
+  "id": "xuantong-wuchang",
+  "regime_id": "qing",
+  "title": "武昌新军变，陷武昌，推黎元洪为都督",
+  "type": "coup",
+  "world_event": true,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "xuantong",
+    "era_year": 3,
+    "ganzhi": null,
+    "year_ce": 1911,
+    "precision": "month",
+    "display": "宣统三年八月乙卯（公元 1911 年）"
+  },
+  "end_date": null,
+  "location_ids": ["wuchang-qing"],
+  "parties": {
+    "primary_party": "xuantong",
+    "participants": []
+  },
+  "summary": "宣统三年八月甲寅，革命党谋乱于武昌，事觉；乙卯，武昌新军变附于革命党，总督瑞澂弃城走，遂陷武昌；武昌军民拥黎元洪称都督，置军政府。",
+  "claims": [
+    {
+      "claim_text": "宣统三年八月甲寅，革命党谋乱于武昌，事觉，捕三十二人，诛刘汝夔等三人。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "甲寅，革命党谋乱于武昌，事觉，捕三十二人，诛刘汝夔等三人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "乙卯，武昌新军变附于革命党，总督瑞澂弃城走，遂陷武昌。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "乙卯，武昌新军变附于革命党，总督瑞澂弃城走，遂陷武昌。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "武昌军民拥陆军第二十一混成协统领官黎元洪称都督，置军政府。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "武昌军民拥陆军第二十一混成协统领官黎元洪称都督，置军政府。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十五·宣统皇帝本纪",
+      "quote": "甲寅，革命党谋乱于武昌，事觉，捕三十二人，诛刘汝夔等三人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷二十五·宣统皇帝本纪",
+      "quote": "乙卯，武昌新军变附于革命党，总督瑞澂弃城走，遂陷武昌。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷二十五·宣统皇帝本纪",
+      "quote": "武昌军民拥陆军第二十一混成协统领官黎元洪称都督，置军政府。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·宣统皇帝本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

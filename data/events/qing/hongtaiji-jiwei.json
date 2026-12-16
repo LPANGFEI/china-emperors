@@ -1,0 +1,60 @@
+{
+  "id": "hongtaiji-jiwei",
+  "regime_id": "qing",
+  "title": "即位于沈阳，诏以明年为天聪元年",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "month": 9,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianming",
+    "era_year": 11,
+    "ganzhi": null,
+    "year_ce": 1626,
+    "precision": "month",
+    "display": "天命十一年九月庚午（公元 1626 年）"
+  },
+  "end_date": null,
+  "location_ids": ["shengjing-qing"],
+  "parties": {
+    "primary_party": "hongtaiji",
+    "participants": []
+  },
+  "summary": "天命十一年九月庚午朔，皇太极即位于沈阳，诏以明年为天聪元年。",
+  "claims": [
+    {
+      "claim_text": "天命十一年丙寅九月庚午朔，即位于沈阳。诏以明年为天聪元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二·太宗本纪一",
+          "quote": "天命十一年丙寅九月庚午朔，即位于沈阳。诏以明年为天聪元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二·太宗本纪一",
+      "quote": "天命十一年丙寅九月庚午朔，即位于沈阳。诏以明年为天聪元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·太宗本纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

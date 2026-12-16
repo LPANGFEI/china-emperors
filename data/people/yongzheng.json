@@ -1,0 +1,302 @@
+{
+  "id": "yongzheng",
+  "name": "雍正帝",
+  "name_en": "Yongzheng Emperor",
+  "sort_name": "雍正",
+  "aliases": ["胤禛", "清世宗", "雍正皇帝"],
+  "names": {
+    "family": "爱新觉罗",
+    "given": "胤禛",
+    "style": null
+  },
+  "temple_name": "世宗",
+  "posthumous_name": {
+    "full": "敬天昌运建中表正文武英明宽仁信毅睿圣大孝至诚宪皇帝",
+    "short": "诚宪"
+  },
+  "regnal_names": ["雍正"],
+  "honorific": null,
+  "tomb_name": "泰陵",
+  "taboo": ["胤禛"],
+  "title_type": "emperor",
+  "regime_id": "qing",
+  "roles": [
+    {
+      "regime_id": "qing",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1722,
+      "end": 1735,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["yongzheng"],
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷九·世宗本纪",
+          "quote": "六十一年十一月，圣祖在畅春园不豫，命代祀圜丘。甲午，圣祖大渐，召于斋宫，宣诏嗣位。圣祖崩。辛丑，上即位，以明年为雍正元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1678,
+      "month": 10,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "康熙十七年十月丁酉（公元 1678 年）",
+      "note": "农历十月丁酉，公历为 1678 年 12 月 13 日。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷六·圣祖本纪一",
+        "quote": "丁酉，皇四子胤禛生，是为世宗，母曰吴雅氏。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B76",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1735,
+      "month": 8,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "yongzheng",
+      "era_year": 13,
+      "ganzhi": null,
+      "display": "雍正十三年八月（公元 1735 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷九·世宗本纪",
+        "quote": "丁亥，上不豫。戊子，上大渐，宣旨传位皇四子宝亲王弘历。己丑，上崩，年五十八。是岁十一月丁未，恭上尊谥曰敬天昌运建中表正文武英明宽仁信毅睿圣大孝至诚宪皇帝，庙号世宗。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "tailing-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷九·世宗本纪",
+        "quote": "乾隆二年三月，葬泰陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "清圣祖第四子，母孝恭仁皇后乌雅氏",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷九·世宗本纪",
+          "quote": "世宗敬天昌运建中表正文武英明宽仁信毅睿圣大孝至诚宪皇帝讳胤禛，圣祖第四子也。母孝恭仁皇后乌雅氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "封爵",
+      "value": "康熙三十七年封贝勒，四十八年封雍亲王",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷九·世宗本纪",
+          "quote": "康熙三十七年封贝勒。四十八年封雍亲王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "康熙六十一年十一月圣祖崩，辛丑即皇帝位，以明年为雍正元年",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷九·世宗本纪",
+          "quote": "六十一年十一月，圣祖在畅春园不豫，命代祀圜丘。甲午，圣祖大渐，召于斋宫，宣诏嗣位。圣祖崩。辛丑，上即位，以明年为雍正元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "建储",
+      "value": "雍正元年八月亲写密封，缄置锦匣，藏于正大光明匾额之后",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷九·世宗本纪",
+          "quote": "甲子，召王大臣九卿面谕之曰：“建储一事，理宜夙定。去年十一月之事，仓卒之间，一言而定。圣祖神圣，非朕所及。今朕亲写密封，缄置锦匣，藏于正大光明匾额之后，诸卿其识之。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "平青海",
+      "value": "雍正二年三月岳锺琪师抵贼巢，罗卜藏丹津遁，青海平",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷九·世宗本纪",
+          "quote": "岳锺琪师抵贼巢，罗卜藏丹津遁，获其母阿尔泰喀屯，青海平。封年羹尧一等公，岳锺琪三等公，发帑金二十万犒军。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "雍正十三年八月崩，年五十八；庙号世宗，乾隆二年三月葬泰陵",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷九·世宗本纪",
+          "quote": "丁亥，上不豫。戊子，上大渐，宣旨传位皇四子宝亲王弘历。己丑，上崩，年五十八。是岁十一月丁未，恭上尊谥曰敬天昌运建中表正文武英明宽仁信毅睿圣大孝至诚宪皇帝，庙号世宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷九·世宗本纪",
+          "quote": "乾隆二年三月，葬泰陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "yongzheng-jiwei",
+    "yongzheng-mijian",
+    "yongzheng-qinghai",
+    "yongzheng-nian",
+    "yongzheng-tanding",
+    "yongzheng-zengjing",
+    "yongzheng-junji",
+    "yongzheng-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "kangxi",
+      "person_name": "康熙帝",
+      "note": "清圣祖。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷九·世宗本纪",
+          "quote": "世宗敬天昌运建中表正文武英明宽仁信毅睿圣大孝至诚宪皇帝讳胤禛，圣祖第四子也。母孝恭仁皇后乌雅氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "孝恭仁皇后乌雅氏",
+      "note": "《清史稿》本纪称母孝恭仁皇后乌雅氏。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷九·世宗本纪",
+          "quote": "世宗敬天昌运建中表正文武英明宽仁信毅睿圣大孝至诚宪皇帝讳胤禛，圣祖第四子也。母孝恭仁皇后乌雅氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "qianlong",
+      "person_name": "弘历",
+      "note": "第四子，即乾隆帝。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷十·高宗本纪一",
+          "quote": "高宗法天隆运至诚先觉体元立极敷文奋武钦明孝慈神圣纯皇帝，讳弘历，世宗第四子",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B710",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["yongzheng-portrait"],
+  "image_status": "available",
+  "image_note": "雍正朝服像轴，清宫绘画。",
+  "evaluations": [
+    {
+      "evaluator": "《清史稿》论曰",
+      "type": "contemporary",
+      "quote": "论曰：圣祖政尚宽仁，世宗以严明继之。论者比于汉之文、景。独孔怀之谊，疑于未笃。然淮南暴伉，有自取之咎，不尽出于文帝之寡恩也。帝研求治道，尤患下吏之疲困。有近臣言州县所入多，宜釐剔。斥之曰：“尔未为州县，恶知州县之难？”至哉言乎，可谓知政要矣！",
+      "source": {
+        "work": "清史稿",
+        "chapter": "卷九·世宗本纪·论曰",
+        "quote": "论曰：圣祖政尚宽仁，世宗以严明继之。论者比于汉之文、景。独孔怀之谊，疑于未笃。然淮南暴伉，有自取之咎，不尽出于文帝之寡恩也。帝研求治道，尤患下吏之疲困。有近臣言州县所入多，宜釐剔。斥之曰：“尔未为州县，恶知州县之难？”至哉言乎，可谓知政要矣！",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·世宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《清史稿》为未定稿，细节需与《清实录》互证。", "崩地本纪未明书，death.place_id 留空。"]
+}

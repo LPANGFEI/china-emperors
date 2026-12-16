@@ -5,15 +5,15 @@
   "ruler_ids": ["song-taizu"],
   "start": {
     "year_ce": 960,
-    "month": null,
+    "month": 1,
     "day": null,
     "display": "建隆元年（公元 960 年）"
   },
   "end": {
     "year_ce": 963,
-    "month": null,
+    "month": 11,
     "day": null,
     "display": "建隆末年（公元 963 年）"
   },
-  "note": "年号起讫按通行纪年；具体改元月日待补。"
+  "note": "建隆元年春正月乙巳，大赦，改元，定有天下之号曰宋；乾德元年十一月甲子，有事南郊，大赦，改元乾德。"
 }

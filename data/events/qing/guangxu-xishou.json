@@ -1,0 +1,108 @@
+{
+  "id": "guangxu-xishou",
+  "regime_id": "qing",
+  "title": "八国联兵陷京师，上奉皇太后西幸西安",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 7,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "guangxu",
+    "era_year": 26,
+    "ganzhi": null,
+    "year_ce": 1900,
+    "precision": "month",
+    "display": "光绪二十六年七月（公元 1900 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing", "taiyuan-qing", "xian-qing"],
+  "parties": {
+    "primary_party": "guangxu",
+    "participants": []
+  },
+  "summary": "光绪二十六年七月己未，德、奥、美、法、英、义、日、俄八国联兵陷京师；庚申，上奉皇太后如太原；闰八月乙巳，诏幸西安，九月壬申至西安府，御巡抚署为行宫。",
+  "claims": [
+    {
+      "claim_text": "光绪二十六年七月己未，德、奥、美、法、英、义、日、俄八国联兵陷京师。庚申，上奉皇太后如太原，行在贯市。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "己未，德、奥、美、法、英、义、日、俄八国联兵陷京师。庚申，上奉皇太后如太原，行在贯市。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "闰八月乙巳，诏幸西安。丁未，启跸。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "乙巳，诏幸西安。丁未，启跸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "九月壬申，至西安府，御巡抚署为行宫。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "壬申，至西安府，御巡抚署为行宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十四·德宗本纪二",
+      "quote": "己未，德、奥、美、法、英、义、日、俄八国联兵陷京师。庚申，上奉皇太后如太原，行在贯市。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷二十四·德宗本纪二",
+      "quote": "乙巳，诏幸西安。丁未，启跸。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷二十四·德宗本纪二",
+      "quote": "壬申，至西安府，御巡抚署为行宫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·德宗本纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

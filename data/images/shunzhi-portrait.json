@@ -1,0 +1,22 @@
+{
+  "id": "shunzhi-portrait",
+  "person_id": "shunzhi",
+  "title": "清世祖顺治皇帝朝服像",
+  "kind": "portrait",
+  "reliability": "near_contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B8%85%E4%B8%96%E7%A5%96%E9%A1%BA%E6%B2%BB%E7%9A%87%E5%B8%9D%E6%9C%9D%E6%9C%8D%E5%83%8F.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "清宫佚名绘，故宫博物院藏（Wikimedia Commons 影印）",
+  "date": "清（17 世纪）",
+  "collection": "故宫博物院",
+  "note": "清人画福临朝服像轴，清宫绘画。",
+  "file": {
+    "path": "/images/shunzhi.webp",
+    "width": 974,
+    "height": 1600,
+    "bytes": 339164,
+    "sha256": "3d1ab204574fcc2b6c030eb2176bb713d19dc2b6a2ad7f45de604d33994a9302",
+    "format": "webp"
+  }
+}

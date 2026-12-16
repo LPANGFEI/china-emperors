@@ -1,0 +1,19 @@
+{
+  "id": "tianming",
+  "name": "天命",
+  "regime_id": "houjin",
+  "ruler_ids": ["nurhaci"],
+  "start": {
+    "year_ce": 1616,
+    "month": null,
+    "day": null,
+    "display": "天命元年（公元 1616 年）"
+  },
+  "end": {
+    "year_ce": 1626,
+    "month": null,
+    "day": null,
+    "display": "天命十一年（公元 1626 年）"
+  },
+  "note": "天命元年丙辰春正月壬申朔，太祖即位，建元天命，定国号曰金；十一年八月太祖崩。"
+}

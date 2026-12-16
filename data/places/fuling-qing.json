@@ -1,0 +1,31 @@
+{
+  "id": "fuling-qing",
+  "name": "福陵",
+  "aliases": [],
+  "modern_name": "辽宁省沈阳市",
+  "modern_coords": {
+    "lat": 41.83,
+    "lng": 123.49
+  },
+  "coords": {
+    "lat": 41.83,
+    "lng": 123.49
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "清",
+  "regime_ids": ["qing", "houjin"],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷一·太祖本纪",
+      "quote": "天聪三年葬福陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "清太祖福陵（沈阳东陵）。"
+}

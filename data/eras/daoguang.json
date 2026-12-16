@@ -1,0 +1,19 @@
+{
+  "id": "daoguang",
+  "name": "道光",
+  "regime_id": "qing",
+  "ruler_ids": ["daoguang"],
+  "start": {
+    "year_ce": 1821,
+    "month": null,
+    "day": null,
+    "display": "道光元年（公元 1821 年）"
+  },
+  "end": {
+    "year_ce": 1850,
+    "month": null,
+    "day": null,
+    "display": "道光三十年（公元 1850 年）"
+  },
+  "note": "嘉庆二十五年八月宣宗即位，以明年为道光元年；三十年正月宣宗崩。"
+}

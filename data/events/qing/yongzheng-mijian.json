@@ -1,0 +1,60 @@
+{
+  "id": "yongzheng-mijian",
+  "regime_id": "qing",
+  "title": "亲写密封藏于正大光明匾额之后，定秘密建储之制",
+  "type": "reform",
+  "world_event": false,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "yongzheng",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1723,
+    "precision": "month",
+    "display": "雍正元年八月甲子（公元 1723 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-qing"],
+  "parties": {
+    "primary_party": "yongzheng",
+    "participants": []
+  },
+  "summary": "雍正元年八月甲子，世宗召王大臣九卿面谕，亲写密封，缄置锦匣，藏于正大光明匾额之后。",
+  "claims": [
+    {
+      "claim_text": "雍正元年八月甲子，召王大臣九卿面谕：「今朕亲写密封，缄置锦匣，藏于正大光明匾额之后，诸卿其识之。」",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷九·世宗本纪",
+          "quote": "甲子，召王大臣九卿面谕之曰：“建储一事，理宜夙定。去年十一月之事，仓卒之间，一言而定。圣祖神圣，非朕所及。今朕亲写密封，缄置锦匣，藏于正大光明匾额之后，诸卿其识之。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷九·世宗本纪",
+      "quote": "甲子，召王大臣九卿面谕之曰：“建储一事，理宜夙定。去年十一月之事，仓卒之间，一言而定。圣祖神圣，非朕所及。今朕亲写密封，缄置锦匣，藏于正大光明匾额之后，诸卿其识之。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B79",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·世宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

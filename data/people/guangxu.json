@@ -1,0 +1,444 @@
+{
+  "id": "guangxu",
+  "name": "光绪帝",
+  "name_en": "Guangxu Emperor",
+  "sort_name": "光绪",
+  "aliases": ["载湉", "清德宗", "光绪皇帝"],
+  "names": {
+    "family": "爱新觉罗",
+    "given": "载湉",
+    "style": null
+  },
+  "temple_name": "德宗",
+  "posthumous_name": {
+    "full": "同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝",
+    "short": "勤景"
+  },
+  "regnal_names": ["光绪"],
+  "honorific": null,
+  "tomb_name": "崇陵",
+  "taboo": ["载湉"],
+  "title_type": "emperor",
+  "regime_id": "qing",
+  "roles": [
+    {
+      "regime_id": "qing",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1874,
+      "end": 1908,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["guangxu"],
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十三·德宗本纪一",
+          "quote": "传懿旨，以上继文宗为子，入承大统，为嗣皇帝。俟嗣皇帝有子，即承继大行皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1871,
+      "month": 6,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "同治十年六月（公元 1871 年）"
+    },
+    "place_id": "beijing-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷二十三·德宗本纪一",
+        "quote": "同治十年六月，诞于太平湖邸第。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1908,
+      "month": 10,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "guangxu",
+      "era_year": 34,
+      "ganzhi": null,
+      "display": "光绪三十四年十月（公元 1908 年）"
+    },
+    "place_id": "yingtai-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷二十四·德宗本纪二",
+        "quote": "壬申，上疾甚。懿旨，醇亲王载沣之子溥仪在宫中教养，覆命载沣监国为摄政王。癸酉，上疾大渐，崩于瀛台涵元殿，年三十有八。遗诏摄政王载沣子溥仪入承大统，为嗣皇帝。皇太后懿旨，命嗣皇帝承继穆宗为嗣，兼承大行皇帝之祧。宣统元年正月己酉，上尊谥曰同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝，庙号德宗，葬崇陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "chongling-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷二十四·德宗本纪二",
+        "quote": "宣统元年正月己酉，上尊谥曰同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝，庙号德宗，葬崇陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "清文宗嗣子，穆宗从弟；本生父醇贤亲王，本生母叶赫那拉氏",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十三·德宗本纪一",
+          "quote": "德宗同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝，讳载湉，文宗嗣子，穆宗从弟也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "出生",
+      "value": "同治十年六月诞于太平湖邸第",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十三·德宗本纪一",
+          "quote": "同治十年六月，诞于太平湖邸第。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "入承大统",
+      "value": "同治十三年十二月穆宗崩，两宫皇太后定议，以载湉入承大统，为嗣皇帝；诏以明年为光绪元年",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十三·德宗本纪一",
+          "quote": "十二月癸酉，穆宗崩，无嗣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十三·德宗本纪一",
+          "quote": "传懿旨，以上继文宗为子，入承大统，为嗣皇帝。俟嗣皇帝有子，即承继大行皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十三·德宗本纪一",
+          "quote": "甲辰，诏以明年为光绪元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "亲政",
+      "value": "光绪十三年正月上始亲政；十五年二月皇太后归政",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十三·德宗本纪一",
+          "quote": "癸卯，上始亲政，颁诏天下，覃恩有差。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十三·德宗本纪一",
+          "quote": "己卯，皇太后归政。上御太和殿受贺，颁诏天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "甲午战争",
+      "value": "二十年七月日本侵朝鲜，下诏宣战；二十一年正月威海、刘公岛陷，水师覆没",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十三·德宗本纪一",
+          "quote": "秋七月乙亥朔，日本侵朝鲜，下诏宣战。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "辛巳，威海陷，守将戴宗骞死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "庚寅，刘公岛陷，水师熸，丁汝昌及总兵刘步蟾死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "马关条约",
+      "value": "二十一年三月李鸿章与日本马关会议，和约成，割台湾、澎湖等",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "己亥，李鸿章与日本全权伊藤博文、陆奥宗光马关会议。和约成，定朝鲜为独立自主国，割辽南地、台湾、澎湖各岛，偿军费二万万，增通商口岸，任日本商民从事工艺制造，暂行驻兵威海。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "戊戌变法",
+      "value": "二十四年四月诏定国是；八月皇太后复垂帘训政，杨深秀等六人处斩",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "乙巳，诏定国是，谕：“中外大小诸臣，自王公至于士庶，各宜发愤为雄。以圣贤义理之学植其根本，兼博采西学之切时势者，实力讲求，以成通达济变之才。京师大学堂为行省倡，尤应首先举办。军机大臣、王大臣妥速会议以闻。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "丁亥，皇太后复垂帘于便殿训政。诏以康有为结党营私，莠言乱政，褫其职，与其弟广仁皆逮下狱。有为走免。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "甲午，杨深秀、杨锐、林旭、刘光第、谭嗣同、康广仁俱处斩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "庚子之变",
+      "value": "二十六年义和拳起事入京，八国联兵陷京师，上奉皇太后西幸西安",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "是月，拳匪起山东，号“义和拳会”，假仇教为名，劫杀相寻，蔓延滋害。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "己未，德、奥、美、法、英、义、日、俄八国联兵陷京师。庚申，上奉皇太后如太原，行在贯市。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "乙巳，诏幸西安。丁未，启跸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "辛丑和约",
+      "value": "二十七年七月奕劻、李鸿章与十一国公使议订和约十二款成",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "戊子，全权大臣奕劻、李鸿章与十一国公使议订和约十二款成。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "三十四年十月崩于瀛台涵元殿，年三十八；庙号德宗，葬崇陵",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "壬申，上疾甚。懿旨，醇亲王载沣之子溥仪在宫中教养，覆命载沣监国为摄政王。癸酉，上疾大渐，崩于瀛台涵元殿，年三十有八。遗诏摄政王载沣子溥仪入承大统，为嗣皇帝。皇太后懿旨，命嗣皇帝承继穆宗为嗣，兼承大行皇帝之祧。宣统元年正月己酉，上尊谥曰同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝，庙号德宗，葬崇陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十四·德宗本纪二",
+          "quote": "宣统元年正月己酉，上尊谥曰同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝，庙号德宗，葬崇陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "guangxu-jiwei",
+    "guangxu-qinzheng",
+    "guangxu-jiawu",
+    "guangxu-weihai",
+    "guangxu-maguan",
+    "guangxu-wuxu",
+    "guangxu-yihetuan",
+    "guangxu-xishou",
+    "guangxu-xinchou",
+    "guangxu-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "醇贤亲王",
+      "note": "本生父，宣宗第七子。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十三·德宗本纪一",
+          "quote": "德宗同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝，讳载湉，文宗嗣子，穆宗从弟也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "叶赫那拉氏",
+      "note": "本生母，孝钦皇后女弟。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十三·德宗本纪一",
+          "quote": "德宗同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝，讳载湉，文宗嗣子，穆宗从弟也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "adopted",
+      "person_id": "xianfeng",
+      "person_name": "咸丰帝",
+      "note": "入承大统，上继文宗为子。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十三·德宗本纪一",
+          "quote": "传懿旨，以上继文宗为子，入承大统，为嗣皇帝。俟嗣皇帝有子，即承继大行皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B723",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["guangxu-portrait"],
+  "image_status": "available",
+  "image_note": "光绪帝像，清宫旧藏，约摄于 1900 年前。",
+  "evaluations": [
+    {
+      "evaluator": "《清史稿》论曰",
+      "type": "contemporary",
+      "quote": "论曰：德宗亲政之时，春秋方富，抱大有为之志，欲张挞伐，以湔国耻。已而师徒挠败，割地输平，遂引新进小臣，锐意更张，为发奋自强之计。然功名之士，险躁自矜，忘投鼠之忌，而弗恤其罔济，言之可为于邑。洎垂廉再出，韬晦瀛台。外侮之来，衅自内作。卒使八国连兵，六龙西狩。庚子以后，怫郁摧伤，奄致殂落，而国运亦因此而倾矣。呜呼，岂非天哉！",
+      "source": {
+        "work": "清史稿",
+        "chapter": "卷二十四·德宗本纪二·论曰",
+        "quote": "论曰：德宗亲政之时，春秋方富，抱大有为之志，欲张挞伐，以湔国耻。已而师徒挠败，割地输平，遂引新进小臣，锐意更张，为发奋自强之计。然功名之士，险躁自矜，忘投鼠之忌，而弗恤其罔济，言之可为于邑。洎垂廉再出，韬晦瀛台。外侮之来，衅自内作。卒使八国连兵，六龙西狩。庚子以后，怫郁摧伤，奄致殂落，而国运亦因此而倾矣。呜呼，岂非天哉！",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·德宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《清史稿》为未定稿，细节需与《清实录》互证。"]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "chongde",
+  "name": "崇德",
+  "regime_id": "qing",
+  "ruler_ids": ["hongtaiji"],
+  "start": {
+    "year_ce": 1636,
+    "month": null,
+    "day": null,
+    "display": "崇德元年（公元 1636 年）"
+  },
+  "end": {
+    "year_ce": 1643,
+    "month": null,
+    "day": null,
+    "display": "崇德八年（公元 1643 年）"
+  },
+  "note": "崇德元年四月太宗祭告天地，定国号曰大清，改元崇德；八年八月太宗崩。"
+}

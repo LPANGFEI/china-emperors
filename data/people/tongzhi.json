@@ -1,0 +1,324 @@
+{
+  "id": "tongzhi",
+  "name": "同治帝",
+  "name_en": "Tongzhi Emperor",
+  "sort_name": "同治",
+  "aliases": ["载淳", "清穆宗", "同治皇帝"],
+  "names": {
+    "family": "爱新觉罗",
+    "given": "载淳",
+    "style": null
+  },
+  "temple_name": "穆宗",
+  "posthumous_name": {
+    "full": "继天开运受中居正保大定功圣智诚孝信敏恭宽毅皇帝",
+    "short": "宽毅"
+  },
+  "regnal_names": ["同治"],
+  "honorific": null,
+  "tomb_name": "惠陵",
+  "taboo": ["载淳"],
+  "title_type": "emperor",
+  "regime_id": "qing",
+  "roles": [
+    {
+      "regime_id": "qing",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1861,
+      "end": 1874,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["tongzhi"],
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十一·穆宗本纪一",
+          "quote": "甲子，上御太和殿即皇帝位，受朝。颁诏天下，以明年为同治元年，加恩中外，罪非常赦所不原者，咸赦除之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B721",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1856,
+      "month": 3,
+      "day": 23,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "咸丰六年三月二十三日（公元 1856 年）"
+    },
+    "place_id": "beijing-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷二十一·穆宗本纪一",
+        "quote": "穆宗继天开运受中居正保大定功圣智诚孝信敏恭宽毅皇帝，讳载淳，文宗长子，母孝钦显皇后那拉氏，咸丰六年三月二十三日，生于储秀宫。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B721",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1874,
+      "month": 12,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "tongzhi",
+      "era_year": 13,
+      "ganzhi": null,
+      "display": "同治十三年十二月（公元 1874 年）",
+      "note": "农历十二月跨公历 1875 年 1 月，依 R4 month 记 12；year_ce 仍从年号换算记 1874。"
+    },
+    "place_id": "beijing-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷二十二·穆宗本纪二",
+        "quote": "上疾大渐，崩于养心殿，年十九。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B722",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "huiling-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷二十二·穆宗本纪二",
+        "quote": "光绪元年二月戊子，皇后阿鲁特氏崩。三月己亥，上尊谥曰继天开运受中居正保大定功圣智诚孝信敏恭宽毅皇帝，庙号穆宗。五年三月庚午，葬惠陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B722",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "清文宗长子，母孝钦显皇后那拉氏",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十一·穆宗本纪一",
+          "quote": "穆宗继天开运受中居正保大定功圣智诚孝信敏恭宽毅皇帝，讳载淳，文宗长子，母孝钦显皇后那拉氏，咸丰六年三月二十三日，生于储秀宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B721",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "咸丰十一年十月甲子御太和殿即皇帝位，以明年为同治元年",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十一·穆宗本纪一",
+          "quote": "甲子，上御太和殿即皇帝位，受朝。颁诏天下，以明年为同治元年，加恩中外，罪非常赦所不原者，咸赦除之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B721",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "辛酉政变",
+      "value": "咸丰十一年十月诏赐载垣、端华自尽，肃顺处斩",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十一·穆宗本纪一",
+          "quote": "辛酉，恭亲王等拟请载垣、端华、肃顺照大逆律凌迟。诏赐载垣、端华自尽，肃顺处斩，褫景寿、穆荫、匡源、杜翰、焦佑瀛职，穆荫遣戍军台。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B721",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "克复江宁",
+      "value": "同治三年六月官军克复江宁，洪秀全先自尽，江南平",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十一·穆宗本纪一",
+          "quote": "戊戌，官军克复江宁，洪秀全先自尽，其子福瑱遁，获贼酋洪仁达、李秀成，江南平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B721",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "同文馆",
+      "value": "同治六年正月命徐继畬管新设同文馆事务",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十二·穆宗本纪二",
+          "quote": "丙子，命徐继畬仍在总理各国事务衙门行走，管新设同文馆事务。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B722",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "亲政",
+      "value": "同治十二年正月亲政，诏恪遵慈训，敬天法祖，勤政爱民",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十二·穆宗本纪二",
+          "quote": "丙午，上亲政，诏“恪遵慈训，敬天法祖，勤政爱民”。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B722",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "台湾之役",
+      "value": "同治十三年四月日本兵船抵台湾寻衅；九月议定退兵",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十二·穆宗本纪二",
+          "quote": "丙戌，日本兵船抵台湾登岸，与生番寻衅。命沈葆桢办海防，兼理各国事务大臣，江、广沿海各口轮船，以时调遣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B722",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十二·穆宗本纪二",
+          "quote": "辛酉，王大臣与日使成议，退兵回国，给日本难民恤金及台湾军费共五十万。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B722",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "同治十三年十二月崩于养心殿，年十九；庙号穆宗，五年三月葬惠陵",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十二·穆宗本纪二",
+          "quote": "上疾大渐，崩于养心殿，年十九。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B722",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十二·穆宗本纪二",
+          "quote": "光绪元年二月戊子，皇后阿鲁特氏崩。三月己亥，上尊谥曰继天开运受中居正保大定功圣智诚孝信敏恭宽毅皇帝，庙号穆宗。五年三月庚午，葬惠陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B722",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "tongzhi-jiwei",
+    "tongzhi-xinyou",
+    "tongzhi-jiangning",
+    "tongzhi-tongwenguan",
+    "tongzhi-tianjin-jiaoan",
+    "tongzhi-qinzheng",
+    "tongzhi-taiwan",
+    "tongzhi-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "xianfeng",
+      "person_name": "咸丰帝",
+      "note": "清文宗。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十一·穆宗本纪一",
+          "quote": "穆宗继天开运受中居正保大定功圣智诚孝信敏恭宽毅皇帝，讳载淳，文宗长子，母孝钦显皇后那拉氏，咸丰六年三月二十三日，生于储秀宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B721",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "孝钦显皇后那拉氏",
+      "note": "《清史稿》本纪称母孝钦显皇后那拉氏。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十一·穆宗本纪一",
+          "quote": "穆宗继天开运受中居正保大定功圣智诚孝信敏恭宽毅皇帝，讳载淳，文宗长子，母孝钦显皇后那拉氏，咸丰六年三月二十三日，生于储秀宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B721",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["tongzhi-portrait"],
+  "image_status": "available",
+  "image_note": "清穆宗同治皇帝朝服像，清宫绘画。",
+  "evaluations": [
+    {
+      "evaluator": "《清史稿》论曰",
+      "type": "contemporary",
+      "quote": "论曰：穆宗冲龄即阼，母后垂帘。国运中兴，十年之间，盗贼划平，中外乂安。非夫宫府一体，将相协和，何以臻兹？泊帝亲裁大政，不自暇逸。遇变修省，至勤也。闻灾蠲恤，至仁也。不言符瑞，至明也。藉使蕲至中寿，日新而光大之，庸讵不与前古媲隆。顾乃奄弃臣民，未竟所施，惜哉！",
+      "source": {
+        "work": "清史稿",
+        "chapter": "卷二十二·穆宗本纪二·论曰",
+        "quote": "论曰：穆宗冲龄即阼，母后垂帘。国运中兴，十年之间，盗贼划平，中外乂安。非夫宫府一体，将相协和，何以臻兹？泊帝亲裁大政，不自暇逸。遇变修省，至勤也。闻灾蠲恤，至仁也。不言符瑞，至明也。藉使蕲至中寿，日新而光大之，庸讵不与前古媲隆。顾乃奄弃臣民，未竟所施，惜哉！",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B722",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·穆宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《清史稿》为未定稿，细节需与《清实录》互证。"]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "tongzhi",
+  "name": "同治",
+  "regime_id": "qing",
+  "ruler_ids": ["tongzhi"],
+  "start": {
+    "year_ce": 1862,
+    "month": null,
+    "day": null,
+    "display": "同治元年（公元 1862 年）"
+  },
+  "end": {
+    "year_ce": 1874,
+    "month": null,
+    "day": null,
+    "display": "同治十三年（公元 1874 年）"
+  },
+  "note": "咸丰十一年十月穆宗即位，以明年为同治元年；十三年十二月穆宗崩。"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "nurhaci-ningyuan",
+  "regime_id": "qing",
+  "title": "伐明宁远，袁崇焕固守，不克而还",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianming",
+    "era_year": 11,
+    "ganzhi": null,
+    "year_ce": 1626,
+    "precision": "month",
+    "display": "天命十一年正月（公元 1626 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "nurhaci",
+    "participants": []
+  },
+  "summary": "天命十一年正月，太祖起兵伐明宁远；袁崇焕偕满桂、祖大寿婴城固守，城上放西洋炮，太祖乃罢攻班师。",
+  "claims": [
+    {
+      "claim_text": "天命十一年正月戊午，上起兵伐明宁远。宁前道袁崇焕偕总兵满桂、副将祖大寿婴城固守。天寒土冻，凿城不隳，城上放西洋炮，颇伤士卒，乃罢攻。……班师。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "十一年丙寅春正月戊午，上起兵伐明宁远。至右屯，守将遁，收其积谷。至锦州，戍将俱先遁。丁卯，至宁远。宁前道袁崇焕偕总兵满桂、副将祖大寿婴城固守。天寒土冻，凿城不隳，城上放西洋炮，颇伤士卒，乃罢攻。遣武讷格将蒙古兵攻觉华岛，夺舟二千，尽焚其军储，班师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷一·太祖本纪",
+      "quote": "十一年丙寅春正月戊午，上起兵伐明宁远。至右屯，守将遁，收其积谷。至锦州，戍将俱先遁。丁卯，至宁远。宁前道袁崇焕偕总兵满桂、副将祖大寿婴城固守。天寒土冻，凿城不隳，城上放西洋炮，颇伤士卒，乃罢攻。遣武讷格将蒙古兵攻觉华岛，夺舟二千，尽焚其军储，班师。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·太祖本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

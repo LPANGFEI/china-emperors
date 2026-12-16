@@ -1,0 +1,84 @@
+{
+  "id": "hongtaiji-songjin",
+  "regime_id": "qing",
+  "title": "拔松山，擒洪承畴；克锦州，祖大寿降",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 2,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongde",
+    "era_year": 7,
+    "ganzhi": null,
+    "year_ce": 1642,
+    "precision": "month",
+    "display": "崇德七年二月（公元 1642 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "hongtaiji",
+    "participants": []
+  },
+  "summary": "崇德七年二月辛酉，豪格等奏拔松山，擒明总督洪承畴等；三月己卯，克锦州，祖大寿以所部七千馀人出降。",
+  "claims": [
+    {
+      "claim_text": "崇德七年二月辛酉，豪格、阿达礼、多铎、罗洛宏奏拔松山，擒明总督洪承畴，巡抚邱民仰，总兵王廷臣、曹变蛟、祖大乐，游击祖大名、大成等。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷三·太宗本纪二",
+          "quote": "辛酉，豪格、阿达礼、多铎、罗洛宏奏拔松山，擒明总督洪承畴，巡抚邱民仰，总兵王廷臣、曹变蛟、祖大乐，游击祖大名、大成等。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "三月己卯，克锦州，祖大寿以所部七千馀人出降。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷三·太宗本纪二",
+          "quote": "己卯，克锦州，祖大寿以所部七千馀人出降。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷三·太宗本纪二",
+      "quote": "辛酉，豪格、阿达礼、多铎、罗洛宏奏拔松山，擒明总督洪承畴，巡抚邱民仰，总兵王廷臣、曹变蛟、祖大乐，游击祖大名、大成等。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷三·太宗本纪二",
+      "quote": "己卯，克锦州，祖大寿以所部七千馀人出降。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·太宗本纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

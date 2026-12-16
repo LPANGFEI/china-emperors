@@ -1,0 +1,75 @@
+{
+  "id": "nurhaci-beng",
+  "regime_id": "qing",
+  "title": "崩于爱鸡堡，庙号太祖，葬福陵",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianming",
+    "era_year": 11,
+    "ganzhi": null,
+    "year_ce": 1626,
+    "precision": "month",
+    "display": "天命十一年八月庚戌（公元 1626 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "nurhaci",
+    "participants": []
+  },
+  "summary": "天命十一年八月，太祖大渐，乘舟回；庚戌至爱鸡堡崩，年六十八。天聪三年葬福陵，庙号太祖，累谥高皇帝。",
+  "claims": [
+    {
+      "claim_text": "天命十一年八月丙午，上大渐，乘舟回。庚戌，至爱鸡堡，上崩，入宫发丧。在位十一年，年六十有八。天聪三年葬福陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "八月丙午，上大渐，乘舟回。庚戌，至爱鸡堡，上崩，入宫发丧。在位十一年，年六十有八。天聪三年葬福陵。初谥武皇帝，庙号太祖，改谥高皇帝，累谥承天广运圣德神功肇纪立极仁孝睿武端毅钦安弘文定业高皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "初谥武皇帝，庙号太祖，改谥高皇帝，累谥承天广运圣德神功肇纪立极仁孝睿武端毅钦安弘文定业高皇帝。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "八月丙午，上大渐，乘舟回。庚戌，至爱鸡堡，上崩，入宫发丧。在位十一年，年六十有八。天聪三年葬福陵。初谥武皇帝，庙号太祖，改谥高皇帝，累谥承天广运圣德神功肇纪立极仁孝睿武端毅钦安弘文定业高皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷一·太祖本纪",
+      "quote": "八月丙午，上大渐，乘舟回。庚戌，至爱鸡堡，上崩，入宫发丧。在位十一年，年六十有八。天聪三年葬福陵。初谥武皇帝，庙号太祖，改谥高皇帝，累谥承天广运圣德神功肇纪立极仁孝睿武端毅钦安弘文定业高皇帝。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·太祖本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

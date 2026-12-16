@@ -1,0 +1,337 @@
+{
+  "id": "xuantong",
+  "name": "宣统帝",
+  "name_en": "Xuantong Emperor",
+  "sort_name": "宣统",
+  "aliases": ["溥仪", "清宣统帝", "宣统皇帝"],
+  "names": {
+    "family": "爱新觉罗",
+    "given": "溥仪",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": null,
+  "regnal_names": ["宣统"],
+  "honorific": null,
+  "tomb_name": null,
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "qing",
+  "roles": [
+    {
+      "regime_id": "qing",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1908,
+      "end": 1912,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["xuantong"],
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "辛卯，帝即位于太和殿，以明年为宣统元年。颁诏天下，罪非常所不原者咸赦除之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1906,
+      "month": 1,
+      "day": 14,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "光绪三十二年正月十四日（公元 1906 年）"
+    },
+    "place_id": "beijing-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷二十五·宣统皇帝本纪",
+        "quote": "光绪三十二年春正月十四日，诞于醇邸。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": null,
+      "month": null,
+      "day": null,
+      "precision": "unknown",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "卒年无考",
+      "note": "《清史稿·宣统皇帝本纪》止于宣统三年十二月逊位，不载卒年；溥仪卒于 1967 年，不在本站主表下限（1912）以内。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷二十五·宣统皇帝本纪",
+        "quote": "遂逊位。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": null,
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷二十五·宣统皇帝本纪",
+        "quote": "于宗庙陵寝永远奉祀，先皇陵制如旧妥修各节，均已一律担承。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "宣宗之曾孙，醇贤亲王之孙，监国摄政王载沣之子；于德宗为本生弟子",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "宣统皇帝名溥仪，宣宗之曾孙",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "监国摄政王载沣之子也，于德宗为本生弟子。母摄政王嫡福晋苏完瓜尔佳氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "出生",
+      "value": "光绪三十二年正月十四日诞于醇邸",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "光绪三十二年春正月十四日，诞于醇邸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "入承大统",
+      "value": "光绪三十四年十月德宗崩，奉太皇太后懿旨入承大统，为嗣皇帝，时年三岁",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "三十四年冬十月壬申，德宗疾大渐，太皇太后命教养宫内。癸酉，德宗崩，奉太皇太后懿旨，入承大统，为嗣皇帝，嗣穆宗，兼承大行皇帝之祧，时年三岁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "光绪三十四年十一月辛卯即位于太和殿，以明年为宣统元年",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "辛卯，帝即位于太和殿，以明年为宣统元年。颁诏天下，罪非常所不原者咸赦除之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "责任内阁",
+      "value": "宣统三年四月诏改立责任内阁，以奕劻为内阁总理大臣",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "戊寅，诏改立责任内阁。颁内阁官制。授庆亲王奕劻为内阁总理大臣，大学士那桐、徐世昌俱为协理大臣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "武昌新军变",
+      "value": "宣统三年八月武昌新军变，陷武昌，拥黎元洪为都督；起袁世凯为湖广总督",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "甲寅，革命党谋乱于武昌，事觉，捕三十二人，诛刘汝夔等三人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "乙卯，武昌新军变附于革命党，总督瑞澂弃城走，遂陷武昌。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "丁巳，起袁世凯为湖广总督，岑春煊为四川总督，俱督办剿抚事宜。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "逊位",
+      "value": "宣统三年十二月袁世凯与南方议定优待条件，诏定立宪共和国体，遂逊位",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "己酉，皇太后懿旨，授袁世凯全权，与民军商酌条件奏闻。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "戊午，袁世凯奏与南方代表伍廷芳议，赞成共和，并进皇室优待条件八，皇族待遇条件四，满、蒙、回、藏待遇条件七，凡十九条。皇太后命袁世凯以全权立临时共和政府，与民军商统一办法。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "是用外观大势，内审舆情，特率皇帝将统治权公诸全国，定为立宪共和国体。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "遂逊位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": ["xuantong-jiwei", "xuantong-zheren", "xuantong-wuchang", "xuantong-yuan", "xuantong-xunwei"],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "载沣",
+      "note": "监国摄政王，醇亲王。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "监国摄政王载沣之子也，于德宗为本生弟子。母摄政王嫡福晋苏完瓜尔佳氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "苏完瓜尔佳氏",
+      "note": "摄政王嫡福晋。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十五·宣统皇帝本纪",
+          "quote": "监国摄政王载沣之子也，于德宗为本生弟子。母摄政王嫡福晋苏完瓜尔佳氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["xuantong-portrait"],
+  "image_status": "available",
+  "image_note": "宣统元年（1909）英美画报所刊溥仪像。",
+  "evaluations": [
+    {
+      "evaluator": "《清史稿》论曰",
+      "type": "contemporary",
+      "quote": "论曰：帝冲龄嗣服，监国摄政，军国机务，悉由处分，大事并白太后取进止。大变既起，遽谢政权，天下为公，永存优待，遂开千古未有之奇。虞宾在位，文物犹新。是非论定，修史者每难之。然孔子作春秋，笔则笔，削则削。所见之世且详于所闻，一朝掌故，乌可从阙。傥亦为天下后世所共鉴欤？",
+      "source": {
+        "work": "清史稿",
+        "chapter": "卷二十五·宣统皇帝本纪·论曰",
+        "quote": "论曰：帝冲龄嗣服，监国摄政，军国机务，悉由处分，大事并白太后取进止。大变既起，遽谢政权，天下为公，永存优待，遂开千古未有之奇。虞宾在位，文物犹新。是非论定，修史者每难之。然孔子作春秋，笔则笔，削则削。所见之世且详于所闻，一朝掌故，乌可从阙。傥亦为天下后世所共鉴欤？",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B725",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·宣统皇帝本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "《清史稿》为未定稿，细节需与《清实录》互证。",
+    "本纪止于宣统三年十二月逊位，不载卒年与陵墓；卒年用 precision unknown，burial.place_id 留空。",
+    "溥仪逊位后之复辟、伪满时期不入主表（决策第 8 条）。"
+  ]
+}

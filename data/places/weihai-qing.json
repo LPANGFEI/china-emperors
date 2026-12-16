@@ -1,0 +1,31 @@
+{
+  "id": "weihai-qing",
+  "name": "威海",
+  "aliases": [],
+  "modern_name": "山东省威海市",
+  "modern_coords": {
+    "lat": 37.5,
+    "lng": 122.1
+  },
+  "coords": {
+    "lat": 37.5,
+    "lng": 122.1
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "清",
+  "regime_ids": ["qing"],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十四·德宗本纪二",
+      "quote": "辛巳，威海陷，守将戴宗骞死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B724",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "光绪二十一年威海陷。"
+}

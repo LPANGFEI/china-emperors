@@ -1,0 +1,373 @@
+{
+  "id": "nurhaci",
+  "name": "清太祖",
+  "name_en": "Nurhaci",
+  "sort_name": "清太祖",
+  "aliases": ["努尔哈齐", "努尔哈赤", "清太祖高皇帝"],
+  "names": {
+    "family": "爱新觉罗",
+    "given": "努尔哈齐",
+    "style": null
+  },
+  "temple_name": "太祖",
+  "posthumous_name": {
+    "full": "承天广运圣德神功肇纪立极仁孝睿武端毅钦安弘文定业高皇帝",
+    "short": "业高"
+  },
+  "regnal_names": ["天命"],
+  "honorific": "覆育列国英明皇帝",
+  "tomb_name": "福陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "qing",
+  "roles": [
+    {
+      "regime_id": "houjin",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1616,
+      "end": 1626,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["tianming"],
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "天命元年丙辰春正月壬申朔，上即位，建元天命，定国号曰金。诸贝勒大臣上尊号曰覆育列国英明皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "regime_id": "qing",
+      "title_type": "emperor",
+      "title": "太祖（追尊）",
+      "start": 1616,
+      "end": 1626,
+      "posthumous": true,
+      "reigned": false,
+      "era_ids": [],
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷三·太宗本纪二",
+          "quote": "丙戌，追尊始祖为泽王，高祖为庆王，曾祖为昌王，祖为福王，考谥曰承天广运圣德神功肇纪立极仁孝武皇帝，庙号太祖，陵曰福陵；",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1559,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "明嘉靖三十八年（公元 1559 年）",
+      "note": "本纪仅书「是岁己未，明嘉靖三十八年也」，不书月日。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷一·太祖本纪",
+        "quote": "显祖有子五，太祖其长也。母喜塔喇氏，是为宣皇后。孕十三月而生。是岁己未，明嘉靖三十八年也。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1626,
+      "month": 8,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "tianming",
+      "era_year": 11,
+      "ganzhi": null,
+      "display": "天命十一年八月（公元 1626 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷一·太祖本纪",
+        "quote": "八月丙午，上大渐，乘舟回。庚戌，至爱鸡堡，上崩，入宫发丧。在位十一年，年六十有八。天聪三年葬福陵。初谥武皇帝，庙号太祖，改谥高皇帝，累谥承天广运圣德神功肇纪立极仁孝睿武端毅钦安弘文定业高皇帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "fuling-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷一·太祖本纪",
+        "quote": "八月丙午，上大渐，乘舟回。庚戌，至爱鸡堡，上崩，入宫发丧。在位十一年，年六十有八。天聪三年葬福陵。初谥武皇帝，庙号太祖，改谥高皇帝，累谥承天广运圣德神功肇纪立极仁孝睿武端毅钦安弘文定业高皇帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "显祖长子，母喜塔喇氏（宣皇后）；姓爱新觉罗氏，讳努尔哈齐",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "太祖〈承天广运圣德神功肇纪立极仁孝睿武端毅钦安弘文定业〉高皇帝，姓爱新觉罗氏，讳努尔哈齐。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "显祖有子五，太祖其长也。母喜塔喇氏，是为宣皇后。孕十三月而生。是岁己未，明嘉靖三十八年也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "起兵",
+      "value": "万历十一年五月起兵讨尼堪外兰，克图伦城",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "癸未夏五月，太祖起兵讨尼堪外兰，诺米纳兵不至，尼堪外兰遁之甲版。太祖兵克图伦城，尼堪外兰遁之河口台。兵逐之，近明边，明兵出，尼堪外兰遁之鹅尔浑。兵出无功，由于诺米纳之背约，且泄师期也。杀诺米纳及其弟奈喀达。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "建国",
+      "value": "天命元年正月即位，建元天命，定国号曰金，上尊号覆育列国英明皇帝",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "天命元年丙辰春正月壬申朔，上即位，建元天命，定国号曰金。诸贝勒大臣上尊号曰覆育列国英明皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "伐明",
+      "value": "天命三年四月以七大恨告天伐明，下抚顺",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "三年戊午二月，诏将士简军实，颁兵法。壬寅，上伐明，以七大恨告天，祭堂子而行。分兵左四旗趋东州、马根单二城，下之。上帅右四旗兵趋抚顺。明抚顺游击李永芳降，以为总兵官，辖辑降人，毁其城。明总兵张承胤等来追，回军击斩承胤等，班师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "萨尔浒",
+      "value": "天命四年三月大破明四路之师",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "上至太兰察兵势，命大军攻萨尔浒，垂暮堕其垒，入夜夹攻松军。松不支，及其副王宣、赵梦麟等皆死。追北至勺琴山，西路军破。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "取辽",
+      "value": "天命六年三月入沈阳、辽阳",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "三月壬子，上大举攻明沈阳，以舟载攻具，自浑河下。沈阳守御甚备，环濠植签，我军拔签猛进，明军殊死战，阵斩总兵贺世贤以下。乙卯，入沈阳。复败其援军总兵陈策等于浑河，败总兵李秉诚于白塔铺，援军尽走。庚申，乘胜趋辽阳。袁应泰引水注濠，环城列炮，督军出战，不支而退，守城楼。壬戌，我右翼军毁闸，左翼军毁桥，右翼傅西城升陴，左翼闻之，毕登。明军犹列炬巷战，达旦皆溃，袁应泰自焚死，御史张铨被执，不屈死。癸亥，入辽阳。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "迁都",
+      "value": "天命十年三月迁都沈阳，是曰盛京",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "三月庚午，迁都沈阳，凡五迁乃定都焉，是曰盛京。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "宁远",
+      "value": "天命十一年正月伐明宁远，不克而还",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "十一年丙寅春正月戊午，上起兵伐明宁远。至右屯，守将遁，收其积谷。至锦州，戍将俱先遁。丁卯，至宁远。宁前道袁崇焕偕总兵满桂、副将祖大寿婴城固守。天寒土冻，凿城不隳，城上放西洋炮，颇伤士卒，乃罢攻。遣武讷格将蒙古兵攻觉华岛，夺舟二千，尽焚其军储，班师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "天命十一年八月崩于爱鸡堡，年六十八；天聪三年葬福陵，庙号太祖",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "八月丙午，上大渐，乘舟回。庚戌，至爱鸡堡，上崩，入宫发丧。在位十一年，年六十有八。天聪三年葬福陵。初谥武皇帝，庙号太祖，改谥高皇帝，累谥承天广运圣德神功肇纪立极仁孝睿武端毅钦安弘文定业高皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "nurhaci-qibing",
+    "nurhaci-jiubu",
+    "nurhaci-tianming",
+    "nurhaci-qidahen",
+    "nurhaci-salhu",
+    "nurhaci-liaoyang",
+    "nurhaci-qianshenyang",
+    "nurhaci-ningyuan",
+    "nurhaci-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "塔克世",
+      "note": "清显祖宣皇帝。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "次塔克世，是为显祖宣皇帝",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "喜塔喇氏",
+      "note": "宣皇后。《清史稿》称母喜塔喇氏，是为宣皇后。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "显祖有子五，太祖其长也。母喜塔喇氏，是为宣皇后。孕十三月而生。是岁己未，明嘉靖三十八年也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "hongtaiji",
+      "person_name": "皇太极",
+      "note": "第八子，即清太宗。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二·太宗本纪一",
+          "quote": "太宗应天兴国弘德彰武宽温仁圣睿孝敬敏昭定隆道显功文皇帝，讳皇太极，太祖第八子，母孝慈高皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["nurhaci-portrait"],
+  "image_status": "available",
+  "image_note": "清人画努尔哈赤朝服像轴，清宫绘画。",
+  "evaluations": [
+    {
+      "evaluator": "《清史稿》论曰",
+      "type": "contemporary",
+      "quote": "论曰：太祖天锡智勇，神武绝伦。蒙难艰贞，明夷用晦。迨归附日众，阻贰潜消。自摧九部之师，境宇日拓。用兵三十馀年，建国践祚。萨尔浒一役，翦商业定。迁都沈阳，规模远矣。比于岐、丰，无多让焉。",
+      "source": {
+        "work": "清史稿",
+        "chapter": "卷一·太祖本纪·论曰",
+        "quote": "论曰：太祖天锡智勇，神武绝伦。蒙难艰贞，明夷用晦。迨归附日众，阻贰潜消。自摧九部之师，境宇日拓。用兵三十馀年，建国践祚。萨尔浒一役，翦商业定。迁都沈阳，规模远矣。比于岐、丰，无多让焉。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·太祖本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "本纪仅载生年（嘉靖三十八年），不书月日。",
+    "《清史稿》为未定稿，细节需与《清实录》互证。",
+    "天命元年定国号曰金（史称后金）；崇德元年皇太极改国号大清，故清政权条目起于 1636 年。"
+  ]
+}

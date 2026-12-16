@@ -1,0 +1,372 @@
+{
+  "id": "hongtaiji",
+  "name": "清太宗",
+  "name_en": "Hong Taiji",
+  "sort_name": "清太宗",
+  "aliases": ["皇太极", "天聪汗", "宽温仁圣皇帝", "清太宗文皇帝"],
+  "names": {
+    "family": "爱新觉罗",
+    "given": "皇太极",
+    "style": null
+  },
+  "temple_name": "太宗",
+  "posthumous_name": {
+    "full": "应天兴国弘德彰武宽温仁圣睿孝敬敏昭定隆道显功文皇帝",
+    "short": "功文"
+  },
+  "regnal_names": ["天聪", "崇德"],
+  "honorific": "宽温仁圣皇帝",
+  "tomb_name": "昭陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "qing",
+  "roles": [
+    {
+      "regime_id": "houjin",
+      "title_type": "khan",
+      "title": "大汗",
+      "start": 1626,
+      "end": 1636,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["tiancong"],
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二·太宗本纪一",
+          "quote": "天命十一年丙寅九月庚午朔，即位于沈阳。诏以明年为天聪元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "regime_id": "qing",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1636,
+      "end": 1643,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["chongde"],
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷三·太宗本纪二",
+          "quote": "崇德元年夏四月乙酉，祭告天地，行受尊号礼，定有天下之号曰大清，改元崇德，群臣上尊号曰宽温仁圣皇帝，受朝贺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1592,
+      "month": 10,
+      "day": 25,
+      "precision": "day",
+      "month_unknown": false,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "万历二十年十月二十五日（公元 1592 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷一·太祖本纪",
+        "quote": "壬辰冬十月二十五日，第八子皇太极生，高皇后出也，是为太宗。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1643,
+      "month": 8,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "chongde",
+      "era_year": 8,
+      "ganzhi": null,
+      "display": "崇德八年八月（公元 1643 年）"
+    },
+    "place_id": "shengjing-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷三·太宗本纪二",
+        "quote": "庚午，上御崇政殿。是夕，亥时，无疾崩，年五十有二，在位十七年。九月壬子，葬昭陵。冬十月丁卯，上尊谥曰应天兴国弘德彰武宽温仁圣睿孝文皇帝，庙号太宗，累上尊谥曰应天兴国弘德彰武宽温仁圣睿孝敬敏昭定隆道显功文皇帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "zhaoling-qing",
+    "sources": [
+      {
+        "work": "清史稿",
+        "chapter": "卷三·太宗本纪二",
+        "quote": "庚午，上御崇政殿。是夕，亥时，无疾崩，年五十有二，在位十七年。九月壬子，葬昭陵。冬十月丁卯，上尊谥曰应天兴国弘德彰武宽温仁圣睿孝文皇帝，庙号太宗，累上尊谥曰应天兴国弘德彰武宽温仁圣睿孝敬敏昭定隆道显功文皇帝。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "清太祖第八子，母孝慈高皇后",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二·太宗本纪一",
+          "quote": "太宗应天兴国弘德彰武宽温仁圣睿孝敬敏昭定隆道显功文皇帝，讳皇太极，太祖第八子，母孝慈高皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "出生",
+      "value": "万历二十年十月二十五日生，高皇后出也",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷一·太祖本纪",
+          "quote": "壬辰冬十月二十五日，第八子皇太极生，高皇后出也，是为太宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "天命十一年九月庚午朔即位于沈阳，诏以明年为天聪元年",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二·太宗本纪一",
+          "quote": "天命十一年丙寅九月庚午朔，即位于沈阳。诏以明年为天聪元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "征朝鲜",
+      "value": "天聪元年命阿敏等征朝鲜；崇德二年朝鲜国王李倧出降于三田渡",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二·太宗本纪一",
+          "quote": "天聪元年春正月丙子，命二贝勒阿敏，贝勒济尔哈朗、阿济格、杜度、岳言乇、硕托率兵征朝鲜。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷二·太宗本纪一",
+          "quote": "三月壬申，阿敏等克朝鲜义州，别遣兵捣铁山，明守将毛文龙遁走。又克安州，进至平壤城，渡大同江。朝鲜国王李倧遣使迎师。阿敏等数其七罪，仍遣使趣和。倧惧，率妻子遁江华岛，其长子李𣳫遁全州。阿敏复遣副将刘兴祚入岛面谕倧。倧遣其族弟原昌君李觉献马百匹、虎豹皮百、锦苎各四百、布一万五千。庚子，与朝鲜盟，定议罢兵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷三·太宗本纪二",
+          "quote": "朝鲜国王李倧率其子𣳫及群臣朝服出降于汉江东岸三田渡，献明所给敕印。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "获玉玺",
+      "value": "天聪九年九月多尔衮等献玉玺，告天受之",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二·太宗本纪一",
+          "quote": "九月癸丑，贝勒多尔衮等师还，献玉玺，告天受之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "改国号",
+      "value": "崇德元年四月定有天下之号曰大清，改元崇德，上尊号宽温仁圣皇帝",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷三·太宗本纪二",
+          "quote": "崇德元年夏四月乙酉，祭告天地，行受尊号礼，定有天下之号曰大清，改元崇德，群臣上尊号曰宽温仁圣皇帝，受朝贺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "松锦",
+      "value": "崇德七年二月拔松山，擒洪承畴；三月克锦州，祖大寿降",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷三·太宗本纪二",
+          "quote": "辛酉，豪格、阿达礼、多铎、罗洛宏奏拔松山，擒明总督洪承畴，巡抚邱民仰，总兵王廷臣、曹变蛟、祖大乐，游击祖大名、大成等。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "清史稿",
+          "chapter": "卷三·太宗本纪二",
+          "quote": "己卯，克锦州，祖大寿以所部七千馀人出降。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "崇德八年八月崩于崇政殿，年五十二；九月葬昭陵，庙号太宗",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷三·太宗本纪二",
+          "quote": "庚午，上御崇政殿。是夕，亥时，无疾崩，年五十有二，在位十七年。九月壬子，葬昭陵。冬十月丁卯，上尊谥曰应天兴国弘德彰武宽温仁圣睿孝文皇帝，庙号太宗，累上尊谥曰应天兴国弘德彰武宽温仁圣睿孝敬敏昭定隆道显功文皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "hongtaiji-jiwei",
+    "hongtaiji-chaoxian1",
+    "hongtaiji-yuxi",
+    "hongtaiji-chongde",
+    "hongtaiji-chaoxian2",
+    "hongtaiji-songjin",
+    "hongtaiji-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "nurhaci",
+      "person_name": "努尔哈齐",
+      "note": "清太祖。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二·太宗本纪一",
+          "quote": "太宗应天兴国弘德彰武宽温仁圣睿孝敬敏昭定隆道显功文皇帝，讳皇太极，太祖第八子，母孝慈高皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "孝慈高皇后",
+      "note": "《清史稿》本纪称母孝慈高皇后。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二·太宗本纪一",
+          "quote": "太宗应天兴国弘德彰武宽温仁圣睿孝敬敏昭定隆道显功文皇帝，讳皇太极，太祖第八子，母孝慈高皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "shunzhi",
+      "person_name": "福临",
+      "note": "第九子，即顺治帝。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷四·世祖本纪一",
+          "quote": "世祖体天隆运定统建极英睿钦文显武大德弘功至仁纯孝章皇帝，讳福临，太宗第九子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["hongtaiji-portrait"],
+  "image_status": "available",
+  "image_note": "清人画皇太极朝服像轴，清宫绘画。",
+  "evaluations": [
+    {
+      "evaluator": "《清史稿》论曰",
+      "type": "contemporary",
+      "quote": "论曰：太宗允文允武，内修政事，外勤讨伐，用兵如神，所向有功。虽大勋未集，而世祖即位期年，中外即归于统一，盖帝之诒谋远矣。明政不纲，盗贼凭陵，帝固知明之可取，然不欲亟战以剿民命，七致书于明之将帅，屈意请和。明人不量强弱，自亡其国，无足论者。然帝交邻之道，实与汤事葛、文王事昆夷无以异。呜呼，圣矣哉！",
+      "source": {
+        "work": "清史稿",
+        "chapter": "卷三·太宗本纪二·论曰",
+        "quote": "论曰：太宗允文允武，内修政事，外勤讨伐，用兵如神，所向有功。虽大勋未集，而世祖即位期年，中外即归于统一，盖帝之诒谋远矣。明政不纲，盗贼凭陵，帝固知明之可取，然不欲亟战以剿民命，七致书于明之将帅，屈意请和。明人不量强弱，自亡其国，无足论者。然帝交邻之道，实与汤事葛、文王事昆夷无以异。呜呼，圣矣哉！",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+        "source_type": "official_history",
+        "note": "《清史稿》为未定稿。",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·太宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "《清史稿》为未定稿，细节需与《清实录》互证。",
+    "天聪元年至十年（1627–1636）为后金大汗；崇德元年（1636）改国号大清、称皇帝。"
+  ]
+}

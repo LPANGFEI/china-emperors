@@ -1,0 +1,60 @@
+{
+  "id": "xianfeng-jintian",
+  "regime_id": "qing",
+  "title": "洪秀全在广西桂平县金田起事",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 6,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "xianfeng",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1851,
+    "precision": "month",
+    "display": "咸丰元年六月（公元 1851 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "xianfeng",
+    "participants": []
+  },
+  "summary": "咸丰元年六月，广东花县人洪秀全在广西桂平县金田起事。",
+  "claims": [
+    {
+      "claim_text": "咸丰元年六月，广东花县人洪秀全在广西桂平县金田起事。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "清史稿",
+          "chapter": "卷二十·文宗本纪",
+          "quote": "是月，广东花县人洪秀全在广西桂平县金田起事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+          "source_type": "official_history",
+          "note": "《清史稿》为未定稿。",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷二十·文宗本纪",
+      "quote": "是月，广东花县人洪秀全在广西桂平县金田起事。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B720",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《清史稿·文宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

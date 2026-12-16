@@ -1,0 +1,28 @@
+{
+  "id": "baqi",
+  "term": "八旗",
+  "aliases": ["八固山"],
+  "category": "term",
+  "gloss": "清代兵民合一的制度。太祖初以黄、红、白、黑四旗统兵，后增四镶旗，易黑为蓝；太宗即位，设八固山额真，分领八旗。",
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷一·太祖本纪",
+      "quote": "是岁，釐定兵制，初以黄、红、白、黑四旗统兵，至是增四镶旗，易黑为蓝。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷二·太宗本纪一",
+      "quote": "设八固山额真，分领八旗。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}
