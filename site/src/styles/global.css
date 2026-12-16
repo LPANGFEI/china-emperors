@@ -849,12 +849,146 @@ details.sources .citations {
 
 .map-controls {
   display: flex;
-  flex-wrap: wrap;
-  gap: 10px 18px;
-  align-items: center;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
   padding: 12px 14px;
   border-bottom: 1px solid var(--line);
   background: rgba(255, 253, 248, 0.86);
+  font-size: 13px;
+}
+
+.map-controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  align-items: center;
+}
+
+.territory-panel {
+  border-top: 1px dashed var(--line);
+  padding-top: 8px;
+}
+
+.territory-panel > summary {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--serif);
+  font-size: 15px;
+  color: var(--ink);
+}
+
+.territory-panel > summary::-webkit-details-marker {
+  display: none;
+}
+
+.territory-panel > summary::before {
+  content: "▸";
+  font-size: 12px;
+  color: var(--ink-faint);
+  transition: transform 0.15s ease;
+}
+
+.territory-panel[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+.territory-panel-title {
+  font-weight: 600;
+}
+
+.territory-panel-state {
+  margin-left: auto;
+  font-family: var(--sans);
+  font-size: 12px;
+  color: var(--ink-faint);
+}
+
+.territory-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0 2px;
+}
+
+.territory-toolbar button {
+  font: inherit;
+  font-size: 12px;
+  padding: 4px 10px;
+  border: 1px solid var(--line-strong);
+  background: #fffdf8;
+  color: var(--ink);
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.territory-toolbar button:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.territory-toolbar button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.territory-toolbar-hint {
+  font-size: 12px;
+  color: var(--ink-faint);
+}
+
+.territory-groups {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.territory-group {
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+}
+
+.territory-group:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.territory-group-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.territory-group-head h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.territory-group-count {
+  font-size: 11px;
+  color: var(--ink-faint);
+}
+
+.territory-group-all {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.territory-group-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+}
+
+.territory-chip {
   font-size: 13px;
 }
 
@@ -1286,13 +1420,6 @@ details.sources .citations {
 }
 
 /* ---------------------------------------------------------------- territory */
-.map-controls .divider {
-  width: 1px;
-  height: 18px;
-  background: var(--line);
-  margin: 0 4px;
-}
-
 .territory-label {
   background: transparent;
   border: 0;

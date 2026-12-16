@@ -15,6 +15,64 @@ const colors = {
 };
 const places = db.places.filter((place) => place.coords);
 const territories = db.territories;
+const territoryGroups = [
+  {
+    id: "pre-qin",
+    label: "先秦",
+    ids: ["xia", "shang", "zhou", "chu", "qi", "jin-state", "yue", "dongzhou", "qin-state", "zhao"],
+  },
+  { id: "qin-han", label: "秦汉", ids: ["qin", "western-han", "xin", "eastern-han"] },
+  {
+    id: "wei-jin",
+    label: "魏晋南北朝",
+    ids: [
+      "wei",
+      "shu-han",
+      "wu",
+      "jin",
+      "former-liang",
+      "cheng-han",
+      "eastern-jin",
+      "later-zhao",
+      "former-yan",
+      "ran-wei",
+      "former-qin",
+      "later-qin",
+      "later-yan",
+      "northern-wei",
+      "western-liang",
+      "hu-xia",
+      "liu-song",
+      "southern-qi",
+      "liang",
+      "eastern-wei",
+      "western-wei",
+      "northern-qi",
+      "chen",
+      "northern-zhou",
+    ],
+  },
+  {
+    id: "sui-tang",
+    label: "隋唐五代",
+    ids: ["sui", "tang", "wu-zhou", "later-liang", "later-tang", "later-jin", "later-han", "houzhou"],
+  },
+  { id: "song-yuan", label: "宋辽金元", ids: ["liao", "northern-song", "jin-jurchen", "southern-song", "yuan"] },
+  { id: "ming-qing", label: "明清", ids: ["ming", "houjin", "qing"] },
+].map((group) => ({
+  ...group,
+  items: group.ids.map((id) => territories.find((territory) => territory.id === id)).filter(Boolean),
+}));
+const groupedTerritoryIds = new Set(territoryGroups.flatMap((group) => group.ids));
+const ungroupedTerritories = territories.filter((territory) => !groupedTerritoryIds.has(territory.id));
+if (ungroupedTerritories.length > 0) {
+  territoryGroups.push({
+    id: "other",
+    label: "未分组",
+    ids: ungroupedTerritories.map((territory) => territory.id),
+    items: ungroupedTerritories,
+  });
+}
 const withCoords = places.length;
 ---
 
@@ -28,31 +86,63 @@ const withCoords = places.length;
     <h1>帝王与事件地点</h1>
     <p class="lede">
       {withCoords} 处地点，按都城、出生地、卒地、陵墓、封地与事件地点分类。底图仅使用 Natural Earth 自然地理数据，不画现代国界；点位精度分“确址
-      / 大致定位 / 无法定位”，争议地点在数据中并列候选。另附五幅疆域示意层（秦 / 西汉 / 唐 / 后唐 / 辽，编者手绘，非精确边界）。
+      / 大致定位 / 无法定位”，争议地点在数据中并列候选。另附 54 幅疆域示意层（夏 / 商 / 西周 / 楚国 / 齐国 / 晋国 / 越国 /
+      东周 / 秦国 / 赵国 / 秦 / 西汉 / 新 / 东汉 / 曹魏 / 蜀汉 / 东吴 / 西晋 / 前凉 / 成汉 / 东晋 / 后赵 / 前燕 / 冉魏 / 前秦
+      / 后秦 / 后燕 / 北魏 / 西凉 / 胡夏 / 刘宋 / 南齐 / 梁 / 东魏 / 西魏 / 北齐 / 陈 / 北周 / 隋 / 唐 / 武周 / 后梁 / 后唐
+      / 后晋 / 后汉 / 后周 / 辽 / 北宋 / 金 / 南宋 / 元 / 明 / 后金 / 清，编者手绘，非精确边界）。
     </p>
   </div>
 
   <div class="map-controls" aria-label="图层筛选">
-    {
-      Object.entries(PLACE_KINDS).map(([kind, label]) => (
-        <label>
-          <input type="checkbox" data-kind={kind} checked />
-          <span class="dot" style={`background:${colors[kind]}`} />
-          {label}
-        </label>
-      ))
-    }
-    <span class="divider" aria-hidden="true"></span>
-    {
-      territories.map((territory) => (
-        <label>
-          <input type="checkbox" data-territory={territory.id} />
-          <span class="dot" style={`background:${territory.color}`} />
-          {territory.regime_name}（示意）
-        </label>
-      ))
-    }
-    <span class="note" style="margin-left:auto">底图：Natural Earth（公有领域）</span>
+    <div class="map-controls-row">
+      {
+        Object.entries(PLACE_KINDS).map(([kind, label]) => (
+          <label>
+            <input type="checkbox" data-kind={kind} checked />
+            <span class="dot" style={`background:${colors[kind]}`} />
+            {label}
+          </label>
+        ))
+      }
+      <span class="note" style="margin-left:auto">底图：Natural Earth（公有领域）</span>
+    </div>
+    <details class="territory-panel">
+      <summary>
+        <span class="territory-panel-title">疆域示意图层（{territories.length}）</span>
+        <span class="territory-panel-state" data-territory-summary role="status" aria-live="polite" aria-atomic="true"
+          >已选 0 / {territories.length}</span
+        >
+      </summary>
+      <div class="territory-toolbar">
+        <button type="button" data-territory-clear disabled>清空已选</button>
+        <span class="territory-toolbar-hint">分组按朝代编年排列；勾选后可在地图上叠加查看，边界均为编者手绘示意</span>
+      </div>
+      <div class="territory-groups">
+        {
+          territoryGroups.map((group) => (
+            <section class="territory-group" data-territory-group={group.id}>
+              <div class="territory-group-head">
+                <h2>{group.label}</h2>
+                <span class="territory-group-count">{group.items.length}</span>
+                <label class="territory-group-all">
+                  <input type="checkbox" data-territory-group-all={group.id} aria-label={`全选${group.label}`} />
+                  全选
+                </label>
+              </div>
+              <div class="territory-group-items">
+                {group.items.map((territory) => (
+                  <label class="territory-chip">
+                    <input type="checkbox" data-territory={territory.id} data-group={group.id} />
+                    <span class="dot" style={`background:${territory.color}`} />
+                    {territory.title}（示意）
+                  </label>
+                ))}
+              </div>
+            </section>
+          ))
+        }
+      </div>
+    </details>
   </div>
 
   <div class="map-wrap">
@@ -212,14 +302,57 @@ const withCoords = places.length;
           }
           territoryLayers.set(territory.id, group);
         }
-        for (const input of document.querySelectorAll("[data-territory]")) {
+        const territoryInputs = [...document.querySelectorAll("[data-territory]")];
+        const summaryEl = document.querySelector("[data-territory-summary]");
+        const clearButton = document.querySelector("[data-territory-clear]");
+        const groupAllInputs = [...document.querySelectorAll("[data-territory-group-all]")];
+        const applyTerritoryLayer = (input) => {
+          const layer = territoryLayers.get(input.dataset.territory);
+          if (!layer) return;
+          if (input.checked) map.addLayer(layer);
+          else map.removeLayer(layer);
+        };
+        const syncTerritoryControls = () => {
+          const checkedCount = territoryInputs.filter((input) => input.checked).length;
+          if (summaryEl) summaryEl.textContent = `已选 ${checkedCount} / ${territoryInputs.length}`;
+          if (clearButton) clearButton.disabled = checkedCount === 0;
+          for (const groupAll of groupAllInputs) {
+            const group = groupAll.dataset.territoryGroupAll;
+            const groupInputs = territoryInputs.filter((input) => input.dataset.group === group);
+            const checked = groupInputs.filter((input) => input.checked).length;
+            groupAll.checked = groupInputs.length > 0 && checked === groupInputs.length;
+            groupAll.indeterminate = checked > 0 && checked < groupInputs.length;
+          }
+        };
+        for (const input of territoryInputs) {
           input.addEventListener("change", () => {
-            const layer = territoryLayers.get(input.dataset.territory);
-            if (!layer) return;
-            if (input.checked) map.addLayer(layer);
-            else map.removeLayer(layer);
+            applyTerritoryLayer(input);
+            syncTerritoryControls();
           });
         }
+        for (const groupAll of groupAllInputs) {
+          groupAll.addEventListener("change", () => {
+            const group = groupAll.dataset.territoryGroupAll;
+            const want = groupAll.checked;
+            for (const input of territoryInputs) {
+              if (input.dataset.group !== group || input.checked === want) continue;
+              input.checked = want;
+              applyTerritoryLayer(input);
+            }
+            syncTerritoryControls();
+          });
+        }
+        if (clearButton) {
+          clearButton.addEventListener("click", () => {
+            for (const input of territoryInputs) {
+              if (!input.checked) continue;
+              input.checked = false;
+              applyTerritoryLayer(input);
+            }
+            syncTerritoryControls();
+          });
+        }
+        syncTerritoryControls();
       }
     }
   </script>

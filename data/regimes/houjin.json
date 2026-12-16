@@ -1,0 +1,38 @@
+{
+  "id": "houjin",
+  "name": "后金",
+  "full_name": "后金（大金）",
+  "sort": 54,
+  "start_year": 1616,
+  "end_year": 1636,
+  "status": "active",
+  "render": true,
+  "color": "#793479",
+  "capital_ids": [],
+  "person_ids": [],
+  "description": "努尔哈赤于天命元年（1616）建元称汗，定国号曰金，史称后金；崇德元年（1636）皇太极改国号大清。",
+  "sources": [
+    {
+      "work": "清史稿",
+      "chapter": "卷一·太祖本纪",
+      "quote": "天命元年丙辰春正月壬申朔，上即位，建元天命，定国号曰金。诸贝勒大臣上尊号曰覆育列国英明皇帝。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "清史稿",
+      "chapter": "卷三·太宗本纪二",
+      "quote": "崇德元年夏四月乙酉，祭告天地，行受尊号礼，定有天下之号曰大清，改元崇德，群臣上尊号曰宽温仁圣皇帝，受朝贺。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+      "source_type": "official_history",
+      "note": "《清史稿》为未定稿。",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "notes": [
+    "后金为清朝前身；清政权条目起于 1636 年，故 1616–1636 年另立后金一条。",
+    "后金初都赫图阿拉，后迁辽阳，天命十年（1625）定都沈阳（盛京）。"
+  ]
+}
