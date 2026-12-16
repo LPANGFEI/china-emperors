@@ -1,0 +1,19 @@
+{
+  "id": "qingyuan",
+  "name": "庆元",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-ningzong"],
+  "start": {
+    "year_ce": 1195,
+    "month": null,
+    "day": null,
+    "display": "庆元元年（公元 1195 年）"
+  },
+  "end": {
+    "year_ce": 1200,
+    "month": 12,
+    "day": null,
+    "display": "庆元末年（公元 1200 年）"
+  },
+  "note": "绍熙五年闰十月壬午诏改明年为庆元元年；庆元六年十二月诏改明年为嘉泰元年。"
+}

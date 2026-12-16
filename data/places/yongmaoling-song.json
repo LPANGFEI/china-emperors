@@ -1,0 +1,38 @@
+{
+  "id": "yongmaoling-song",
+  "name": "永茂陵",
+  "aliases": ["宋六陵之一"],
+  "modern_name": "浙江省绍兴市越城区一带",
+  "modern_coords": {
+    "lat": 29.99,
+    "lng": 120.65
+  },
+  "coords": {
+    "lat": 29.99,
+    "lng": 120.65
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十·宁宗本纪四",
+      "quote": "三月癸酉，葬于会稽之永茂陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7040",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十一·理宗本纪一",
+      "quote": "三月癸酉，葬宁宗于会稽永茂陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宁宗陵，属会稽宋六陵。宝庆元年三月葬。"
+}

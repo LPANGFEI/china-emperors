@@ -1,0 +1,134 @@
+{
+  "id": "lizong-ezhou",
+  "regime_id": "southern-song",
+  "title": "鄂州之战：大元兵渡江围鄂州，三月而围解",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1259,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "kaiqing",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "开庆元年九月（公元 1259 年）"
+  },
+  "end_date": {
+    "year_ce": 1260,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jingding",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "景定元年正月（公元 1260 年）"
+  },
+  "location_ids": ["ezhou-song"],
+  "parties": {
+    "primary_party": "song-lizong",
+    "participants": []
+  },
+  "summary": "开庆元年九月壬子，贾似道表言大元兵自黄州沙武口渡江，中外震动；十月癸酉，命赵葵、马光祖、史岩之等应援鄂州；十二月己亥朔，贾似道言鄂州围解，诏论功行赏。",
+  "claims": [
+    {
+      "claim_text": "开庆元年九月壬子，贾似道表言大元兵自黄州沙武口渡江，中外震动。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十四·理宗本纪四",
+          "quote": "九月壬子，贾似道表言大元兵自黄州沙武口渡江，中外震动。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7044",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十月癸酉，命赵葵为江东宣抚使，马光祖移司江州应援鄂州，史岩之移司寿昌军应援鄂州。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十四·理宗本纪四",
+          "quote": "癸酉，命赵葵为江东宣抚使，马光祖移司江州应援鄂州，史岩之沿江制置副使，移司寿昌军应援鄂州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7044",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十二月己亥朔，贾似道言鄂州围解，诏论功行赏。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十四·理宗本纪四",
+          "quote": "十二月己亥朔，贾似道言鄂州围解，诏论功行赏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7044",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "景定元年正月，贾似道言高达守鄂州城凡三月，大元师北还。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十五·理宗本纪五",
+          "quote": "高达守鄂州城凡三月，大元师北还。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十四·理宗本纪四",
+      "quote": "九月壬子，贾似道表言大元兵自黄州沙武口渡江，中外震动。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7044",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十四·理宗本纪四",
+      "quote": "癸酉，命赵葵为江东宣抚使，马光祖移司江州应援鄂州，史岩之沿江制置副使，移司寿昌军应援鄂州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7044",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十四·理宗本纪四",
+      "quote": "十二月己亥朔，贾似道言鄂州围解，诏论功行赏。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7044",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十五·理宗本纪五",
+      "quote": "高达守鄂州城凡三月，大元师北还。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·理宗本纪四》《理宗本纪五》分月直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

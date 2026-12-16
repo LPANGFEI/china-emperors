@@ -1,0 +1,84 @@
+{
+  "id": "xiaozong-fuli",
+  "regime_id": "southern-song",
+  "title": "符离师溃，下诏亲征与罪己",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1163,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "longxing",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "隆兴元年五月（公元 1163 年）"
+  },
+  "end_date": {
+    "year_ce": 1163,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "longxing",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "隆兴元年六月（公元 1163 年）"
+  },
+  "location_ids": ["fuli-song"],
+  "parties": {
+    "primary_party": "song-xiaozong",
+    "participants": []
+  },
+  "summary": "隆兴元年五月甲寅，李显忠、邵宏渊军大溃于符离；乙卯，下诏亲征；六月癸酉，下诏罪己。",
+  "claims": [
+    {
+      "claim_text": "隆兴元年五月甲寅，李显忠、邵宏渊军大溃于符离；乙卯，下诏亲征；六月癸酉，下诏罪己。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "甲寅，李显忠、邵宏渊军大溃于符离。乙卯，下诏亲征。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "癸酉，下诏罪己。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十三·孝宗本纪一",
+      "quote": "甲寅，李显忠、邵宏渊军大溃于符离。乙卯，下诏亲征。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十三·孝宗本纪一",
+      "quote": "癸酉，下诏罪己。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·孝宗本纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

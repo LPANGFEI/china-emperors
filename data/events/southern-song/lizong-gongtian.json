@@ -1,0 +1,112 @@
+{
+  "id": "lizong-gongtian",
+  "regime_id": "southern-song",
+  "title": "行公田法：浙西六郡买公田三百五十馀万亩",
+  "type": "reform",
+  "world_event": true,
+  "date": {
+    "year_ce": 1263,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jingding",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "景定四年四月（公元 1263 年）"
+  },
+  "end_date": {
+    "year_ce": 1263,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jingding",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "景定四年十月（公元 1263 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-lizong",
+    "participants": []
+  },
+  "summary": "景定四年四月丙寅，官田所言嘉兴县段浚、宜兴县叶哲佐买公田不遵元制，诏罢之；六月庚申，诏称平江、江阴、安吉、嘉兴、常州、镇江六郡已买公田三百五十馀万亩；十月己未，诏发缗钱百四十万，命浙西六郡置公田庄。",
+  "claims": [
+    {
+      "claim_text": "景定四年四月丙寅，官田所言，知嘉兴县段浚、知宜兴县叶哲佐买公田不遵元制，诏罢之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十五·理宗本纪五",
+          "quote": "丙寅，官田所言，知嘉兴县段浚、知宜兴县叶哲佐买公田不遵元制，诏罢之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "六月庚申，诏：平江、江阴、安吉、嘉兴、常州、镇江六郡已买公田三百五十馀万亩，其荆湖、江西诸道仍旧和籴。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十五·理宗本纪五",
+          "quote": "庚申，诏：平江、江阴、安吉、嘉兴、常州、镇江六郡已买公田三百五十馀万亩，今秋成在迩，其荆湖、江西诸道，仍旧和籴。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "冬十月己未，诏发缗钱百四十万，命浙西六郡置公田庄。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十五·理宗本纪五",
+          "quote": "冬十月己未，诏发缗钱百四十万，命浙西六郡置公田庄。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十五·理宗本纪五",
+      "quote": "丙寅，官田所言，知嘉兴县段浚、知宜兴县叶哲佐买公田不遵元制，诏罢之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十五·理宗本纪五",
+      "quote": "庚申，诏：平江、江阴、安吉、嘉兴、常州、镇江六郡已买公田三百五十馀万亩，今秋成在迩，其荆湖、江西诸道，仍旧和籴。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十五·理宗本纪五",
+      "quote": "冬十月己未，诏发缗钱百四十万，命浙西六郡置公田庄。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·理宗本纪五》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

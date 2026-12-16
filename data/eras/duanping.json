@@ -1,0 +1,19 @@
+{
+  "id": "duanping",
+  "name": "端平",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-lizong"],
+  "start": {
+    "year_ce": 1234,
+    "month": null,
+    "day": null,
+    "display": "端平元年（公元 1234 年）"
+  },
+  "end": {
+    "year_ce": 1236,
+    "month": 12,
+    "day": null,
+    "display": "端平末年（公元 1236 年）"
+  },
+  "note": "绍定六年十一月诏改明年为端平元年；端平三年十二月壬寅，诏改明年为嘉熙元年。"
+}

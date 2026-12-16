@@ -1,0 +1,19 @@
+{
+  "id": "kaiqing",
+  "name": "开庆",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-lizong"],
+  "start": {
+    "year_ce": 1259,
+    "month": null,
+    "day": null,
+    "display": "开庆元年（公元 1259 年）"
+  },
+  "end": {
+    "year_ce": 1259,
+    "month": 12,
+    "day": null,
+    "display": "开庆末年（公元 1259 年）"
+  },
+  "note": "宝祐六年十二月戊寅诏改来年为开庆元年；开庆元年十二月辛亥，诏改来年为景定元年。"
+}

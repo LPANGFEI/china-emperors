@@ -1,0 +1,97 @@
+{
+  "id": "lizong-jiwei",
+  "regime_id": "southern-song",
+  "title": "宁宗崩，史弥远称遗旨立贵诚为帝",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1224,
+    "month": 8,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jiading",
+    "era_year": 17,
+    "ganzhi": null,
+    "display": "嘉定十七年闰八月（公元 1224 年）",
+    "note": "闰八月依 R4：month 记本数 8，闰月写入 display。"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song"],
+  "parties": {
+    "primary_party": "song-lizong",
+    "participants": []
+  },
+  "summary": "嘉定十七年八月，宁宗违豫，史弥远称诏以贵诚为皇子，改赐名昀；闰八月丁酉宁宗崩，弥远称遗旨命昀嗣皇帝位，大赦，尊杨皇后为皇太后同听政。",
+  "claims": [
+    {
+      "claim_text": "嘉定十七年八月壬辰，宁宗疾笃，史弥远称诏以贵诚为皇子，改赐名昀，授武泰军节度使，封成国公。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "十七年八月丙戌，宁宗违豫，自是不视朝。壬辰，疾笃，弥远称诏以贵诚为皇子，改赐名昀，授武泰军节度使，封成国公。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "闰八月丁酉宁宗崩于福宁殿，弥远使杨谷、杨石入白杨皇后，称遗旨以皇子竑进封济阳郡王，命子昀嗣皇帝位，大赦，尊杨皇后为皇太后同听政。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "闰月丙申，宁宗疾甚，丁酉，崩于福宁殿。弥远使杨谷、杨石入白杨皇后，称遗旨以皇子竑开府仪同三司，进封济阳郡王、判宁国府，命子昀嗣皇帝位。大赦。尊杨皇后曰皇太后，同听政。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十·宁宗本纪四",
+          "quote": "史弥远传遗诏，立侄贵诚为皇子，更名昀，即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7040",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十一·理宗本纪一",
+      "quote": "十七年八月丙戌，宁宗违豫，自是不视朝。壬辰，疾笃，弥远称诏以贵诚为皇子，改赐名昀，授武泰军节度使，封成国公。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十一·理宗本纪一",
+      "quote": "闰月丙申，宁宗疾甚，丁酉，崩于福宁殿。弥远使杨谷、杨石入白杨皇后，称遗旨以皇子竑开府仪同三司，进封济阳郡王、判宁国府，命子昀嗣皇帝位。大赦。尊杨皇后曰皇太后，同听政。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十·宁宗本纪四",
+      "quote": "史弥远传遗诏，立侄贵诚为皇子，更名昀，即皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7040",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·理宗本纪一》与《宁宗本纪四》并载拥立事",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《宋史·宁宗本纪四》作「史弥远传遗诏，立侄贵诚为皇子，更名昀，即皇帝位。尊皇后为皇太后，垂帘听政。」"]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "xiaozong-beng",
+  "regime_id": "southern-song",
+  "title": "崩于重华殿",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1194,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxi",
+    "era_year": 5,
+    "ganzhi": "戊戌",
+    "display": "绍熙五年六月戊戌（公元 1194 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song"],
+  "parties": {
+    "primary_party": "song-xiaozong",
+    "participants": []
+  },
+  "summary": "绍熙五年六月戊戌，孝宗崩于重华殿，年六十八；谥曰哲文神武成孝皇帝，庙号孝宗；十一月乙卯，权欑于永阜陵。",
+  "claims": [
+    {
+      "claim_text": "绍熙五年六月戊戌，孝宗崩于重华殿，年六十八。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "六月戊戌，崩于重华殿，年六十有八。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "谥曰哲文神武成孝皇帝，庙号孝宗；十一月乙卯，权欑于永阜陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "谥曰哲文神武成孝皇帝，庙号孝宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "十一月乙卯，权欑于永阜陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十五·孝宗本纪三",
+      "quote": "六月戊戌，崩于重华殿，年六十有八。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十五·孝宗本纪三",
+      "quote": "谥曰哲文神武成孝皇帝，庙号孝宗。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十五·孝宗本纪三",
+      "quote": "十一月乙卯，权欑于永阜陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·孝宗本纪三》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["庆元三年十一月辛丑，加谥绍统同道冠德昭功哲文神武明圣成孝皇帝。"]
+}

@@ -1,0 +1,376 @@
+{
+  "id": "song-guangzong",
+  "name": "宋光宗",
+  "name_en": "Emperor Guangzong of Song",
+  "sort_name": "宋光宗",
+  "aliases": ["赵惇", "恭王"],
+  "names": {
+    "family": "赵",
+    "given": "惇",
+    "style": null
+  },
+  "temple_name": "光宗",
+  "posthumous_name": {
+    "full": "循道宪仁明功茂德温文顺武圣哲慈孝皇帝",
+    "short": "慈孝"
+  },
+  "regnal_names": ["绍熙"],
+  "honorific": "圣安寿仁太上皇帝",
+  "tomb_name": "永崇陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "southern-song",
+  "roles": [
+    {
+      "regime_id": "southern-song",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1189,
+      "end": 1194,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["shaoxi"],
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "二月壬戌，孝宗吉服御紫宸殿，行内禅礼，应奉官以次称贺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "壬戌，下诏传位皇太子。是日，皇太子即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1147,
+      "month": 9,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "shaoxing",
+      "era_year": 17,
+      "ganzhi": null,
+      "display": "绍兴十七年九月乙丑（公元 1147 年）",
+      "note": "本纪书绍兴十七年九月乙丑生于藩邸，未书地望；时孝宗为普安郡王，居行在，系于临安。"
+    },
+    "place_id": "linan-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷三十六·光宗本纪",
+        "quote": "绍兴十七年九月乙丑，生于藩邸。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1200,
+      "month": 8,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "qingyuan",
+      "era_year": 6,
+      "ganzhi": "辛卯",
+      "display": "庆元六年八月辛卯（公元 1200 年）"
+    },
+    "place_id": "linan-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷三十六·光宗本纪",
+        "quote": "六年八月庚寅，太上皇帝不豫。辛卯，崩于寿康宫，年五十有四。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yongchongling-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷三十七·宁宗本纪一",
+        "quote": "权攒宪仁圣哲慈孝皇帝于永崇陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "孝宗第三子，母曰成穆皇后郭氏；绍兴十七年九月生于藩邸。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "光宗循道宪仁明功茂德温文顺武圣哲慈孝皇帝，讳惇，孝宗第三子也。母曰成穆皇后郭氏。绍兴十七年九月乙丑，生于藩邸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "立储",
+      "value": "乾道七年二月癸丑，立为皇太子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "二月癸丑，乃立帝为皇太子",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "淳熙十六年二月壬戌，孝宗行内禅礼，皇太子即皇帝位；十一月庚午诏改明年为绍熙元年。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "二月壬戌，孝宗吉服御紫宸殿，行内禅礼，应奉官以次称贺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "壬戌，下诏传位皇太子。是日，皇太子即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "十一月庚午，诏改明年为绍熙元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "感疾",
+      "value": "绍熙二年十一月，皇后李氏杀黄贵妃以暴卒闻，帝震惧感疾，自是不视朝。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "辛未，有事于太庙。皇后李氏杀黄贵妃，以暴卒闻。壬申，合祭天地于圜丘，以太祖、太宗配，大风雨，不成礼而罢。帝既闻贵妃薨，又值此变，震惧感疾，罢称贺，肆赦不御楼。寿皇圣帝及寿成皇后来视疾，帝自是不视朝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "内禅",
+      "value": "绍熙五年七月甲子，太皇太后命皇子嘉王即皇帝位于重华宫之素幄，尊帝为太上皇帝，移御泰安宫。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "甲子，太皇太后以皇帝疾未能执丧，命皇子嘉王即皇帝位于重华宫之素幄，尊皇帝为太上皇帝，皇后为寿仁太上皇后，移御泰安宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十七·宁宗本纪一",
+          "quote": "云：“皇帝以疾，未能执丧，曾有御笔，欲自退闲，皇子嘉王扩可即皇帝位。尊皇帝为太上皇，皇后为太上皇后。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "尊号",
+      "value": "庆元元年十一月戊戌，上尊号曰圣安寿仁太上皇帝。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "庆元元年十一月戊戌，上尊号曰圣安寿仁太上皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "陵墓",
+      "value": "庆元六年八月辛卯崩于寿康宫，年五十四；谥曰宪仁圣哲慈孝皇帝，庙号光宗；十二月权攒于永崇陵。嘉泰三年加谥循道宪仁明功茂德温文顺武圣哲慈孝皇帝。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "六年八月庚寅，太上皇帝不豫。辛卯，崩于寿康宫，年五十有四。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "十一月丙寅，谥曰宪仁圣哲慈孝皇帝，庙号光宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十七·宁宗本纪一",
+          "quote": "权攒宪仁圣哲慈孝皇帝于永崇陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "嘉泰三年十一月壬申，加谥循道宪仁明功茂德温文顺武圣哲慈孝皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "xiaozong-lichu",
+    "guangzong-jiwei",
+    "guangzong-daoxue",
+    "guangzong-ganji",
+    "guangzong-guogong",
+    "ningzong-jiwei",
+    "guangzong-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "song-xiaozong",
+      "person_name": "宋孝宗",
+      "note": "本纪称孝宗第三子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "讳惇，孝宗第三子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "成穆皇后郭氏",
+      "note": "本纪称母曰成穆皇后郭氏。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "母曰成穆皇后郭氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "song-ningzong",
+      "person_name": "宋宁宗",
+      "note": "宁宗为光宗第二子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十七·宁宗本纪一",
+          "quote": "讳扩，光宗第二子也",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "abdicated_to",
+      "person_id": "song-ningzong",
+      "person_name": "宋宁宗",
+      "note": "绍熙五年七月甲子，太皇太后命皇子嘉王即皇帝位于重华宫之素幄，尊帝为太上皇帝。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "甲子，太皇太后以皇帝疾未能执丧，命皇子嘉王即皇帝位于重华宫之素幄，尊皇帝为太上皇帝，皇后为寿仁太上皇后，移御泰安宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十七·宁宗本纪一",
+          "quote": "云：“皇帝以疾，未能执丧，曾有御笔，欲自退闲，皇子嘉王扩可即皇帝位。尊皇帝为太上皇，皇后为太上皇后。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世宋光宗像为后世摹绘，本站主图位留空。",
+  "evaluations": [
+    {
+      "evaluator": "《宋史》赞",
+      "type": "later",
+      "quote": "赞曰：光宗幼有令闻，向用儒雅。逮其即位，总权纲，屏嬖幸，薄赋缓刑，见于绍熙初政，宜若可取。及夫宫闱妒悍，内不能制，惊忧致疾。自是政治日昏，孝养日怠，而干、淳之业衰焉。",
+      "source": {
+        "work": "宋史",
+        "chapter": "卷三十六·光宗本纪·赞",
+        "quote": "赞曰：光宗幼有令闻，向用儒雅。逮其即位，总权纲，屏嬖幸，薄赋缓刑，见于绍熙初政，宜若可取。及夫宫闱妒悍，内不能制，惊忧致疾。自是政治日昏，孝养日怠，而干、淳之业衰焉。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《宋史·光宗本纪》为直接记载；世系、生卒、受禅、内禅与陵墓俱有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "本纪纪赞作「干、淳之业衰焉」，同卷正文他处皆作「乾」（如「乾道六年七月」），此处「干」当是录文或简转之讹，照录存疑。",
+    "光宗在位五年，绍熙五年七月内禅称太上皇帝，移御泰安宫；庆元元年上尊号曰圣安寿仁太上皇帝。",
+    "《宋史》赞既称绍熙初政可取，又以宫闱妒悍、惊忧致疾为惜。"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "lizong-hezhou",
+  "regime_id": "southern-song",
+  "title": "开庆合州之守：王坚婴城固守，合州解围",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1259,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "kaiqing",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "开庆元年四月（公元 1259 年）"
+  },
+  "end_date": {
+    "year_ce": 1259,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "kaiqing",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "开庆元年九月（公元 1259 年）"
+  },
+  "location_ids": ["hezhou-song"],
+  "parties": {
+    "primary_party": "song-lizong",
+    "participants": []
+  },
+  "summary": "开庆元年四月甲申，诏奖守合州王坚婴城固守，百战弥厉；八月乙酉，降人来言大元宪宗皇帝崩于军中；九月庚午，合州解围，诏王坚为宁远军节度使，进封清水县开国伯。",
+  "claims": [
+    {
+      "claim_text": "开庆元年四月甲申，诏：守合州王坚婴城固守，百战弥厉，节义为蜀列城之冠，诏赏典加厚。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十四·理宗本纪四",
+          "quote": "甲申，诏：守合州王坚婴城固守，百战弥厉，节义为蜀列城之冠，诏赏典加厚。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7044",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "开庆元年八月乙酉，降人来言：大元宪宗皇帝崩于军中。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十四·理宗本纪四",
+          "quote": "乙酉，降人来言：大元宪宗皇帝崩于军中。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7044",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "开庆元年九月庚午，合州解围，诏王坚宁远军节度使、知合州，进封清水县开国伯。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十四·理宗本纪四",
+          "quote": "庚午，合州解围，诏王坚宁远军节度使，依前左领军卫上将军、兴元府驻扎御前诸军都统制兼知合州、节制军马，进封清水县开国伯。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7044",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十四·理宗本纪四",
+      "quote": "甲申，诏：守合州王坚婴城固守，百战弥厉，节义为蜀列城之冠，诏赏典加厚。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7044",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十四·理宗本纪四",
+      "quote": "乙酉，降人来言：大元宪宗皇帝崩于军中。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7044",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十四·理宗本纪四",
+      "quote": "庚午，合州解围，诏王坚宁远军节度使，依前左领军卫上将军、兴元府驻扎御前诸军都统制兼知合州、节制军马，进封清水县开国伯。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7044",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·理宗本纪四》分月直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["合州之守即后世所称钓鱼城之守；本纪只书合州。"]
+}

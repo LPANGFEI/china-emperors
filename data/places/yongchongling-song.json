@@ -1,0 +1,30 @@
+{
+  "id": "yongchongling-song",
+  "name": "永崇陵",
+  "aliases": ["宋六陵之一"],
+  "modern_name": "浙江省绍兴市越城区一带",
+  "modern_coords": {
+    "lat": 29.99,
+    "lng": 120.65
+  },
+  "coords": {
+    "lat": 29.99,
+    "lng": 120.65
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十七·宁宗本纪一",
+      "quote": "权攒宪仁圣哲慈孝皇帝于永崇陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "光宗攒宫，属会稽宋六陵。庆元六年十二月权攒。"
+}

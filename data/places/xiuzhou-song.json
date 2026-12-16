@@ -1,0 +1,30 @@
+{
+  "id": "xiuzhou-song",
+  "name": "秀州",
+  "aliases": ["嘉兴府"],
+  "modern_name": "浙江省嘉兴市",
+  "modern_coords": {
+    "lat": 30.75,
+    "lng": 120.75
+  },
+  "coords": {
+    "lat": 30.75,
+    "lng": 120.75
+  },
+  "precision": "approx",
+  "kind": "birth",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十三·孝宗本纪一",
+      "quote": "建炎元年十月戊寅生帝于秀州青杉闸之官舍",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "孝宗生于秀州青杉闸官舍；庆元元年升秀州为嘉兴府。"
+}

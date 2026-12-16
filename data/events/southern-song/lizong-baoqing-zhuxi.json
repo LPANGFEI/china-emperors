@@ -1,0 +1,58 @@
+{
+  "id": "lizong-baoqing-zhuxi",
+  "regime_id": "southern-song",
+  "title": "赠朱熹太师，追封信国公",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1227,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "baoqing",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "宝庆三年正月（公元 1227 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-lizong",
+    "participants": []
+  },
+  "summary": "宝庆三年正月己巳，诏称朱熹集注《大学》《论语》《孟子》《中庸》有补治道，特赠熹太师，追封信国公。",
+  "claims": [
+    {
+      "claim_text": "宝庆三年正月己巳，诏称朱熹集注《大学》、《论语》、《孟子》、《中庸》有补治道，可特赠熹太师，追封信国公。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "己巳，诏：“朕观朱熹集注《大学》、《论语》、《孟子》、《中庸》，发挥圣贤蕴奥，有补治道，朕励志讲学，缅怀典刑，可特赠熹太师，追封信国公。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十一·理宗本纪一",
+      "quote": "己巳，诏：“朕观朱熹集注《大学》、《论语》、《孟子》、《中庸》，发挥圣贤蕴奥，有补治道，朕励志讲学，缅怀典刑，可特赠熹太师，追封信国公。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·理宗本纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

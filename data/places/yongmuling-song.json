@@ -1,0 +1,30 @@
+{
+  "id": "yongmuling-song",
+  "name": "永穆陵",
+  "aliases": ["宋六陵之一"],
+  "modern_name": "浙江省绍兴市越城区一带",
+  "modern_coords": {
+    "lat": 29.99,
+    "lng": 120.65
+  },
+  "coords": {
+    "lat": 29.99,
+    "lng": 120.65
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十五·理宗本纪五",
+      "quote": "咸淳元年三月甲申，葬于会稽之永穆陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "理宗陵，属会稽宋六陵。咸淳元年三月葬。"
+}

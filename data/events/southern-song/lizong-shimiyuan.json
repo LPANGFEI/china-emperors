@@ -1,0 +1,90 @@
+{
+  "id": "lizong-shimiyuan",
+  "regime_id": "southern-song",
+  "title": "史弥远薨，改元端平",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1233,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoding",
+    "era_year": 6,
+    "ganzhi": null,
+    "display": "绍定六年十月（公元 1233 年）"
+  },
+  "end_date": {
+    "year_ce": 1233,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoding",
+    "era_year": 6,
+    "ganzhi": null,
+    "display": "绍定六年十一月（公元 1233 年）"
+  },
+  "location_ids": ["linan-song"],
+  "parties": {
+    "primary_party": "song-lizong",
+    "participants": []
+  },
+  "summary": "绍定六年十月乙未，史弥远薨，赠中书令，追封卫王，谥忠献；十一月丙午，诏改明年为端平元年。",
+  "claims": [
+    {
+      "claim_text": "绍定六年十月乙未，史弥远薨，赠中书令，追封卫王，谥忠献。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "乙未，史弥远薨，赠中书令，追封卫王，谥忠献。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "绍定六年十一月丙午，诏改明年为端平元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "丙午，诏改明年为端平元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十一·理宗本纪一",
+      "quote": "乙未，史弥远薨，赠中书令，追封卫王，谥忠献。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十一·理宗本纪一",
+      "quote": "丙午，诏改明年为端平元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·理宗本纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

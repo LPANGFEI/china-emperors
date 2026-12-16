@@ -1,0 +1,19 @@
+{
+  "id": "jiaxi",
+  "name": "嘉熙",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-lizong"],
+  "start": {
+    "year_ce": 1237,
+    "month": null,
+    "day": null,
+    "display": "嘉熙元年（公元 1237 年）"
+  },
+  "end": {
+    "year_ce": 1240,
+    "month": 10,
+    "day": null,
+    "display": "嘉熙末年（公元 1240 年）"
+  },
+  "note": "端平三年十二月诏改明年为嘉熙元年；嘉熙四年冬十月癸巳，诏改明年为淳祐元年。"
+}

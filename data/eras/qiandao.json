@@ -1,0 +1,19 @@
+{
+  "id": "qiandao",
+  "name": "乾道",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-xiaozong"],
+  "start": {
+    "year_ce": 1165,
+    "month": 1,
+    "day": null,
+    "display": "乾道元年（公元 1165 年）"
+  },
+  "end": {
+    "year_ce": 1173,
+    "month": 11,
+    "day": null,
+    "display": "乾道末年（公元 1173 年）"
+  },
+  "note": "《宋史·卷三十三》：乾道元年春正月辛亥朔，合祀天地于圜丘，大赦，改元。卷三十四：乾道九年十一月戊戌，合祀天地于圜丘，大赦，改明年为淳熙元年。"
+}

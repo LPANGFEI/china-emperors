@@ -1,0 +1,80 @@
+{
+  "id": "ningzong-jiwei",
+  "regime_id": "southern-song",
+  "title": "太皇太后命嘉王即位于重华宫素幄",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1194,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxi",
+    "era_year": 5,
+    "ganzhi": null,
+    "display": "绍熙五年七月（公元 1194 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song"],
+  "parties": {
+    "primary_party": "song-ningzong",
+    "participants": ["song-guangzong"]
+  },
+  "summary": "绍熙五年七月甲子，太皇太后以光宗疾未能执丧，命皇子嘉王赵扩即皇帝位于重华宫之素幄，尊光宗为太上皇帝。",
+  "claims": [
+    {
+      "claim_text": "绍熙五年七月甲子，太皇太后以皇帝疾未能执丧，命皇子嘉王即皇帝位于重华宫之素幄，尊皇帝为太上皇帝，皇后为寿仁太上皇后，移御泰安宫。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "甲子，太皇太后以皇帝疾未能执丧，命皇子嘉王即皇帝位于重华宫之素幄，尊皇帝为太上皇帝，皇后为寿仁太上皇后，移御泰安宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "赵汝愚所拟旨称皇子嘉王扩可即皇帝位，尊皇帝为太上皇，皇后为太上皇后。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十七·宁宗本纪一",
+          "quote": "汝愚袖出所拟以进，云：“皇帝以疾，未能执丧，曾有御笔，欲自退闲，皇子嘉王扩可即皇帝位。尊皇帝为太上皇，皇后为太上皇后。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十六·光宗本纪",
+      "quote": "甲子，太皇太后以皇帝疾未能执丧，命皇子嘉王即皇帝位于重华宫之素幄，尊皇帝为太上皇帝，皇后为寿仁太上皇后，移御泰安宫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十七·宁宗本纪一",
+      "quote": "汝愚袖出所拟以进，云：“皇帝以疾，未能执丧，曾有御笔，欲自退闲，皇子嘉王扩可即皇帝位。尊皇帝为太上皇，皇后为太上皇后。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·宁宗本纪一》与《光宗本纪》并载内禅事",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

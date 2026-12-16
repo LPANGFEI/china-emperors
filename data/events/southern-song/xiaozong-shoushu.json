@@ -1,0 +1,85 @@
+{
+  "id": "xiaozong-shoushu",
+  "regime_id": "southern-song",
+  "title": "遣范成大使金求陵寝地，请更定受书礼",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1170,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qiandao",
+    "era_year": 6,
+    "ganzhi": null,
+    "display": "乾道六年闰五月（公元 1170 年）",
+    "note": "闰五月依 R4：month 记本数 5，闰月写入 display。"
+  },
+  "end_date": {
+    "year_ce": 1170,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qiandao",
+    "era_year": 6,
+    "ganzhi": null,
+    "display": "乾道六年九月（公元 1170 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-xiaozong",
+    "participants": []
+  },
+  "summary": "乾道六年闰五月戊子，遣范成大等使金求陵寝地，且请更定受书礼；九月，范成大至自金，金许以迁奉及归钦庙梓宫，而不易受书礼。",
+  "claims": [
+    {
+      "claim_text": "乾道六年闰五月戊子，遣范成大等使金求陵寝地，且请更定受书礼；九月，范成大至自金，金许以迁奉及归钦庙梓宫，而不易受书礼。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十四·孝宗本纪二",
+          "quote": "戊子，遣范成大等使金求陵寝地，且请更定受书礼。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7034",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十四·孝宗本纪二",
+          "quote": "是月，范成大至自金，金许以迁奉及归钦庙梓宫，而不易受书礼。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7034",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十四·孝宗本纪二",
+      "quote": "戊子，遣范成大等使金求陵寝地，且请更定受书礼。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7034",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十四·孝宗本纪二",
+      "quote": "是月，范成大至自金，金许以迁奉及归钦庙梓宫，而不易受书礼。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7034",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·孝宗本纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

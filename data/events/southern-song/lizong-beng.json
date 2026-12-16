@@ -1,0 +1,102 @@
+{
+  "id": "lizong-beng",
+  "regime_id": "southern-song",
+  "title": "崩，遗诏皇太子禥即皇帝位",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1264,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jingding",
+    "era_year": 5,
+    "ganzhi": "丁卯",
+    "display": "景定五年十月丁卯（公元 1264 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song"],
+  "parties": {
+    "primary_party": "song-lizong",
+    "participants": []
+  },
+  "summary": "景定五年十月丁卯，理宗崩，遗诏皇太子禥即皇帝位；咸淳元年三月甲申，葬于会稽之永穆陵；二年十二月丙戌，谥曰建道备德大功复兴烈文仁武圣明安孝皇帝，庙号理宗。",
+  "claims": [
+    {
+      "claim_text": "景定五年十月丙寅，大赦；丁卯，帝崩，遗诏皇太子禥即皇帝位。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十五·理宗本纪五",
+          "quote": "丙寅，大赦。丁卯，帝崩。遗诏皇太子禥即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "咸淳元年三月甲申，葬于会稽之永穆陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十五·理宗本纪五",
+          "quote": "咸淳元年三月甲申，葬于会稽之永穆陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "咸淳二年十二月丙戌，谥曰建道备德大功复兴烈文仁武圣明安孝皇帝，庙号理宗。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十五·理宗本纪五",
+          "quote": "二年十二月丙戌，谥曰建道备德大功复兴烈文仁武圣明安孝皇帝，庙号理宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十五·理宗本纪五",
+      "quote": "丙寅，大赦。丁卯，帝崩。遗诏皇太子禥即皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十五·理宗本纪五",
+      "quote": "咸淳元年三月甲申，葬于会稽之永穆陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十五·理宗本纪五",
+      "quote": "二年十二月丙戌，谥曰建道备德大功复兴烈文仁武圣明安孝皇帝，庙号理宗。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·理宗本纪五》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["葬、谥系于度宗咸淳元年、二年，见《宋史·理宗本纪五》。", "皇太子禥即度宗，本批未收录。"]
+}

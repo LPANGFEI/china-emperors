@@ -1,0 +1,19 @@
+{
+  "id": "baoyou",
+  "name": "宝祐",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-lizong"],
+  "start": {
+    "year_ce": 1253,
+    "month": null,
+    "day": null,
+    "display": "宝祐元年（公元 1253 年）"
+  },
+  "end": {
+    "year_ce": 1258,
+    "month": 12,
+    "day": null,
+    "display": "宝祐末年（公元 1258 年）"
+  },
+  "note": "淳祐十二年八月诏改明年为宝祐元年；宝祐六年十二月戊寅，诏改来年为开庆元年。"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "shanyin-song",
+  "name": "山阴",
+  "aliases": ["绍兴府山阴县"],
+  "modern_name": "浙江省绍兴市越城区",
+  "modern_coords": {
+    "lat": 30,
+    "lng": 120.58
+  },
+  "coords": {
+    "lat": 30,
+    "lng": 120.58
+  },
+  "precision": "approx",
+  "kind": "birth",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十一·理宗本纪一",
+      "quote": "父希瓐，追封荣王，家于绍兴府山阴县，母全氏。以开禧元年正月癸亥生于邑中虹桥里第。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "理宗生父希瓐家于此，理宗生于邑中虹桥里第。"
+}

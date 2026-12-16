@@ -1,0 +1,112 @@
+{
+  "id": "ningzong-qingyuan-dangjin",
+  "regime_id": "southern-song",
+  "title": "庆元党禁：劾伪学之党，籍伪学姓名，诏禁伪学",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1196,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qingyuan",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "庆元二年正月（公元 1196 年）"
+  },
+  "end_date": {
+    "year_ce": 1198,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qingyuan",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "庆元四年五月（公元 1198 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-ningzong",
+    "participants": []
+  },
+  "summary": "庆元二年正月甲辰，右谏议大夫刘德秀劾留正引用伪学之党；三年十二月丁酉，以知绵州王沇请，诏省部籍伪学姓名；四年五月己酉，诏禁伪学。",
+  "claims": [
+    {
+      "claim_text": "庆元二年正月甲辰，右谏议大夫刘德秀劾留正引用伪学之党，诏落正观文殿大学士，罢宫观。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十七·宁宗本纪一",
+          "quote": "甲辰，右谏议大夫刘德秀劾留正引用伪学之党，诏落正观文殿大学士，罢宫观。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "庆元三年十二月丁酉，以知绵州王沇请，诏省部籍伪学姓名。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十七·宁宗本纪一",
+          "quote": "丁酉，以知绵州王沇请，诏省部籍伪学姓名。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "庆元四年五月己酉，诏禁伪学。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十七·宁宗本纪一",
+          "quote": "五月己亥，加韩侂胄少傅，赐玉带。己酉，诏禁伪学。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十七·宁宗本纪一",
+      "quote": "甲辰，右谏议大夫刘德秀劾留正引用伪学之党，诏落正观文殿大学士，罢宫观。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十七·宁宗本纪一",
+      "quote": "丁酉，以知绵州王沇请，诏省部籍伪学姓名。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十七·宁宗本纪一",
+      "quote": "五月己亥，加韩侂胄少傅，赐玉带。己酉，诏禁伪学。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·宁宗本纪一》分年直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["本纪又载庆元三年「诏监司、帅守荐举改官，勿用伪学之人」等条，本页取劾党、籍名、禁学三条为骨架。"]
+}

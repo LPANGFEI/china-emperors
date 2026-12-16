@@ -1,0 +1,30 @@
+{
+  "id": "yongfuling-song",
+  "name": "永阜陵",
+  "aliases": ["宋六陵之一"],
+  "modern_name": "浙江省绍兴市越城区一带",
+  "modern_coords": {
+    "lat": 29.99,
+    "lng": 120.65
+  },
+  "coords": {
+    "lat": 29.99,
+    "lng": 120.65
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十五·孝宗本纪三",
+      "quote": "十一月乙卯，权欑于永阜陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "孝宗攒宫，属会稽宋六陵。绍熙五年十一月权欑。"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "weixue",
+  "term": "伪学",
+  "aliases": ["伪学之党", "庆元党禁"],
+  "category": "term",
+  "gloss": "庆元二年（公元 1196 年）正月，右谏议大夫刘德秀劾留正引用伪学之党；三年十二月，以知绵州王沇请，诏省部籍伪学姓名；四年五月，诏禁伪学。",
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十七·宁宗本纪一",
+      "quote": "甲辰，右谏议大夫刘德秀劾留正引用伪学之党，诏落正观文殿大学士，罢宫观。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十七·宁宗本纪一",
+      "quote": "丁酉，以知绵州王沇请，诏省部籍伪学姓名。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十七·宁宗本纪一",
+      "quote": "五月己亥，加韩侂胄少傅，赐玉带。己酉，诏禁伪学。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "本库事件 ningzong-qingyuan-dangjin 即系此事；三引只称「伪学」「伪学之党」，不及其所指，gloss 不增。"
+}

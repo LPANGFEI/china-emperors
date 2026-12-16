@@ -1,0 +1,19 @@
+{
+  "id": "baoqing",
+  "name": "宝庆",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-lizong"],
+  "start": {
+    "year_ce": 1225,
+    "month": null,
+    "day": null,
+    "display": "宝庆元年（公元 1225 年）"
+  },
+  "end": {
+    "year_ce": 1227,
+    "month": 11,
+    "day": null,
+    "display": "宝庆末年（公元 1227 年）"
+  },
+  "note": "嘉定十七年十一月诏改明年为宝庆元年；宝庆三年十一月辛巳郊祀，改明年为绍定元年。"
+}

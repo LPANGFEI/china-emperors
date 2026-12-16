@@ -9,7 +9,7 @@
   "render": true,
   "color": "#3f6470",
   "capital_ids": ["linan-song"],
-  "person_ids": ["song-gaozong"],
+  "person_ids": ["song-gaozong", "song-xiaozong", "song-guangzong", "song-ningzong", "song-lizong"],
   "description": "靖康之变后赵构于应天府即位，后驻跸临安。",
   "sources": [
     {

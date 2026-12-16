@@ -1,0 +1,19 @@
+{
+  "id": "shaoxi",
+  "name": "绍熙",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-guangzong", "song-ningzong"],
+  "start": {
+    "year_ce": 1190,
+    "month": null,
+    "day": null,
+    "display": "绍熙元年（公元 1190 年）"
+  },
+  "end": {
+    "year_ce": 1194,
+    "month": 10,
+    "day": null,
+    "display": "绍熙末年（公元 1194 年）"
+  },
+  "note": "《宋史·卷三十六》：淳熙十六年十一月庚午，诏改明年为绍熙元年。绍熙五年七月甲子内禅，宁宗即位沿用是年；闰十月壬午（卷三十七），诏改明年为庆元元年。"
+}

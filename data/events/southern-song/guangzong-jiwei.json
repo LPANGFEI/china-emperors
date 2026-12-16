@@ -1,0 +1,90 @@
+{
+  "id": "guangzong-jiwei",
+  "regime_id": "southern-song",
+  "title": "孝宗内禅，光宗即位",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1189,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "chunxi",
+    "era_year": 16,
+    "ganzhi": null,
+    "display": "淳熙十六年二月（公元 1189 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song"],
+  "parties": {
+    "primary_party": "song-guangzong",
+    "participants": ["song-xiaozong"]
+  },
+  "summary": "淳熙十六年二月壬戌，孝宗吉服御紫宸殿行内禅礼，皇太子赵惇即皇帝位；辛未，上尊号曰至尊寿皇圣帝，皇后曰寿成皇后。",
+  "claims": [
+    {
+      "claim_text": "淳熙十六年二月壬戌，孝宗吉服御紫宸殿行内禅礼；是日皇太子即皇帝位。辛未，上尊号曰至尊寿皇圣帝，皇后曰寿成皇后。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "二月壬戌，孝宗吉服御紫宸殿，行内禅礼，应奉官以次称贺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "壬戌，下诏传位皇太子。是日，皇太子即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "辛未，上尊号曰至尊寿皇圣帝，皇后曰寿成皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十六·光宗本纪",
+      "quote": "二月壬戌，孝宗吉服御紫宸殿，行内禅礼，应奉官以次称贺。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十五·孝宗本纪三",
+      "quote": "壬戌，下诏传位皇太子。是日，皇太子即皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十五·孝宗本纪三",
+      "quote": "辛未，上尊号曰至尊寿皇圣帝，皇后曰寿成皇后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·光宗本纪》与《孝宗本纪三》并载内禅事",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《宋史·光宗本纪》同年十一月庚午载「诏改明年为绍熙元年」。"]
+}

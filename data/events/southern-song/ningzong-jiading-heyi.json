@@ -1,0 +1,96 @@
+{
+  "id": "ningzong-jiading-heyi",
+  "regime_id": "southern-song",
+  "title": "嘉定和议：函韩侂胄首易淮、陕侵地",
+  "type": "treaty",
+  "world_event": true,
+  "date": {
+    "year_ce": 1208,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jiading",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "嘉定元年九月（公元 1208 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-ningzong",
+    "participants": []
+  },
+  "summary": "嘉定元年三月，王柟自军前还行在，议以韩侂胄函首易淮、陕侵地，诏枭侂胄首于两淮；九月己未，诏以和议成谕天下。",
+  "claims": [
+    {
+      "claim_text": "嘉定元年三月己丑，王柟自军前再还行在，议以韩侂胄函首易淮、陕侵地；辛卯，诏枭侂胄首于两淮。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十九·宁宗本纪三",
+          "quote": "己丑，王柟自军前再还行在，议以韩侂胄函首易淮、陕侵地。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十九·宁宗本纪三",
+          "quote": "辛卯，诏枭侂胄首于两淮。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "嘉定元年九月己未，诏以和议成谕天下。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十九·宁宗本纪三",
+          "quote": "己未，诏以和议成谕天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7039",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十九·宁宗本纪三",
+      "quote": "己丑，王柟自军前再还行在，议以韩侂胄函首易淮、陕侵地。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十九·宁宗本纪三",
+      "quote": "辛卯，诏枭侂胄首于两淮。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十九·宁宗本纪三",
+      "quote": "己未，诏以和议成谕天下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7039",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·宁宗本纪三》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["嘉定元年三月戊子，复秦桧王爵、赠谥。"]
+}

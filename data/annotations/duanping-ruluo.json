@@ -1,0 +1,26 @@
+{
+  "id": "duanping-ruluo",
+  "term": "端平入洛",
+  "aliases": ["入洛之师"],
+  "category": "allusion",
+  "gloss": "端平元年（公元 1234 年）金亡后，宋以赵范、赵葵、全子才分领开封、应天、河南三京留守，遣偏师复西京洛阳；师退无律，后阵败覆，史称端平入洛。",
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十一·理宗本纪一",
+      "quote": "乙亥，以赵范为京河关陕宣抚使、知开封府、东京留守，赵葵京河制置使、知应天府、南京留守，全子才关陕制置使、知河南府、西京留守。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十一·理宗本纪一",
+      "quote": "壬寅，赵范言：“赵葵、全子才轻遣偏师复西京，赵楷、刘子澄参赞失计，师退无律，致后阵败覆。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "《宋史·理宗本纪》只书「复西京」「后阵败覆」；本库事件 lizong-ruiluo 系此。"
+}

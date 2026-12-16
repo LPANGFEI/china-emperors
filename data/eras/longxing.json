@@ -1,0 +1,19 @@
+{
+  "id": "longxing",
+  "name": "隆兴",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-xiaozong"],
+  "start": {
+    "year_ce": 1163,
+    "month": null,
+    "day": null,
+    "display": "隆兴元年（公元 1163 年）"
+  },
+  "end": {
+    "year_ce": 1164,
+    "month": null,
+    "day": null,
+    "display": "隆兴末年（公元 1164 年）"
+  },
+  "note": "《宋史·卷三十三》：绍兴三十二年十一月戊申，诏改明年为隆兴元年。隆兴二年十二月丙申和议成；乾道元年（1165）正月改元。"
+}

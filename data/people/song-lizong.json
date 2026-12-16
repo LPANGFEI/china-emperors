@@ -1,0 +1,371 @@
+{
+  "id": "song-lizong",
+  "name": "宋理宗",
+  "name_en": "Emperor Lizong of Song",
+  "sort_name": "宋理宗",
+  "aliases": ["赵昀", "贵诚"],
+  "names": {
+    "family": "赵",
+    "given": "昀",
+    "style": null
+  },
+  "temple_name": "理宗",
+  "posthumous_name": {
+    "full": "建道备德大功复兴烈文仁武圣明安孝皇帝",
+    "short": "安孝"
+  },
+  "regnal_names": ["宝庆", "绍定", "端平", "嘉熙", "淳祐", "宝祐", "开庆", "景定"],
+  "honorific": null,
+  "tomb_name": "永穆陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "southern-song",
+  "roles": [
+    {
+      "regime_id": "southern-song",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1224,
+      "end": 1264,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["baoqing", "shaoding", "duanping", "jiaxi", "chunyou", "baoyou", "kaiqing", "jingding"],
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "闰月丙申，宁宗疾甚，丁酉，崩于福宁殿。弥远使杨谷、杨石入白杨皇后，称遗旨以皇子竑开府仪同三司，进封济阳郡王、判宁国府，命子昀嗣皇帝位。大赦。尊杨皇后曰皇太后，同听政。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十·宁宗本纪四",
+          "quote": "史弥远传遗诏，立侄贵诚为皇子，更名昀，即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7040",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1205,
+      "month": 1,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "kaixi",
+      "era_year": 1,
+      "ganzhi": null,
+      "display": "开禧元年正月癸亥（公元 1205 年）"
+    },
+    "place_id": "shanyin-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷四十一·理宗本纪一",
+        "quote": "以开禧元年正月癸亥生于邑中虹桥里第。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1264,
+      "month": 10,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "jingding",
+      "era_year": 5,
+      "ganzhi": "丁卯",
+      "display": "景定五年十月丁卯（公元 1264 年）",
+      "note": "本纪只书「丁卯，帝崩」，不书殿名，系于行在临安。"
+    },
+    "place_id": "linan-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷四十五·理宗本纪五",
+        "quote": "丙寅，大赦。丁卯，帝崩。遗诏皇太子禥即皇帝位。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yongmuling-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷四十五·理宗本纪五",
+        "quote": "咸淳元年三月甲申，葬于会稽之永穆陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "太祖十世孙，父希瓐追封荣王，家于绍兴府山阴县，母全氏；开禧元年正月癸亥生于邑中虹桥里第。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "理宗建道备德大功复兴烈文仁武圣明安孝皇帝，讳昀，太祖十世孙。父希瓐，追封荣王，家于绍兴府山阴县，母全氏。以开禧元年正月癸亥生于邑中虹桥里第。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "入继",
+      "value": "嘉定十四年嗣沂王，赐名贵诚；十七年八月宁宗违豫，史弥远称诏以贵诚为皇子，改赐名昀。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "遂以十四年六月丙寅立贵和为皇子，改赐名竑，而以帝嗣沂王。六月乙亥，补秉义郎。八月甲子，授右监门卫大将军，赐名贵诚。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "十七年八月丙戌，宁宗违豫，自是不视朝。壬辰，疾笃，弥远称诏以贵诚为皇子，改赐名昀，授武泰军节度使，封成国公。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "嘉定十七年闰八月丁酉宁宗崩，弥远称遗旨命昀嗣皇帝位，大赦，尊杨皇后为皇太后同听政。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "闰月丙申，宁宗疾甚，丁酉，崩于福宁殿。弥远使杨谷、杨石入白杨皇后，称遗旨以皇子竑开府仪同三司，进封济阳郡王、判宁国府，命子昀嗣皇帝位。大赦。尊杨皇后曰皇太后，同听政。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十·宁宗本纪四",
+          "quote": "史弥远传遗诏，立侄贵诚为皇子，更名昀，即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7040",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "亲政",
+      "value": "绍定六年十月史弥远薨；十一月丙午，诏改明年为端平元年。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "乙未，史弥远薨，赠中书令，追封卫王，谥忠献。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "丙午，诏改明年为端平元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "灭金",
+      "value": "端平元年正月，金主完颜守绪自经死，金亡；四月以获金主遗骨告太庙。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "戊申，金主完颜守绪传位于宗室承麟。己酉，城破，守绪自经死，承麟为乱兵所杀，执其参知政事张天纲。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "史嵩之露布告金亡，谨遣郭春按循故壤，诣奉先县汛扫祖宗诸陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "丙戌，以灭金获其主完颜守绪遗骨告太庙，其玉宝、法物并俘囚张天纲、完颜好海等命有司审实以闻。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崇儒",
+      "value": "宝庆三年正月赠朱熹太师、追封信国公；淳祐元年正月诏周惇颐、张载、程颢、程颐、朱熹列诸从祀，黜王安石从祀。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "己巳，诏：“朕观朱熹集注《大学》、《论语》、《孟子》、《中庸》，发挥圣贤蕴奥，有补治道，朕励志讲学，缅怀典刑，可特赠熹太师，追封信国公。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十二·理宗本纪二",
+          "quote": "甲辰，诏：“朕惟孔子之道，自孟轲后不得其传，至我朝周惇颐、张载、程颢、程颐，真见实践，深探圣域，千载绝学，始有指归。中兴以来，又得朱熹精思明辨，表里浑融，使《大学》、《论》、《孟》、《中庸》之书，本末洞彻，孔子之道，益以大明于世。朕每观五臣论著，启沃良多，今视学有日，其令学官列诸从祀，以示崇奖之意。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7042",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十二·理宗本纪二",
+          "quote": "寻以王安石谓“天命不足畏，祖宗不足法，人言不足恤”，为万世罪人，岂宜从祀孔子庙庭，黜之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7042",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "陵墓",
+      "value": "景定五年十月丁卯崩，遗诏皇太子禥即皇帝位；咸淳元年三月甲申葬于会稽之永穆陵；二年十二月丙戌谥曰建道备德大功复兴烈文仁武圣明安孝皇帝，庙号理宗。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十五·理宗本纪五",
+          "quote": "丙寅，大赦。丁卯，帝崩。遗诏皇太子禥即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十五·理宗本纪五",
+          "quote": "咸淳元年三月甲申，葬于会稽之永穆陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十五·理宗本纪五",
+          "quote": "二年十二月丙戌，谥曰建道备德大功复兴烈文仁武圣明安孝皇帝，庙号理宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "lizong-jiwei",
+    "lizong-shimiyuan",
+    "lizong-miejin",
+    "lizong-ruiluo",
+    "lizong-baoqing-zhuxi",
+    "lizong-congsi",
+    "lizong-hezhou",
+    "lizong-ezhou",
+    "lizong-gongtian",
+    "lizong-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "赵希瓐（荣王）",
+      "note": "本纪称父希瓐，追封荣王，家于绍兴府山阴县。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "父希瓐，追封荣王",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "理宗建道备德大功复兴烈文仁武圣明安孝皇帝，讳昀，太祖十世孙。父希瓐，追封荣王，家于绍兴府山阴县，母全氏。以开禧元年正月癸亥生于邑中虹桥里第。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "全氏",
+      "note": "本纪称母全氏。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "母全氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世宋理宗像为后世摹绘，本站主图位留空。",
+  "evaluations": [
+    {
+      "evaluator": "《宋史》赞",
+      "type": "later",
+      "quote": "赞曰：理宗享国久长，与仁宗同。然仁宗之世，贤相相继。理宗四十年之间，若李宗勉、崔与之、吴潜之贤，皆弗究于用；而史弥远、丁大全、贾似道窃弄威福，与相始终。治效之不及庆历、嘉祐，宜也。蔡州之役，幸依大朝以定夹攻之策，及函守绪遗骨，俘宰臣天纲，归献庙社，亦可以刷会稽之耻，复齐襄之仇矣。顾乃贪地弃盟，入洛之师，事衅随起，兵连祸结，境土日蹙。郝经来使，似道讳言其纳币请和，蒙蔽抑塞，拘留不报，自速灭亡。吁，可惜哉！由其中年嗜欲既多，怠于政事，权移奸臣，经筵性命之讲，徒资虚谈，固无益也。虽然，宋嘉定以来，正邪贸乱，国是靡定，自帝继统，首黜王安石孔庙从祀，升濂、洛九儒，表章朱熹《四书》，丕变士习，视前朝奸党之碑、伪学之禁，岂不大有径庭也哉！身当季运，弗获大效，后世有以理学复古帝王之治者，考论匡直辅翼之功，实自帝始焉。庙号曰“理”，其殆庶乎！",
+      "source": {
+        "work": "宋史",
+        "chapter": "卷四十五·理宗本纪五·赞",
+        "quote": "赞曰：理宗享国久长，与仁宗同。然仁宗之世，贤相相继。理宗四十年之间，若李宗勉、崔与之、吴潜之贤，皆弗究于用；而史弥远、丁大全、贾似道窃弄威福，与相始终。治效之不及庆历、嘉祐，宜也。蔡州之役，幸依大朝以定夹攻之策，及函守绪遗骨，俘宰臣天纲，归献庙社，亦可以刷会稽之耻，复齐襄之仇矣。顾乃贪地弃盟，入洛之师，事衅随起，兵连祸结，境土日蹙。郝经来使，似道讳言其纳币请和，蒙蔽抑塞，拘留不报，自速灭亡。吁，可惜哉！由其中年嗜欲既多，怠于政事，权移奸臣，经筵性命之讲，徒资虚谈，固无益也。虽然，宋嘉定以来，正邪贸乱，国是靡定，自帝继统，首黜王安石孔庙从祀，升濂、洛九儒，表章朱熹《四书》，丕变士习，视前朝奸党之碑、伪学之禁，岂不大有径庭也哉！身当季运，弗获大效，后世有以理学复古帝王之治者，考论匡直辅翼之功，实自帝始焉。庙号曰“理”，其殆庶乎！",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《宋史·理宗本纪》为直接记载；世系、生卒、即位、灭金、崇儒与陵墓俱有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "本纪称理宗为太祖十世孙，父希瓐家于绍兴府山阴县；宁宗时嗣沂王，赐名贵诚，后改赐名昀。",
+    "《宋史》赞称其「首黜王安石孔庙从祀，升濂、洛九儒，表章朱熹《四书》」，而以中年怠政、权移奸臣为惜。",
+    "景定四年公田法，本纪只书买田、置庄与赏罚，不书倡议之人。"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "xiaozong-longxing-beifa",
+  "regime_id": "southern-song",
+  "title": "隆兴北伐：张浚出师渡淮，复灵壁、宿州",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1163,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "longxing",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "隆兴元年四月（公元 1163 年）"
+  },
+  "end_date": {
+    "year_ce": 1163,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "longxing",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "隆兴元年五月（公元 1163 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-xiaozong",
+    "participants": []
+  },
+  "summary": "隆兴元年四月，张浚入见议出师渡淮，命邵宏渊帅师次盱眙、李显忠帅师次定远；五月，李显忠复灵壁县，复虹县，官军败金人于宿州，遂复宿州。",
+  "claims": [
+    {
+      "claim_text": "隆兴元年四月，张浚入见议出师渡淮；命邵宏渊帅师次盱眙，又命李显忠帅师次定远。五月，李显忠复灵壁县，复虹县，败金人于宿州，遂复宿州。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "戊辰，张浚入见，议出师渡淮，三省、枢密院不预闻。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "戊子，张浚命邵宏渊帅师次盱眙。己丑，又命李显忠帅师次定远。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "丁酉，李显忠复灵壁县。邵宏渊次虹县，金人拒之。戊戌，显忠东趋虹县。庚子，复虹县，金知泗州蒲察徒穆及同知泗州大周仁降。辛丑，命左右史日更立前殿。壬寅，张浚渡江视师。癸卯，金右翼军都统萧琦降于李显忠。甲辰，显忠及宏渊败金人于宿州。乙巳，史浩罢。追复司马康右谏议大夫。丙午，复宿州，戮金兵数千人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十三·孝宗本纪一",
+      "quote": "戊辰，张浚入见，议出师渡淮，三省、枢密院不预闻。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十三·孝宗本纪一",
+      "quote": "戊子，张浚命邵宏渊帅师次盱眙。己丑，又命李显忠帅师次定远。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十三·孝宗本纪一",
+      "quote": "丁酉，李显忠复灵壁县。邵宏渊次虹县，金人拒之。戊戌，显忠东趋虹县。庚子，复虹县，金知泗州蒲察徒穆及同知泗州大周仁降。辛丑，命左右史日更立前殿。壬寅，张浚渡江视师。癸卯，金右翼军都统萧琦降于李显忠。甲辰，显忠及宏渊败金人于宿州。乙巳，史浩罢。追复司马康右谏议大夫。丙午，复宿州，戮金兵数千人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·孝宗本纪一》分月直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["同年五月甲寅，李显忠、邵宏渊军大溃于符离，另立事件。"]
+}

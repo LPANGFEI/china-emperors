@@ -1,0 +1,30 @@
+{
+  "id": "ezhou-song",
+  "name": "鄂州",
+  "aliases": [],
+  "modern_name": "湖北省武汉市武昌区",
+  "modern_coords": {
+    "lat": 30.55,
+    "lng": 114.3
+  },
+  "coords": {
+    "lat": 30.55,
+    "lng": 114.3
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十五·理宗本纪五",
+      "quote": "高达守鄂州城凡三月，大元师北还。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "开庆元年大元兵围鄂州，高达等守御凡三月，围解。"
+}

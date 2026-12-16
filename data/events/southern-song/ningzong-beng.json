@@ -1,0 +1,97 @@
+{
+  "id": "ningzong-beng",
+  "regime_id": "southern-song",
+  "title": "崩于福宁殿",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1224,
+    "month": 8,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jiading",
+    "era_year": 17,
+    "ganzhi": "丁酉",
+    "display": "嘉定十七年闰八月丁酉（公元 1224 年）",
+    "note": "闰八月依 R4：month 记本数 8，闰月写入 display。"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song"],
+  "parties": {
+    "primary_party": "song-ningzong",
+    "participants": []
+  },
+  "summary": "嘉定十七年闰八月丁酉，宁宗崩于福宁殿，年五十七；宝庆元年正月己丑，谥曰仁文哲武恭孝皇帝，庙号宁宗；三月癸酉，葬于会稽之永茂陵。",
+  "claims": [
+    {
+      "claim_text": "嘉定十七年闰八月丁酉，宁宗崩于福宁殿，年五十七。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十·宁宗本纪四",
+          "quote": "丁酉，皇帝崩于福宁殿，年五十七。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7040",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "宝庆元年正月己丑，谥曰仁文哲武恭孝皇帝，庙号宁宗；三月癸酉，葬于会稽之永茂陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十·宁宗本纪四",
+          "quote": "宝庆元年正月己丑，谥曰仁文哲武恭孝皇帝，庙号宁宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7040",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷四十·宁宗本纪四",
+          "quote": "三月癸酉，葬于会稽之永茂陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7040",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十·宁宗本纪四",
+      "quote": "丁酉，皇帝崩于福宁殿，年五十七。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7040",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十·宁宗本纪四",
+      "quote": "宝庆元年正月己丑，谥曰仁文哲武恭孝皇帝，庙号宁宗。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7040",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十·宁宗本纪四",
+      "quote": "三月癸酉，葬于会稽之永茂陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7040",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·宁宗本纪四》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["宝庆三年九月，加谥法天备道纯德茂功仁文哲武圣睿恭孝皇帝。"]
+}

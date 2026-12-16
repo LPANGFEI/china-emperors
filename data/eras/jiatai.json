@@ -1,0 +1,19 @@
+{
+  "id": "jiatai",
+  "name": "嘉泰",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-ningzong"],
+  "start": {
+    "year_ce": 1201,
+    "month": null,
+    "day": null,
+    "display": "嘉泰元年（公元 1201 年）"
+  },
+  "end": {
+    "year_ce": 1204,
+    "month": 12,
+    "day": null,
+    "display": "嘉泰末年（公元 1204 年）"
+  },
+  "note": "庆元六年十二月诏改明年为嘉泰元年；嘉泰四年十二月己亥，诏改明年为开禧元年。"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "fuli-song",
+  "name": "符离",
+  "aliases": ["符离县"],
+  "modern_name": "安徽省宿州市",
+  "modern_coords": {
+    "lat": 33.63,
+    "lng": 116.98
+  },
+  "coords": {
+    "lat": 33.63,
+    "lng": 116.98
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十三·孝宗本纪一",
+      "quote": "甲寅，李显忠、邵宏渊军大溃于符离。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "隆兴元年五月宋军北伐溃于符离，故治在今安徽宿州一带。"
+}

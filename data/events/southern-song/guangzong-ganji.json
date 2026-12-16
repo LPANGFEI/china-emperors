@@ -1,0 +1,58 @@
+{
+  "id": "guangzong-ganji",
+  "regime_id": "southern-song",
+  "title": "皇后李氏杀黄贵妃，帝震惧感疾不视朝",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1191,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxi",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "绍熙二年十一月（公元 1191 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song"],
+  "parties": {
+    "primary_party": "song-guangzong",
+    "participants": []
+  },
+  "summary": "绍熙二年十一月辛未，皇后李氏杀黄贵妃，以暴卒闻；壬申郊祀遇大风雨不成礼，帝震惧感疾，罢称贺，自是不视朝。",
+  "claims": [
+    {
+      "claim_text": "绍熙二年十一月辛未，皇后李氏杀黄贵妃，以暴卒闻；壬申合祭天地于圜丘，大风雨不成礼，帝震惧感疾，罢称贺，自是不视朝。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "辛未，有事于太庙。皇后李氏杀黄贵妃，以暴卒闻。壬申，合祭天地于圜丘，以太祖、太宗配，大风雨，不成礼而罢。帝既闻贵妃薨，又值此变，震惧感疾，罢称贺，肆赦不御楼。寿皇圣帝及寿成皇后来视疾，帝自是不视朝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十六·光宗本纪",
+      "quote": "辛未，有事于太庙。皇后李氏杀黄贵妃，以暴卒闻。壬申，合祭天地于圜丘，以太祖、太宗配，大风雨，不成礼而罢。帝既闻贵妃薨，又值此变，震惧感疾，罢称贺，肆赦不御楼。寿皇圣帝及寿成皇后来视疾，帝自是不视朝。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·光宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["此为本纪所书，宫闱之事史文简略，本站只照录本纪，不增它说。"]
+}

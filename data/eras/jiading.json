@@ -1,0 +1,19 @@
+{
+  "id": "jiading",
+  "name": "嘉定",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-ningzong", "song-lizong"],
+  "start": {
+    "year_ce": 1208,
+    "month": null,
+    "day": null,
+    "display": "嘉定元年（公元 1208 年）"
+  },
+  "end": {
+    "year_ce": 1224,
+    "month": 11,
+    "day": null,
+    "display": "嘉定末年（公元 1224 年）"
+  },
+  "note": "开禧三年十二月诏改明年为嘉定元年；嘉定十七年（1224）闰八月宁宗崩，理宗即位沿用是年，十一月丁亥诏改明年为宝庆元年（《宋史·卷四十一》）。"
+}

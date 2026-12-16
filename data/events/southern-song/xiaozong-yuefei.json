@@ -1,0 +1,58 @@
+{
+  "id": "xiaozong-yuefei",
+  "regime_id": "southern-song",
+  "title": "追复岳飞元官，以礼改葬",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1162,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 32,
+    "ganzhi": null,
+    "display": "绍兴三十二年七月（公元 1162 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-xiaozong",
+    "participants": []
+  },
+  "summary": "绍兴三十二年七月戊申，追复岳飞元官，以礼改葬。",
+  "claims": [
+    {
+      "claim_text": "绍兴三十二年七月戊申，追复岳飞元官，以礼改葬。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "追复岳飞元官，以礼改葬。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十三·孝宗本纪一",
+      "quote": "追复岳飞元官，以礼改葬。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·孝宗本纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《宋史·卷三十四》乾道六年「赐岳飞庙曰忠烈」，《卷三十五》淳熙五年九月戊寅「赐岳飞谥曰武穆」。"]
+}

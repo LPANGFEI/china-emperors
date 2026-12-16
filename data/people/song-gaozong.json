@@ -175,7 +175,7 @@
       ]
     }
   ],
-  "events": ["gaozong-jiwei", "gaozong-linan", "gaozong-heyi", "gaozong-yuefei", "gaozong-shanwei", "gaozong-death"],
+  "events": ["gaozong-jiwei", "gaozong-linan", "gaozong-heyi", "gaozong-yuefei", "gaozong-death", "xiaozong-jiwei"],
   "relations": [
     {
       "type": "father",

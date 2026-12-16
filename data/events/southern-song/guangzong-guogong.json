@@ -1,0 +1,84 @@
+{
+  "id": "guangzong-guogong",
+  "regime_id": "southern-song",
+  "title": "将朝重华宫为皇后所止，至十一月始朝",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1193,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxi",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "绍熙四年九月（公元 1193 年）"
+  },
+  "end_date": {
+    "year_ce": 1193,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxi",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "绍熙四年十一月（公元 1193 年）"
+  },
+  "location_ids": ["linan-song"],
+  "parties": {
+    "primary_party": "song-guangzong",
+    "participants": []
+  },
+  "summary": "绍熙四年九月甲申，帝将朝重华宫，皇后止帝，中书舍人陈傅良引裾力谏，不听；十一月戊寅，帝朝重华宫，都人大悦。",
+  "claims": [
+    {
+      "claim_text": "绍熙四年九月甲申，帝将朝重华宫，皇后止帝，中书舍人陈傅良引裾力谏，不听；十一月戊寅，帝朝重华宫，都人大悦。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "甲申，帝将朝重华宫，皇后止帝，中书舍人陈傅良引裾力谏，不听。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "戊寅，帝朝重华宫，都人大悦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十六·光宗本纪",
+      "quote": "甲申，帝将朝重华宫，皇后止帝，中书舍人陈傅良引裾力谏，不听。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十六·光宗本纪",
+      "quote": "戊寅，帝朝重华宫，都人大悦。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·光宗本纪》分月直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["《宋史·光宗本纪》绍熙四年、五年屡书群臣、太学生请帝朝重华宫事，本页只取九月、十一月两条为骨架。"]
+}

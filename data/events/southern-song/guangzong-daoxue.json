@@ -1,0 +1,58 @@
+{
+  "id": "guangzong-daoxue",
+  "regime_id": "southern-song",
+  "title": "诏从刘光祖言，定道学是非",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1190,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxi",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "绍熙元年二月（公元 1190 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song"],
+  "parties": {
+    "primary_party": "song-guangzong",
+    "participants": []
+  },
+  "summary": "绍熙元年二月辛亥，殿中侍御史刘光祖言「道学非程氏私言，乞定是非，别邪正」，诏从之。",
+  "claims": [
+    {
+      "claim_text": "绍熙元年二月辛亥，殿中侍御史刘光祖言：道学非程氏私言，乞定是非，别邪正。诏从之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "辛亥，殿中侍御史刘光祖言：道学非程氏私言，乞定是非，别邪正。从之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十六·光宗本纪",
+      "quote": "辛亥，殿中侍御史刘光祖言：道学非程氏私言，乞定是非，别邪正。从之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·光宗本纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

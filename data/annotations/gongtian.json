@@ -1,0 +1,34 @@
+{
+  "id": "gongtian",
+  "term": "公田",
+  "aliases": ["公田法", "公田庄"],
+  "category": "term",
+  "gloss": "景定四年（公元 1263 年），朝廷于平江、江阴、安吉、嘉兴、常州、镇江六郡买公田三百五十馀万亩，继置公田庄，由官田所主之；买田不遵元制者罢官。",
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十五·理宗本纪五",
+      "quote": "庚申，诏：平江、江阴、安吉、嘉兴、常州、镇江六郡已买公田三百五十馀万亩，今秋成在迩，其荆湖、江西诸道，仍旧和籴。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十五·理宗本纪五",
+      "quote": "丙寅，官田所言，知嘉兴县段浚、知宜兴县叶哲佐买公田不遵元制，诏罢之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十五·理宗本纪五",
+      "quote": "冬十月己未，诏发缗钱百四十万，命浙西六郡置公田庄。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7045",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "本库事件 lizong-gongtian 即系此事。"
+}

@@ -13,8 +13,8 @@
   },
   "precision": "approx",
   "kind": "birth",
-  "period": "五代",
-  "regime_ids": ["northern-song"],
+  "period": "五代—南宋",
+  "regime_ids": ["northern-song", "southern-song"],
   "sources": [
     {
       "work": "宋史",
@@ -26,5 +26,5 @@
     }
   ],
   "alternate_sites": [],
-  "note": "宋太祖生于洛阳夹马营。"
+  "note": "宋太祖生于洛阳夹马营；端平元年（公元 1234 年）宋以赵范、赵葵、全子才分领三京留守，遣偏师复西京洛阳，即此。"
 }

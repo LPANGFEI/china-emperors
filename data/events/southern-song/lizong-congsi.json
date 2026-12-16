@@ -1,0 +1,127 @@
+{
+  "id": "lizong-congsi",
+  "regime_id": "southern-song",
+  "title": "淳祐从祀：周敦颐、张载、二程、朱熹列诸从祀，黜王安石",
+  "type": "reform",
+  "world_event": true,
+  "date": {
+    "year_ce": 1241,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "chunyou",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "淳祐元年正月（公元 1241 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song"],
+  "parties": {
+    "primary_party": "song-lizong",
+    "participants": []
+  },
+  "summary": "淳祐元年正月甲辰，诏以周惇颐、张载、程颢、程颐、朱熹列诸从祀；寻以王安石为万世罪人，黜其从祀；丙午封周惇颐等四人伯爵；戊申幸太学谒孔子。",
+  "claims": [
+    {
+      "claim_text": "淳祐元年正月甲辰，诏以周惇颐、张载、程颢、程颐、朱熹列诸从祀。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十二·理宗本纪二",
+          "quote": "甲辰，诏：“朕惟孔子之道，自孟轲后不得其传，至我朝周惇颐、张载、程颢、程颐，真见实践，深探圣域，千载绝学，始有指归。中兴以来，又得朱熹精思明辨，表里浑融，使《大学》、《论》、《孟》、《中庸》之书，本末洞彻，孔子之道，益以大明于世。朕每观五臣论著，启沃良多，今视学有日，其令学官列诸从祀，以示崇奖之意。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7042",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "寻以王安石谓「天命不足畏，祖宗不足法，人言不足恤」，为万世罪人，黜其从祀孔子庙庭。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十二·理宗本纪二",
+          "quote": "寻以王安石谓“天命不足畏，祖宗不足法，人言不足恤”，为万世罪人，岂宜从祀孔子庙庭，黜之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7042",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "丙午，封周惇颐为汝南伯，张载郿伯，程颢河南伯，程颐伊阳伯。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十二·理宗本纪二",
+          "quote": "丙午，封周惇颐为汝南伯，张载郿伯，程颢河南伯，程颐伊阳伯。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7042",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "戊申，幸太学谒孔子，御崇化堂，命祭酒曹觱讲《礼记·大学》篇，制《道统十三赞》赐国子监宣示诸生。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十二·理宗本纪二",
+          "quote": "戊申，幸太学谒孔子，遂御崇化堂，命祭酒曹觱讲《礼记·大学》篇，监学官各进一秩，诸生推恩锡帛有差。制《道统十三赞》，就赐国子监宣示诸生。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7042",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十二·理宗本纪二",
+      "quote": "甲辰，诏：“朕惟孔子之道，自孟轲后不得其传，至我朝周惇颐、张载、程颢、程颐，真见实践，深探圣域，千载绝学，始有指归。中兴以来，又得朱熹精思明辨，表里浑融，使《大学》、《论》、《孟》、《中庸》之书，本末洞彻，孔子之道，益以大明于世。朕每观五臣论著，启沃良多，今视学有日，其令学官列诸从祀，以示崇奖之意。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7042",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十二·理宗本纪二",
+      "quote": "寻以王安石谓“天命不足畏，祖宗不足法，人言不足恤”，为万世罪人，岂宜从祀孔子庙庭，黜之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7042",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十二·理宗本纪二",
+      "quote": "丙午，封周惇颐为汝南伯，张载郿伯，程颢河南伯，程颐伊阳伯。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7042",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十二·理宗本纪二",
+      "quote": "戊申，幸太学谒孔子，遂御崇化堂，命祭酒曹觱讲《礼记·大学》篇，监学官各进一秩，诸生推恩锡帛有差。制《道统十三赞》，就赐国子监宣示诸生。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7042",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·理宗本纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "《宋史·卷四十二》端平二年正月甲寅先诏议胡瑗、孙明复、邵雍、欧阳修、周惇颐、司马光、苏轼、张载、程颢、程颐等十人从祀，本页只取淳祐元年诏五臣从祀一条。",
+    "本纪作「周惇颐」，即通行所称周敦颐。"
+  ]
+}

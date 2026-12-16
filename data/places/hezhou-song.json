@@ -1,0 +1,30 @@
+{
+  "id": "hezhou-song",
+  "name": "合州",
+  "aliases": ["钓鱼城"],
+  "modern_name": "重庆市合川区",
+  "modern_coords": {
+    "lat": 29.97,
+    "lng": 106.27
+  },
+  "coords": {
+    "lat": 29.97,
+    "lng": 106.27
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十四·理宗本纪四",
+      "quote": "庚午，合州解围，诏王坚宁远军节度使，依前左领军卫上将军、兴元府驻扎御前诸军都统制兼知合州、节制军马，进封清水县开国伯。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7044",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "开庆元年王坚守合州却大元兵，即后世所称钓鱼城之守。"
+}

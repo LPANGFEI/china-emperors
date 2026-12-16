@@ -2,7 +2,7 @@
   "id": "southern-song",
   "regime_id": "southern-song",
   "title": "南宋",
-  "note": "南宋（高宗起）；徽宗一行只作统绪追述，北宋诸帝见《北宋》图。",
+  "note": "南宋（高宗至理宗）；徽宗一行只作统绪追述，北宋诸帝见《北宋》图。孝宗为太祖七世孙，以高宗养子入继；理宗亦太祖后裔，宁宗崩后奉遗诏即位。",
   "nodes": [
     {
       "id": "song-huizong",
@@ -21,6 +21,51 @@
       "reign_start": 1127,
       "reign_end": 1162,
       "note": null
+    },
+    {
+      "id": "zhao-zicheng",
+      "name": "赵子偁",
+      "title": "秀王",
+      "person_id": null,
+      "reign_start": null,
+      "reign_end": null,
+      "note": "太祖七世孙，孝宗生父。"
+    },
+    {
+      "id": "song-xiaozong",
+      "name": "赵昚",
+      "title": "宋孝宗",
+      "person_id": "song-xiaozong",
+      "reign_start": 1162,
+      "reign_end": 1189,
+      "note": "太祖七世孙，高宗养子；绍兴三十二年受内禅。"
+    },
+    {
+      "id": "song-guangzong",
+      "name": "赵惇",
+      "title": "宋光宗",
+      "person_id": "song-guangzong",
+      "reign_start": 1189,
+      "reign_end": 1194,
+      "note": "孝宗第三子；淳熙十六年受内禅。"
+    },
+    {
+      "id": "song-ningzong",
+      "name": "赵扩",
+      "title": "宋宁宗",
+      "person_id": "song-ningzong",
+      "reign_start": 1194,
+      "reign_end": 1224,
+      "note": "光宗第二子；绍熙五年七月即位。"
+    },
+    {
+      "id": "song-lizong",
+      "name": "赵昀",
+      "title": "宋理宗",
+      "person_id": "song-lizong",
+      "reign_start": 1224,
+      "reign_end": 1264,
+      "note": "太祖十世孙，父希瓐；嘉定十七年宁宗崩，史弥远传遗诏立为帝。"
     }
   ],
   "edges": [
@@ -35,6 +80,142 @@
           "chapter": "卷二十四·高宗纪一",
           "quote": "徽宗第九子，母曰显仁皇后韦氏。",
           "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhao-zicheng",
+      "to": "song-xiaozong",
+      "type": "father",
+      "note": "孝宗为秀王赵子偁之子，太祖七世孙。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "太祖少子秦王德芳生英国公惟宪，惟宪生新兴侯从郁，从郁生华阴侯世将，世将生庆国公令譮，令譮生子偁，是为秀王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-gaozong",
+      "to": "song-xiaozong",
+      "type": "adopted",
+      "note": "高宗选太祖之后育于禁中，后立为皇子、皇太子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "绍兴二年五月，选帝育于禁中。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "三十二年五月甲子，立为皇太子，改名昚。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-gaozong",
+      "to": "song-xiaozong",
+      "type": "abdicated_to",
+      "note": "绍兴三十二年六月乙亥内降御札，皇太子即皇帝位。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "乙亥，内降御札：“皇太子可即皇帝位。朕称太上皇帝，退处德寿宫；皇后称太上皇后。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-xiaozong",
+      "to": "song-guangzong",
+      "type": "father",
+      "note": "光宗为孝宗第三子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "讳惇，孝宗第三子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-xiaozong",
+      "to": "song-guangzong",
+      "type": "abdicated_to",
+      "note": "淳熙十六年二月壬戌下诏传位皇太子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "壬戌，下诏传位皇太子。是日，皇太子即皇帝位。帝素服驾之重华宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-guangzong",
+      "to": "song-ningzong",
+      "type": "father",
+      "note": "宁宗为光宗第二子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十七·宁宗本纪一",
+          "quote": "讳扩，光宗第二子也",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7037",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-guangzong",
+      "to": "song-ningzong",
+      "type": "abdicated_to",
+      "note": "绍熙五年七月甲子，太皇太后命皇子嘉王即皇帝位于重华宫之素幄，尊光宗为太上皇帝。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "甲子，太皇太后以皇帝疾未能执丧，命皇子嘉王即皇帝位于重华宫之素幄，尊皇帝为太上皇帝，皇后为寿仁太上皇后，移御泰安宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "song-ningzong",
+      "to": "song-lizong",
+      "type": "succeeded",
+      "note": "嘉定十七年闰八月宁宗崩，史弥远传遗诏立贵诚为皇子，更名昀，即皇帝位。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十·宁宗本纪四",
+          "quote": "史弥远传遗诏，立侄贵诚为皇子，更名昀，即皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7040",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }

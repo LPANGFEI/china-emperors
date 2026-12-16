@@ -1,0 +1,19 @@
+{
+  "id": "chunxi",
+  "name": "淳熙",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-xiaozong", "song-guangzong"],
+  "start": {
+    "year_ce": 1174,
+    "month": null,
+    "day": null,
+    "display": "淳熙元年（公元 1174 年）"
+  },
+  "end": {
+    "year_ce": 1189,
+    "month": 11,
+    "day": null,
+    "display": "淳熙末年（公元 1189 年）"
+  },
+  "note": "乾道九年十一月诏改明年为淳熙元年。淳熙十六年（1189）二月壬戌传位皇太子，光宗仍用淳熙十六年；十一月庚午诏改明年为绍熙元年。"
+}

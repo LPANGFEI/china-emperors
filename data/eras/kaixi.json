@@ -1,0 +1,19 @@
+{
+  "id": "kaixi",
+  "name": "开禧",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-ningzong"],
+  "start": {
+    "year_ce": 1205,
+    "month": null,
+    "day": null,
+    "display": "开禧元年（公元 1205 年）"
+  },
+  "end": {
+    "year_ce": 1207,
+    "month": 12,
+    "day": null,
+    "display": "开禧末年（公元 1207 年）"
+  },
+  "note": "嘉泰四年十二月诏改明年为开禧元年；开禧三年十二月丁卯，诏改明年为嘉定元年。"
+}

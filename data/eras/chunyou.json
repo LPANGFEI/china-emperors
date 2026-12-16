@@ -1,0 +1,19 @@
+{
+  "id": "chunyou",
+  "name": "淳祐",
+  "regime_id": "southern-song",
+  "ruler_ids": ["song-lizong"],
+  "start": {
+    "year_ce": 1241,
+    "month": null,
+    "day": null,
+    "display": "淳祐元年（公元 1241 年）"
+  },
+  "end": {
+    "year_ce": 1252,
+    "month": 8,
+    "day": null,
+    "display": "淳祐末年（公元 1252 年）"
+  },
+  "note": "嘉熙四年十月诏改明年为淳祐元年；淳祐十二年八月辛巳，诏改明年为宝祐元年。"
+}

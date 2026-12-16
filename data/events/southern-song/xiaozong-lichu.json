@@ -1,0 +1,58 @@
+{
+  "id": "xiaozong-lichu",
+  "regime_id": "southern-song",
+  "title": "立恭王惇为皇太子",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1171,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "qiandao",
+    "era_year": 7,
+    "ganzhi": null,
+    "display": "乾道七年二月（公元 1171 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-xiaozong",
+    "participants": ["song-guangzong"]
+  },
+  "summary": "乾道七年二月癸丑，诏立子惇为皇太子，大赦。",
+  "claims": [
+    {
+      "claim_text": "乾道七年二月癸丑，诏立子惇为皇太子，大赦。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十四·孝宗本纪二",
+          "quote": "二月癸丑，诏立子惇为皇太子，大赦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7034",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十四·孝宗本纪二",
+      "quote": "二月癸丑，诏立子惇为皇太子，大赦。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7034",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·孝宗本纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["惇即光宗。"]
+}

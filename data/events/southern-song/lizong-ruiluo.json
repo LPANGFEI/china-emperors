@@ -1,0 +1,112 @@
+{
+  "id": "lizong-ruiluo",
+  "regime_id": "southern-song",
+  "title": "端平入洛：三京留守分遣偏师复西京，师退败覆",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1234,
+    "month": 8,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "duanping",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "端平元年八月（公元 1234 年）"
+  },
+  "end_date": {
+    "year_ce": 1234,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "duanping",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "端平元年九月（公元 1234 年）"
+  },
+  "location_ids": ["luoyang-song"],
+  "parties": {
+    "primary_party": "song-lizong",
+    "participants": []
+  },
+  "summary": "端平元年八月乙亥，以赵范、赵葵、全子才分领开封、应天、河南三京留守；九月壬寅，赵范言赵葵、全子才轻遣偏师复西京，师退无律，后阵败覆，诏赵葵、全子才各削一秩。",
+  "claims": [
+    {
+      "claim_text": "端平元年八月乙亥，以赵范为京河关陕宣抚使、知开封府、东京留守，赵葵京河制置使、知应天府、南京留守，全子才关陕制置使、知河南府、西京留守。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "乙亥，以赵范为京河关陕宣抚使、知开封府、东京留守，赵葵京河制置使、知应天府、南京留守，全子才关陕制置使、知河南府、西京留守。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "九月壬寅，赵范言赵葵、全子才轻遣偏师复西京，赵楷、刘子澄参赞失计，师退无律，致后阵败覆。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "壬寅，赵范言：“赵葵、全子才轻遣偏师复西京，赵楷、刘子澄参赞失计，师退无律，致后阵败覆。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "诏赵葵、全子才各削一秩，刘子澄、赵楷并削三秩放罢。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷四十一·理宗本纪一",
+          "quote": "诏赵葵削一秩，措置河南、京东营田边备；全子才削一秩，措置唐、邓、息营田边备；刘子澄、赵楷并削三秩放罢。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷四十一·理宗本纪一",
+      "quote": "乙亥，以赵范为京河关陕宣抚使、知开封府、东京留守，赵葵京河制置使、知应天府、南京留守，全子才关陕制置使、知河南府、西京留守。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十一·理宗本纪一",
+      "quote": "壬寅，赵范言：“赵葵、全子才轻遣偏师复西京，赵楷、刘子澄参赞失计，师退无律，致后阵败覆。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷四十一·理宗本纪一",
+      "quote": "诏赵葵削一秩，措置河南、京东营田边备；全子才削一秩，措置唐、邓、息营田边备；刘子澄、赵楷并削三秩放罢。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7041",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·理宗本纪一》分月直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

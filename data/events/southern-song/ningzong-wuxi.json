@@ -1,0 +1,129 @@
+{
+  "id": "ningzong-wuxi",
+  "regime_id": "southern-song",
+  "title": "吴曦之叛：自称蜀王，僭位于兴州，旋被诛",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1207,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "kaixi",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "开禧二年十二月（公元 1207 年）",
+    "note": "开禧二年农历十二月已入公元 1207 年，year_ce 依公元纪年取 1207，与「元年＋序数−1」相差一年（R4）。"
+  },
+  "end_date": {
+    "year_ce": 1207,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "kaixi",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "开禧三年二月（公元 1207 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-ningzong",
+    "participants": []
+  },
+  "summary": "开禧二年四月，吴曦遣客姚淮源献关外四州于金，求封蜀王；十二月癸酉，吴曦始自称蜀王；三年正月甲午，僭位于兴州；二月乙亥，安丙、李好义、杨巨源等共诛吴曦，传首行在，四川平。",
+  "claims": [
+    {
+      "claim_text": "开禧二年四月丁丑，吴曦遣其客姚淮源献关外四州于金，求封蜀王。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十八·宁宗本纪二",
+          "quote": "丁丑，吴曦遣其客姚淮源献关外四州于金，求封蜀王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7038",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "开禧二年十二月癸酉，吴曦始自称蜀王；三年正月甲午，吴曦僭位于兴州。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十八·宁宗本纪二",
+          "quote": "癸酉，吴曦始自称蜀王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7038",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十八·宁宗本纪二",
+          "quote": "甲午，吴曦僭位于兴州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7038",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "开禧三年二月乙亥，安丙及李好义、杨巨源等共诛吴曦，传首诣行在，献于庙社，枭三日，四川平。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十八·宁宗本纪二",
+          "quote": "四川宣抚副使司随军转运安丙及兴州中军正将李好义、监四川总领所兴州合江仓杨巨源等共诛吴曦，传首诣行在，献于庙社，枭三日，四川平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7038",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十八·宁宗本纪二",
+      "quote": "丁丑，吴曦遣其客姚淮源献关外四州于金，求封蜀王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7038",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十八·宁宗本纪二",
+      "quote": "癸酉，吴曦始自称蜀王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7038",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十八·宁宗本纪二",
+      "quote": "甲午，吴曦僭位于兴州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7038",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十八·宁宗本纪二",
+      "quote": "四川宣抚副使司随军转运安丙及兴州中军正将李好义、监四川总领所兴州合江仓杨巨源等共诛吴曦，传首诣行在，献于庙社，枭三日，四川平。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7038",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·宁宗本纪二》分月直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["开禧二年十二月吴曦焚河池县，退屯青野原，寻还兴州，自称蜀王。"]
+}

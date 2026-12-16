@@ -1,0 +1,26 @@
+{
+  "id": "shuzhi-zhiguo",
+  "term": "叔侄之国",
+  "aliases": ["正皇帝之称"],
+  "category": "term",
+  "gloss": "制书所定宋金名分：正皇帝之称，为叔侄之国，岁币减十万之数，地界如绍兴之时；《宋史》赞称「易表称书，改臣称侄，减去岁币」。制书系于隆兴二年十二月（公元 1165 年初，见事件 xiaozong-longxing-heyi 注）。",
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十三·孝宗本纪一",
+      "quote": "丙申，制曰：“比遣王抃，远抵颍滨，得其要约。寻澶渊盟誓之信，仿大辽书题之仪，正皇帝之称，为叔侄之国，岁币减十万之数，地界如绍兴之时。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十五·孝宗本纪三·赞",
+      "quote": "然易表称书，改臣称侄，减去岁币，以定邻好",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "本库事件 xiaozong-longxing-heyi 系此。"
+}

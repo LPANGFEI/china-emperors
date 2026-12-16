@@ -1,0 +1,389 @@
+{
+  "id": "song-xiaozong",
+  "name": "宋孝宗",
+  "name_en": "Emperor Xiaozong of Song",
+  "sort_name": "宋孝宗",
+  "aliases": ["赵昚", "伯琮", "赵瑗", "赵玮"],
+  "names": {
+    "family": "赵",
+    "given": "昚",
+    "style": "元永"
+  },
+  "temple_name": "孝宗",
+  "posthumous_name": {
+    "full": "绍统同道冠德昭功哲文神武明圣成孝皇帝",
+    "short": "成孝"
+  },
+  "regnal_names": ["隆兴", "乾道", "淳熙"],
+  "honorific": "至尊寿皇圣帝",
+  "tomb_name": "永阜陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "southern-song",
+  "roles": [
+    {
+      "regime_id": "southern-song",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1162,
+      "end": 1189,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["longxing", "qiandao", "chunxi"],
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "乙亥，内降御札：“皇太子可即皇帝位。朕称太上皇帝，退处德寿宫；皇后称太上皇后。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十二·高宗纪九",
+          "quote": "丙子，诏皇太子即皇帝位。帝称太上皇帝，退处德寿宫，皇后称太上皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1127,
+      "month": 10,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "jianyan",
+      "era_year": 1,
+      "ganzhi": null,
+      "display": "建炎元年十月戊寅（公元 1127 年）",
+      "note": "本纪书建炎元年十月戊寅生于秀州青杉闸之官舍，不书朔日，只系至月。"
+    },
+    "place_id": "xiuzhou-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷三十三·孝宗本纪一",
+        "quote": "以建炎元年十月戊寅生帝于秀州青杉闸之官舍",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1194,
+      "month": 6,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "shaoxi",
+      "era_year": 5,
+      "ganzhi": "戊戌",
+      "display": "绍熙五年六月戊戌（公元 1194 年）"
+    },
+    "place_id": "linan-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷三十五·孝宗本纪三",
+        "quote": "六月戊戌，崩于重华殿，年六十有八。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yongfuling-song",
+    "sources": [
+      {
+        "work": "宋史",
+        "chapter": "卷三十五·孝宗本纪三",
+        "quote": "十一月乙卯，权欑于永阜陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "太祖七世孙，秀王赵子偁之子；建炎元年十月戊寅生于秀州青杉闸之官舍。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "太祖少子秦王德芳生英国公惟宪，惟宪生新兴侯从郁，从郁生华阴侯世将，世将生庆国公令譮，令譮生子偁，是为秀王。王夫人张氏梦人拥一羊遗之曰：“以此为识。”已而有娠，以建炎元年十月戊寅生帝于秀州青杉闸之官舍",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "入继",
+      "value": "绍兴二年五月选育禁中；三十年二月立为皇子，更名玮；三十二年五月立为皇太子，改名昚。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "绍兴二年五月，选帝育于禁中。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "三十年二月癸酉，立为皇子，更名玮。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "三十二年五月甲子，立为皇太子，改名昚。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "绍兴三十二年六月乙亥，高宗内降御札禅位；丙子即皇帝位，高宗称太上皇帝，退处德寿宫。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "乙亥，内降御札：“皇太子可即皇帝位。朕称太上皇帝，退处德寿宫；皇后称太上皇后。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十二·高宗纪九",
+          "quote": "丙子，诏皇太子即皇帝位。帝称太上皇帝，退处德寿宫，皇后称太上皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "和议",
+      "value": "隆兴二年十二月，制书称已得金国要约：正皇帝之称，为叔侄之国，岁币减十万之数，地界如绍兴之时。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "丙申，制曰：“比遣王抃，远抵颍滨，得其要约。寻澶渊盟誓之信，仿大辽书题之仪，正皇帝之称，为叔侄之国，岁币减十万之数，地界如绍兴之时。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "内禅",
+      "value": "淳熙十六年二月壬戌，下诏传位皇太子；是日皇太子即皇帝位，帝素服驾之重华宫；辛未上尊号曰至尊寿皇圣帝。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "壬戌，下诏传位皇太子。是日，皇太子即皇帝位。帝素服驾之重华宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "辛未，上尊号曰至尊寿皇圣帝，皇后曰寿成皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "陵墓",
+      "value": "绍熙五年六月戊戌崩于重华殿，年六十八；谥曰哲文神武成孝皇帝，庙号孝宗；十一月乙卯权欑于永阜陵。庆元三年加谥绍统同道冠德昭功哲文神武明圣成孝皇帝。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "六月戊戌，崩于重华殿，年六十有八。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "谥曰哲文神武成孝皇帝，庙号孝宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "十一月乙卯，权欑于永阜陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "庆元三年十一月辛丑，加谥绍统同道冠德昭功哲文神武明圣成孝皇帝。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "xiaozong-jiwei",
+    "xiaozong-yuefei",
+    "xiaozong-longxing-beifa",
+    "xiaozong-fuli",
+    "xiaozong-longxing-heyi",
+    "xiaozong-shoushu",
+    "xiaozong-lichu",
+    "xiaozong-shecan",
+    "guangzong-jiwei",
+    "xiaozong-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "赵子偁（秀王）",
+      "note": "本纪叙世系出太祖少子秦王德芳一系，父为秀王赵子偁。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "太祖少子秦王德芳生英国公惟宪，惟宪生新兴侯从郁，从郁生华阴侯世将，世将生庆国公令譮，令譮生子偁，是为秀王。王夫人张氏梦人拥一羊遗之曰：“以此为识。”已而有娠，以建炎元年十月戊寅生帝于秀州青杉闸之官舍",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "张氏（秀王夫人）",
+      "note": "本纪称王夫人张氏梦感而娠，生帝于秀州。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "王夫人张氏梦人拥一羊遗之曰：“以此为识。”已而有娠",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "adopted",
+      "person_id": "song-gaozong",
+      "person_name": "宋高宗",
+      "note": "高宗选太祖之后育于禁中，后立为皇子、皇太子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "绍兴二年五月，选帝育于禁中。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十三·孝宗本纪一",
+          "quote": "三十二年五月甲子，立为皇太子，改名昚。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7033",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "song-guangzong",
+      "person_name": "宋光宗",
+      "note": "光宗为孝宗第三子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十六·光宗本纪",
+          "quote": "讳惇，孝宗第三子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7036",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "abdicated_to",
+      "person_id": "song-guangzong",
+      "person_name": "宋光宗",
+      "note": "淳熙十六年二月壬戌，下诏传位皇太子。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "壬戌，下诏传位皇太子。是日，皇太子即皇帝位。帝素服驾之重华宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世宋孝宗像为后世摹绘，本站主图位留空。",
+  "evaluations": [
+    {
+      "evaluator": "《宋史》赞",
+      "type": "later",
+      "quote": "赞曰：高宗以公天下之心，择太祖之后而立之，乃得孝宗之贤，聪明英毅，卓然为南渡诸帝之称首，可谓难矣哉。即位之初，锐志恢复，符离邂逅失利，重违高宗之命，不轻出师，又值金世宗之立，金国平治，无衅可乘，然易表称书，改臣称侄，减去岁币，以定邻好，金人易宋之心，至是亦寝异于前日矣。故世宗每戒群臣积钱谷，谨边备，必曰：“吾恐宋人之和，终不可恃。”盖亦忌帝之将有为也。天厌南北之兵，欲休民生，故帝用兵之意弗遂而终焉。然自古人君起自外藩，入继大统，而能尽宫庭之孝，未有若帝。其间父子怡愉，同享高夀，亦无有及之者。终丧三年，又能却群臣之请而力行之。宋之庙号，若仁宗之为“仁”，孝宗之为“孝”，其无愧焉，其无愧焉！",
+      "source": {
+        "work": "宋史",
+        "chapter": "卷三十五·孝宗本纪三·赞",
+        "quote": "赞曰：高宗以公天下之心，择太祖之后而立之，乃得孝宗之贤，聪明英毅，卓然为南渡诸帝之称首，可谓难矣哉。即位之初，锐志恢复，符离邂逅失利，重违高宗之命，不轻出师，又值金世宗之立，金国平治，无衅可乘，然易表称书，改臣称侄，减去岁币，以定邻好，金人易宋之心，至是亦寝异于前日矣。故世宗每戒群臣积钱谷，谨边备，必曰：“吾恐宋人之和，终不可恃。”盖亦忌帝之将有为也。天厌南北之兵，欲休民生，故帝用兵之意弗遂而终焉。然自古人君起自外藩，入继大统，而能尽宫庭之孝，未有若帝。其间父子怡愉，同享高夀，亦无有及之者。终丧三年，又能却群臣之请而力行之。宋之庙号，若仁宗之为“仁”，孝宗之为“孝”，其无愧焉，其无愧焉！",
+        "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《宋史·孝宗本纪》为直接记载；世系、生卒、即位、内禅与陵墓俱有明文。",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "本纪叙世系出太祖少子秦王德芳一系，至秀王赵子偁凡七世；孝宗为太祖七世孙。生于秀州，绍兴二年选育禁中，历赐名瑗、玮，终名昚。",
+    "淳熙十六年二月内禅后称太上皇帝，群臣上尊号曰至尊寿皇圣帝。",
+    "《宋史》赞称孝宗「聪明英毅，卓然为南渡诸帝之称首」。"
+  ]
+}
