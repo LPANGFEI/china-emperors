@@ -1433,3 +1433,8 @@ details.sources .citations {
 .territory-label::before {
   display: none;
 }
+
+.territory-label-legendary {
+  font-style: italic;
+  opacity: 0.82;
+}

@@ -19,7 +19,7 @@ const territoryGroups = [
   {
     id: "pre-qin",
     label: "先秦",
-    ids: ["xia", "shang", "zhou", "chu", "qi", "jin-state", "yue", "dongzhou", "qin-state", "zhao"],
+    ids: ["legendary-era", "xia", "shang", "zhou", "chu", "qi", "jin-state", "yue", "dongzhou", "qin-state", "zhao"],
   },
   { id: "qin-han", label: "秦汉", ids: ["qin", "western-han", "xin", "eastern-han"] },
   {
@@ -86,10 +86,10 @@ const withCoords = places.length;
     <h1>帝王与事件地点</h1>
     <p class="lede">
       {withCoords} 处地点，按都城、出生地、卒地、陵墓、封地与事件地点分类。底图仅使用 Natural Earth 自然地理数据，不画现代国界；点位精度分“确址
-      / 大致定位 / 无法定位”，争议地点在数据中并列候选。另附 54 幅疆域示意层（夏 / 商 / 西周 / 楚国 / 齐国 / 晋国 / 越国 /
-      东周 / 秦国 / 赵国 / 秦 / 西汉 / 新 / 东汉 / 曹魏 / 蜀汉 / 东吴 / 西晋 / 前凉 / 成汉 / 东晋 / 后赵 / 前燕 / 冉魏 / 前秦
-      / 后秦 / 后燕 / 北魏 / 西凉 / 胡夏 / 刘宋 / 南齐 / 梁 / 东魏 / 西魏 / 北齐 / 陈 / 北周 / 隋 / 唐 / 武周 / 后梁 / 后唐
-      / 后晋 / 后汉 / 后周 / 辽 / 北宋 / 金 / 南宋 / 元 / 明 / 后金 / 清，编者手绘，非精确边界）。
+      / 大致定位 / 无法定位”，争议地点在数据中并列候选。另附 55 幅疆域示意层（传说时代（非信史活动范围）/ 夏 / 商 / 西周 /
+      楚国 / 齐国 / 晋国 / 越国 / 东周 / 秦国 / 赵国 / 秦 / 西汉 / 新 / 东汉 / 曹魏 / 蜀汉 / 东吴 / 西晋 / 前凉 / 成汉 / 东晋
+      / 后赵 / 前燕 / 冉魏 / 前秦 / 后秦 / 后燕 / 北魏 / 西凉 / 胡夏 / 刘宋 / 南齐 / 梁 / 东魏 / 西魏 / 北齐 / 陈 / 北周 /
+      隋 / 唐 / 武周 / 后梁 / 后唐 / 后晋 / 后汉 / 后周 / 辽 / 北宋 / 金 / 南宋 / 元 / 明 / 后金 / 清，编者手绘，非精确边界）。
     </p>
   </div>
 
@@ -134,7 +134,9 @@ const withCoords = places.length;
                   <label class="territory-chip">
                     <input type="checkbox" data-territory={territory.id} data-group={group.id} />
                     <span class="dot" style={`background:${territory.color}`} />
-                    {territory.title}（示意）
+                    {territory.id === "legendary-era"
+                      ? `${territory.title}（非信史·示意）`
+                      : `${territory.title}（示意）`}
                   </label>
                 ))}
               </div>
@@ -281,22 +283,25 @@ const withCoords = places.length;
           const group = L.layerGroup();
           for (const polygon of territory.polygons) {
             const ring = polygon.geometry.coordinates[0].map(([lng, lat]) => [lat, lng]);
+            const isLegendary = territory.id === "legendary-era";
             const layer = L.polygon(ring, {
               color: territory.color,
-              weight: 1.5,
-              dashArray: "6 4",
+              weight: isLegendary ? 1.2 : 1.5,
+              dashArray: isLegendary ? "2 6" : "6 4",
               fillColor: territory.color,
-              fillOpacity: 0.12,
+              fillOpacity: isLegendary ? 0.06 : 0.12,
             });
             layer.bindPopup(
-              `<strong>${escapeHtml(polygon.name)}</strong>（示意）<br>` +
+              (isLegendary
+                ? `<strong>${escapeHtml(polygon.name)}</strong><br>`
+                : `<strong>${escapeHtml(polygon.name)}</strong>（示意）<br>`) +
                 `${escapeHtml(polygon.note)}<br>` +
                 `<span style="color:#8a8175">${escapeHtml(territory.note)}</span>`
             );
-            layer.bindTooltip(`${polygon.name}（示意）`, {
+            layer.bindTooltip(isLegendary ? polygon.name : `${polygon.name}（示意）`, {
               permanent: true,
               direction: "center",
-              className: "territory-label",
+              className: isLegendary ? "territory-label territory-label-legendary" : "territory-label",
             });
             layer.addTo(group);
           }

@@ -492,6 +492,7 @@ for (const { file, doc } of people) {
   if (!genealogyPersonIds.has(doc.id)) fail(file, "世系图缺少该人物节点");
 }
 const REQUIRED_TERRITORIES = [
+  "legendary-era",
   "xia",
   "shang",
   "zhou",

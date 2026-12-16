@@ -26,7 +26,7 @@
 | 19 | 现代学术研究 | 已确认 | 第一版只做 `further_reading`（作者、书名/篇名、出版机构、年份、ISBN/DOI、链接 + 一句中性说明，不摘录结论）；`scholarship_notes`（具名观点 + 页码）留接口、不实做；禁止大段摘抄。**例外**：疆域多边形数据不适用本条，来源按第 22 条的 `territory_source` 单独标注 |
 | 20 | 核验流程 | 已确认 | **分级校验**：`pending` 条目只要求 `id`/`name`/`regime_id` 齐全、`sources` 显式写 `null`；`verified` 条目强制全字段（work/chapter/quote/link/edition、confidence_reason、verified_by/date）。CI 必查 Schema、`source_type` 枚举、日期格式、图片字段 + `file_hash`；`link` 可达检查放独立 job 并 `continue-on-error`（ctext、馆藏页会限流或被墙），只告警不阻断。人工：录入时回查原文逐字核对并填 `verified_by`/`verified_date`。社区 PR 须非提交者复核；单人阶段允许自验并标 `self_verified: true`。勘误 issue = 错在哪 + 出处 + 建议改法。`quote` 与线上文本的自动比对留到后期 |
 | 21 | 外部数据 | 已确认 | Wikidata（CC0）生成骨架（姓名、生卒、在位、世系），无许可传染；维基百科只作线索、不抄表述；CBDB 只做交叉核对、不导入；ctext / 维基文库取原文并遵守 robots.txt 与限速。导入骨架先落 `data/_staging/`，`review_status: pending`，不参与主校验 |
-| 22 | 疆域与地图点位 | 已确认 | B：点 + 示意性疆域层。点 6 类：`capital` 都城（含陪都）、`birth` 出生地、`death` 卒地、`tomb` 陵墓、`fief` 封地/藩邸、`event` 事件地点（子类见 `taxonomy/event-type.json`，与第 30 条共用）。疆域纪律：① 图例、图层名、悬浮提示三处永久标"示意"；② 底图只用自然地理、不画现代国界（见 23）；③ 每个多边形记 `source` + `note`；④ 分裂时期多政权叠加、色彩区分、不合并；⑤ 试点政权 5 幅（秦/西汉/唐 自 v0.2 起，后唐/辽 自 2026-12-13 起，见修订记录 D3），元/清暂缓，其余留空；⑥ 多边形来源用独立的 `territory_source`（`scholarly_map` / `public_dataset` / `self_drawn`），**不属于**第 13 条史源、不参与 `confidence`。预留 `territory`（面）与 `route`（线）接口。底图范围覆盖到中亚 |
+| 22 | 疆域与地图点位 | 已确认 | B：点 + 示意性疆域层。点 6 类：`capital` 都城（含陪都）、`birth` 出生地、`death` 卒地、`tomb` 陵墓、`fief` 封地/藩邸、`event` 事件地点（子类见 `taxonomy/event-type.json`，与第 30 条共用）。疆域纪律：① 图例、图层名、悬浮提示三处永久标"示意"；② 底图只用自然地理、不画现代国界（见 23）；③ 每个多边形记 `source` + `note`；④ 分裂时期多政权叠加、色彩区分、不合并；⑤ 疆域示意 55 幅（传说时代（非信史活动范围）自 2026-12-17 起，秦/西汉/唐 自 v0.2 起，后唐/辽 自 2026-12-13 起，东汉/西晋/隋/北宋/金/南宋/元/明/清 自 2026-12-16 起，曹魏/蜀汉/东吴/后梁/后晋/后汉/后周 自 2026-12-16 第二批起，北魏/东魏/西魏/北齐/北周/刘宋/南齐/梁/陈 自 2026-12-16 第三批起，东晋/前凉/成汉/后赵/前燕/冉魏/前秦/后秦/后燕/西凉/胡夏 自 2026-12-16 第四批起，夏/商/西周/楚/齐/晋/越/东周/秦（诸侯）/赵/新/武周/后金 自 2026-12-16 第五批起，见修订记录 D3、M1、O1、S1、T1、V1、Z5），其余留空；⑥ 多边形来源用独立的 `territory_source`（`scholarly_map` / `public_dataset` / `self_drawn`），**不属于**第 13 条史源、不参与 `confidence`。预留 `territory`（面）与 `route`（线）接口。底图范围覆盖到中亚 |
 | 23 | 底图 | 已确认 | 只画自然地理：海岸线、主要河流、主要山脉、主要湖泊；不画现代国界/省界/城市边界。数据源 Natural Earth（公有领域）。不自建瓦片服务、也不用第三方瓦片服务；简化 GeoJSON（≤2MB）随站点静态打包、Leaflet 矢量渲染。投影 Web Mercator。"今地参照点"（灰色小点，可开关）由 `places[].modern_coords` 生成，不单独维护图层 |
 | 24 | 古今地名 | 已确认 | 地名绑定时代/政权：`places[]` 每条 = 某时代某政权下的某地，同一名字不同时代可多条。字段：`id`（规则 `{古名}-{政权}`，如 `changan-tang`、`luoyang-northern-wei`）、`name`、`aliases[]`、`modern_name`、`modern_coords`、`coords`、`precision`、`period`、`source`、`note`。先按第一批 10 位帝王的事件地点反推建库（预计 50–80 个），不预设名单。**批 8–9 补注**：跨数朝沿用之地用 `{古名}-wudai`（`taiyuan-wudai`、`chanzhou-wudai`、`yedu-wudai`），同一地不再按政权重复建点（山岳等自然地理同一址跨朝亦并条，如 `taishan`，`regime_ids` 兼收东汉、唐、北宋）；陵墓类用 `{陵名}-{政权}`，同名异主时改用 `{陵名}-{帝}`（`xianling-houjin` 与 `xianling-liao`、`jianling-yizong` 与 `jianling-tang` 并存） |
 | 25 | 坐标精度 | 已确认 | `precision` 三档：exact（遗址确认）/ approx（学界大致定位）/ unknown（无法可靠定位）；另加 `alternate_sites[]` 并列候选位置，各带 `source`，把"有争议"与"不知道"分开 |
@@ -63,6 +63,12 @@
 - R7 尊号与别称：帝王生前行用之尊号填 `honorific`（如"嗣圣皇帝""天授皇帝""天可汗"），不得只丢进 `aliases[]`；俗称、史书异称、封爵旧称才入 `aliases`。
 
 ## 修订记录
+
+**2026-12-17 · 传说时代疆域示意面（第 55 幅）**
+
+| 代号 | 问题 | 落点 |
+| ---- | ---- | ---- |
+| Z5 | 传说时代（`legendary-era`）此前无疆域示意（V1 记「传说时代…不画」），54 幅未全覆盖在册政权 | 新增 `data/territories/legendary-era.json` 1 幅（`self_drawn`，单一宽泛示意环，22 顶点）：注记明示「约公元前三千纪至前二千纪初（年代无考，仅作区间参照）」「非信史，不表示实际疆域」，含黄帝、炎帝、尧舜活动区（渭水中上游—陇东、燕山南麓—桑干河、海岱、汉水下游—淮北一线）；`REQUIRED_TERRITORIES` 增为 55；地图「先秦」分组置首，`map.astro` 对该幅用 `2 6` 稀疏虚线、`fillOpacity 0.06`、标签斜体淡化；`about.astro`、`map.astro` 文案与第 22 条 ⑤ 改 55 幅，README 同步；`legendary-era` 色 `#8a8175` 与夏、商、西周色距 91.1、83.7、107.6，无冲突；非同时代近色 < 35 记西凉 30.5 备查 |
 
 **2026-12-17 · 疆域层陆疆副多边形与唐核心区西界修正**
 
