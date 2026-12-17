@@ -5,7 +5,7 @@
   "ruler_ids": ["song-zhenzong"],
   "start": {
     "year_ce": 1017,
-    "month": null,
+    "month": 1,
     "day": null,
     "display": "天禧元年（公元 1017 年）"
   },
@@ -15,5 +15,5 @@
     "day": null,
     "display": "天禧末年（公元 1021 年）"
   },
-  "note": "历五年，乾兴元年改元。"
+  "note": "《宋史·真宗纪》：天禧元年春正月辛丑朔，改元。"
 }

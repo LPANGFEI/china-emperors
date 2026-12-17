@@ -5,7 +5,7 @@
   "ruler_ids": ["song-zhenzong"],
   "start": {
     "year_ce": 998,
-    "month": null,
+    "month": 1,
     "day": null,
     "display": "咸平元年（公元 998 年）"
   },
@@ -15,5 +15,5 @@
     "day": null,
     "display": "咸平末年（公元 1003 年）"
   },
-  "note": "历六年，景德元年改元。"
+  "note": "《宋史·真宗纪》：咸平元年春正月辛酉，诏改元。"
 }

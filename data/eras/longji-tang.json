@@ -5,7 +5,7 @@
   "ruler_ids": ["tang-zhaozong"],
   "start": {
     "year_ce": 889,
-    "month": null,
+    "month": 1,
     "day": null,
     "display": "龙纪元年（公元 889 年）"
   },
@@ -15,5 +15,5 @@
     "day": null,
     "display": "龙纪元年（公元 889 年）"
   },
-  "note": "文德元年（888）昭宗即位，次年改元龙纪。"
+  "note": "《旧唐书·昭宗纪》：龙纪元年春正月癸巳朔，上御武德殿受朝贺，宣制大赦，改元。"
 }

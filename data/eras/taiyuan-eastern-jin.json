@@ -5,7 +5,7 @@
   "ruler_ids": ["jin-xiaowudi"],
   "start": {
     "year_ce": 376,
-    "month": null,
+    "month": 1,
     "day": null,
     "display": "太元元年（公元 376 年）"
   },
@@ -15,5 +15,5 @@
     "day": null,
     "display": "太元末年（公元 396 年）"
   },
-  "note": "晋孝武帝年号；太元八年淝水之战。"
+  "note": "《晋书·孝武帝纪》：太元元年春正月壬寅朔，帝加元服，甲辰，大赦，改元。"
 }

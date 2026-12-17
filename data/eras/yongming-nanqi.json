@@ -5,7 +5,7 @@
   "ruler_ids": ["xiao-ze"],
   "start": {
     "year_ce": 483,
-    "month": null,
+    "month": 1,
     "day": null,
     "display": "公元 483 年"
   },
@@ -15,5 +15,5 @@
     "day": null,
     "display": "公元 493 年"
   },
-  "note": "齐武帝年号，凡十一年；永明十一年武帝崩。"
+  "note": "《南齐书·武帝纪》：永明元年春正月辛亥，车驾祠南郊，大赦，改元。"
 }

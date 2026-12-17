@@ -5,7 +5,7 @@
   "ruler_ids": ["gao-wei"],
   "start": {
     "year_ce": 576,
-    "month": null,
+    "month": 12,
     "day": null,
     "display": "隆化元年（公元 576 年）"
   },
@@ -15,5 +15,5 @@
     "day": null,
     "display": "隆化末年（公元 576 年）"
   },
-  "note": "北齐后主末年号，旋即禅位幼主。"
+  "note": "《北齐书·后主纪》：武平七年十二月丁巳，大赦，改武平七年为隆化元年。"
 }

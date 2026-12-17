@@ -5,15 +5,15 @@
   "ruler_ids": ["tang-ruizong"],
   "start": {
     "year_ce": 712,
-    "month": null,
+    "month": 5,
     "day": null,
     "display": "延和元年（公元 712 年）"
   },
   "end": {
     "year_ce": 712,
-    "month": null,
+    "month": 8,
     "day": null,
     "display": "延和末年（公元 712 年）"
   },
-  "note": "唐睿宗末年号，旋即传位玄宗。"
+  "note": "《旧唐书·睿宗纪》：景云三年五月辛未，大赦天下，改元为延和；八月庚子，帝传位于皇太子，甲辰，大赦天下，改元为先天。"
 }

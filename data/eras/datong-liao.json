@@ -5,15 +5,15 @@
   "ruler_ids": ["yelu-deguang"],
   "start": {
     "year_ce": 947,
-    "month": null,
+    "month": 2,
     "day": null,
     "display": "大同元年（公元 947 年）"
   },
   "end": {
     "year_ce": 947,
-    "month": null,
+    "month": 9,
     "day": null,
     "display": "大同元年（公元 947 年）"
   },
-  "note": "会同十年四月改元大同，是月太宗崩于栾城。"
+  "note": "《辽史·太宗纪》：大同元年二月丁巳朔，建国号大辽，大赦，改元大同；夏四月丁丑，崩于栾城。《世宗纪》：九月丁卯，大赦，改大同元年为天禄元年。"
 }

@@ -5,7 +5,7 @@
   "ruler_ids": ["song-taizong", "song-zhenzong"],
   "start": {
     "year_ce": 995,
-    "month": null,
+    "month": 1,
     "day": null,
     "display": "至道元年（公元 995 年）"
   },
@@ -15,5 +15,5 @@
     "day": null,
     "display": "至道末年（公元 997 年）"
   },
-  "note": "历三年；真宗即位沿用，次年改元咸平。"
+  "note": "《宋史·太宗纪》：至道元年正月戊申朔，改元，赦京畿系囚；三年三月癸巳，追班于万岁殿，宣诏令皇太子柩前即位，是日崩，年五十九。"
 }

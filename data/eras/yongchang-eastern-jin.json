@@ -5,15 +5,15 @@
   "ruler_ids": ["jin-yuandi"],
   "start": {
     "year_ce": 322,
-    "month": null,
+    "month": 1,
     "day": null,
     "display": "永昌元年（公元 322 年）"
   },
   "end": {
-    "year_ce": 322,
-    "month": null,
+    "year_ce": 323,
+    "month": 3,
     "day": null,
-    "display": "永昌末年（公元 322 年）"
+    "display": "永昌末年（公元 323 年）"
   },
-  "note": "晋元帝末年号；元帝崩后，明帝改元太宁。"
+  "note": "《晋书·元帝纪》：永昌元年正月乙卯，大赦，改元；《明帝纪》：元帝崩后明帝沿用，太宁元年三月戊寅朔，改元。"
 }

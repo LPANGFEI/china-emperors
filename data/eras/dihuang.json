@@ -5,5 +5,5 @@
   "ruler_ids": ["wang-mang"],
   "start": { "year_ce": 20, "month": null, "day": null, "display": "公元 20 年" },
   "end": { "year_ce": 23, "month": null, "day": null, "display": "公元 23 年" },
-  "note": "新朝末年号；地皇四年（23）王莽被杀，新亡。"
+  "note": "《汉书·王莽传下》：明年改元曰地皇，从三万六千岁历号也；地皇元年正月乙未，赦天下。"
 }

@@ -5,15 +5,15 @@
   "ruler_ids": ["tang-zhaozong"],
   "start": {
     "year_ce": 898,
-    "month": null,
+    "month": 8,
     "day": null,
     "display": "光化元年（公元 898 年）"
   },
   "end": {
     "year_ce": 901,
-    "month": null,
+    "month": 4,
     "day": null,
     "display": "光化四年（公元 901 年）"
   },
-  "note": "乾宁五年八月改元；光化四年四月改元天复。"
+  "note": "《旧唐书·昭宗纪》：乾宁五年八月甲子，御端门，大赦，改元光化；天复元年四月，御长乐门，大赦天下，改元天复。"
 }

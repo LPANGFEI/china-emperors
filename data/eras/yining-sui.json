@@ -5,15 +5,15 @@
   "ruler_ids": ["yang-you"],
   "start": {
     "year_ce": 617,
-    "month": null,
+    "month": 11,
     "day": null,
     "display": "义宁元年（公元 617 年）"
   },
   "end": {
     "year_ce": 618,
-    "month": null,
+    "month": 5,
     "day": null,
     "display": "义宁末年（公元 618 年）"
   },
-  "note": "隋恭帝年号，李渊拥立后改元。"
+  "note": "《隋书·恭帝纪》：义宁元年十一月壬戌，上即皇帝位于大兴殿，大赦天下，改大业十三年为义宁元年；二年五月戊午，逊位于大唐。"
 }

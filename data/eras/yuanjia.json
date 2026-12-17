@@ -5,7 +5,7 @@
   "ruler_ids": ["song-wendi"],
   "start": {
     "year_ce": 424,
-    "month": null,
+    "month": 8,
     "day": null,
     "display": "公元 424 年"
   },
@@ -15,5 +15,5 @@
     "day": null,
     "display": "公元 453 年"
   },
-  "note": "宋文帝年号，凡三十年；元嘉三十年文帝崩。"
+  "note": "《宋书·文帝纪》：元嘉元年秋八月丁酉，大赦天下，改景平二年为元嘉元年。"
 }
