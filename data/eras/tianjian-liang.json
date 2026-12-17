@@ -5,7 +5,7 @@
   "ruler_ids": ["xiao-yan"],
   "start": {
     "year_ce": 502,
-    "month": null,
+    "month": 4,
     "day": null,
     "display": "公元 502 年"
   },
@@ -15,5 +15,5 @@
     "day": null,
     "display": "公元 519 年"
   },
-  "note": "梁武帝年号，凡十八年，继以普通。"
+  "note": "《梁书·武帝纪中》：天监元年夏四月丙寅，高祖即皇帝位于南郊，设坛柴燎，告类于天。"
 }

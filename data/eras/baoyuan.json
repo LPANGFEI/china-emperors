@@ -5,15 +5,15 @@
   "ruler_ids": ["song-renzong"],
   "start": {
     "year_ce": 1038,
-    "month": null,
+    "month": 11,
     "day": null,
     "display": "宝元元年（公元 1038 年）"
   },
   "end": {
     "year_ce": 1040,
-    "month": null,
+    "month": 2,
     "day": null,
     "display": "宝元末年（公元 1040 年）"
   },
-  "note": "宝元元年十一月至三年，康定元年二月改元。"
+  "note": "《宋史·仁宗纪》：宝元元年十一月庚戌，祀天地于圜丘，大赦，改元；康定元年二月丙午，德音改元，去尊号“宝元”字。"
 }

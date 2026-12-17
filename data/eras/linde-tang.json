@@ -5,15 +5,15 @@
   "ruler_ids": ["tang-gaozong"],
   "start": {
     "year_ce": 664,
-    "month": null,
+    "month": 1,
     "day": null,
     "display": "麟德元年（公元 664 年）"
   },
   "end": {
-    "year_ce": 665,
-    "month": null,
+    "year_ce": 666,
+    "month": 1,
     "day": null,
-    "display": "麟德末年（公元 665 年）"
+    "display": "麟德末年（公元 666 年）"
   },
-  "note": "唐高宗年号；麟德三年正月封禅后改元乾封。"
+  "note": "《旧唐书·高宗纪上》：龙朔三年十二月庚子，诏改来年正月一日为麟德元年；《高宗纪下》：麟德三年正月壬申，改麟德三年为乾封元年。"
 }

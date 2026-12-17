@@ -4,6 +4,6 @@
   "regime_id": "yuan",
   "ruler_ids": ["yuan-shizu"],
   "start": { "year_ce": 1260, "month": 5, "day": null, "display": "公元 1260 年（中统元年五月）" },
-  "end": { "year_ce": 1263, "month": null, "day": null, "display": "公元 1263 年" },
-  "note": "世祖即位后建元；至元元年（1264）改元。"
+  "end": { "year_ce": 1264, "month": 8, "day": null, "display": "公元 1264 年" },
+  "note": "《元史·世祖纪》：中统元年五月丙戌，建元中统，诏曰可自庚申年五月十九日，建元为中统元年；至元元年八月丁巳，改中统五年为至元元年。"
 }

@@ -5,15 +5,15 @@
   "ruler_ids": ["tang-zhongzong"],
   "start": {
     "year_ce": 684,
-    "month": null,
+    "month": 1,
     "day": null,
     "display": "嗣圣元年（公元 684 年）"
   },
   "end": {
     "year_ce": 684,
-    "month": null,
+    "month": 2,
     "day": null,
     "display": "嗣圣末年（公元 684 年）"
   },
-  "note": "唐中宗首次在位年号，旋即被废。"
+  "note": "《旧唐书·则天皇后纪》：嗣圣元年春正月甲申朔，改元；二月戊午，废皇帝为庐陵王。"
 }

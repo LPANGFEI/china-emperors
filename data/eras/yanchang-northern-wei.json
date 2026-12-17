@@ -5,7 +5,7 @@
   "ruler_ids": ["xuanwu-di"],
   "start": {
     "year_ce": 512,
-    "month": null,
+    "month": 4,
     "day": null,
     "display": "公元 512 年"
   },
@@ -15,5 +15,5 @@
     "day": null,
     "display": "公元 515 年"
   },
-  "note": "宣武帝最后年号；延昌四年宣武帝崩。"
+  "note": "《魏书·世宗纪》：延昌元年夏四月乙酉，大赦，改年；四年春正月丁巳，帝崩于式干殿。"
 }

@@ -5,7 +5,7 @@
   "ruler_ids": ["song-taizong"],
   "start": {
     "year_ce": 984,
-    "month": null,
+    "month": 11,
     "day": null,
     "display": "雍熙元年（公元 984 年）"
   },
@@ -15,5 +15,5 @@
     "day": null,
     "display": "雍熙末年（公元 987 年）"
   },
-  "note": "历四年，端拱元年改元。"
+  "note": "《宋史·太宗纪》：雍熙元年十一月丁巳，祀天地于圜丘，大赦，改元。"
 }
