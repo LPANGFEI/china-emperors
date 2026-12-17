@@ -3,7 +3,7 @@
   "name": "开元",
   "regime_id": "tang",
   "ruler_ids": ["tang-xuanzong"],
-  "start": { "year_ce": 713, "month": null, "day": null, "display": "公元 713 年" },
-  "end": { "year_ce": 741, "month": null, "day": null, "display": "公元 741 年" },
+  "start": { "year_ce": 713, "month": null, "day": null, "display": "开元元年（公元 713 年）" },
+  "end": { "year_ce": 741, "month": null, "day": null, "display": "开元二十九年（公元 741 年）" },
   "note": "先天元年（712）即位，次年改元开元；天宝元年（742）改元。"
 }

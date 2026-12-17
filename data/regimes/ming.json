@@ -8,7 +8,7 @@
   "status": "active",
   "render": true,
   "color": "#a63d2f",
-  "capital_ids": ["yingtian-ming"],
+  "capital_ids": ["yingtian-ming", "beijing-ming"],
   "person_ids": [
     "zhu-yuanzhang",
     "zhu-yunwen",

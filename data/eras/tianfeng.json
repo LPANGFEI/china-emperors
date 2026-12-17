@@ -3,7 +3,7 @@
   "name": "天凤",
   "regime_id": "xin",
   "ruler_ids": ["wang-mang"],
-  "start": { "year_ce": 14, "month": null, "day": null, "display": "公元 14 年" },
-  "end": { "year_ce": 19, "month": null, "day": null, "display": "公元 19 年" },
+  "start": { "year_ce": 14, "month": null, "day": null, "display": "天凤元年（公元 14 年）" },
+  "end": { "year_ce": 19, "month": null, "day": null, "display": "天凤六年（公元 19 年）" },
   "note": "《汉书·王莽传中》：是岁，明年改元曰天凤；天凤元年正月，赦天下。"
 }

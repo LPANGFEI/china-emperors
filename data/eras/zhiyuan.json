@@ -3,7 +3,7 @@
   "name": "至元",
   "regime_id": "yuan",
   "ruler_ids": ["yuan-shizu"],
-  "start": { "year_ce": 1264, "month": 8, "day": null, "display": "公元 1264 年" },
-  "end": { "year_ce": 1294, "month": null, "day": null, "display": "公元 1294 年" },
+  "start": { "year_ce": 1264, "month": 8, "day": null, "display": "至元元年（公元 1264 年）" },
+  "end": { "year_ce": 1294, "month": null, "day": null, "display": "至元三十一年（公元 1294 年）" },
   "note": "《元史·世祖纪》：至元元年八月丁巳，以改元大赦天下，诏曰可大赦天下，改中统五年为至元元年；三十一年春正月，帝崩。"
 }

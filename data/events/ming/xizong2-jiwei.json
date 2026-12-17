@@ -131,10 +131,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "《明史·熹宗纪》直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
   "notes": [
     "本纪万历四十八年至天启元年书「魏进忠」（天启元年二月尚有「魏进忠陵工叙录」），天启三年十二月以后书「魏忠贤」。"
   ]

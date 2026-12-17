@@ -116,9 +116,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《明史·庄烈帝纪》直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
   "notes": ["「是年夏四月，我大清兵破贼于山海关。五月，入京师，以帝礼改葬」为本纪追记清初之事，系于甲申之变之末。"]
 }

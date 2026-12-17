@@ -3,7 +3,7 @@
   "name": "承明",
   "regime_id": "northern-wei",
   "ruler_ids": ["xiaowen-di"],
-  "start": { "year_ce": 476, "month": 6, "day": null, "display": "公元 476 年" },
-  "end": { "year_ce": 476, "month": null, "day": null, "display": "公元 476 年" },
+  "start": { "year_ce": 476, "month": 6, "day": null, "display": "承明元年（公元 476 年）" },
+  "end": { "year_ce": 476, "month": null, "day": null, "display": "承明元年（公元 476 年）" },
   "note": "《魏书·高祖纪》：承明元年六月辛未，太上皇帝崩；壬申，大赦，改年。太和元年春正月乙酉朔，诏曰“其改今号为太和元年”。"
 }

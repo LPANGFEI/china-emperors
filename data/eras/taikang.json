@@ -3,7 +3,7 @@
   "name": "太康",
   "regime_id": "jin",
   "ruler_ids": ["jin-wudi"],
-  "start": { "year_ce": 280, "month": 3, "day": null, "display": "公元 280 年" },
-  "end": { "year_ce": 289, "month": null, "day": null, "display": "公元 289 年" },
+  "start": { "year_ce": 280, "month": 3, "day": null, "display": "太康元年（公元 280 年）" },
+  "end": { "year_ce": 289, "month": null, "day": null, "display": "太康十年（公元 289 年）" },
   "note": "《晋书·武帝纪》：太康元年三月乙酉，大赦，改元，大酺五日；太熙元年春正月辛酉朔，改元。"
 }

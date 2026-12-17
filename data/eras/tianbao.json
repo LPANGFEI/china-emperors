@@ -3,7 +3,7 @@
   "name": "天宝",
   "regime_id": "tang",
   "ruler_ids": ["tang-xuanzong"],
-  "start": { "year_ce": 742, "month": 1, "day": null, "display": "公元 742 年" },
-  "end": { "year_ce": 756, "month": 7, "day": null, "display": "公元 756 年" },
+  "start": { "year_ce": 742, "month": 1, "day": null, "display": "天宝元年（公元 742 年）" },
+  "end": { "year_ce": 756, "month": 7, "day": null, "display": "天宝十五年（公元 756 年）" },
   "note": "《旧唐书·玄宗纪下》：天宝元年春正月丁未朔，大赦天下，改元；《肃宗纪》：天宝十五载七月甲子，即皇帝位于灵武，大赦天下，改元曰至德。"
 }

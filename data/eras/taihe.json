@@ -3,7 +3,7 @@
   "name": "太和",
   "regime_id": "northern-wei",
   "ruler_ids": ["xiaowen-di"],
-  "start": { "year_ce": 477, "month": 1, "day": null, "display": "公元 477 年" },
-  "end": { "year_ce": 499, "month": null, "day": null, "display": "公元 499 年" },
+  "start": { "year_ce": 477, "month": 1, "day": null, "display": "太和元年（公元 477 年）" },
+  "end": { "year_ce": 499, "month": null, "day": null, "display": "太和二十三年（公元 499 年）" },
   "note": "《魏书·高祖纪》：太和元年春正月乙酉朔，诏“其改今号为太和元年”；《世宗纪》：二十三年夏四月丁巳，即皇帝位于鲁阳，大赦天下。"
 }

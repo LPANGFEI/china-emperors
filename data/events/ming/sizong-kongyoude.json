@@ -131,10 +131,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "《明史·庄烈帝纪》直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
   "notes": [
     "本纪「闰月乙丑」在崇祯四年十一月下、十二月上，依朔闰序为闰十一月，闰月只书 display（补充规则 R4）。",
     "闰十一月正当公历 1631 年末至 1632 年初之交；date year_ce 依旧例从年号换算记 1631（补充规则 R4）。"

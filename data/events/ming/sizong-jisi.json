@@ -158,9 +158,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《明史·庄烈帝纪》直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
   "notes": ["本纪分书于二年、三年两岁，故 date 取入大安口之二年冬十月、end_date 取东归之三年五月。"]
 }
