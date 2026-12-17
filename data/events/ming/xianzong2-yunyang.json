@@ -1,0 +1,73 @@
+{
+  "id": "xianzong2-yunyang",
+  "regime_id": "ming",
+  "title": "置郧阳府，设行都司卫所，处流民",
+  "type": "reform",
+  "world_event": false,
+  "date": {
+    "month": 12,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chenghua",
+    "era_year": 12,
+    "ganzhi": null,
+    "year_ce": 1476,
+    "precision": "month",
+    "display": "成化十二年十二月己丑（公元 1476 年）",
+    "note": "农历十二月已跨公历 1477 年初；year_ce 依年号纪年记 1476。"
+  },
+  "end_date": null,
+  "location_ids": ["yunyang-ming"],
+  "parties": {
+    "primary_party": "zhu-jianshen",
+    "participants": []
+  },
+  "summary": "成化十二年五月，副都御史原杰抚治荆、襄流民；十二月置郧阳府，设行都司卫所，处流民。",
+  "claims": [
+    {
+      "claim_text": "成化十二年五月丁卯，副都御史原杰抚治荆、襄流民。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十四·宪宗纪二",
+          "quote": "丁卯，副都御史原杰抚治荆、襄流民。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "成化十二年十二月己丑，置郧阳府，设行都司卫所，处流民。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十四·宪宗纪二",
+          "quote": "十二月己丑，置郧阳府，设行都司卫所，处流民。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十四·宪宗纪二",
+      "quote": "十二月己丑，置郧阳府，设行都司卫所，处流民。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·宪宗纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

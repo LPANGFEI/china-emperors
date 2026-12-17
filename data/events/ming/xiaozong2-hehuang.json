@@ -1,0 +1,118 @@
+{
+  "id": "xiaozong2-hehuang",
+  "regime_id": "ming",
+  "title": "河决开封、张秋，刘大夏治河，张秋及黄陵冈河口工成",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "month": 5,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "hongzhi",
+    "era_year": 2,
+    "ganzhi": null,
+    "year_ce": 1489,
+    "precision": "month",
+    "display": "弘治二年五月庚申（公元 1489 年）"
+  },
+  "end_date": {
+    "month": 2,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "hongzhi",
+    "era_year": 8,
+    "ganzhi": null,
+    "year_ce": 1495,
+    "precision": "month",
+    "display": "弘治八年二月己卯（公元 1495 年）"
+  },
+  "location_ids": ["zhangqiu-ming"],
+  "parties": {
+    "primary_party": "zhu-youtang",
+    "participants": []
+  },
+  "summary": "弘治二年五月河决开封，入沁河，役五万人治之；六年二月擢刘大夏右副都御史治张秋决河；七年十二月张秋河工成；八年二月黄陵冈河口工成。",
+  "claims": [
+    {
+      "claim_text": "弘治二年五月庚申，河决开封，入沁河，役五万人治之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "庚申，河决开封，入沁河，役五万人治之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "弘治六年二月丁巳，擢布政使刘大夏右副都御史，治张秋决河。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "丁巳，擢布政使刘大夏右副都御史，治张秋决河。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "弘治七年五月甲辰，太监李兴、平江伯陈锐同刘大夏治张秋决河；十二月甲戌，张秋河工成。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "甲辰，太监李兴、平江伯陈锐同刘大夏治张秋决河。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "甲戌，张秋河工成。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "弘治八年二月己卯，黄陵冈河口工成。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "己卯，黄陵冈河口工成。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十五·孝宗纪",
+      "quote": "庚申，河决开封，入沁河，役五万人治之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·孝宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

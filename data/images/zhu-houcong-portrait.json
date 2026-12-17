@@ -1,0 +1,22 @@
+{
+  "id": "zhu-houcong-portrait",
+  "person_id": "zhu-houcong",
+  "title": "明世宗坐像",
+  "kind": "portrait",
+  "reliability": "near_contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Jiajing.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "明代佚名绘，国立故宫博物院藏（Wikimedia Commons 影印）",
+  "date": "明代",
+  "collection": "国立故宫博物院（台北）",
+  "note": "明世宗坐像，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "file": {
+    "path": "/images/zhu-houcong.webp",
+    "width": 1187,
+    "height": 1600,
+    "bytes": 585956,
+    "sha256": "484cdca65270277d2e806a25b588dc5ffbcd6541fee51d3ceb1253359e6a3d5a",
+    "format": "webp"
+  }
+}

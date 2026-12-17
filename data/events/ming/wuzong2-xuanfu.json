@@ -1,0 +1,72 @@
+{
+  "id": "wuzong2-xuanfu",
+  "regime_id": "ming",
+  "title": "微服出居庸关，幸宣府，自称总督军务威武大将军总兵官",
+  "type": "tour",
+  "world_event": false,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "zhengde",
+    "era_year": 12,
+    "ganzhi": null,
+    "year_ce": 1517,
+    "precision": "month",
+    "display": "正德十二年八月辛未（公元 1517 年）"
+  },
+  "end_date": null,
+  "location_ids": ["xuanfu-ming", "juyongguan-ming"],
+  "parties": {
+    "primary_party": "zhu-houzhao",
+    "participants": []
+  },
+  "summary": "正德十二年八月，帝夜微服出德胜门，出居庸关，幸宣府，命谷大用守关，毋出京朝官；九月如阳和，自称总督军务威武大将军总兵官。",
+  "claims": [
+    {
+      "claim_text": "正德十二年八月丙寅，夜微服出德胜门，如居庸关。辛未，出关，幸宣府，命谷大用守关，毋出京朝官。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "丙寅，夜微服出德胜门，如居庸关。辛未，出关，幸宣府，命谷大用守关，毋出京朝官。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "正德十二年九月壬辰，如阳和，自称总督军务威武大将军总兵官。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "壬辰，如阳和，自称总督军务威武大将军总兵官。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十六·武宗纪",
+      "quote": "丙寅，夜微服出德胜门，如居庸关。辛未，出关，幸宣府，命谷大用守关，毋出京朝官。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·武宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

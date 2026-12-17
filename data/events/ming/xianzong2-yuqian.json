@@ -1,0 +1,58 @@
+{
+  "id": "xianzong2-yuqian",
+  "regime_id": "ming",
+  "title": "谕祭于谦，复其子冕官",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chenghua",
+    "era_year": 2,
+    "ganzhi": null,
+    "year_ce": 1466,
+    "precision": "month",
+    "display": "成化二年八月丁卯（公元 1466 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-jianshen",
+    "participants": []
+  },
+  "summary": "成化二年八月丁卯，谕祭于谦，复其子冕官。",
+  "claims": [
+    {
+      "claim_text": "成化二年八月丁卯，谕祭于谦，复其子冕官。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "丁卯，谕祭于谦，复其子冕官。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十三·宪宗纪一",
+      "quote": "丁卯，谕祭于谦，复其子冕官。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·宪宗纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

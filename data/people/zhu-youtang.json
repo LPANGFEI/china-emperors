@@ -1,0 +1,402 @@
+{
+  "id": "zhu-youtang",
+  "name": "明孝宗",
+  "name_en": "Emperor Xiaozong of Ming",
+  "sort_name": "明孝宗",
+  "aliases": ["朱祐樘", "弘治帝", "明孝宗"],
+  "names": {
+    "family": "朱",
+    "given": "祐樘",
+    "style": null
+  },
+  "temple_name": "孝宗",
+  "posthumous_name": {
+    "full": "建天明道诚纯中正圣文神武至仁大德敬皇帝",
+    "short": "德敬"
+  },
+  "regnal_names": ["弘治"],
+  "honorific": null,
+  "tomb_name": "泰陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "ming",
+  "roles": [
+    {
+      "regime_id": "ming",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1487,
+      "end": 1505,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["hongzhi"],
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "二十三年八月，宪宗崩。九月壬寅，即皇帝位。大赦天下，以明年为弘治元年。丁未，斥诸佞幸侍郎李孜省、太监梁芳、外戚万喜及其党，谪戍有差。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1470,
+      "month": 7,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "chenghua",
+      "era_year": 6,
+      "ganzhi": null,
+      "display": "成化六年七月（公元 1470 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十五·孝宗纪",
+        "quote": "孝宗建天明道诚纯中正圣文神武至仁大德敬皇帝，讳祐樘，宪宗第三子也。母淑妃纪氏，成化六年七月生帝于西宫。时万贵妃专宠，宫中莫敢言。悼恭太子薨后，宪宗始知之，育周太后宫中。十一年，敕礼部命名，大学士商辂等因以建储请。是年六月，淑妃暴薨，帝年六岁，哀慕如成人。十一月，立为皇太子。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1505,
+      "month": 5,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "hongzhi",
+      "era_year": 18,
+      "ganzhi": null,
+      "display": "弘治十八年五月（公元 1505 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十五·孝宗纪",
+        "quote": "五月庚寅，大渐，召大学士刘健、李东阳、谢迁受顾命。辛卯，崩于乾清宫，年三十有六。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "tailing-ming",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十五·孝宗纪",
+        "quote": "六月庚申，上尊谥，庙号孝宗，葬泰陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "宪宗第三子，母淑妃纪氏，成化六年七月生帝于西宫；成化十一年十一月立为皇太子",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "孝宗建天明道诚纯中正圣文神武至仁大德敬皇帝，讳祐樘，宪宗第三子也。母淑妃纪氏，成化六年七月生帝于西宫。时万贵妃专宠，宫中莫敢言。悼恭太子薨后，宪宗始知之，育周太后宫中。十一年，敕礼部命名，大学士商辂等因以建储请。是年六月，淑妃暴薨，帝年六岁，哀慕如成人。十一月，立为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "成化二十三年九月即皇帝位，以明年为弘治元年；斥诸佞幸、汰传奉官",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "二十三年八月，宪宗崩。九月壬寅，即皇帝位。大赦天下，以明年为弘治元年。丁未，斥诸佞幸侍郎李孜省、太监梁芳、外戚万喜及其党，谪戍有差。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "冬十月丁卯，汰传奉官，罢右通政任杰、侍郎蒯钢等千馀人，论罪戍斥。革法王、佛子、国师、真人封号。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "赐于谦谥",
+      "value": "弘治二年十二月赐于谦谥，立祠曰旌功",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "辛卯，赐于谦谥，立祠曰“旌功”。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "治河",
+      "value": "弘治二年河决开封；六年命刘大夏治张秋决河；七年十二月张秋河工成；八年二月黄陵冈河口工成",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "庚申，河决开封，入沁河，役五万人治之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "丁巳，擢布政使刘大夏右副都御史，治张秋决河。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "甲戌，张秋河工成。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "己卯，黄陵冈河口工成。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "哈密",
+      "value": "弘治八年十二月许进、刘宁入哈密，土鲁番遁，遂班师",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "辛酉，巡抚甘肃佥都御史许进、总兵官刘宁入哈密，土鲁番遁，遂班师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "文华殿议政",
+      "value": "弘治十年三月召大学士刘健、李东阳、谢迁于文华殿议庶政，后以为常",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "甲子，召大学士刘健、李东阳、谢迁于文华殿议庶政，后以为常。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "米鲁之乱",
+      "value": "弘治十二年九月普安贼妇米鲁作乱；十五年七月王轼破斩米鲁，贵州贼平",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "壬午，普安贼妇米鲁作乱。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "己丑，王轼破斩米鲁，贵州贼平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "《大明会典》",
+      "value": "弘治十五年十二月《大明会典》成",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "己酉，《大明会典》成。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "弘治十八年五月崩于乾清宫，年三十六；六月上尊谥，庙号孝宗，葬泰陵",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "五月庚寅，大渐，召大学士刘健、李东阳、谢迁受顾命。辛卯，崩于乾清宫，年三十有六。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "六月庚申，上尊谥，庙号孝宗，葬泰陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "xianzong2-litaizi",
+    "xiaozong2-jiwei",
+    "xiaozong2-yuqian",
+    "xiaozong2-hehuang",
+    "xiaozong2-hami",
+    "xiaozong2-jingyan",
+    "xiaozong2-milu",
+    "xiaozong2-dadian",
+    "xiaozong2-litaizi",
+    "xiaozong2-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "zhu-jianshen",
+      "person_name": "朱见深",
+      "note": "明宪宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "孝宗建天明道诚纯中正圣文神武至仁大德敬皇帝，讳祐樘，宪宗第三子也。母淑妃纪氏，成化六年七月生帝于西宫。时万贵妃专宠，宫中莫敢言。悼恭太子薨后，宪宗始知之，育周太后宫中。十一年，敕礼部命名，大学士商辂等因以建储请。是年六月，淑妃暴薨，帝年六岁，哀慕如成人。十一月，立为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "纪氏",
+      "note": "宪宗淑妃，后追谥孝穆皇太后；《明史》本纪称母淑妃纪氏。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "孝宗建天明道诚纯中正圣文神武至仁大德敬皇帝，讳祐樘，宪宗第三子也。母淑妃纪氏，成化六年七月生帝于西宫。时万贵妃专宠，宫中莫敢言。悼恭太子薨后，宪宗始知之，育周太后宫中。十一年，敕礼部命名，大学士商辂等因以建储请。是年六月，淑妃暴薨，帝年六岁，哀慕如成人。十一月，立为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "壬辰，追谥母淑妃为孝穆皇太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "spouse",
+      "person_id": null,
+      "person_name": "张氏",
+      "note": "成化二十三年十月立为皇后。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "丙子，立妃张氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "zhu-houzhao",
+      "person_name": "朱厚照",
+      "note": "皇长子，弘治五年三月立为皇太子，即明武宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "丙辰，以皇长子生，诏天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "戊寅，立皇子厚照为皇太子，大赦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["zhu-youtang-portrait"],
+  "image_status": "available",
+  "image_note": "明孝宗坐像轴，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "evaluations": [
+    {
+      "evaluator": "《明史》赞",
+      "type": "contemporary",
+      "quote": "明有天下，传世十六，太祖、成祖而外，可称者仁宗、宣宗、孝宗而已。仁、宣之际，国势初张，纲纪修立，淳朴未漓。至成化以来，号为太平无事，而晏安则易耽怠玩，富盛则渐启骄奢。孝宗独能恭俭有制，勤政爱民，兢兢于保泰持盈之道，用使朝序清宁，民物康阜。易曰：“无平不陂，无往不复，艰贞无咎。”知此道者，其惟孝宗乎。",
+      "source": {
+        "work": "明史",
+        "chapter": "卷十五·孝宗纪·赞",
+        "quote": "明有天下，传世十六，太祖、成祖而外，可称者仁宗、宣宗、孝宗而已。仁、宣之际，国势初张，纲纪修立，淳朴未漓。至成化以来，号为太平无事，而晏安则易耽怠玩，富盛则渐启骄奢。孝宗独能恭俭有制，勤政爱民，兢兢于保泰持盈之道，用使朝序清宁，民物康阜。易曰：“无平不陂，无往不复，艰贞无咎。”知此道者，其惟孝宗乎。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《明史·孝宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["生年本纪明载：成化六年七月生帝于西宫。", "崩于乾清宫，本批未单列宫殿地点，death.place_id 留空。"]
+}

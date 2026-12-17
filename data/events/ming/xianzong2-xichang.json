@@ -1,0 +1,108 @@
+{
+  "id": "xianzong2-xichang",
+  "regime_id": "ming",
+  "title": "置西厂，太监汪直提督官校刺事",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chenghua",
+    "era_year": 13,
+    "ganzhi": null,
+    "year_ce": 1477,
+    "precision": "month",
+    "display": "成化十三年正月己巳（公元 1477 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-jianshen",
+    "participants": []
+  },
+  "summary": "成化十三年正月，置西厂，太监汪直提督官校刺事；五月从商辂、项忠之请罢之，六月复设；十八年三月罢西厂；十九年八月谪汪直为奉御，其党王越、戴缙等贬黜有差。",
+  "claims": [
+    {
+      "claim_text": "成化十三年正月己巳，置西厂，太监汪直提督官校刺事。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十四·宪宗纪二",
+          "quote": "己巳，置西厂，太监汪直提督官校刺事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "成化十三年五月丙子，大学士商辂、尚书项忠请罢西厂，从之；六月庚戌，复设西厂。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十四·宪宗纪二",
+          "quote": "丙子，大学士商辂、尚书项忠请罢西厂，从之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十四·宪宗纪二",
+          "quote": "庚戌，复设西厂。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "成化十八年三月壬申，罢西厂。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十四·宪宗纪二",
+          "quote": "壬申，罢西厂。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "成化十九年八月壬申，谪汪直为奉御，其党王越、戴缙等贬黜有差。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十四·宪宗纪二",
+          "quote": "壬申，谪汪直为奉御，其党王越、戴缙等贬黜有差。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十四·宪宗纪二",
+      "quote": "己巳，置西厂，太监汪直提督官校刺事。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·宪宗纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,96 @@
+{
+  "id": "shizong2-yansong",
+  "regime_id": "ming",
+  "title": "严嵩入阁预机务，后罢；严世蕃伏诛",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jiajing",
+    "era_year": 21,
+    "ganzhi": null,
+    "year_ce": 1542,
+    "precision": "month",
+    "display": "嘉靖二十一年八月癸巳（公元 1542 年）"
+  },
+  "end_date": {
+    "month": 3,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jiajing",
+    "era_year": 44,
+    "ganzhi": null,
+    "year_ce": 1565,
+    "precision": "month",
+    "display": "嘉靖四十四年三月辛酉（公元 1565 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-houcong",
+    "participants": []
+  },
+  "summary": "嘉靖二十一年八月，礼部尚书严嵩兼武英殿大学士，预机务；四十一年五月，严嵩罢；四十四年三月，严世蕃伏诛。",
+  "claims": [
+    {
+      "claim_text": "嘉靖二十一年八月癸巳，礼部尚书严嵩兼武英殿大学士，预机务。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "癸巳，礼部尚书严嵩兼武英殿大学士，预机务。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "嘉靖四十一年五月壬寅，严嵩罢。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "壬寅，严嵩罢。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "嘉靖四十四年三月辛酉，严世蕃伏诛。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "辛酉，严世蕃伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十七·世宗纪一",
+      "quote": "癸巳，礼部尚书严嵩兼武英殿大学士，预机务。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·世宗纪一》《世宗纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

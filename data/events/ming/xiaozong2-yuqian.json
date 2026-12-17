@@ -1,0 +1,59 @@
+{
+  "id": "xiaozong2-yuqian",
+  "regime_id": "ming",
+  "title": "赐于谦谥，立祠曰旌功",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 12,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "hongzhi",
+    "era_year": 2,
+    "ganzhi": null,
+    "year_ce": 1489,
+    "precision": "month",
+    "display": "弘治二年十二月辛卯（公元 1489 年）",
+    "note": "农历十二月已跨公历 1490 年初；year_ce 依年号纪年记 1489。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-youtang",
+    "participants": []
+  },
+  "summary": "弘治二年十二月辛卯，赐于谦谥，立祠曰旌功。",
+  "claims": [
+    {
+      "claim_text": "弘治二年十二月辛卯，赐于谦谥，立祠曰“旌功”。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "辛卯，赐于谦谥，立祠曰“旌功”。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十五·孝宗纪",
+      "quote": "辛卯，赐于谦谥，立祠曰“旌功”。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·孝宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

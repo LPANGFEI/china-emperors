@@ -1,0 +1,30 @@
+{
+  "id": "nanchang-ming",
+  "name": "南昌",
+  "aliases": [],
+  "modern_name": "江西省南昌市",
+  "modern_coords": {
+    "lat": 28.68,
+    "lng": 115.86
+  },
+  "coords": {
+    "lat": 28.68,
+    "lng": 115.86
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十六·武宗纪",
+      "quote": "辛亥，提督南赣汀漳军务副都御史王守仁帅兵复南昌。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "江西布政司治所，宁王宸濠就藩于此。"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "xianzong2-jingtai",
+  "regime_id": "ming",
+  "title": "复郕王帝号",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 12,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chenghua",
+    "era_year": 11,
+    "ganzhi": null,
+    "year_ce": 1475,
+    "precision": "month",
+    "display": "成化十一年十二月戊子（公元 1475 年）",
+    "note": "农历十二月已跨公历 1476 年初；year_ce 依年号纪年记 1475。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-jianshen",
+    "participants": []
+  },
+  "summary": "成化十一年十二月戊子，复郕王帝号。",
+  "claims": [
+    {
+      "claim_text": "成化十一年十二月戊子，复郕王帝号。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "十二月戊子，复郕王帝号。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十三·宪宗纪一",
+      "quote": "十二月戊子，复郕王帝号。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·宪宗纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["郕王即景泰帝朱祁钰；本纪但书复帝号，不载废号之由。"]
+}

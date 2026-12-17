@@ -1,0 +1,87 @@
+{
+  "id": "xianzong2-litaizi",
+  "regime_id": "ming",
+  "title": "立皇子祐极为皇太子；祐极薨，立祐樘为皇太子",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 11,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chenghua",
+    "era_year": 7,
+    "ganzhi": null,
+    "year_ce": 1471,
+    "precision": "month",
+    "display": "成化七年十一月甲寅（公元 1471 年）",
+    "note": "农历十一月正当公历 1471 年末至 1472 年初之交；year_ce 依年号纪年记 1471。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-jianshen",
+    "participants": ["zhu-youtang"]
+  },
+  "summary": "成化七年十一月，立皇子祐极为皇太子，大赦；八年正月皇太子薨。十一年十一月，立皇子祐樘为皇太子，大赦。",
+  "claims": [
+    {
+      "claim_text": "成化七年十一月甲寅，立皇子祐极为皇太子，大赦。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "甲寅，立皇子祐极为皇太子，大赦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "成化八年正月癸亥，皇太子薨。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "癸亥，皇太子薨。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "成化十一年十一月癸丑，立皇子祐樘为皇太子，大赦。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "冬十一月癸丑，立皇子祐樘为皇太子，大赦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十三·宪宗纪一",
+      "quote": "甲寅，立皇子祐极为皇太子，大赦。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·宪宗纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

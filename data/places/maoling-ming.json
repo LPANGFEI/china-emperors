@@ -1,0 +1,30 @@
+{
+  "id": "maoling-ming",
+  "name": "茂陵",
+  "aliases": ["明茂陵"],
+  "modern_name": "北京市昌平区天寿山",
+  "modern_coords": {
+    "lat": 40.25,
+    "lng": 116.22
+  },
+  "coords": {
+    "lat": 40.25,
+    "lng": 116.22
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十四·宪宗纪二",
+      "quote": "九月乙卯，上尊谥，庙号宪宗，葬茂陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "宪宗陵。"
+}

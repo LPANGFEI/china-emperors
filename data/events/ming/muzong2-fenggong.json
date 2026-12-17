@@ -1,0 +1,146 @@
+{
+  "id": "muzong2-fenggong",
+  "regime_id": "ming",
+  "title": "俺答封贡：封俺答为顺义王，开三镇贡市",
+  "type": "treaty",
+  "world_event": true,
+  "date": {
+    "month": 10,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "longqing",
+    "era_year": 4,
+    "ganzhi": null,
+    "year_ce": 1570,
+    "precision": "month",
+    "display": "隆庆四年十月癸卯（公元 1570 年）"
+  },
+  "end_date": {
+    "month": 9,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "longqing",
+    "era_year": 5,
+    "ganzhi": null,
+    "year_ce": 1571,
+    "precision": "month",
+    "display": "隆庆五年九月癸未（公元 1571 年）"
+  },
+  "location_ids": ["datong-ming"],
+  "parties": {
+    "primary_party": "zhu-zaigou",
+    "participants": []
+  },
+  "summary": "隆庆元年九月俺答陷石州，掠交城、文水；四年十月俺答孙把汉那吉来降，十一月俺答乞封；十二月俺答执叛人赵全等九人来献，诏遣把汉那吉归，厚赐之；五年三月封俺答为顺义王，六月贡马告庙受贺，九月三镇贡市成。",
+  "claims": [
+    {
+      "claim_text": "隆庆元年九月癸亥，俺答陷石州，杀知州王亮采，掠交城、文水。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "癸亥，俺答陷石州，杀知州王亮采，掠交城、文水。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "隆庆四年十月癸卯，俺答孙把汉那吉来降。十一月丁丑，俺答乞封。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "癸卯，俺答孙把汉那吉来降。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "丁丑，俺答乞封。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "隆庆四年十二月丁酉，俺答执叛人赵全等九人来献，诏遣把汉那吉归，厚赐之。乙卯，受俘，磔赵全等于市。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "十二月丁酉，俺答执叛人赵全等九人来献，诏遣把汉那吉归，厚赐之。乙卯，受俘，磔赵全等于市。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "隆庆五年三月己丑，封俺答为顺义王。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "己丑，封俺答为顺义王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "隆庆五年六月甲寅，顺义王俺答贡马，告庙受贺。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "甲寅，顺义王俺答贡马，告庙受贺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "隆庆五年九月癸未，三镇贡市成。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "癸未，三镇贡市成。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十九·穆宗纪",
+      "quote": "己丑，封俺答为顺义王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·穆宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,96 @@
+{
+  "id": "shizong2-datong",
+  "regime_id": "ming",
+  "title": "大同兵变，张瓒抚定之",
+  "type": "coup",
+  "world_event": false,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jiajing",
+    "era_year": 3,
+    "ganzhi": null,
+    "year_ce": 1524,
+    "precision": "month",
+    "display": "嘉靖三年八月癸巳（公元 1524 年）"
+  },
+  "end_date": {
+    "month": 2,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jiajing",
+    "era_year": 13,
+    "ganzhi": null,
+    "year_ce": 1534,
+    "precision": "month",
+    "display": "嘉靖十三年二月己丑（公元 1534 年）"
+  },
+  "location_ids": ["datong-ming"],
+  "parties": {
+    "primary_party": "zhu-houcong",
+    "participants": []
+  },
+  "summary": "嘉靖三年八月，大同兵变，杀巡抚都御史张文锦；十二年十月，大同兵乱，杀总兵官李瑾，代王奔宣府；十三年二月，总督宣大侍郎张瓒抚定大同乱卒，代王返国。",
+  "claims": [
+    {
+      "claim_text": "嘉靖三年八月癸巳，大同兵变，杀巡抚都御史张文锦。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "癸巳，大同兵变，杀巡抚都御史张文锦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "嘉靖十二年十月乙亥，大同兵乱，杀总兵官李瑾，代王奔宣府。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "乙亥，大同兵乱，杀总兵官李瑾，代王奔宣府。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "嘉靖十三年二月己丑，总督宣大侍郎张瓒抚定大同乱卒。辛卯，代王返国。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "己丑，总督宣大侍郎张瓒抚定大同乱卒。辛卯，代王返国。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十七·世宗纪一",
+      "quote": "癸巳，大同兵变，杀巡抚都御史张文锦。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·世宗纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

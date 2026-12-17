@@ -1,0 +1,72 @@
+{
+  "id": "xianzong2-beng",
+  "regime_id": "ming",
+  "title": "崩，年四十一；上尊谥，庙号宪宗，葬茂陵",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chenghua",
+    "era_year": 23,
+    "ganzhi": null,
+    "year_ce": 1487,
+    "precision": "month",
+    "display": "成化二十三年八月己丑（公元 1487 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-jianshen",
+    "participants": []
+  },
+  "summary": "成化二十三年八月，帝不豫，皇太子摄事于文华殿；己丑崩，年四十有一。九月上尊谥，庙号宪宗，葬茂陵。",
+  "claims": [
+    {
+      "claim_text": "成化二十三年八月庚辰，帝不豫。甲申，皇太子摄事于文华殿。己丑，崩，年四十有一。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十四·宪宗纪二",
+          "quote": "八月庚辰，帝不豫。甲申，皇太子摄事于文华殿。己丑，崩，年四十有一。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "九月乙卯，上尊谥，庙号宪宗，葬茂陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十四·宪宗纪二",
+          "quote": "九月乙卯，上尊谥，庙号宪宗，葬茂陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十四·宪宗纪二",
+      "quote": "八月庚辰，帝不豫。甲申，皇太子摄事于文华殿。己丑，崩，年四十有一。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·宪宗纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

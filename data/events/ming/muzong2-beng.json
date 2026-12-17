@@ -1,0 +1,72 @@
+{
+  "id": "muzong2-beng",
+  "regime_id": "ming",
+  "title": "崩于乾清宫，年三十六；遗诏受顾命；上尊谥，庙号穆宗，葬昭陵",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 5,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "longqing",
+    "era_year": 6,
+    "ganzhi": null,
+    "year_ce": 1572,
+    "precision": "month",
+    "display": "隆庆六年五月庚戌（公元 1572 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-zaigou",
+    "participants": []
+  },
+  "summary": "隆庆六年五月己酉，大渐，召大学士高拱、张居正、高仪受顾命；庚戌崩于乾清宫，年三十有六。七月上尊谥，庙号穆宗，葬昭陵。",
+  "claims": [
+    {
+      "claim_text": "隆庆六年五月己酉，大渐，召大学士高拱、张居正、高仪受顾命。庚戌，崩于乾清宫，年三十有六。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "己酉，大渐，召大学士高拱、张居正、高仪受顾命。庚戌，崩于乾清宫，年三十有六。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "七月丙戌，上尊谥，庙号穆宗，葬昭陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "七月丙戌，上尊谥，庙号穆宗，葬昭陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十九·穆宗纪",
+      "quote": "己酉，大渐，召大学士高拱、张居正、高仪受顾命。庚戌，崩于乾清宫，年三十有六。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·穆宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

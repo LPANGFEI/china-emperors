@@ -1,0 +1,73 @@
+{
+  "id": "shizong2-beng",
+  "regime_id": "ming",
+  "title": "崩，年六十；遗诏裕王嗣位；上尊谥，庙号世宗，葬永陵",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 12,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jiajing",
+    "era_year": 45,
+    "ganzhi": null,
+    "year_ce": 1566,
+    "precision": "month",
+    "display": "嘉靖四十五年十二月庚子（公元 1566 年）",
+    "note": "农历十二月已跨公历 1567 年初；year_ce 依年号纪年记 1566。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-houcong",
+    "participants": []
+  },
+  "summary": "嘉靖四十五年十一月，帝不豫；十二月庚子，大渐，自西苑还乾清宫，是日崩，年六十，遗诏裕王嗣位。隆庆元年正月，上尊谥，庙号世宗，葬永陵。",
+  "claims": [
+    {
+      "claim_text": "嘉靖四十五年十一月己未，帝不豫。十二月庚子，大渐，自西苑还乾清宫。是日崩，年六十，遗诏裕王嗣位。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "十一月己未，帝不豫。十二月庚子，大渐，自西苑还乾清宫。是日崩，年六十，遗诏裕王嗣位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "隆庆元年正月，上尊谥，庙号世宗，葬永陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "隆庆元年正月，上尊谥，庙号世宗，葬永陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十八·世宗纪二",
+      "quote": "十一月己未，帝不豫。十二月庚子，大渐，自西苑还乾清宫。是日崩，年六十，遗诏裕王嗣位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·世宗纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["嘉靖四十五年十二月跨公历 1567 年初；year_ce 依旧例从年号换算记 1566。"]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "xiaozong2-dadian",
+  "regime_id": "ming",
+  "title": "《大明会典》成",
+  "type": "reform",
+  "world_event": false,
+  "date": {
+    "month": 12,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "hongzhi",
+    "era_year": 15,
+    "ganzhi": null,
+    "year_ce": 1502,
+    "precision": "month",
+    "display": "弘治十五年十二月己酉（公元 1502 年）",
+    "note": "农历十二月已跨公历 1503 年初；year_ce 依年号纪年记 1502。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-youtang",
+    "participants": []
+  },
+  "summary": "弘治十五年十二月己酉，《大明会典》成。",
+  "claims": [
+    {
+      "claim_text": "弘治十五年十二月己酉，《大明会典》成。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "己酉，《大明会典》成。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十五·孝宗纪",
+      "quote": "己酉，《大明会典》成。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·孝宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

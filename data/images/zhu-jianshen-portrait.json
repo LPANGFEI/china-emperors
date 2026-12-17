@@ -1,0 +1,22 @@
+{
+  "id": "zhu-jianshen-portrait",
+  "person_id": "zhu-jianshen",
+  "title": "明宪宗坐像",
+  "kind": "portrait",
+  "reliability": "near_contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Ming_Xianzong.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "明代佚名绘，国立故宫博物院藏（Wikimedia Commons 影印）",
+  "date": "明代",
+  "collection": "国立故宫博物院（台北）",
+  "note": "明宪宗坐像轴，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "file": {
+    "path": "/images/zhu-jianshen.webp",
+    "width": 1223,
+    "height": 1600,
+    "bytes": 506102,
+    "sha256": "f152037493848bb275272cb22524cab8b78c5b9fa22c3e8d9adfd4d7a994f8e5",
+    "format": "webp"
+  }
+}

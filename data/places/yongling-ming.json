@@ -1,0 +1,30 @@
+{
+  "id": "yongling-ming",
+  "name": "永陵",
+  "aliases": ["明永陵"],
+  "modern_name": "北京市昌平区天寿山",
+  "modern_coords": {
+    "lat": 40.25,
+    "lng": 116.22
+  },
+  "coords": {
+    "lat": 40.25,
+    "lng": 116.22
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十八·世宗纪二",
+      "quote": "隆庆元年正月，上尊谥，庙号世宗，葬永陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "世宗陵。"
+}

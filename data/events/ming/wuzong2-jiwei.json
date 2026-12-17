@@ -1,0 +1,72 @@
+{
+  "id": "wuzong2-jiwei",
+  "regime_id": "ming",
+  "title": "即皇帝位，以明年为正德元年",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 5,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "hongzhi",
+    "era_year": 18,
+    "ganzhi": null,
+    "year_ce": 1505,
+    "precision": "month",
+    "display": "弘治十八年五月壬寅（公元 1505 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-houzhao",
+    "participants": []
+  },
+  "summary": "弘治十八年五月孝宗崩，壬寅朱厚照即皇帝位，大赦天下，以明年为正德元年，除弘治十六年以前逋赋；冬十月庚午葬敬皇帝于泰陵。",
+  "claims": [
+    {
+      "claim_text": "弘治十八年五月，孝宗崩。壬寅，即皇帝位。以明年为正德元年，大赦天下，除弘治十六年以前逋赋。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "十八年五月，孝宗崩。壬寅，即皇帝位。以明年为正德元年，大赦天下，除弘治十六年以前逋赋。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "弘治十八年冬十月庚午，葬敬皇帝于泰陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "庚午，葬敬皇帝于泰陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十六·武宗纪",
+      "quote": "十八年五月，孝宗崩。壬寅，即皇帝位。以明年为正德元年，大赦天下，除弘治十六年以前逋赋。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·武宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

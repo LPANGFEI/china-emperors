@@ -1,0 +1,110 @@
+{
+  "id": "muzong2-hejue",
+  "regime_id": "ming",
+  "title": "河决沛县、邳州，筑徐州至宿迁堤",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "month": 7,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "longqing",
+    "era_year": 3,
+    "ganzhi": null,
+    "year_ce": 1569,
+    "precision": "month",
+    "display": "隆庆三年七月壬午（公元 1569 年）"
+  },
+  "end_date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "longqing",
+    "era_year": 6,
+    "ganzhi": null,
+    "year_ce": 1572,
+    "precision": "month",
+    "display": "隆庆六年正月辛未（公元 1572 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-zaigou",
+    "participants": []
+  },
+  "summary": "隆庆三年七月河决沛县；四年九月河决邳州；五年四月河复决邳州；六年正月筑徐州至宿迁堤三百七十里。",
+  "claims": [
+    {
+      "claim_text": "隆庆三年七月壬午，河决沛县。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "壬午，河决沛县。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "隆庆四年九月甲戌，河决邳州。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "甲戌，河决邳州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "隆庆五年四月甲午，河复决邳州。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "甲午，河复决邳州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "隆庆六年正月辛未，筑徐州至宿迁堤三百七十里。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "辛未，筑徐州至宿迁堤三百七十里。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十九·穆宗纪",
+      "quote": "壬午，河决沛县。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·穆宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

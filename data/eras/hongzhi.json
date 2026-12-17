@@ -1,0 +1,19 @@
+{
+  "id": "hongzhi",
+  "name": "弘治",
+  "regime_id": "ming",
+  "ruler_ids": ["zhu-youtang"],
+  "start": {
+    "year_ce": 1488,
+    "month": null,
+    "day": null,
+    "display": "弘治元年（公元 1488 年）"
+  },
+  "end": {
+    "year_ce": 1505,
+    "month": null,
+    "day": null,
+    "display": "弘治十八年（公元 1505 年）"
+  },
+  "note": "成化二十三年九月孝宗即位，以明年为弘治元年；弘治十八年五月孝宗崩。"
+}

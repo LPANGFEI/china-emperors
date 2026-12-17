@@ -1,0 +1,34 @@
+{
+  "id": "tingzhang",
+  "term": "廷杖",
+  "aliases": [],
+  "category": "term",
+  "gloss": "明代皇帝于殿陛之下命杖责臣下之刑。《明史·刑法志》谓「刑法有创之自明，不衷古制者，廷杖、东西厂、锦衣卫、镇抚司狱是已」；正统中殿陛行杖习为故事，正德十四年谏止南巡廷杖舒芬、黄巩等百四十六人，死者十一人；嘉靖三年争大礼廷杖丰熙等百三十四人，死者十六人。",
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷九十五·刑法志三",
+      "quote": "刑法有创之自明，不衷古制者，廷杖、东西厂、锦衣卫、镇抚司狱是已。是数者，杀人至惨，而不丽于法。踵而行之，至末造而极。举朝野命，一听之武夫、宦竖之手，良可叹也。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B795",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷九十五·刑法志三",
+      "quote": "至正统中，王振擅权，尚书刘中敷，侍郎吴玺、陈瑺，祭酒李时勉率受此辱，而殿陛行杖习为故事矣。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B795",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷九十五·刑法志三",
+      "quote": "正德十四年，以谏止南巡，廷杖舒芬、黄巩等百四十六人，死者十一人。嘉靖三年，群臣争大礼，廷仗丰熙等百三十四人，死者十六人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B795",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}

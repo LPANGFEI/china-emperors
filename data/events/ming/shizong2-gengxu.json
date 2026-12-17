@@ -1,0 +1,86 @@
+{
+  "id": "shizong2-gengxu",
+  "regime_id": "ming",
+  "title": "庚戌之变：俺答入寇，薄都城，京师戒严",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jiajing",
+    "era_year": 29,
+    "ganzhi": null,
+    "year_ce": 1550,
+    "precision": "month",
+    "display": "嘉靖二十九年八月丁丑（公元 1550 年）"
+  },
+  "end_date": null,
+  "location_ids": ["gubeikou-ming"],
+  "parties": {
+    "primary_party": "zhu-houcong",
+    "participants": []
+  },
+  "summary": "嘉靖二十九年八月，俺答大举入寇，攻古北口，掠通州，分掠畿甸州县，薄都城，京师戒严；甲申寇退，京师解严；兵部尚书丁汝夔、巡抚侍郎杨守谦有罪，弃市。",
+  "claims": [
+    {
+      "claim_text": "嘉靖二十九年八月丁丑，俺答大举入寇，攻古北口，蓟镇兵溃。戊寅，掠通州，驻白河，分掠畿甸州县，京师戒严。壬午，薄都城。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "丁丑，俺答大举入寇，攻古北口，蓟镇兵溃。戊寅，掠通州，驻白河，分掠畿甸州县，京师戒严。召大同总兵官仇鸾及河南、山东兵入援。壬午，薄都城。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "癸未，始御奉天殿，戒敕群臣。甲申，寇退。丙戌，京师解严。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "癸未，始御奉天殿，戒敕群臣。甲申，寇退。逮守通州都御史王仪。丙戌，京师解严。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "嘉靖二十九年八月，兵部尚书丁汝夔、巡抚侍郎杨守谦有罪，弃市。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "兵部尚书丁汝夔、巡抚侍郎杨守谦有罪，弃市。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十八·世宗纪二",
+      "quote": "丁丑，俺答大举入寇，攻古北口，蓟镇兵溃。戊寅，掠通州，驻白河，分掠畿甸州县，京师戒严。召大同总兵官仇鸾及河南、山东兵入援。壬午，薄都城。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·世宗纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["嘉靖二十九年干支庚戌，史称庚戌之变。"]
+}

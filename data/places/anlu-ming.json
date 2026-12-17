@@ -1,0 +1,38 @@
+{
+  "id": "anlu-ming",
+  "name": "安陆",
+  "aliases": ["承天府", "兴邸"],
+  "modern_name": "湖北省钟祥市",
+  "modern_coords": {
+    "lat": 31.17,
+    "lng": 112.58
+  },
+  "coords": {
+    "lat": 31.17,
+    "lng": 112.58
+  },
+  "precision": "approx",
+  "kind": "birth",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十七·世宗纪一",
+      "quote": "父兴献王祐杬，国安陆",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷十七·世宗纪一",
+      "quote": "八月辛丑，改安陆州曰承天府。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "兴献王藩国安陆，世宗以世子居兴邸；嘉靖十年改安陆州为承天府。"
+}

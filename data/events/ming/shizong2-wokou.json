@@ -1,0 +1,132 @@
+{
+  "id": "shizong2-wokou",
+  "regime_id": "ming",
+  "title": "倭寇浙闽，张经、戚继光等先后破之",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 4,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jiajing",
+    "era_year": 31,
+    "ganzhi": null,
+    "year_ce": 1552,
+    "precision": "month",
+    "display": "嘉靖三十一年四月丙子（公元 1552 年）"
+  },
+  "end_date": {
+    "month": 2,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jiajing",
+    "era_year": 43,
+    "ganzhi": null,
+    "year_ce": 1564,
+    "precision": "month",
+    "display": "嘉靖四十三年二月戊午（公元 1564 年）"
+  },
+  "location_ids": ["wangjiangjing-ming", "pinghaiwei-ming"],
+  "parties": {
+    "primary_party": "zhu-houcong",
+    "participants": []
+  },
+  "summary": "嘉靖三十一年四月倭寇浙江，五月陷黄岩；三十二年闰三月海贼汪直纠倭寇濒海诸郡，至六月始去；三十四年五月张经、俞大猷击倭于王江泾，大破之；四十二年四月戚继光破倭于平海卫；四十三年二月大败倭于仙游，福建倭平。",
+  "claims": [
+    {
+      "claim_text": "嘉靖三十一年四月丙子，倭寇浙江。五月戊申，倭陷黄岩。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "丙子，倭寇浙江。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "戊申，倭陷黄岩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "嘉靖三十二年闰三月，海贼汪直纠倭寇濒海诸郡，至六月始去。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "海贼汪直纠倭寇濒海诸郡，至六月始去。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "嘉靖三十四年五月甲午，总督侍郎张经、副总兵俞大猷击倭于王江泾，大破之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "甲午，总督侍郎张经、副总兵俞大猷击倭于王江泾，大破之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "嘉靖四十二年四月丁卯，副总兵戚继光破倭于平海卫。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "丁卯，副总兵戚继光破倭于平海卫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "嘉靖四十三年二月戊午，倭犯仙游，总兵官戚继光大败之，福建倭平。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "戊午，倭犯仙游，总兵官戚继光大败之，福建倭平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十八·世宗纪二",
+      "quote": "甲午，总督侍郎张经、副总兵俞大猷击倭于王江泾，大破之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·世宗纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

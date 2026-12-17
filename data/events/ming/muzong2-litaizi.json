@@ -1,0 +1,58 @@
+{
+  "id": "muzong2-litaizi",
+  "regime_id": "ming",
+  "title": "立皇子翊钧为皇太子，诏赦天下",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 3,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "longqing",
+    "era_year": 2,
+    "ganzhi": null,
+    "year_ce": 1568,
+    "precision": "month",
+    "display": "隆庆二年三月辛酉（公元 1568 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-zaigou",
+    "participants": ["ming-shenzong"]
+  },
+  "summary": "隆庆二年三月辛酉，立皇子翊钧为皇太子，诏赦天下。",
+  "claims": [
+    {
+      "claim_text": "隆庆二年三月辛酉，立皇子翊钧为皇太子，诏赦天下。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "辛酉，立皇子翊钧为皇太子，诏赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十九·穆宗纪",
+      "quote": "辛酉，立皇子翊钧为皇太子，诏赦天下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·穆宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

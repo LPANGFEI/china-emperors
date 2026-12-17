@@ -1,0 +1,22 @@
+{
+  "id": "zhu-zaigou-portrait",
+  "person_id": "zhu-zaigou",
+  "title": "明穆宗坐像",
+  "kind": "portrait",
+  "reliability": "near_contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Ming_Muzong.png",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "明代佚名绘，国立故宫博物院藏（Wikimedia Commons 影印）",
+  "date": "明代",
+  "collection": "国立故宫博物院（台北）",
+  "note": "明穆宗坐像，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "file": {
+    "path": "/images/zhu-zaigou.webp",
+    "width": 1201,
+    "height": 1600,
+    "bytes": 477636,
+    "sha256": "2b7da81b031adee4b251d4910c90a1265e798761971316e324a273f604adfa45",
+    "format": "webp"
+  }
+}

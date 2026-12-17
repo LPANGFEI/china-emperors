@@ -1,0 +1,473 @@
+{
+  "id": "zhu-jianshen",
+  "name": "明宪宗",
+  "name_en": "Emperor Xianzong of Ming",
+  "sort_name": "明宪宗",
+  "aliases": ["朱见深", "朱见濬", "成化帝", "明宪宗"],
+  "names": {
+    "family": "朱",
+    "given": "见深",
+    "style": null
+  },
+  "temple_name": "宪宗",
+  "posthumous_name": {
+    "full": "继天凝道诚明仁敬崇文肃武宏德圣孝纯皇帝",
+    "short": "孝纯"
+  },
+  "regnal_names": ["成化"],
+  "honorific": null,
+  "tomb_name": "茂陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "ming",
+  "roles": [
+    {
+      "regime_id": "ming",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1464,
+      "end": 1487,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["chenghua"],
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "天顺八年正月，英宗崩。乙亥，即皇帝位。以明年为成化元年，大赦天下。免明年田租三之一。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1447,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 1447 年（据崩时年四十一推算）",
+      "note": "本纪不载生年，据崩于成化二十三年、年四十有一逆推。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十四·宪宗纪二",
+        "quote": "八月庚辰，帝不豫。甲申，皇太子摄事于文华殿。己丑，崩，年四十有一。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1487,
+      "month": 8,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "chenghua",
+      "era_year": 23,
+      "ganzhi": null,
+      "display": "成化二十三年八月（公元 1487 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十四·宪宗纪二",
+        "quote": "八月庚辰，帝不豫。甲申，皇太子摄事于文华殿。己丑，崩，年四十有一。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "maoling-ming",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十四·宪宗纪二",
+        "quote": "九月乙卯，上尊谥，庙号宪宗，葬茂陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "明英宗长子，母贵妃周氏；初名见濬，景泰三年废为沂王，天顺元年复立为皇太子，改名见深",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "宪宗继天凝道诚明仁敬崇文肃武宏德圣孝纯皇帝，讳见深，英宗长子也。母贵妃周氏。初名见濬。英宗留瓦剌，皇太后命立为皇太子。景泰三年，废为沂王。天顺元年，复立为皇太子，改名见深。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "天顺八年正月英宗崩，乙亥即皇帝位，以明年为成化元年，大赦天下",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "天顺八年正月，英宗崩。乙亥，即皇帝位。以明年为成化元年，大赦天下。免明年田租三之一。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "大藤峡之役",
+      "value": "成化元年正月命赵辅为征夷将军、韩雍赞理军务，讨广西叛瑶；十二月韩雍大破大藤峡瑶，改名断藤",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "甲子，都督同知赵辅为征夷将军，充总兵官，佥都御史韩雍赞理军务，讨广西叛瑶。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "是月，韩雍大破大藤峡瑶，改名峡曰“断藤”。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "谕祭于谦",
+      "value": "成化二年八月，谕祭于谦，复其子冕官",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "丁卯，谕祭于谦，复其子冕官。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "荆襄流民",
+      "value": "成化七年十一月荆襄贼平，流民复业者一百四十馀万人；十二年十二月置郧阳府，设行都司卫所，处流民",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "己未，荆、襄贼平，流民复业者一百四十馀万人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十四·宪宗纪二",
+          "quote": "十二月己丑，置郧阳府，设行都司卫所，处流民。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "红盐池之捷",
+      "value": "成化九年九月王越袭满都鲁、孛罗忽、癿加思兰于红盐池，大破之，诸部渐出河套",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "庚子，王越袭满都鲁、孛罗忽、癿加思兰于红盐池，大破之。诸部渐出河套。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "置西厂",
+      "value": "成化十三年正月置西厂，太监汪直提督官校刺事；十八年三月罢西厂；十九年八月谪汪直为奉御",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十四·宪宗纪二",
+          "quote": "己巳，置西厂，太监汪直提督官校刺事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十四·宪宗纪二",
+          "quote": "壬申，罢西厂。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十四·宪宗纪二",
+          "quote": "壬申，谪汪直为奉御，其党王越、戴缙等贬黜有差。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "复郕王帝号",
+      "value": "成化十一年十二月复郕王帝号",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "十二月戊子，复郕王帝号。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "立储",
+      "value": "成化七年立皇子祐极为皇太子，八年薨；十一年十一月立皇子祐樘为皇太子",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "甲寅，立皇子祐极为皇太子，大赦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "癸亥，皇太子薨。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "冬十一月癸丑，立皇子祐樘为皇太子，大赦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "成化二十三年八月崩，年四十一；九月上尊谥，庙号宪宗，葬茂陵",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十四·宪宗纪二",
+          "quote": "八月庚辰，帝不豫。甲申，皇太子摄事于文华殿。己丑，崩，年四十有一。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十四·宪宗纪二",
+          "quote": "九月乙卯，上尊谥，庙号宪宗，葬茂陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "xianzong2-jiwei",
+    "xianzong2-datengxia",
+    "xianzong2-yuqian",
+    "xianzong2-jingxiang",
+    "xianzong2-hongyanchi",
+    "xianzong2-xichang",
+    "xianzong2-yunyang",
+    "xianzong2-litaizi",
+    "xianzong2-jingtai",
+    "xianzong2-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "zhu-qizhen",
+      "person_name": "朱祁镇",
+      "note": "明英宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "宪宗继天凝道诚明仁敬崇文肃武宏德圣孝纯皇帝，讳见深，英宗长子也。母贵妃周氏。初名见濬。英宗留瓦剌，皇太后命立为皇太子。景泰三年，废为沂王。天顺元年，复立为皇太子，改名见深。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "周氏",
+      "note": "英宗贵妃；《明史》本纪称母贵妃周氏。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "宪宗继天凝道诚明仁敬崇文肃武宏德圣孝纯皇帝，讳见深，英宗长子也。母贵妃周氏。初名见濬。英宗留瓦剌，皇太后命立为皇太子。景泰三年，废为沂王。天顺元年，复立为皇太子，改名见深。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "spouse",
+      "person_id": null,
+      "person_name": "吴氏",
+      "note": "天顺八年七月立为皇后，八月废。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "秋七月壬申，立吴氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "癸卯，废皇后吴氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "spouse",
+      "person_id": null,
+      "person_name": "王氏",
+      "note": "天顺八年十月立为皇后。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "冬十月壬辰，立王氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "朱祐极",
+      "note": "成化七年十一月立为皇太子，八年正月薨。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "甲寅，立皇子祐极为皇太子，大赦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "癸亥，皇太子薨。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "zhu-youtang",
+      "person_name": "朱祐樘",
+      "note": "成化十一年十一月立为皇太子，即明孝宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "冬十一月癸丑，立皇子祐樘为皇太子，大赦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "朱祐杬",
+      "note": "成化二十三年封兴王，国安陆；子世宗入继后追尊为睿宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十四·宪宗纪二",
+          "quote": "秋七月戊申，封皇子祐杬为兴王，祐棆岐王，祐槟益王，祐楎衡王，祐橒雍王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["zhu-jianshen-portrait"],
+  "image_status": "available",
+  "image_note": "明宪宗坐像轴，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "evaluations": [
+    {
+      "evaluator": "《明史》赞",
+      "type": "contemporary",
+      "quote": "宪宗早正储位，中更多故，而践阼之后，上景帝尊号，恤于谦之冤，抑黎淳而召商辂，恢恢有人君之度矣。时际休明，朝多耆彦，帝能笃于任人，谨于天戒，蠲赋省刑，闾里日益充足，仁、宣之治于斯复见。顾以任用汪直，西厂横恣，盗窃威柄，稔恶弄兵。夫明断如帝而为所蔽惑，久而后觉，妇寺之祸固可畏哉。",
+      "source": {
+        "work": "明史",
+        "chapter": "卷十四·宪宗纪二·赞",
+        "quote": "宪宗早正储位，中更多故，而践阼之后，上景帝尊号，恤于谦之冤，抑黎淳而召商辂，恢恢有人君之度矣。时际休明，朝多耆彦，帝能笃于任人，谨于天戒，蠲赋省刑，闾里日益充足，仁、宣之治于斯复见。顾以任用汪直，西厂横恣，盗窃威柄，稔恶弄兵。夫明断如帝而为所蔽惑，久而后觉，妇寺之祸固可畏哉。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《明史》宪宗纪一、二直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["本纪不载生年，birth 年据崩时年四十一逆推。", "崩地本纪不书，death.place_id 留空。"]
+}

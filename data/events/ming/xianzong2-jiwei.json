@@ -1,0 +1,58 @@
+{
+  "id": "xianzong2-jiwei",
+  "regime_id": "ming",
+  "title": "即皇帝位，以明年为成化元年",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianshun",
+    "era_year": 8,
+    "ganzhi": null,
+    "year_ce": 1464,
+    "precision": "month",
+    "display": "天顺八年正月乙亥（公元 1464 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-jianshen",
+    "participants": []
+  },
+  "summary": "天顺八年正月英宗崩，乙亥，朱见深即皇帝位，大赦天下，以明年为成化元年，免明年田租三之一。",
+  "claims": [
+    {
+      "claim_text": "天顺八年正月，英宗崩。乙亥，即皇帝位。以明年为成化元年，大赦天下。免明年田租三之一。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "天顺八年正月，英宗崩。乙亥，即皇帝位。以明年为成化元年，大赦天下。免明年田租三之一。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十三·宪宗纪一",
+      "quote": "天顺八年正月，英宗崩。乙亥，即皇帝位。以明年为成化元年，大赦天下。免明年田租三之一。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·宪宗纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

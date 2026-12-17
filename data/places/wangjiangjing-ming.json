@@ -1,0 +1,30 @@
+{
+  "id": "wangjiangjing-ming",
+  "name": "王江泾",
+  "aliases": [],
+  "modern_name": "浙江省嘉兴市秀洲区王江泾镇",
+  "modern_coords": {
+    "lat": 30.87,
+    "lng": 120.74
+  },
+  "coords": {
+    "lat": 30.87,
+    "lng": 120.74
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十八·世宗纪二",
+      "quote": "甲午，总督侍郎张经、副总兵俞大猷击倭于王江泾，大破之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "嘉靖三十四年张经、俞大猷大破倭于此。"
+}

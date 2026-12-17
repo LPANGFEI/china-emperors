@@ -1,0 +1,72 @@
+{
+  "id": "wuzong2-jiannanxun",
+  "regime_id": "ming",
+  "title": "谏巡幸诸臣下锦衣卫狱、受廷杖",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 3,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "zhengde",
+    "era_year": 14,
+    "ganzhi": null,
+    "year_ce": 1519,
+    "precision": "month",
+    "display": "正德十四年三月癸丑（公元 1519 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-houzhao",
+    "participants": []
+  },
+  "summary": "正德十四年三月，以谏巡幸，下兵部郎中黄巩六人于锦衣卫狱，跪修撰舒芬百有七人于午门五日，杖舒芬等百有七人于阙下；四月，杖黄巩等三十九人于阙下，先后死者十一人。",
+  "claims": [
+    {
+      "claim_text": "正德十四年三月癸丑，以谏巡幸，下兵部郎中黄巩六人于锦衣卫狱，跪修撰舒芬百有七人于午门五日；戊午，杖舒芬等百有七人于阙下。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "癸丑，以谏巡幸，下兵部郎中黄巩六人于锦衣卫狱，跪修撰舒芬百有七人于午门五日。金吾卫都指挥佥事张英自刃以谏，卫士夺刃，得不死，鞫治，杖杀之。乙卯，下寺正周叙、行人司副余廷瓒、主事林大辂三十三人于锦衣卫狱。戊午，杖舒芬等百有七人于阙下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "正德十四年四月戊寅，杖黄巩等三十九人于阙下，先后死者十一人。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "戊寅，杖黄巩等三十九人于阙下，先后死者十一人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十六·武宗纪",
+      "quote": "癸丑，以谏巡幸，下兵部郎中黄巩六人于锦衣卫狱，跪修撰舒芬百有七人于午门五日。金吾卫都指挥佥事张英自刃以谏，卫士夺刃，得不死，鞫治，杖杀之。乙卯，下寺正周叙、行人司副余廷瓒、主事林大辂三十三人于锦衣卫狱。戊午，杖舒芬等百有七人于阙下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·武宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

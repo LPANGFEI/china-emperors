@@ -1,0 +1,72 @@
+{
+  "id": "wuzong2-beng",
+  "regime_id": "ming",
+  "title": "崩于豹房，年三十一；遗诏召兴献王长子嗣位；葬康陵",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 3,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "zhengde",
+    "era_year": 16,
+    "ganzhi": null,
+    "year_ce": 1521,
+    "precision": "month",
+    "display": "正德十六年三月丙寅（公元 1521 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-houzhao",
+    "participants": []
+  },
+  "summary": "正德十六年三月，帝大渐，谕司礼监以朕意达皇太后，天下事重与阁臣审处之；丙寅崩于豹房，年三十有一，遗诏召兴献王长子嗣位。五月上尊谥，庙号武宗，葬康陵。",
+  "claims": [
+    {
+      "claim_text": "正德十六年三月乙丑，大渐，谕司礼监曰：“朕疾不可为矣。其以朕意达皇太后，天下事重，与阁臣审处之。前事皆由朕误，非汝曹所能预也。”丙寅，崩于豹房，年三十有一。遗诏召兴献王长子嗣位。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "乙丑，大渐，谕司礼监曰：“朕疾不可为矣。其以朕意达皇太后，天下事重，与阁臣审处之。前事皆由朕误，非汝曹所能预也。”丙寅，崩于豹房，年三十有一。遗诏召兴献王长子嗣位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "五月己未，上尊谥，庙号武宗，葬康陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "五月己未，上尊谥，庙号武宗，葬康陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十六·武宗纪",
+      "quote": "乙丑，大渐，谕司礼监曰：“朕疾不可为矣。其以朕意达皇太后，天下事重，与阁臣审处之。前事皆由朕误，非汝曹所能预也。”丙寅，崩于豹房，年三十有一。遗诏召兴献王长子嗣位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·武宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,86 @@
+{
+  "id": "shizong2-jiwei",
+  "regime_id": "ming",
+  "title": "入继大统，即皇帝位，以明年为嘉靖元年",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 4,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "zhengde",
+    "era_year": 16,
+    "ganzhi": null,
+    "year_ce": 1521,
+    "precision": "month",
+    "display": "正德十六年四月癸卯（公元 1521 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-houcong",
+    "participants": []
+  },
+  "summary": "正德十六年三月武宗崩，无嗣，慈寿皇太后与大学士杨廷和定策，以遗诏迎王于兴邸；四月癸未发安陆，癸卯至京师，入自大明门，出御奉天殿即皇帝位，以明年为嘉靖元年，大赦天下；丙午遣使奉迎母妃蒋氏。",
+  "claims": [
+    {
+      "claim_text": "正德十六年三月，武宗崩，无嗣，慈寿皇太后与大学士杨廷和定策，遣太监谷大用、韦彬、张锦，大学士梁储，定国公徐光祚，驸马都尉崔元，礼部尚书毛澄，以遗诏迎王于兴邸。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "丙寅，武宗崩，无嗣，慈寿皇太后与大学士杨廷和定策，遣太监谷大用、韦彬、张锦，大学士梁储，定国公徐光祚，驸马都尉崔元，礼部尚书毛澄，以遗诏迎王于兴邸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "夏四月癸未，发安陆。癸卯，至京师；是日，日中，入自大明门，遣官告宗庙社稷，谒大行皇帝几筵，朝皇太后，出御奉天殿，即皇帝位。以明年为嘉靖元年，大赦天下。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "夏四月癸未，发安陆。癸卯，至京师，止于郊外。礼官具仪，请如皇太子即位礼。王顾长史袁宗皋曰：“遗诏以我嗣皇帝位，非皇子也。”大学士杨廷和等请如礼臣所具仪，由东安门入居文华殿，择日登极。不允。会皇太后趣群臣上笺劝进，乃即郊外受笺。是日，日中，入自大明门，遣官告宗庙社稷，谒大行皇帝几筵，朝皇太后，出御奉天殿，即皇帝位。以明年为嘉靖元年，大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "丙午，遣使奉迎母妃蒋氏。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "丙午，遣使奉迎母妃蒋氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十七·世宗纪一",
+      "quote": "夏四月癸未，发安陆。癸卯，至京师，止于郊外。礼官具仪，请如皇太子即位礼。王顾长史袁宗皋曰：“遗诏以我嗣皇帝位，非皇子也。”大学士杨廷和等请如礼臣所具仪，由东安门入居文华殿，择日登极。不允。会皇太后趣群臣上笺劝进，乃即郊外受笺。是日，日中，入自大明门，遣官告宗庙社稷，谒大行皇帝几筵，朝皇太后，出御奉天殿，即皇帝位。以明年为嘉靖元年，大赦天下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·世宗纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

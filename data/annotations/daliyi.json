@@ -1,0 +1,58 @@
+{
+  "id": "daliyi",
+  "term": "大礼议",
+  "aliases": [],
+  "category": "allusion",
+  "gloss": "明世宗以藩王入继大统后所争生父兴献王尊号与祀典之事。正德十六年进士张璁上疏主张继统不继嗣、请尊崇所生；世宗追尊兴献王为兴献帝。嘉靖三年七月廷臣伏阙固争，下马理等一百三十四人锦衣卫狱，杖死者十有六人；九月定称孝宗为皇伯考、献皇帝为皇考。七年《明伦大典》成，十七年上献皇帝庙号睿宗，祔太庙。",
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十七·世宗纪一",
+      "quote": "戊申，命礼臣集议兴献王封号。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷十七·世宗纪一",
+      "quote": "壬子，进士张璁言，继统不继嗣，请尊崇所生，立兴献王庙于京师。初，礼臣议考孝宗，改称兴献王皇叔父，援宋程颐议濮王礼以进，不允。至是，下璁奏，命廷臣集议。杨廷和等抗疏力争，皆不听。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷十七·世宗纪一",
+      "quote": "乙亥，更定章圣皇太后尊号，去本生之称。戊寅，廷臣伏阙固争，下员外郎马理等一百三十四人锦衣卫狱。癸未，杖马理等于廷，死者十有六人。甲申，奉安献皇帝神主于观德殿。己丑，毛纪致仕。辛卯，杖修撰杨慎，检讨王元正，给事中刘济、安磐、张汉卿、张原，御史王时柯于廷。原死，慎等戍谪有差。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷十七·世宗纪一",
+      "quote": "丙寅，定称孝宗为皇伯考，昭圣皇太后为皇伯母，献皇帝为皇考，章圣皇太后为圣母。丙子，诏天下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷十七·世宗纪一",
+      "quote": "辛丑，明伦大典成，颁示天下。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷十七·世宗纪一",
+      "quote": "辛巳，上太宗庙号成祖，献皇帝庙号睿宗。遂奉睿宗神主祔太庙，跻武宗上。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}

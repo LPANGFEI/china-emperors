@@ -1,0 +1,66 @@
+{
+  "id": "xichang",
+  "term": "西厂",
+  "aliases": [],
+  "category": "office",
+  "gloss": "明宪宗成化十三年于东厂外别设的侦缉机构，太监汪直提督官校刺事，所领缇骑倍东厂，自京师及天下旁午侦事，虽王府不免；十三年五月罢、六月复设，十八年三月罢。武宗正德初刘瑾用事复设，以谷大用领之；刘瑾诛，西厂与内行厂俱革。",
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十四·宪宗纪二",
+      "quote": "己巳，置西厂，太监汪直提督官校刺事。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷十四·宪宗纪二",
+      "quote": "丙子，大学士商辂、尚书项忠请罢西厂，从之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷十四·宪宗纪二",
+      "quote": "庚戌，复设西厂。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷十四·宪宗纪二",
+      "quote": "壬申，罢西厂。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷九十五·刑法志三",
+      "quote": "至宪宗时，尚铭领东厂，又别设西厂刺事，以汪直督之，所领缇骑倍东厂。自京师及天下，旁午侦事，虽王府不免。直中废复用，先后凡六年，冤死者相属，势远出卫上。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B795",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷九十五·刑法志三",
+      "quote": "正德元年，杀东厂太监王岳，命丘聚代之，又设西厂以命谷大用，皆刘瑾党也。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B795",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷九十五·刑法志三",
+      "quote": "瑾诛，西厂、内行厂俱革，独东厂如故。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B795",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}

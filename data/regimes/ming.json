@@ -9,7 +9,21 @@
   "render": true,
   "color": "#a63d2f",
   "capital_ids": ["yingtian-ming"],
-  "person_ids": ["zhu-yuanzhang", "ming-shenzong"],
+  "person_ids": [
+    "zhu-yuanzhang",
+    "zhu-yunwen",
+    "zhu-di",
+    "zhu-gaochi",
+    "zhu-zhanji",
+    "zhu-qizhen",
+    "zhu-qiyu",
+    "zhu-jianshen",
+    "zhu-youtang",
+    "zhu-houzhao",
+    "zhu-houcong",
+    "zhu-zaigou",
+    "ming-shenzong"
+  ],
   "description": "朱元璋建立的王朝，初都应天，永乐后迁都北京。",
   "sources": [
     {

@@ -1,0 +1,87 @@
+{
+  "id": "xiaozong2-hami",
+  "regime_id": "ming",
+  "title": "许进、刘宁入哈密，土鲁番遁走",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 12,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "hongzhi",
+    "era_year": 8,
+    "ganzhi": null,
+    "year_ce": 1495,
+    "precision": "month",
+    "display": "弘治八年十二月辛酉（公元 1495 年）",
+    "note": "农历十二月已跨公历 1496 年初；year_ce 依年号纪年记 1495。"
+  },
+  "end_date": null,
+  "location_ids": ["hami-ming"],
+  "parties": {
+    "primary_party": "zhu-youtang",
+    "participants": []
+  },
+  "summary": "弘治元年土鲁番杀忠顺王罕慎，复据哈密；八年十二月许进、刘宁入哈密，土鲁番遁，遂班师；十年十一月土鲁番归陕巴，乞通贡。",
+  "claims": [
+    {
+      "claim_text": "弘治元年，土鲁番杀忠顺王罕慎，复据哈密。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "是年，土鲁番杀忠顺王罕慎，复据哈密。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "弘治八年十二月辛酉，巡抚甘肃佥都御史许进、总兵官刘宁入哈密，土鲁番遁，遂班师。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "辛酉，巡抚甘肃佥都御史许进、总兵官刘宁入哈密，土鲁番遁，遂班师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "弘治十年十一月庚子，土鲁番归陕巴，乞通贡。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "庚子，土鲁番归陕巴，乞通贡。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十五·孝宗纪",
+      "quote": "辛酉，巡抚甘肃佥都御史许进、总兵官刘宁入哈密，土鲁番遁，遂班师。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·孝宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

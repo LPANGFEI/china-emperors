@@ -1,0 +1,58 @@
+{
+  "id": "muzong2-luhou",
+  "regime_id": "ming",
+  "title": "册妃陈氏为皇后",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 2,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "longqing",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1567,
+    "precision": "month",
+    "display": "隆庆元年二月乙未（公元 1567 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-zaigou",
+    "participants": []
+  },
+  "summary": "隆庆元年二月乙未，册妃陈氏为皇后。",
+  "claims": [
+    {
+      "claim_text": "隆庆元年二月乙未，册妃陈氏为皇后。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "乙未，册妃陈氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十九·穆宗纪",
+      "quote": "乙未，册妃陈氏为皇后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·穆宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

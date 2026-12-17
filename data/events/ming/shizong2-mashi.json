@@ -1,0 +1,72 @@
+{
+  "id": "shizong2-mashi",
+  "regime_id": "ming",
+  "title": "开马市于宣府、大同，寻罢各边马市",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 3,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jiajing",
+    "era_year": 30,
+    "ganzhi": null,
+    "year_ce": 1551,
+    "precision": "month",
+    "display": "嘉靖三十年三月壬辰（公元 1551 年）"
+  },
+  "end_date": null,
+  "location_ids": ["datong-ming", "xuanfu-ming"],
+  "parties": {
+    "primary_party": "zhu-houcong",
+    "participants": []
+  },
+  "summary": "嘉靖三十年三月，开马市于宣府、大同，兵部侍郎史道经理之；三十一年九月，罢各边马市。",
+  "claims": [
+    {
+      "claim_text": "嘉靖三十年三月壬辰，开马市于宣府、大同，兵部侍郎史道经理之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "壬辰，开马市于宣府、大同，兵部侍郎史道经理之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "嘉靖三十一年九月癸卯，罢各边马市。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "癸卯，罢各边马市。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十八·世宗纪二",
+      "quote": "壬辰，开马市于宣府、大同，兵部侍郎史道经理之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·世宗纪二》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

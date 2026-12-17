@@ -1,0 +1,112 @@
+{
+  "id": "xianzong2-jingxiang",
+  "regime_id": "ming",
+  "title": "荆襄流民起事，朱永、项忠先后讨平",
+  "type": "battle",
+  "world_event": false,
+  "date": {
+    "month": 12,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chenghua",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1465,
+    "precision": "month",
+    "display": "成化元年十二月癸卯（公元 1465 年）",
+    "note": "农历十二月已跨公历 1466 年初；year_ce 依年号纪年记 1465。"
+  },
+  "end_date": {
+    "month": 11,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chenghua",
+    "era_year": 7,
+    "ganzhi": null,
+    "year_ce": 1471,
+    "precision": "month",
+    "display": "成化七年十一月己未（公元 1471 年）",
+    "note": "农历十一月正当公历 1471 年末至 1472 年初之交；year_ce 依年号纪年记 1471。"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-jianshen",
+    "participants": []
+  },
+  "summary": "成化元年十二月，命朱永等讨荆、襄贼；二年朱永大破刘通于南漳；六年十一月荆襄流民作乱，项忠总督军务讨之；七年十一月贼平，流民复业者一百四十馀万人。",
+  "claims": [
+    {
+      "claim_text": "成化元年十二月癸卯，以抚宁伯朱永为靖虏将军，充总兵官，太监唐慎监军，工部尚书白圭提督军务，讨荆、襄贼。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "冬十二月癸卯，抚宁伯朱永为靖虏将军，充总兵官，太监唐慎监军，工部尚书白圭提督军务，讨荆、襄贼。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "成化二年三月乙卯，朱永大破荆、襄贼刘通于南漳。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "乙卯，朱永大破荆、襄贼刘通于南漳。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "成化六年十一月癸未，荆、襄流民作乱，项忠总督河南、湖广、荆、襄军务讨之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "癸未，荆、襄流民作乱，项忠总督河南、湖广、荆、襄军务讨之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "成化七年十一月己未，荆、襄贼平，流民复业者一百四十馀万人。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "己未，荆、襄贼平，流民复业者一百四十馀万人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十三·宪宗纪一",
+      "quote": "己未，荆、襄贼平，流民复业者一百四十馀万人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·宪宗纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

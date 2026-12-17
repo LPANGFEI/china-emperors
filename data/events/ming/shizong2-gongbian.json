@@ -1,0 +1,58 @@
+{
+  "id": "shizong2-gongbian",
+  "regime_id": "ming",
+  "title": "宫人谋逆伏诛（壬寅宫变）",
+  "type": "coup",
+  "world_event": false,
+  "date": {
+    "month": 10,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "jiajing",
+    "era_year": 21,
+    "ganzhi": null,
+    "year_ce": 1542,
+    "precision": "month",
+    "display": "嘉靖二十一年十月丁酉（公元 1542 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-houcong",
+    "participants": []
+  },
+  "summary": "嘉靖二十一年十月丁酉，宫人谋逆伏诛，磔端妃曹氏、宁嫔王氏于市。",
+  "claims": [
+    {
+      "claim_text": "嘉靖二十一年十月丁酉，宫人谋逆伏诛，磔端妃曹氏、宁嫔王氏于市。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "丁酉，宫人谋逆伏诛，磔端妃曹氏、宁嫔王氏于市。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十七·世宗纪一",
+      "quote": "丁酉，宫人谋逆伏诛，磔端妃曹氏、宁嫔王氏于市。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·世宗纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["史称壬寅宫变。"]
+}

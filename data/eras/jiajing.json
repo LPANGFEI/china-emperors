@@ -1,0 +1,19 @@
+{
+  "id": "jiajing",
+  "name": "嘉靖",
+  "regime_id": "ming",
+  "ruler_ids": ["zhu-houcong"],
+  "start": {
+    "year_ce": 1522,
+    "month": null,
+    "day": null,
+    "display": "嘉靖元年（公元 1522 年）"
+  },
+  "end": {
+    "year_ce": 1566,
+    "month": null,
+    "day": null,
+    "display": "嘉靖四十五年（公元 1566 年）"
+  },
+  "note": "正德十六年四月世宗即位，以明年为嘉靖元年；嘉靖四十五年十二月世宗崩。"
+}

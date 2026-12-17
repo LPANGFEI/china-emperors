@@ -1,0 +1,72 @@
+{
+  "id": "xiaozong2-beng",
+  "regime_id": "ming",
+  "title": "崩于乾清宫，年三十六；上尊谥，庙号孝宗，葬泰陵",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 5,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "hongzhi",
+    "era_year": 18,
+    "ganzhi": null,
+    "year_ce": 1505,
+    "precision": "month",
+    "display": "弘治十八年五月辛卯（公元 1505 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-youtang",
+    "participants": []
+  },
+  "summary": "弘治十八年五月，帝大渐，召大学士刘健、李东阳、谢迁受顾命；辛卯崩于乾清宫，年三十有六。六月上尊谥，庙号孝宗，葬泰陵。",
+  "claims": [
+    {
+      "claim_text": "弘治十八年五月庚寅，大渐，召大学士刘健、李东阳、谢迁受顾命。辛卯，崩于乾清宫，年三十有六。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "五月庚寅，大渐，召大学士刘健、李东阳、谢迁受顾命。辛卯，崩于乾清宫，年三十有六。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "六月庚申，上尊谥，庙号孝宗，葬泰陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "六月庚申，上尊谥，庙号孝宗，葬泰陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十五·孝宗纪",
+      "quote": "五月庚寅，大渐，召大学士刘健、李东阳、谢迁受顾命。辛卯，崩于乾清宫，年三十有六。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·孝宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,96 @@
+{
+  "id": "xiaozong2-milu",
+  "regime_id": "ming",
+  "title": "普安米鲁作乱，王轼讨平之",
+  "type": "battle",
+  "world_event": false,
+  "date": {
+    "month": 9,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "hongzhi",
+    "era_year": 12,
+    "ganzhi": null,
+    "year_ce": 1499,
+    "precision": "month",
+    "display": "弘治十二年九月壬午（公元 1499 年）"
+  },
+  "end_date": {
+    "month": 7,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "hongzhi",
+    "era_year": 15,
+    "ganzhi": null,
+    "year_ce": 1502,
+    "precision": "month",
+    "display": "弘治十五年七月己丑（公元 1502 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-youtang",
+    "participants": []
+  },
+  "summary": "弘治十二年九月普安贼妇米鲁作乱；十四年七月命南京户部尚书王轼提督军务讨之；十五年七月王轼破斩米鲁，贵州贼平。",
+  "claims": [
+    {
+      "claim_text": "弘治十二年九月壬午，普安贼妇米鲁作乱。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "壬午，普安贼妇米鲁作乱。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "弘治十四年七月癸亥，南京户部尚书王轼兼左副都御史提督军务，讨贵州贼妇米鲁。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "癸亥，南京户部尚书王轼兼左副都御史提督军务，讨贵州贼妇米鲁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "弘治十五年七月己丑，王轼破斩米鲁，贵州贼平。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "己丑，王轼破斩米鲁，贵州贼平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十五·孝宗纪",
+      "quote": "己丑，王轼破斩米鲁，贵州贼平。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·孝宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

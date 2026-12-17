@@ -1,0 +1,30 @@
+{
+  "id": "yunyang-ming",
+  "name": "郧阳",
+  "aliases": ["郧阳府"],
+  "modern_name": "湖北省十堰市郧阳区",
+  "modern_coords": {
+    "lat": 32.83,
+    "lng": 110.82
+  },
+  "coords": {
+    "lat": 32.83,
+    "lng": 110.82
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十四·宪宗纪二",
+      "quote": "十二月己丑，置郧阳府，设行都司卫所，处流民。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "成化十二年置郧阳府，设行都司卫所，以处荆襄流民。"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "xianzong2-hongyanchi",
+  "regime_id": "ming",
+  "title": "王越袭红盐池，大破满都鲁等部",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 9,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chenghua",
+    "era_year": 9,
+    "ganzhi": null,
+    "year_ce": 1473,
+    "precision": "month",
+    "display": "成化九年九月庚子（公元 1473 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-jianshen",
+    "participants": []
+  },
+  "summary": "成化五年冬阿罗出入居河套，七年癿加思兰入居河套与阿罗出合；九年九月，王越袭满都鲁、孛罗忽、癿加思兰于红盐池，大破之，诸部渐出河套。",
+  "claims": [
+    {
+      "claim_text": "成化五年冬，阿罗出入居河套。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "是年冬，阿罗出入居河套。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "成化七年，癿加思兰入居河套，与阿罗出合。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "是年，癿加思兰入居河套，与阿罗出合。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "成化九年九月庚子，王越袭满都鲁、孛罗忽、癿加思兰于红盐池，大破之。诸部渐出河套。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "庚子，王越袭满都鲁、孛罗忽、癿加思兰于红盐池，大破之。诸部渐出河套。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十三·宪宗纪一",
+      "quote": "庚子，王越袭满都鲁、孛罗忽、癿加思兰于红盐池，大破之。诸部渐出河套。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·宪宗纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

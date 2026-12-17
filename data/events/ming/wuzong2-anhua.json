@@ -1,0 +1,72 @@
+{
+  "id": "wuzong2-anhua",
+  "regime_id": "ming",
+  "title": "安化王寘𫔍反，仇钺袭执之，宁夏平",
+  "type": "coup",
+  "world_event": false,
+  "date": {
+    "month": 4,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "zhengde",
+    "era_year": 5,
+    "ganzhi": null,
+    "year_ce": 1510,
+    "precision": "month",
+    "display": "正德五年四月庚寅（公元 1510 年）"
+  },
+  "end_date": null,
+  "location_ids": ["ningxia-ming"],
+  "parties": {
+    "primary_party": "zhu-houzhao",
+    "participants": []
+  },
+  "summary": "正德五年四月，安化王寘𫔍反，杀巡抚都御史安惟学、总兵官姜汉；辛亥诏赦天下、张永总督宁夏军务，是日游击将军仇钺袭执寘𫔍，宁夏平。六年二月，寘𫔍伏诛。",
+  "claims": [
+    {
+      "claim_text": "正德五年四月庚寅，安化王寘𫔍反，杀巡抚都御史安惟学、总兵官姜汉。辛亥，诏赦天下，太监张永总督宁夏军务；是日，游击将军仇钺袭执寘𫔍，宁夏平。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "庚寅，安化王寘𫔍反，杀巡抚都御史安惟学、总兵官姜汉。丙午，起右都御史杨一清总制宁夏、延绥、甘、凉军务，泾阳伯神英充总兵官，讨寘𫔍。辛亥，诏赦天下。太监张永总督宁夏军务。是日，游击将军仇钺袭执寘𫔍，宁夏平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "正德六年二月丙申，寘𫔍伏诛。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "丙申，寘𫔍伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十六·武宗纪",
+      "quote": "庚寅，安化王寘𫔍反，杀巡抚都御史安惟学、总兵官姜汉。丙午，起右都御史杨一清总制宁夏、延绥、甘、凉军务，泾阳伯神英充总兵官，讨寘𫔍。辛亥，诏赦天下。太监张永总督宁夏军务。是日，游击将军仇钺袭执寘𫔍，宁夏平。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·武宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

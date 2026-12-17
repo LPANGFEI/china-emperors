@@ -1,0 +1,404 @@
+{
+  "id": "zhu-houzhao",
+  "name": "明武宗",
+  "name_en": "Emperor Wuzong of Ming",
+  "sort_name": "明武宗",
+  "aliases": ["朱厚照", "正德帝", "明武宗"],
+  "names": {
+    "family": "朱",
+    "given": "厚照",
+    "style": null
+  },
+  "temple_name": "武宗",
+  "posthumous_name": {
+    "full": "承天达道英肃睿哲昭德显功弘文思孝毅皇帝",
+    "short": "孝毅"
+  },
+  "regnal_names": ["正德"],
+  "honorific": null,
+  "tomb_name": "康陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "ming",
+  "roles": [
+    {
+      "regime_id": "ming",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1505,
+      "end": 1521,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["zhengde"],
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "十八年五月，孝宗崩。壬寅，即皇帝位。以明年为正德元年，大赦天下，除弘治十六年以前逋赋。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1491,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 1491 年（据崩时年三十一推算）",
+      "note": "本纪不载生年，据崩于正德十六年、年三十有一逆推。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十六·武宗纪",
+        "quote": "乙丑，大渐，谕司礼监曰：“朕疾不可为矣。其以朕意达皇太后，天下事重，与阁臣审处之。前事皆由朕误，非汝曹所能预也。”丙寅，崩于豹房，年三十有一。遗诏召兴献王长子嗣位。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1521,
+      "month": 3,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "zhengde",
+      "era_year": 16,
+      "ganzhi": null,
+      "display": "正德十六年三月（公元 1521 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十六·武宗纪",
+        "quote": "乙丑，大渐，谕司礼监曰：“朕疾不可为矣。其以朕意达皇太后，天下事重，与阁臣审处之。前事皆由朕误，非汝曹所能预也。”丙寅，崩于豹房，年三十有一。遗诏召兴献王长子嗣位。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "kangling-ming",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十六·武宗纪",
+        "quote": "五月己未，上尊谥，庙号武宗，葬康陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "孝宗长子，母孝康敬皇后；弘治五年立为皇太子",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "武宗承天达道英肃睿哲昭德显功弘文思孝毅皇帝，讳厚照，孝宗长子也。母孝康敬皇后。弘治五年，立为皇太子。性聪颖，好骑射。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "弘治五年，立为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "弘治十八年五月孝宗崩，壬寅即皇帝位，以明年为正德元年",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "十八年五月，孝宗崩。壬寅，即皇帝位。以明年为正德元年，大赦天下，除弘治十六年以前逋赋。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "刘瑾乱政",
+      "value": "正德元年十月以刘瑾掌司礼监，刘健、谢迁致仕；五年八月刘瑾以谋反下狱，伏诛",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "户部尚书韩文帅廷臣请诛乱政内臣马永成等八人，大学士刘健、李东阳、谢迁主之。戊午，韩文等再请，不听。以刘瑾掌司礼监，丘聚、谷大用提督东、西厂，张永督十二团营兼神机营，魏彬督三千营，各据要地。刘健、李东阳、谢迁乞去，健、迁是日致仕。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "甲午，刘瑾以谋反下狱。诏自正德二年后所更政令悉如旧。戊戌，治刘瑾党，吏部尚书张彩下狱。己亥，曹元罢。丁未，革宁王护卫。戊申，刘瑾伏诛。己酉，释谪戍诸臣。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "安化王寘𫔍之乱",
+      "value": "正德五年四月安化王寘𫔍反；辛亥张永总督宁夏军务，是日仇钺袭执之，宁夏平",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "庚寅，安化王寘𫔍反，杀巡抚都御史安惟学、总兵官姜汉。丙午，起右都御史杨一清总制宁夏、延绥、甘、凉军务，泾阳伯神英充总兵官，讨寘𫔍。辛亥，诏赦天下。太监张永总督宁夏军务。是日，游击将军仇钺袭执寘𫔍，宁夏平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "豹房与微行",
+      "value": "正德二年八月作豹房；九年二月帝始微行",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "秋八月丙戌，作豹房。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "庚子，帝始微行。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "幸宣府",
+      "value": "正德十二年八月微服出居庸关，幸宣府；九月如阳和，自称总督军务威武大将军总兵官",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "丙寅，夜微服出德胜门，如居庸关。辛未，出关，幸宣府，命谷大用守关，毋出京朝官。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "壬辰，如阳和，自称总督军务威武大将军总兵官。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "应州之战",
+      "value": "正德十二年十月小王子犯阳和、掠应州，帝亲督诸军御之，战五日，寇引去",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "甲辰，小王子犯阳和，掠应州。丁未，亲督诸军御之，战五日。辛亥，寇引去，驻跸大同。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "谏南巡",
+      "value": "正德十四年三月以谏巡幸，下黄巩等六人锦衣卫狱，杖舒芬等百有七人；先后死者十一人",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "癸丑，以谏巡幸，下兵部郎中黄巩六人于锦衣卫狱，跪修撰舒芬百有七人于午门五日。金吾卫都指挥佥事张英自刃以谏，卫士夺刃，得不死，鞫治，杖杀之。乙卯，下寺正周叙、行人司副余廷瓒、主事林大辂三十三人于锦衣卫狱。戊午，杖舒芬等百有七人于阙下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "戊寅，杖黄巩等三十九人于阙下，先后死者十一人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "宸濠之乱",
+      "value": "正德十四年六月宁王宸濠反；七月王守仁复南昌，擒宸濠于樵舍；十五年十二月宸濠伏诛",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "丙子，宁王宸濠反，巡抚江西右副都御史孙燧、南昌兵备副使许逵死之。戊寅，陷南康。己卯，陷九江。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "辛亥，提督南赣汀漳军务副都御史王守仁帅兵复南昌。丁巳，守仁败宸濠于樵舍，擒之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "己丑，宸濠伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "正德十六年三月崩于豹房，年三十一，遗诏召兴献王长子嗣位；五月上尊谥，庙号武宗，葬康陵",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "乙丑，大渐，谕司礼监曰：“朕疾不可为矣。其以朕意达皇太后，天下事重，与阁臣审处之。前事皆由朕误，非汝曹所能预也。”丙寅，崩于豹房，年三十有一。遗诏召兴献王长子嗣位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "五月己未，上尊谥，庙号武宗，葬康陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "xiaozong2-litaizi",
+    "wuzong2-jiwei",
+    "wuzong2-liujin",
+    "wuzong2-anhua",
+    "wuzong2-paofang",
+    "wuzong2-xuanfu",
+    "wuzong2-yingzhou",
+    "wuzong2-jiannanxun",
+    "wuzong2-chenhao",
+    "wuzong2-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "zhu-youtang",
+      "person_name": "朱祐樘",
+      "note": "明孝宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "武宗承天达道英肃睿哲昭德显功弘文思孝毅皇帝，讳厚照，孝宗长子也。母孝康敬皇后。弘治五年，立为皇太子。性聪颖，好骑射。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "张氏",
+      "note": "孝康敬皇后；《明史》本纪称母孝康敬皇后。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "武宗承天达道英肃睿哲昭德显功弘文思孝毅皇帝，讳厚照，孝宗长子也。母孝康敬皇后。弘治五年，立为皇太子。性聪颖，好骑射。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "spouse",
+      "person_id": null,
+      "person_name": "夏氏",
+      "note": "正德元年八月立为皇后。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "戊午，立皇后夏氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["zhu-houzhao-portrait"],
+  "image_status": "available",
+  "image_note": "明武宗坐像，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "evaluations": [
+    {
+      "evaluator": "《明史》赞",
+      "type": "contemporary",
+      "quote": "明自正统以来，国势寖弱。毅皇手除逆瑾，躬御边寇，奋然欲以武功自雄。然耽乐嬉游，昵近群小，至自署官号，冠履之分荡然矣。犹幸用人之柄躬自操持，而秉钧诸臣补苴匡救，是以朝纲紊乱，而不底于危亡。假使承孝宗之遗泽，制节谨度，有中主之操，则国泰而名完，岂至重后人之訾议哉。",
+      "source": {
+        "work": "明史",
+        "chapter": "卷十六·武宗纪·赞",
+        "quote": "明自正统以来，国势寖弱。毅皇手除逆瑾，躬御边寇，奋然欲以武功自雄。然耽乐嬉游，昵近群小，至自署官号，冠履之分荡然矣。犹幸用人之柄躬自操持，而秉钧诸臣补苴匡救，是以朝纲紊乱，而不底于危亡。假使承孝宗之遗泽，制节谨度，有中主之操，则国泰而名完，岂至重后人之訾议哉。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《明史·武宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "本纪不载生年，birth 年据崩时年三十有一逆推；《孝宗纪》弘治四年十月书皇长子生，相合。",
+    "崩于豹房，本批未单列豹房地点，death.place_id 留空。"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "longqing",
+  "name": "隆庆",
+  "regime_id": "ming",
+  "ruler_ids": ["zhu-zaigou"],
+  "start": {
+    "year_ce": 1567,
+    "month": null,
+    "day": null,
+    "display": "隆庆元年（公元 1567 年）"
+  },
+  "end": {
+    "year_ce": 1572,
+    "month": null,
+    "day": null,
+    "display": "隆庆六年（公元 1572 年）"
+  },
+  "note": "嘉靖四十五年十二月穆宗即位，以明年为隆庆元年；隆庆六年五月穆宗崩。"
+}

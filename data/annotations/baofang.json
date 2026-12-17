@@ -1,0 +1,26 @@
+{
+  "id": "baofang",
+  "term": "豹房",
+  "aliases": [],
+  "category": "place",
+  "gloss": "明武宗所营宫室。正德二年八月作，正德十六年三月武宗崩于此。",
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十六·武宗纪",
+      "quote": "秋八月丙戌，作豹房。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷十六·武宗纪",
+      "quote": "丙寅，崩于豹房，年三十有一。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "《明史·武宗纪》只书「作豹房」「崩于豹房」，未载其址。"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "muzong2-zengyiben",
+  "regime_id": "ming",
+  "title": "广东贼曾一本作乱，伏诛",
+  "type": "battle",
+  "world_event": false,
+  "date": {
+    "month": 6,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "longqing",
+    "era_year": 2,
+    "ganzhi": null,
+    "year_ce": 1568,
+    "precision": "month",
+    "display": "隆庆二年六月己丑（公元 1568 年）"
+  },
+  "end_date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "longqing",
+    "era_year": 3,
+    "ganzhi": null,
+    "year_ce": 1569,
+    "precision": "month",
+    "display": "隆庆三年八月癸丑（公元 1569 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-zaigou",
+    "participants": []
+  },
+  "summary": "隆庆二年六月广东贼曾一本寇广州，杀知县刘师颜；三年三月曾一本陷碣石卫，裨将周云翔杀参将耿宗元叛附于贼；五月郭成等破贼于平山，周云翔伏诛；八月广东贼平，曾一本伏诛。",
+  "claims": [
+    {
+      "claim_text": "隆庆二年六月己丑，广东贼曾一本寇广州，杀知县刘师颜。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "己丑，广东贼曾一本寇广州，杀知县刘师颜。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "隆庆三年三月戊辰，曾一本陷碣石卫，裨将周云翔杀参将耿宗元叛，附于贼。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "戊辰，曾一本陷碣石卫，裨将周云翔杀参将耿宗元叛，附于贼。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "隆庆三年五月庚戌，总兵官郭成等破贼于平山，周云翔伏诛。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "庚戌，总兵官郭成等破贼于平山，周云翔伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "隆庆三年八月癸丑，广东贼平，曾一本伏诛。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "癸丑，广东贼平，曾一本伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十九·穆宗纪",
+      "quote": "癸丑，广东贼平，曾一本伏诛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·穆宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

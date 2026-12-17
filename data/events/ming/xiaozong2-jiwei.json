@@ -1,0 +1,86 @@
+{
+  "id": "xiaozong2-jiwei",
+  "regime_id": "ming",
+  "title": "即皇帝位，以明年为弘治元年",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 9,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chenghua",
+    "era_year": 23,
+    "ganzhi": null,
+    "year_ce": 1487,
+    "precision": "month",
+    "display": "成化二十三年九月壬寅（公元 1487 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-youtang",
+    "participants": []
+  },
+  "summary": "成化二十三年八月宪宗崩，九月壬寅朱祐樘即皇帝位，大赦天下，以明年为弘治元年；斥诸佞幸李孜省、梁芳、万喜等，汰传奉官千馀人；十二月壬午葬纯皇帝于茂陵。",
+  "claims": [
+    {
+      "claim_text": "成化二十三年八月，宪宗崩。九月壬寅，即皇帝位。大赦天下，以明年为弘治元年。丁未，斥诸佞幸侍郎李孜省、太监梁芳、外戚万喜及其党，谪戍有差。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "二十三年八月，宪宗崩。九月壬寅，即皇帝位。大赦天下，以明年为弘治元年。丁未，斥诸佞幸侍郎李孜省、太监梁芳、外戚万喜及其党，谪戍有差。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "冬十月丁卯，汰传奉官，罢右通政任杰、侍郎蒯钢等千馀人，论罪戍斥。革法王、佛子、国师、真人封号。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "冬十月丁卯，汰传奉官，罢右通政任杰、侍郎蒯钢等千馀人，论罪戍斥。革法王、佛子、国师、真人封号。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "成化二十三年十二月壬午，葬纯皇帝于茂陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "十二月壬午，葬纯皇帝于茂陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十五·孝宗纪",
+      "quote": "二十三年八月，宪宗崩。九月壬寅，即皇帝位。大赦天下，以明年为弘治元年。丁未，斥诸佞幸侍郎李孜省、太监梁芳、外戚万喜及其党，谪戍有差。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·孝宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["「纯皇帝」即宪宗，《宪宗纪二》书成化二十三年九月上尊谥、庙号宪宗、葬茂陵。"]
+}

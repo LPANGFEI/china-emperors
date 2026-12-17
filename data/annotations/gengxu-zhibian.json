@@ -1,0 +1,26 @@
+{
+  "id": "gengxu-zhibian",
+  "term": "庚戌之变",
+  "aliases": [],
+  "category": "allusion",
+  "gloss": "嘉靖二十九年（庚戌，公元 1550 年）俺答大举入寇，攻古北口，掠通州，薄京师，京师戒严；甲申寇退，京师解严。",
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十八·世宗纪二",
+      "quote": "丁丑，俺答大举入寇，攻古北口，蓟镇兵溃。戊寅，掠通州，驻白河，分掠畿甸州县，京师戒严。召大同总兵官仇鸾及河南、山东兵入援。壬午，薄都城。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷十八·世宗纪二",
+      "quote": "癸未，始御奉天殿，戒敕群臣。甲申，寇退。逮守通州都御史王仪。丙戌，京师解严。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}

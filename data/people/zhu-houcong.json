@@ -1,0 +1,579 @@
+{
+  "id": "zhu-houcong",
+  "name": "明世宗",
+  "name_en": "Emperor Shizong of Ming",
+  "sort_name": "明世宗",
+  "aliases": ["朱厚熜", "嘉靖帝", "明世宗"],
+  "names": {
+    "family": "朱",
+    "given": "厚熜",
+    "style": null
+  },
+  "temple_name": "世宗",
+  "posthumous_name": {
+    "full": "钦天履道英毅圣神宣文广武洪仁大孝肃皇帝",
+    "short": "孝肃"
+  },
+  "regnal_names": ["嘉靖"],
+  "honorific": null,
+  "tomb_name": "永陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "ming",
+  "roles": [
+    {
+      "regime_id": "ming",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1521,
+      "end": 1566,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["jiajing"],
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "夏四月癸未，发安陆。癸卯，至京师，止于郊外。礼官具仪，请如皇太子即位礼。王顾长史袁宗皋曰：“遗诏以我嗣皇帝位，非皇子也。”大学士杨廷和等请如礼臣所具仪，由东安门入居文华殿，择日登极。不允。会皇太后趣群臣上笺劝进，乃即郊外受笺。是日，日中，入自大明门，遣官告宗庙社稷，谒大行皇帝几筵，朝皇太后，出御奉天殿，即皇帝位。以明年为嘉靖元年，大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1507,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 1507 年（据正德十四年年十三、崩年六十推算）",
+      "note": "本纪不载生年，据正德十四年帝年十有三、崩年六十逆推。"
+    },
+    "place_id": "anlu-ming",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十七·世宗纪一",
+        "quote": "世宗钦天履道英毅圣神宣文广武洪仁大孝肃皇帝，讳厚熜，宪宗孙也。父兴献王祐杬，国安陆，正德十四年薨，帝年十有三，以世子理国事。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      },
+      {
+        "work": "明史",
+        "chapter": "卷十八·世宗纪二",
+        "quote": "十一月己未，帝不豫。十二月庚子，大渐，自西苑还乾清宫。是日崩，年六十，遗诏裕王嗣位。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1566,
+      "month": 12,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "jiajing",
+      "era_year": 45,
+      "ganzhi": null,
+      "display": "嘉靖四十五年十二月（公元 1566 年）",
+      "note": "十二月跨公历 1567 年初，year_ce 从年号换算记 1566。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十八·世宗纪二",
+        "quote": "十一月己未，帝不豫。十二月庚子，大渐，自西苑还乾清宫。是日崩，年六十，遗诏裕王嗣位。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "yongling-ming",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十八·世宗纪二",
+        "quote": "隆庆元年正月，上尊谥，庙号世宗，葬永陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "宪宗孙，兴献王祐杬之子；正德十四年父薨，以世子理国事",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "世宗钦天履道英毅圣神宣文广武洪仁大孝肃皇帝，讳厚熜，宪宗孙也。父兴献王祐杬，国安陆，正德十四年薨，帝年十有三，以世子理国事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "入继",
+      "value": "正德十六年三月武宗崩无嗣，慈寿皇太后与杨廷和定策，以遗诏迎王于兴邸；四月至京师即皇帝位，以明年为嘉靖元年",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "丙寅，武宗崩，无嗣，慈寿皇太后与大学士杨廷和定策，遣太监谷大用、韦彬、张锦，大学士梁储，定国公徐光祚，驸马都尉崔元，礼部尚书毛澄，以遗诏迎王于兴邸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "夏四月癸未，发安陆。癸卯，至京师，止于郊外。礼官具仪，请如皇太子即位礼。王顾长史袁宗皋曰：“遗诏以我嗣皇帝位，非皇子也。”大学士杨廷和等请如礼臣所具仪，由东安门入居文华殿，择日登极。不允。会皇太后趣群臣上笺劝进，乃即郊外受笺。是日，日中，入自大明门，遣官告宗庙社稷，谒大行皇帝几筵，朝皇太后，出御奉天殿，即皇帝位。以明年为嘉靖元年，大赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "大礼议",
+      "value": "命礼臣集议兴献王封号，张璁请尊崇所生；嘉靖三年七月廷臣伏阙固争，下马理等一百三十四人锦衣卫狱，杖死者十六人；九月定称孝宗为皇伯考、献皇帝为皇考",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "戊申，命礼臣集议兴献王封号。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "壬子，进士张璁言，继统不继嗣，请尊崇所生，立兴献王庙于京师。初，礼臣议考孝宗，改称兴献王皇叔父，援宋程颐议濮王礼以进，不允。至是，下璁奏，命廷臣集议。杨廷和等抗疏力争，皆不听。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "乙亥，更定章圣皇太后尊号，去本生之称。戊寅，廷臣伏阙固争，下员外郎马理等一百三十四人锦衣卫狱。癸未，杖马理等于廷，死者十有六人。甲申，奉安献皇帝神主于观德殿。己丑，毛纪致仕。辛卯，杖修撰杨慎，检讨王元正，给事中刘济、安磐、张汉卿、张原，御史王时柯于廷。原死，慎等戍谪有差。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "丙寅，定称孝宗为皇伯考，昭圣皇太后为皇伯母，献皇帝为皇考，章圣皇太后为圣母。丙子，诏天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "大同兵变",
+      "value": "嘉靖三年八月大同兵变，杀巡抚都御史张文锦；十三年二月张瓒抚定乱卒",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "癸巳，大同兵变，杀巡抚都御史张文锦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "己丑，总督宣大侍郎张瓒抚定大同乱卒。辛卯，代王返国。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "壬寅宫变",
+      "value": "嘉靖二十一年十月宫人谋逆伏诛",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "丁酉，宫人谋逆伏诛，磔端妃曹氏、宁嫔王氏于市。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "严嵩",
+      "value": "嘉靖二十一年八月礼部尚书严嵩兼武英殿大学士预机务；四十一年五月罢；四十四年三月严世蕃伏诛",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "癸巳，礼部尚书严嵩兼武英殿大学士，预机务。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "壬寅，严嵩罢。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "辛酉，严世蕃伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "庚戌之变",
+      "value": "嘉靖二十九年八月俺答大举入寇，攻古北口，薄都城，京师戒严；甲申寇退",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "丁丑，俺答大举入寇，攻古北口，蓟镇兵溃。戊寅，掠通州，驻白河，分掠畿甸州县，京师戒严。召大同总兵官仇鸾及河南、山东兵入援。壬午，薄都城。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "癸未，始御奉天殿，戒敕群臣。甲申，寇退。逮守通州都御史王仪。丙戌，京师解严。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "马市",
+      "value": "嘉靖三十年三月开马市于宣府、大同；三十一年九月罢各边马市",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "壬辰，开马市于宣府、大同，兵部侍郎史道经理之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "癸卯，罢各边马市。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "倭患",
+      "value": "嘉靖三十一年倭寇浙江；三十四年五月张经、俞大猷大破之于王江泾；四十二年戚继光破倭于平海卫；四十三年二月福建倭平",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "丙子，倭寇浙江。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "甲午，总督侍郎张经、副总兵俞大猷击倭于王江泾，大破之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "丁卯，副总兵戚继光破倭于平海卫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "戊午，倭犯仙游，总兵官戚继光大败之，福建倭平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "海瑞上疏",
+      "value": "嘉靖四十五年二月户部主事海瑞上疏，下锦衣卫狱",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "癸亥，户部主事海瑞上疏，下锦衣卫狱。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "嘉靖四十五年十二月崩，年六十，遗诏裕王嗣位；隆庆元年正月上尊谥，庙号世宗，葬永陵",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "十一月己未，帝不豫。十二月庚子，大渐，自西苑还乾清宫。是日崩，年六十，遗诏裕王嗣位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "隆庆元年正月，上尊谥，庙号世宗，葬永陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "shizong2-jiwei",
+    "shizong2-daliyi",
+    "shizong2-datong",
+    "shizong2-gongbian",
+    "shizong2-yansong",
+    "shizong2-gengxu",
+    "shizong2-mashi",
+    "shizong2-wokou",
+    "shizong2-hairui",
+    "shizong2-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": null,
+      "person_name": "朱祐杬",
+      "note": "兴献王，国安陆；子世宗入继后追尊为兴献帝，嘉靖十七年上庙号睿宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "世宗钦天履道英毅圣神宣文广武洪仁大孝肃皇帝，讳厚熜，宪宗孙也。父兴献王祐杬，国安陆，正德十四年薨，帝年十有三，以世子理国事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "辛巳，上太宗庙号成祖，献皇帝庙号睿宗。遂奉睿宗神主祔太庙，跻武宗上。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "蒋氏",
+      "note": "兴献王妃，世宗即位后奉迎入京，尊为皇太后；《明史》本纪称母妃蒋氏。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "丙午，遣使奉迎母妃蒋氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "spouse",
+      "person_id": null,
+      "person_name": "陈氏",
+      "note": "嘉靖元年九月立为皇后。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "九月辛未，立皇后陈氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "spouse",
+      "person_id": null,
+      "person_name": "张氏",
+      "note": "嘉靖七年十一月立顺妃张氏为皇后，十三年正月废。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "十一月丙寅，立顺妃张氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "癸卯，废皇后张氏。壬子，立德妃方氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "spouse",
+      "person_id": null,
+      "person_name": "方氏",
+      "note": "嘉靖十三年正月立德妃方氏为皇后。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "癸卯，废皇后张氏。壬子，立德妃方氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "朱载壑",
+      "note": "嘉靖十八年二月立为皇太子，二十八年三月薨。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "庚子朔，立皇子载壑为皇太子，封载垕为裕王，载圳景王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "丁亥，皇太子薨。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "zhu-zaigou",
+      "person_name": "朱载垕",
+      "note": "嘉靖十八年二月封裕王，即明穆宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "庚子朔，立皇子载壑为皇太子，封载垕为裕王，载圳景王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "朱载圳",
+      "note": "嘉靖十八年二月封景王，四十年二月之国。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "庚子朔，立皇子载壑为皇太子，封载垕为裕王，载圳景王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十八·世宗纪二",
+          "quote": "丁未，景王之国。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["zhu-houcong-portrait"],
+  "image_status": "available",
+  "image_note": "明世宗坐像，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "evaluations": [
+    {
+      "evaluator": "《明史》赞",
+      "type": "contemporary",
+      "quote": "世宗御极之初，力除一切弊政，天下翕然称治。顾迭议大礼，舆论沸腾，幸臣假托，寻兴大狱。夫天性至情，君亲大义，追尊立庙，礼亦宜之；然升祔太庙，而跻于武宗之上，不已过乎。若其时纷纭多故，将疲于边，贼讧于内，而崇尚道教，享祀弗经，营建繁兴，府藏告匮，百馀年富庶治平之业，因以渐替。虽剪剔权奸，威柄在御，要亦中材之主也矣。",
+      "source": {
+        "work": "明史",
+        "chapter": "卷十八·世宗纪二·赞",
+        "quote": "世宗御极之初，力除一切弊政，天下翕然称治。顾迭议大礼，舆论沸腾，幸臣假托，寻兴大狱。夫天性至情，君亲大义，追尊立庙，礼亦宜之；然升祔太庙，而跻于武宗之上，不已过乎。若其时纷纭多故，将疲于边，贼讧于内，而崇尚道教，享祀弗经，营建繁兴，府藏告匮，百馀年富庶治平之业，因以渐替。虽剪剔权奸，威柄在御，要亦中材之主也矣。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《明史》世宗纪一、二直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "本纪不载生年，birth 年据正德十四年帝年十有三、崩年六十逆推，两处相合；本纪不载生地，以父兴献王藩国安陆、世宗以世子居兴邸系于安陆。",
+    "崩于乾清宫（自西苑还宫），本批未单列宫殿地点，death.place_id 留空。"
+  ]
+}

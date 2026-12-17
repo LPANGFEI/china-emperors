@@ -1,0 +1,42 @@
+{
+  "id": "anda-fenggong",
+  "term": "俺答封贡",
+  "aliases": [],
+  "category": "term",
+  "gloss": "明穆宗隆庆年间与鞑靼俺答部的封贡互市。隆庆四年俺答孙把汉那吉来降，俺答执叛人赵全等来献；五年封俺答为顺义王，开三镇贡市，史称俺答封贡。",
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十九·穆宗纪",
+      "quote": "癸卯，俺答孙把汉那吉来降。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷十九·穆宗纪",
+      "quote": "丁酉，俺答执叛人赵全等九人来献，诏遣把汉那吉归，厚赐之。乙卯，受俘，磔赵全等于市。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷十九·穆宗纪",
+      "quote": "己丑，封俺答为顺义王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷十九·穆宗纪",
+      "quote": "癸未，三镇贡市成。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}

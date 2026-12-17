@@ -1,0 +1,73 @@
+{
+  "id": "xianzong2-datengxia",
+  "regime_id": "ming",
+  "title": "韩雍大破大藤峡瑶，改名断藤",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 12,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chenghua",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1465,
+    "precision": "month",
+    "display": "成化元年十二月（公元 1465 年）",
+    "note": "农历十二月已跨公历 1466 年初；year_ce 依年号纪年记 1465。"
+  },
+  "end_date": null,
+  "location_ids": ["datengxia-ming"],
+  "parties": {
+    "primary_party": "zhu-jianshen",
+    "participants": []
+  },
+  "summary": "成化元年正月，命都督同知赵辅为征夷将军、佥都御史韩雍赞理军务，讨广西叛瑶；十二月韩雍大破大藤峡瑶，改名峡曰断藤。",
+  "claims": [
+    {
+      "claim_text": "成化元年正月，以都督同知赵辅为征夷将军，佥都御史韩雍赞理军务，讨广西叛瑶。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "甲子，都督同知赵辅为征夷将军，充总兵官，佥都御史韩雍赞理军务，讨广西叛瑶。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "成化元年十二月，韩雍大破大藤峡瑶，改名峡曰“断藤”。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十三·宪宗纪一",
+          "quote": "是月，韩雍大破大藤峡瑶，改名峡曰“断藤”。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十三·宪宗纪一",
+      "quote": "是月，韩雍大破大藤峡瑶，改名峡曰“断藤”。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B713",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·宪宗纪一》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

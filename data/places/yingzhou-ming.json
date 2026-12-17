@@ -1,0 +1,30 @@
+{
+  "id": "yingzhou-ming",
+  "name": "应州",
+  "aliases": [],
+  "modern_name": "山西省朔州市应县",
+  "modern_coords": {
+    "lat": 39.55,
+    "lng": 113.19
+  },
+  "coords": {
+    "lat": 39.55,
+    "lng": 113.19
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十六·武宗纪",
+      "quote": "甲辰，小王子犯阳和，掠应州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "正德十二年小王子犯阳和、掠此，武宗亲督诸军御之。"
+}

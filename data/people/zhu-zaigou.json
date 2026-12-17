@@ -1,0 +1,402 @@
+{
+  "id": "zhu-zaigou",
+  "name": "明穆宗",
+  "name_en": "Emperor Muzong of Ming",
+  "sort_name": "明穆宗",
+  "aliases": ["朱载垕", "隆庆帝", "明穆宗"],
+  "names": {
+    "family": "朱",
+    "given": "载垕",
+    "style": null
+  },
+  "temple_name": "穆宗",
+  "posthumous_name": {
+    "full": "契天隆道渊懿宽仁显文光武纯德弘孝庄皇帝",
+    "short": "孝庄"
+  },
+  "regnal_names": ["隆庆"],
+  "honorific": null,
+  "tomb_name": "昭陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "ming",
+  "roles": [
+    {
+      "regime_id": "ming",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1566,
+      "end": 1572,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["longqing"],
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "四十五年十二月庚子，世宗崩。壬子，即皇帝位。以明年为隆庆元年，大赦天下。先朝政令不便者，皆以遗诏改之。召用建言得罪诸臣，死者恤录。方士悉付法司治罪，罢一切斋醮工作及例外采买。免明年天下田赋之半，及嘉靖四十三年以前逋赋。释户部主事海瑞于狱。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "year_ce": 1537,
+      "month": null,
+      "day": null,
+      "precision": "year",
+      "month_unknown": true,
+      "era_id": null,
+      "era_year": null,
+      "ganzhi": null,
+      "display": "约公元 1537 年（据崩时年三十六推算）",
+      "note": "本纪不载生年，据崩于隆庆六年、年三十有六逆推。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十九·穆宗纪",
+        "quote": "己酉，大渐，召大学士高拱、张居正、高仪受顾命。庚戌，崩于乾清宫，年三十有六。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "year_ce": 1572,
+      "month": 5,
+      "day": null,
+      "precision": "month",
+      "month_unknown": false,
+      "era_id": "longqing",
+      "era_year": 6,
+      "ganzhi": null,
+      "display": "隆庆六年五月（公元 1572 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十九·穆宗纪",
+        "quote": "己酉，大渐，召大学士高拱、张居正、高仪受顾命。庚戌，崩于乾清宫，年三十有六。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "zhaoling-ming",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷十九·穆宗纪",
+        "quote": "七月丙戌，上尊谥，庙号穆宗，葬昭陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "世宗第三子，母杜康妃；嘉靖十八年二月封裕王",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "穆宗契天隆道渊懿宽仁显文光武纯德弘孝庄皇帝，讳载垕，世宗第三子也。母杜康妃。嘉靖十八年二月封裕王，与庄敬太子、景恭王同日受册。已而庄敬薨，世宗以王长且贤，继序已定，而中外危疑，屡有言者，乃令景王之国。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "嘉靖四十五年十二月世宗崩，壬子即皇帝位，以明年为隆庆元年，大赦天下；释海瑞于狱",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "四十五年十二月庚子，世宗崩。壬子，即皇帝位。以明年为隆庆元年，大赦天下。先朝政令不便者，皆以遗诏改之。召用建言得罪诸臣，死者恤录。方士悉付法司治罪，罢一切斋醮工作及例外采买。免明年天下田赋之半，及嘉靖四十三年以前逋赋。释户部主事海瑞于狱。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "追尊母妃",
+      "value": "隆庆元年正月追尊母康妃为孝恪皇太后",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "丁丑，追尊母康妃为孝恪皇太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "册后",
+      "value": "隆庆元年二月册妃陈氏为皇后",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "乙未，册妃陈氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "俺答封贡",
+      "value": "隆庆四年十月俺答孙把汉那吉来降；五年三月封俺答为顺义王；九月三镇贡市成",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "癸卯，俺答孙把汉那吉来降。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "己丑，封俺答为顺义王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "癸未，三镇贡市成。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "曾一本之乱",
+      "value": "隆庆二年六月广东贼曾一本寇广州；三年八月广东贼平，曾一本伏诛",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "己丑，广东贼曾一本寇广州，杀知县刘师颜。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "癸丑，广东贼平，曾一本伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "立储",
+      "value": "隆庆二年三月立皇子翊钧为皇太子，诏赦天下",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "辛酉，立皇子翊钧为皇太子，诏赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "河患",
+      "value": "隆庆三年七月河决沛县；六年正月筑徐州至宿迁堤三百七十里",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "壬午，河决沛县。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "辛未，筑徐州至宿迁堤三百七十里。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "隆庆六年五月大渐，召高拱、张居正、高仪受顾命；庚戌崩于乾清宫，年三十六；七月上尊谥，庙号穆宗，葬昭陵",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "己酉，大渐，召大学士高拱、张居正、高仪受顾命。庚戌，崩于乾清宫，年三十有六。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "七月丙戌，上尊谥，庙号穆宗，葬昭陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "muzong2-jiwei",
+    "muzong2-zhuisheng",
+    "muzong2-luhou",
+    "muzong2-fenggong",
+    "muzong2-zengyiben",
+    "muzong2-litaizi",
+    "muzong2-luwang",
+    "muzong2-hejue",
+    "muzong2-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "zhu-houcong",
+      "person_name": "朱厚熜",
+      "note": "明世宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "穆宗契天隆道渊懿宽仁显文光武纯德弘孝庄皇帝，讳载垕，世宗第三子也。母杜康妃。嘉靖十八年二月封裕王，与庄敬太子、景恭王同日受册。已而庄敬薨，世宗以王长且贤，继序已定，而中外危疑，屡有言者，乃令景王之国。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "杜氏",
+      "note": "世宗康妃，隆庆元年追尊为孝恪皇太后；《明史》本纪称母杜康妃。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "穆宗契天隆道渊懿宽仁显文光武纯德弘孝庄皇帝，讳载垕，世宗第三子也。母杜康妃。嘉靖十八年二月封裕王，与庄敬太子、景恭王同日受册。已而庄敬薨，世宗以王长且贤，继序已定，而中外危疑，屡有言者，乃令景王之国。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "丁丑，追尊母康妃为孝恪皇太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "spouse",
+      "person_id": null,
+      "person_name": "陈氏",
+      "note": "隆庆元年二月册为皇后。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "乙未，册妃陈氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "ming-shenzong",
+      "person_name": "朱翊钧",
+      "note": "隆庆二年三月立为皇太子，即明神宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "辛酉，立皇子翊钧为皇太子，诏赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "朱翊镠",
+      "note": "隆庆五年二月封潞王。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十九·穆宗纪",
+          "quote": "己未，封皇子翊镠为潞王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["zhu-zaigou-portrait"],
+  "image_status": "available",
+  "image_note": "明穆宗坐像，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "evaluations": [
+    {
+      "evaluator": "《明史》赞",
+      "type": "contemporary",
+      "quote": "穆宗在位六载，端拱寡营，躬行俭约，尚食岁省巨万。许俺答封贡，减赋息民，边陲宁谧。继体守文，可称令主矣。第柄臣相轧，门户渐开，而帝未能振肃乾纲，矫除积习。盖亦宽恕有馀，而刚明不足者欤。",
+      "source": {
+        "work": "明史",
+        "chapter": "卷十九·穆宗纪·赞",
+        "quote": "穆宗在位六载，端拱寡营，躬行俭约，尚食岁省巨万。许俺答封贡，减赋息民，边陲宁谧。继体守文，可称令主矣。第柄臣相轧，门户渐开，而帝未能振肃乾纲，矫除积习。盖亦宽恕有馀，而刚明不足者欤。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B719",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《明史·穆宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["本纪不载生年，birth 年据崩时年三十有六逆推。", "崩于乾清宫，本批未单列宫殿地点，death.place_id 留空。"]
+}

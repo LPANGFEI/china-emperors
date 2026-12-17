@@ -1,0 +1,30 @@
+{
+  "id": "kangling-ming",
+  "name": "康陵",
+  "aliases": ["明康陵"],
+  "modern_name": "北京市昌平区天寿山",
+  "modern_coords": {
+    "lat": 40.25,
+    "lng": 116.22
+  },
+  "coords": {
+    "lat": 40.25,
+    "lng": 116.22
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十六·武宗纪",
+      "quote": "五月己未，上尊谥，庙号武宗，葬康陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "武宗陵。"
+}

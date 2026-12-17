@@ -1,0 +1,58 @@
+{
+  "id": "xiaozong2-jingyan",
+  "regime_id": "ming",
+  "title": "召刘健、李东阳、谢迁于文华殿议庶政",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 3,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "hongzhi",
+    "era_year": 10,
+    "ganzhi": null,
+    "year_ce": 1497,
+    "precision": "month",
+    "display": "弘治十年三月甲子（公元 1497 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-ming"],
+  "parties": {
+    "primary_party": "zhu-youtang",
+    "participants": []
+  },
+  "summary": "弘治十年三月甲子，召大学士刘健、李东阳、谢迁于文华殿议庶政，后以为常。",
+  "claims": [
+    {
+      "claim_text": "弘治十年三月甲子，召大学士刘健、李东阳、谢迁于文华殿议庶政，后以为常。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十五·孝宗纪",
+          "quote": "甲子，召大学士刘健、李东阳、谢迁于文华殿议庶政，后以为常。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十五·孝宗纪",
+      "quote": "甲子，召大学士刘健、李东阳、谢迁于文华殿议庶政，后以为常。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·孝宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

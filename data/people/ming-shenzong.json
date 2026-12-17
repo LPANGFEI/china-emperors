@@ -176,12 +176,13 @@
     "shenzong-ningxia",
     "shenzong-chaoxian",
     "shenzong-litaizi",
-    "shenzong-death"
+    "shenzong-death",
+    "muzong2-litaizi"
   ],
   "relations": [
     {
       "type": "father",
-      "person_id": null,
+      "person_id": "zhu-zaigou",
       "person_name": "朱载垕（明穆宗）",
       "note": "《明史》称神宗为穆宗第三子。",
       "sources": [

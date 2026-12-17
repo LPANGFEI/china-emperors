@@ -1,0 +1,22 @@
+{
+  "id": "zhu-houzhao-portrait",
+  "person_id": "zhu-houzhao",
+  "title": "明武宗坐像",
+  "kind": "portrait",
+  "reliability": "near_contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ming_Wuzong.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "明代佚名绘，国立故宫博物院藏（Wikimedia Commons 影印）",
+  "date": "明代",
+  "collection": "国立故宫博物院（台北）",
+  "note": "明武宗坐像，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "file": {
+    "path": "/images/zhu-houzhao.webp",
+    "width": 1139,
+    "height": 1600,
+    "bytes": 440352,
+    "sha256": "4ce032df8ef3112a13f85b2e37c41ec0eb83439f8f50cd78cf73e405fb007c75",
+    "format": "webp"
+  }
+}

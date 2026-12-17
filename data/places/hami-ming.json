@@ -1,0 +1,30 @@
+{
+  "id": "hami-ming",
+  "name": "哈密",
+  "aliases": ["哈密卫"],
+  "modern_name": "新疆维吾尔自治区哈密市",
+  "modern_coords": {
+    "lat": 42.83,
+    "lng": 93.51
+  },
+  "coords": {
+    "lat": 42.83,
+    "lng": 93.51
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十五·孝宗纪",
+      "quote": "辛酉，巡抚甘肃佥都御史许进、总兵官刘宁入哈密",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B715",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "明设哈密卫，弘治间为土鲁番所据；八年许进、刘宁入哈密。"
+}

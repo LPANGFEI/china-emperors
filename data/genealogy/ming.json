@@ -2,7 +2,7 @@
   "id": "ming",
   "regime_id": "ming",
   "title": "明（太祖至神宗）",
-  "note": "节选太祖至神宗一线，含建文、景泰二帝及懿文太子朱标；旁支与未收录帝系从略，非完整明帝系。",
+  "note": "节选太祖至神宗一线，含建文、景泰二帝及懿文太子朱标、兴献王朱祐杬；旁支与未收录帝系从略，非完整明帝系。",
   "nodes": [
     {
       "id": "zhu-yuanzhang",
@@ -80,7 +80,7 @@
       "id": "zhu-jianshen",
       "name": "朱见深",
       "title": "明宪宗",
-      "person_id": null,
+      "person_id": "zhu-jianshen",
       "reign_start": 1464,
       "reign_end": 1487,
       "note": "英宗复辟后所立，天顺八年即位。"
@@ -89,25 +89,34 @@
       "id": "zhu-youtang",
       "name": "朱祐樘",
       "title": "明孝宗",
-      "person_id": null,
+      "person_id": "zhu-youtang",
       "reign_start": 1487,
       "reign_end": 1505,
-      "note": "衔接人物，未单独立传。"
+      "note": null
     },
     {
       "id": "zhu-houzhao",
       "name": "朱厚照",
       "title": "明武宗",
-      "person_id": null,
+      "person_id": "zhu-houzhao",
       "reign_start": 1505,
       "reign_end": 1521,
-      "note": "衔接人物，未单独立传。"
+      "note": null
+    },
+    {
+      "id": "zhu-youyuan",
+      "name": "朱祐杬",
+      "title": "兴献王（追尊睿宗）",
+      "person_id": null,
+      "reign_start": null,
+      "reign_end": null,
+      "note": "宪宗之子，成化二十三年封兴王，国安陆；子世宗入继后追尊兴献帝，嘉靖十七年上庙号睿宗。"
     },
     {
       "id": "zhu-houcong",
       "name": "朱厚熜",
       "title": "明世宗",
-      "person_id": null,
+      "person_id": "zhu-houcong",
       "reign_start": 1521,
       "reign_end": 1566,
       "note": "武宗无嗣，以兴献王世子入继。"
@@ -116,10 +125,10 @@
       "id": "zhu-zaigou",
       "name": "朱载垕",
       "title": "明穆宗",
-      "person_id": null,
+      "person_id": "zhu-zaigou",
       "reign_start": 1566,
       "reign_end": 1572,
-      "note": "衔接人物，未单独立传。"
+      "note": null
     },
     {
       "id": "zhu-yijun",
@@ -132,6 +141,38 @@
     }
   ],
   "edges": [
+    {
+      "from": "zhu-youyuan",
+      "to": "zhu-houcong",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十七·世宗纪一",
+          "quote": "世宗钦天履道英毅圣神宣文广武洪仁大孝肃皇帝，讳厚熜，宪宗孙也。父兴献王祐杬，国安陆，正德十四年薨，帝年十有三，以世子理国事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B717",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-jianshen",
+      "to": "zhu-youyuan",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十四·宪宗纪二",
+          "quote": "秋七月戊申，封皇子祐杬为兴王，祐棆岐王，祐槟益王，祐楎衡王，祐橒雍王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B714",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
     {
       "from": "zhu-biao",
       "to": "zhu-yunwen",

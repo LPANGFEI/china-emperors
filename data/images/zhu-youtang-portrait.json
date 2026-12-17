@@ -1,0 +1,22 @@
+{
+  "id": "zhu-youtang-portrait",
+  "person_id": "zhu-youtang",
+  "title": "明孝宗坐像",
+  "kind": "portrait",
+  "reliability": "near_contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Ming_Xiaozong.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "明代佚名绘，国立故宫博物院藏（Wikimedia Commons 影印）",
+  "date": "明代",
+  "collection": "国立故宫博物院（台北）",
+  "note": "明孝宗坐像轴，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "file": {
+    "path": "/images/zhu-youtang.webp",
+    "width": 1190,
+    "height": 1600,
+    "bytes": 491404,
+    "sha256": "6dfc75e83d670a33e81e445d0b04f0e7cd27cc0bb017f186ede2090d5f0b5dd8",
+    "format": "webp"
+  }
+}

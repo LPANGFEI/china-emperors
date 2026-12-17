@@ -1,0 +1,97 @@
+{
+  "id": "wuzong2-chenhao",
+  "regime_id": "ming",
+  "title": "宁王宸濠之乱，王守仁擒宸濠",
+  "type": "coup",
+  "world_event": false,
+  "date": {
+    "month": 6,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "zhengde",
+    "era_year": 14,
+    "ganzhi": null,
+    "year_ce": 1519,
+    "precision": "month",
+    "display": "正德十四年六月丙子（公元 1519 年）"
+  },
+  "end_date": {
+    "month": 12,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "zhengde",
+    "era_year": 15,
+    "ganzhi": null,
+    "year_ce": 1520,
+    "precision": "month",
+    "display": "正德十五年十二月己丑（公元 1520 年）",
+    "note": "农历十二月已跨公历 1521 年初；year_ce 依年号纪年记 1520。"
+  },
+  "location_ids": ["nanchang-ming"],
+  "parties": {
+    "primary_party": "zhu-houzhao",
+    "participants": []
+  },
+  "summary": "正德十四年六月，宁王宸濠反，巡抚江西右副都御史孙燧、南昌兵备副使许逵死之，陷南康、九江；七月提督南赣汀漳军务副都御史王守仁帅兵复南昌，败宸濠于樵舍，擒之；十五年十二月，宸濠伏诛。",
+  "claims": [
+    {
+      "claim_text": "正德十四年六月丙子，宁王宸濠反，巡抚江西右副都御史孙燧、南昌兵备副使许逵死之。戊寅，陷南康。己卯，陷九江。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "丙子，宁王宸濠反，巡抚江西右副都御史孙燧、南昌兵备副使许逵死之。戊寅，陷南康。己卯，陷九江。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "正德十四年七月辛亥，提督南赣汀漳军务副都御史王守仁帅兵复南昌。丁巳，守仁败宸濠于樵舍，擒之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "辛亥，提督南赣汀漳军务副都御史王守仁帅兵复南昌。丁巳，守仁败宸濠于樵舍，擒之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "正德十五年十二月己丑，宸濠伏诛。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷十六·武宗纪",
+          "quote": "己丑，宸濠伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷十六·武宗纪",
+      "quote": "丙子，宁王宸濠反，巡抚江西右副都御史孙燧、南昌兵备副使许逵死之。戊寅，陷南康。己卯，陷九江。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B716",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·武宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

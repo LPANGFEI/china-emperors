@@ -1,0 +1,19 @@
+{
+  "id": "chenghua",
+  "name": "成化",
+  "regime_id": "ming",
+  "ruler_ids": ["zhu-jianshen"],
+  "start": {
+    "year_ce": 1465,
+    "month": null,
+    "day": null,
+    "display": "成化元年（公元 1465 年）"
+  },
+  "end": {
+    "year_ce": 1487,
+    "month": null,
+    "day": null,
+    "display": "成化二十三年（公元 1487 年）"
+  },
+  "note": "天顺八年正月英宗崩，宪宗即位，以明年为成化元年；成化二十三年八月宪宗崩。"
+}
