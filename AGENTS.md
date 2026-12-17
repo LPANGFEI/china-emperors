@@ -16,5 +16,6 @@
 ## 提交与部署
 
 - 单人仓库：直接提交 main、不走 PR；批次收官单 commit。
+- 并行会话共用工作区：批次收官构造提交前先 `git fetch`，核对 `git status -sb`（或 `git rev-parse HEAD origin/main`）与最新 `git log`；基线有变动就按新基线隔离暂存本批改动；暂存按本批路径 `git add <files>` 后以 `git diff --cached --stat` 复核，共用文件用 `git add -p` 按块暂存或与他会话约定提交顺序，确认本批未被覆盖再提交。
 - push 前全局 pre-push 自动跑 `npm run verify`，失败拦截。
 - push main 触发 `pages.yml` 部署；推送后核查 run 与线上页（`sh ~/.agents/skills/batch-finish/scripts/deploy-check.sh`）。
