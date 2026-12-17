@@ -71,10 +71,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "《元史·世祖纪》与《宋史·瀛国公本纪》并载宋降事",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "批 15 并入《宋史·卷四十七》降表条（原 yingguo-xiangbiao）；宋史系德祐二年正月，元史系至元十三年正月。",
     "《宋史》德祐二年正月丁卯朔：「大元兵自元年十月围潭州，湖南安抚兼知州李芾拒守三月，大小战数十合，力尽将破，芾阖门死。」"

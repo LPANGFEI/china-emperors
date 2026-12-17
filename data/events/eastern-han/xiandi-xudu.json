@@ -81,10 +81,10 @@
   ],
   "confidence": "medium",
   "confidence_reason": "两处正史纪/载记互见，合并为一条，双方互列参与方",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "原 eastern-han/xiandi-xudu 与 wei/cao-ying-tianzi 重复，合并为一条，参与方互列。",
     "《后汉书·卷九》系庚申迁都许于八月条下。"

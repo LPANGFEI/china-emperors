@@ -212,7 +212,7 @@
     },
     {
       "type": "child",
-      "person_id": null,
+      "person_id": "cao-pi",
       "person_name": "曹丕（魏文帝）",
       "note": "《文帝纪》称曹丕为武帝太子。",
       "sources": [
@@ -259,9 +259,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《三国志·武帝纪》为直接记载，核心事件年月清楚",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["生年据卒年六十六逆推，非本传明文。", "引文只取《三国志》正文，裴松之注以“……”省略。"]
 }

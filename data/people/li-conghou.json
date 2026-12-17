@@ -204,8 +204,8 @@
   ],
   "confidence": "high",
   "confidence_reason": "《旧五代史》闵帝纪直接记载；生年、崩年均系本纪明文",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true
 }

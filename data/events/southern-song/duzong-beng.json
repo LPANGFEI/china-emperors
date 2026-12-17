@@ -94,9 +94,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《宋史·度宗本纪》直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["本纪不书度宗寿数。", "葬、谥系于度宗崩后，德祐元年正月葬于永绍陵。"]
 }

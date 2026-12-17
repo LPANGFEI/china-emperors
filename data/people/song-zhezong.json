@@ -227,8 +227,8 @@
   ],
   "confidence": "high",
   "confidence_reason": "《宋史》本纪为直接记载；生卒、葬地、谥号多有明文，缺项已如实标注。",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true
 }

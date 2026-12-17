@@ -224,10 +224,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "《明史》本纪为直接记载，纪年清楚",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "生年据年龄推算，非本纪明载。",
     "引文据《明史·卷一·太祖本纪一》《卷二·太祖本纪二》调整，分别覆盖籍贯、父世珍与立朱标事。"

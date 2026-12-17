@@ -49,10 +49,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "《金史·太祖本纪》直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["《金史·卷二》：「八月戊戌，上亲征黄龙府。次混同江……九月，克黄龙府。」克城在九月，不在本条八月内。"],
   "world_event": true
 }

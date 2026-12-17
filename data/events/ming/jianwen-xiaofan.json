@@ -92,9 +92,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《明史·恭闵帝纪》分月直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["成祖纪亦载削藩事：「帝纳齐泰、黄子澄谋，欲因事以次削除之」，可与本纪互证。"]
 }

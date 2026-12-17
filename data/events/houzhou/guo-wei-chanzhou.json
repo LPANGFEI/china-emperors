@@ -49,10 +49,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "正史本纪为直接记载；纪年确切",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "十二月一日帝发京师，十六日至澶州，二十日诸军大噪；广顺元年正月即位于汴。",
     "乾祐三年十二月当公历 951 年 1 月，故 year_ce 记 951。"

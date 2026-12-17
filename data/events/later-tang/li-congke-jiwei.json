@@ -65,9 +65,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "正史本纪为直接记载；纪年确切",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["卷四十六册文作「应顺元年岁次甲午，四月庚午朔，六日乙亥」，其四月为闰四月；改元清泰即在其年。"]
 }

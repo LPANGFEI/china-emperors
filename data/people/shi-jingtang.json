@@ -240,8 +240,8 @@
   "notes": ["燕云十六州之割，《旧五代史》本纪书为「雁门已北及幽州之地」，州目细账见《契丹》诸传与《五代会要》。"],
   "confidence": "high",
   "confidence_reason": "正史本纪为直接记载；纪年与生卒均有本纪明文",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true
 }

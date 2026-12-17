@@ -52,9 +52,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《清史稿·世宗本纪》直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["军机处创设年代诸说不一，此处照录《清史稿·世宗本纪》原文系年。"]
 }

@@ -49,9 +49,9 @@
   ],
   "confidence": "medium",
   "confidence_reason": "《史记·殷本纪》记载，具体年代无考",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": []
 }

@@ -48,6 +48,14 @@
           "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史纪事本末",
+          "chapter": "卷十八·建文逊国",
+          "quote": "及师次金川门，大内火，建文帝逊去",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB/%E5%8D%B718",
+          "source_type": "chronicle",
+          "edition": "维基文库简体排印本"
         }
       ]
     }
@@ -60,11 +68,19 @@
       "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史纪事本末",
+      "chapter": "卷十八·建文逊国",
+      "quote": "及师次金川门，大内火，建文帝逊去",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB/%E5%8D%B718",
+      "source_type": "chronicle",
+      "edition": "维基文库简体排印本"
     }
   ],
-  "confidence": "high",
-  "confidence_reason": "《明史·恭闵帝纪》直接记载，本纪并存自焚与出亡二说",
-  "review_status": "pending",
+  "confidence": "medium",
+  "confidence_reason": "《明史·恭闵帝纪》并存自焚与出亡二说，《明史纪事本末》题「建文逊国」记为逊去，终无确证",
+  "review_status": "disputed",
   "verified_by": null,
   "verified_date": null,
   "self_verified": false,

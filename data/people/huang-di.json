@@ -199,9 +199,9 @@
   ],
   "confidence": "low",
   "confidence_reason": "传说时代，仅有后世追述，无当时文字佐证",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["年代、地名均属传说系统，页面按“非信史”标注。"]
 }

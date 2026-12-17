@@ -200,8 +200,8 @@
   "notes": ["宣宗为宪宗第十三子，武宗之叔；武宗崩后以皇太叔入继。", "张义潮，《旧唐书》作张义潮，后世多作张议潮。"],
   "confidence": "high",
   "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true
 }

@@ -20,6 +20,7 @@
 ### 审校字段的硬规则
 
 - `verified`：必须至少一人回查原文并逐字核对，填写 `verified_by` / `verified_date`；社区 PR 须由非提交者复核。
+- 回查由工具代做时，`verified_by` 须写明工具名与方式（如「Qoder（AI 逐条回查）」）并保持 `self_verified: true`，站点与 README 同步说明这不是第二人复核；换人回查后再改为具名人工复核。
 - `pending`：只表示已录入、未回查；`verified_by` / `verified_date` 必须为 `null`，不能标 `self_verified: true`。
 - `disputed`：存在未解决争议，互斥说法并列在 `claims[]`，不得只留一种说法。
 - 单人阶段允许自验，但必须标 `self_verified: true`，不能冒充第二人复核。

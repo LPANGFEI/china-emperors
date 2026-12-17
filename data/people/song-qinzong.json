@@ -236,8 +236,8 @@
   ],
   "confidence": "medium",
   "confidence_reason": "世系、即位、改元有本纪明文；其在金之事本纪只书崩问至与上谥，崩地、葬地无载，故整体降为 medium。",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true
 }

@@ -81,10 +81,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "正史本纪为直接记载；纪年确切",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "「明年四月」即应顺元年四月，是月二十七日葬于徽陵；卷四十五作闰月壬寅朔，故闰四月说亦通。",
     "谥议初上「圣智仁德钦孝皇帝」，冯道请改为「圣德和武钦孝皇帝」。"

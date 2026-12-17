@@ -37,7 +37,7 @@
       ]
     },
     {
-      "claim_text": "《宋史·钦宗本纪》系此事于靖康二年三月丁巳，作「金人胁上皇北行」。",
+      "claim_text": "《宋史·钦宗本纪》系此事于靖康二年三月丁巳，作「金人胁上皇北行」；《续资治通鉴》卷九十七同系三月丁巳，记「是日，金帅宗望退师，道君皇帝北迁」。",
       "disputed": true,
       "sources": [
         {
@@ -47,6 +47,14 @@
           "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7023",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "续资治通鉴",
+          "chapter": "卷九十七·宋纪九十七",
+          "quote": "丁巳，张邦昌率百官诣南薰门、五岳观内，望军前遥辞二帝。……是日，金帅宗望退师，道君皇帝北迁，甯德皇后及诸亲王、妃嫔以下，以牛车数百乘由滑州进发",
+          "link": "https://zh.wikisource.org/zh-hans/%E7%BA%8C%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7097",
+          "source_type": "chronicle",
+          "edition": "维基文库简体排印本"
         }
       ]
     }
@@ -67,6 +75,14 @@
       "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7023",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "续资治通鉴",
+      "chapter": "卷九十七·宋纪九十七",
+      "quote": "丁巳，张邦昌率百官诣南薰门、五岳观内，望军前遥辞二帝。……是日，金帅宗望退师，道君皇帝北迁，甯德皇后及诸亲王、妃嫔以下，以牛车数百乘由滑州进发",
+      "link": "https://zh.wikisource.org/zh-hans/%E7%BA%8C%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7097",
+      "source_type": "chronicle",
+      "edition": "维基文库简体排印本"
     }
   ],
   "confidence": "medium",
@@ -76,7 +92,7 @@
   "verified_date": null,
   "self_verified": false,
   "notes": [
-    "引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。",
+    "引文已逐字回查维基文库点校本逐条比对；两说并存，争议未决。",
     "《徽宗本纪》系于二月丁卯，《钦宗本纪》系于三月丁巳，两卷互斥，故并列不裁决。"
   ]
 }

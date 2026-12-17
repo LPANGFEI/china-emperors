@@ -65,10 +65,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "《旧唐书》系即位于是月甲子，即七月；制书改元至德。",
     "玄宗于七月丁酉遥称上皇、己亥临轩册肃宗，另见 tang/xuanzong-xingshu；两事件互列参与方。"

@@ -49,10 +49,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "正史本纪为直接记载；纪年确切",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "《旧五代史·庄宗纪》卷二十八系此事于天祐十五年，与梁贞明四年十二月同日（癸亥）。",
     "贞明四年十二月当公历 919 年初，year_ce 仍从年号换算记 918（R4 允许相差一年，此注说明）。"

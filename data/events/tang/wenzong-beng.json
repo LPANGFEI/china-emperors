@@ -81,10 +81,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "《武宗纪》称两军中尉仇士良、鱼弘志矫诏迎颍王，立为皇太弟；两纪表述不同。",
     "本纪作寿享三十三，按生年推算虚岁三十二，从本纪。"

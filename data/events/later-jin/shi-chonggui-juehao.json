@@ -65,10 +65,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "正史本纪为直接记载；纪年确切",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "《辽史·太宗纪》系于会同五年（=后晋天福七年，942）；薛史《少帝纪》此段残阙，故本条以辽纪为主证。",
     "桑维翰罢相与「绝和好」之先后，薛史本文不具，故不系月。"

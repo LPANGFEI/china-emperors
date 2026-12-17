@@ -49,9 +49,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《旧唐书·哀帝本纪》直接记载；年月有明文",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["因合并重复事件后哀帝主事件不足 5 条，据本纪补此条。"]
 }

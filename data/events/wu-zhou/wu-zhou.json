@@ -11,8 +11,8 @@
     "month_unknown": false,
     "era_id": "tianshou",
     "era_year": 1,
-    "ganzhi": null,
-    "display": "天授元年九月九日（公元 690 年）"
+    "ganzhi": "壬午",
+    "display": "天授元年九月九日壬午（公元 690 年）"
   },
   "end_date": null,
   "location_ids": ["luoyang-wu-zhou"],
@@ -65,10 +65,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "正史本纪直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "原 wu-zhou/wu-zhou 与 tang/ruizong-jiangwei 重复，合并为一条，参与方互列。",
     "加尊号圣神皇帝在乙酉，与降皇嗣同日（《旧唐书·卷六》）。"

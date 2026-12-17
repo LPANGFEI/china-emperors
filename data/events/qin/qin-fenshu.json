@@ -49,9 +49,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "正史本纪直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["“坑儒”另见三十五年，本条目只记焚书。"]
 }

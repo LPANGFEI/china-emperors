@@ -215,9 +215,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《晋书·武帝纪》为直接记载，核心事件年月清楚",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["生年据卒年逆推，本纪未载。"]
 }

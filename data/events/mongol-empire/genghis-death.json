@@ -65,9 +65,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "正史本纪直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["崩于萨里川哈老徒之行宫，地望待考；《元史·卷一》仅载夏「避暑六盘山」，不据以定卒地，故 location_ids 留空。"]
 }

@@ -242,9 +242,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《清史稿》本纪为直接记载，纪年清楚",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["《清史稿》为未定稿，细节需与《清实录》互证。"]
 }

@@ -212,10 +212,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "《金史·太祖本纪》为直接记载，事件年月清楚",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "本纪载天辅七年九月乙卯葬宫城西南建宁神殿；天会十三年改葬和陵，皇统四年改称睿陵，贞元三年改葬大房山仍号睿陵。",
     "部堵泺地望待考。"

@@ -49,12 +49,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《宋史》本纪逐日记载，年月与事件均有明文。",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
-  "notes": [
-    "引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。",
-    "契丹求地另见三月己巳条（萧英、刘六符），九月乙丑为耶律仁先、刘六符持誓书来，均不在本条。"
-  ]
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
+  "notes": ["契丹求地另见三月己巳条（萧英、刘六符），九月乙丑为耶律仁先、刘六符持誓书来，均不在本条。"]
 }

@@ -49,9 +49,9 @@
   ],
   "confidence": "medium",
   "confidence_reason": "“显庆已后”为时段描述，年份取约数",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["具体起始年无明确记载，此处取显庆末年为约数。"]
 }

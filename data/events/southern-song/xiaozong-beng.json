@@ -88,9 +88,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《宋史·孝宗本纪三》直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["庆元三年十一月辛丑，加谥绍统同道冠德昭功哲文神武明圣成孝皇帝。"]
 }

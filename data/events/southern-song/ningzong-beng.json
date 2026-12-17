@@ -89,9 +89,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《宋史·宁宗本纪四》直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["宝庆三年九月，加谥法天备道纯德茂功仁文哲武圣睿恭孝皇帝。"]
 }

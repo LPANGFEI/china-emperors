@@ -121,9 +121,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《宋史·宁宗本纪二》分月直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["开禧二年十二月吴曦焚河池县，退屯青野原，寻还兴州，自称蜀王。"]
 }

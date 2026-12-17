@@ -65,9 +65,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "两史均记高平之战；《新五代史》先作“高原”，又云“追及于高平”",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["《新五代史》地名用字与《旧五代史》略异，照录。"]
 }

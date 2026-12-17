@@ -253,9 +253,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《旧唐书》本纪为直接记载，玄武门、即位等条年月清楚",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["玄武门之变细节诸书记载互有详略。"]
 }

@@ -81,9 +81,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《旧唐书·玄宗纪》直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["幸蜀、马嵬在六月；七月丁酉遥称上皇，己亥临轩册肃宗。本条以七月册命系月，前二引为六月背景。"]
 }

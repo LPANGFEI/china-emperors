@@ -176,7 +176,7 @@
   "relations": [
     {
       "type": "father",
-      "person_id": null,
+      "person_id": "yeli-abaoji",
       "person_name": "耶律阿保机（辽太祖）",
       "note": "太宗为太祖第二子，母淳钦皇后。",
       "sources": [
@@ -234,8 +234,8 @@
   ],
   "confidence": "high",
   "confidence_reason": "《辽史》太宗纪直接记载；崩年与年岁互证，生年为推算",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true
 }

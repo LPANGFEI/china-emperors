@@ -223,9 +223,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《旧唐书·玄宗纪》为直接记载，事件年月清楚",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["崩年《旧唐书》作上元二年，按干支当作宝应元年（762）。"]
 }

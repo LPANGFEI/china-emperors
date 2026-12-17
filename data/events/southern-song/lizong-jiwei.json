@@ -89,9 +89,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《宋史·理宗本纪一》与《宁宗本纪四》并载拥立事",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["《宋史·宁宗本纪四》作「史弥远传遗诏，立侄贵诚为皇子，更名昀，即皇帝位。尊皇后为皇太后，垂帘听政。」"]
 }

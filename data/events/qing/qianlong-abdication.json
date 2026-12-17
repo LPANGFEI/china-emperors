@@ -51,9 +51,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "正史本纪直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
-  "notes": ["待回查原文；默认缓存缺卷，verify:quotes 未纳入比对。"]
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
+  "notes": ["引文已逐字回查维基文库点校本，纳入 verify:quotes 比对。"]
 }

@@ -160,10 +160,10 @@
   "evaluations": [],
   "further_reading": [],
   "confidence": "medium",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["《汉书》未直书生年，通行作前 91 年。", "宣帝为戾太子之孙，世系详见相关列传。"],
   "confidence_reason": "《汉书·宣帝纪》为后世正史记载；纪年确切"
 }

@@ -50,10 +50,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "《宋史·瀛国公本纪·二王附》直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "《宋史·卷四十七》德祐二年正月载「升封吉王昰为益王，判福州、福建安抚大使；信王昺为广王，判泉州兼判南外宗正事」。",
     "宜中即陈宜中，时为左丞相兼都督。"

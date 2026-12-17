@@ -361,10 +361,10 @@
   "further_reading": [],
   "confidence": "high",
   "confidence_reason": "《清史稿·太宗本纪》直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "《清史稿》为未定稿，细节需与《清实录》互证。",
     "天聪元年至十年（1627–1636）为后金大汗；崇德元年（1636）改国号大清、称皇帝。"

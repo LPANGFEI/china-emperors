@@ -49,9 +49,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《辽史·太祖本纪》直接记载；纪年确切",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["年月据《辽史·卷二》天显元年二月庚寅条下「丙午」；改元天显在同年二月壬辰。"]
 }

@@ -33,10 +33,12 @@ const noPortrait = db.people.filter((person) => !person.image);
       >：书名、卷篇、逐字引文、原文链接、底本。引文可用“……”省略，但省略之外必须逐字一致；找不到原文的内容只能放进延伸阅读，不能写成事实。
     </p>
     <p>
-      当前收录的 {db.events.length} 条事件均附逐字引文，全部来自《史记》《汉书》《旧唐书》《宋史》《元史》《明史》《清史稿》等正史，底本为维基文库简体标点本。录入后已用脚本与线上文本逐字比对；<strong
-        >这不等于人工复核</strong
-      >，因此当前条目的 <code>review_status</code> 除 6 条事件为 <code>disputed</code> 外，其余均为 <code>pending</code
-      >。
+      当前收录的 {db.events.length} 条事件均附逐字引文，全部来自《史记》《汉书》《旧唐书》《宋史》《元史》《明史》《清史稿》等正史，底本为维基文库简体标点本。2026-12-17
+      完成一次全库复核：逐条把引文与所链接的原文卷次比对，并复核查校纪年、年号与交叉引用，已回查的条目标
+      <code>review_status: verified</code>，<code>verified_by</code> 记为「Qoder（AI 逐条回查）」并标
+      <code>self_verified: true</code>——<strong>这是 AI 逐字回查加单人自验，不等于第二人复核</strong
+      >；新入库条目在回查前保持
+      <code>pending</code>，另有 7 条两说并存的事件标 <code>disputed</code>。
     </p>
 
     <h2>审校状态与置信度</h2>
@@ -50,7 +52,8 @@ const noPortrait = db.people.filter((person) => !person.image);
         >
         <tr
           ><td><code>review_status: pending</code></td><td
-            >已录入，尚未人工回查。当前除 6 条事件标 <code>disputed</code> 外，其余均处此状态。</td
+            >已录入，尚未逐条回查原文（本批在途新增条目处此状态）。已回查者转 <code>verified</code>，两说并存者标
+            <code>disputed</code>。</td
           ></tr
         >
         <tr><td><code>review_status: disputed</code></td><td>存在未解决的争议，相关说法并列呈现。</td></tr>
@@ -105,8 +108,8 @@ const noPortrait = db.people.filter((person) => !person.image);
 
     <h2>AI 辅助声明</h2>
     <p>
-      结构化录入、格式整理与自动化比对可能借助工具完成；工具不生成史实，不替代人工核对原文。所有引文均可在所附链接回查，发现错误请用「勘误」Issue
-      模板指出：错在哪、出处、建议改法。
+      结构化录入、格式整理与逐字回查可能借助工具完成；工具不生成史实，工具代做的回查记在 <code>verified_by</code
+      >，不等于第二人复核。所有引文均可在所附链接回查，发现错误请用「勘误」Issue 模板指出：错在哪、出处、建议改法。
     </p>
 
     <h2>许可与参与</h2>

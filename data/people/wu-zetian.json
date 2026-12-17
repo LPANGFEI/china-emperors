@@ -247,9 +247,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《旧唐书·则天皇后本纪》为直接记载；生年为推算",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["生年从入宫年十四逆推为约 624 年；崩年八十三逆推约 623 年，两说并存，已见 birth.date.note。"]
 }

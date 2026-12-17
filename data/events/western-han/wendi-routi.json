@@ -12,7 +12,7 @@
     "era_id": null,
     "era_year": null,
     "ganzhi": null,
-    "display": "文帝后七年五月（公元前 157 年）"
+    "display": "文帝十三年五月（公元前 167 年）"
   },
   "end_date": null,
   "location_ids": [],
@@ -81,9 +81,9 @@
   ],
   "confidence": "medium",
   "confidence_reason": "正史本纪记载；年代按通行换算",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": []
 }

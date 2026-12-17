@@ -65,9 +65,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["三州七关归国在正月；六月收原州等六关，七月遗黎见阙，八月收复秦州。"]
 }

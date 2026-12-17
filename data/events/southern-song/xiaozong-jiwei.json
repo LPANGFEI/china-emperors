@@ -66,9 +66,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《宋史·孝宗本纪一》与《高宗本纪九》并载内禅事",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["《宋史·高宗本纪九》系即位于丙子，《孝宗本纪一》先书乙亥内降御札，再书丙子召入禁中，两处并存。"]
 }

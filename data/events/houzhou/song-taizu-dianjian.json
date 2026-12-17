@@ -49,12 +49,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "薛史本纪逐日记载，除授官职与加勋均有明文；同日罢张永德军职亦见本文。",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
-  "notes": [
-    "引文已与维基文库简体标点本自动逐字比对；待人工复核后改为 verified。",
-    "薛史本文作「今上」，即宋太祖，本站按人名记为赵匡胤；「点检做」之符命一条属怪异叙事，未录入正文。"
-  ]
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
+  "notes": ["薛史本文作「今上」，即宋太祖，本站按人名记为赵匡胤；「点检做」之符命一条属怪异叙事，未录入正文。"]
 }

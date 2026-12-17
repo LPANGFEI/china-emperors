@@ -83,9 +83,9 @@
   ],
   "confidence": "medium",
   "confidence_reason": "《晋书·载记》为后世正史记载；纪年与通鉴互证",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["樊世事《资治通鉴》系于升平二年（358），强德在甘露初；本事件合叙，年份从《晋书》叙述次第。"]
 }

@@ -49,10 +49,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "《旧唐书·宣宗纪》云会昌六年三月一日武宗疾笃、翌日即位；《武宗纪》云三月二十三日宣遗诏、是日崩。两纪日序有出入，此条系于三月。"
   ]

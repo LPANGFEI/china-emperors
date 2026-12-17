@@ -49,10 +49,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "正史本纪为直接记载；纪年确切",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "卷八叙事在「友珪改元之二月十五日」后，故记二月十七日；《五代会要》作三月十七日。",
     "乾化三年二月末帝即位后复称乾化年号，故本条纪年作乾化三年。"

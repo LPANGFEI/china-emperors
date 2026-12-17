@@ -242,10 +242,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "《辽史·太祖本纪》直接记载，年月清楚",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "907 年《辽史》已书即皇帝位，916 年建元神册；本页并列两个角色。",
     "“唐 咸通十三年”原文排版有空格，引文按文义作“唐咸通十三年”。"

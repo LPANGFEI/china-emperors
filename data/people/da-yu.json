@@ -188,10 +188,10 @@
   "further_reading": [],
   "confidence": "low",
   "confidence_reason": "夏属 proto_historic：仅后世系统追述与考古线索，未获当时文字证实",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "夏代绝对年代无定说；事件年份一律不换算，仅照录《史记》纪年原文。",
     "「家天下」自启继位始，本页作为禹身后事列于事件。"

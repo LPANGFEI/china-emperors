@@ -198,9 +198,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《隋书·高祖纪》为直接记载，事件年月清楚",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["生年引文原文排版有空格，已按文义录为“大统七年”。", "葬地《隋书》作“太陵”，今通称泰陵。"]
 }

@@ -181,9 +181,9 @@
   "further_reading": [],
   "confidence": "medium",
   "confidence_reason": "《史记·晋世家》为后世正史记载；春秋纪年确切",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["文公出亡十九年，归国即位；纪年按通行换算。", "《史记》未载文公葬地，burial 留空。"]
 }

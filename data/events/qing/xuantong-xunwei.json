@@ -149,9 +149,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《清史稿·宣统皇帝本纪》直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["宣统三年十二月戊午跨公历 1912 年 2 月，依 R4 说明；year_ce 记 1911。"]
 }

@@ -190,8 +190,8 @@
   "notes": ["薛史本纪此段残阙，崩处据卷一百五追述；未及册立皇后，李太后至周显德元年春薨。"],
   "confidence": "high",
   "confidence_reason": "《旧五代史》隐帝纪本文与宗室、后妃传互证；生年明文，崩年二十",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true
 }

@@ -142,10 +142,10 @@
   "evaluations": [],
   "further_reading": [],
   "confidence": "medium",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "生年由崩时年岁逆推。",
     "《三国志》先主传、后主传不载庙号；《晋书·载记》有「烈祖」之称，未据以立庙号，故 temple_name 留空。"

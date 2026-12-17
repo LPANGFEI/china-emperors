@@ -222,9 +222,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《旧五代史》《新五代史》均直接记载，崩所殿名有异文",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["崩所殿名旧、新两史不同，事件条并列存疑。", "本姓柴，为太祖郭威养子。"]
 }

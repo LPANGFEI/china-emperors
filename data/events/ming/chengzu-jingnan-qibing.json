@@ -50,9 +50,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《明史·成祖纪一》直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["《明史·恭闵帝纪》系此事于建文元年秋七月癸酉：「燕王棣举兵反，杀布政使张昺、都司谢贵。」两纪互证。"]
 }

@@ -65,9 +65,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《宋史·高宗纪》直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["《宋史·钦宗本纪》亦书康王即位于南京，与本纪并记，不另立重复事件。"]
 }

@@ -66,9 +66,9 @@
   ],
   "confidence": "medium",
   "confidence_reason": "《史记·周本纪》记载；绝对年代为约数",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["公元前 1048 年为按克商约年前推的换算值，仅作定位。"]
 }

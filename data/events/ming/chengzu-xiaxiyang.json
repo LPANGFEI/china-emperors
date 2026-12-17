@@ -50,9 +50,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《明史·成祖纪二》直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["本纪另载永乐五年九月「壬子，郑和还」、六年九月「郑和复使西洋」、十年十一月「郑和复使西洋」等。"]
 }

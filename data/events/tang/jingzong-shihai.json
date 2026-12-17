@@ -65,10 +65,10 @@
   ],
   "confidence": "high",
   "confidence_reason": "《旧唐书》本纪为直接记载；纪年确切",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["宝历二年十二月辛丑，公历已入 827 年 1 月。", "《旧唐书》书‘殂于室内’；《通鉴》明言刘克明等弑逆。"],
   "world_event": true
 }

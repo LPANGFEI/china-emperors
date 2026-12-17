@@ -82,9 +82,9 @@
   ],
   "confidence": "high",
   "confidence_reason": "《宋史·光宗本纪》与《孝宗本纪三》并载内禅事",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["《宋史·光宗本纪》同年十一月庚午载「诏改明年为绍熙元年」。"]
 }

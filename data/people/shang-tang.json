@@ -191,9 +191,9 @@
   ],
   "confidence": "medium",
   "confidence_reason": "《史记·殷本纪》为现存主要记载，商代绝对年代取通行约数",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": ["本页商代年份为换算约数，仅作时间轴定位。", "《史记》未载汤之葬地，burial 留空。"]
 }
