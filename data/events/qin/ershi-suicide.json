@@ -41,6 +41,14 @@
           "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷六·秦始皇本纪",
+          "quote": "遣乐将吏卒千馀人至望夷宫殿门，缚卫令仆射，曰：“贼入此，何不止？",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
         }
       ]
     }
@@ -58,6 +66,14 @@
       "work": "史记",
       "chapter": "卷六·秦始皇本纪",
       "quote": "二世自杀。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷六·秦始皇本纪",
+      "quote": "遣乐将吏卒千馀人至望夷宫殿门，缚卫令仆射，曰：“贼入此，何不止？",
       "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7006",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"

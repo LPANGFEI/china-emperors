@@ -33,6 +33,14 @@
           "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B72",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "后汉书",
+          "chapter": "卷二·显宗孝明帝纪",
+          "quote": "辛巳，行幸荥阳，巡行河渠。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B72",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
         }
       ]
     }
@@ -42,6 +50,14 @@
       "work": "后汉书",
       "chapter": "卷二·显宗孝明帝纪",
       "quote": "自汴渠决败，六十馀岁",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B72",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "后汉书",
+      "chapter": "卷二·显宗孝明帝纪",
+      "quote": "辛巳，行幸荥阳，巡行河渠。",
       "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B72",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"

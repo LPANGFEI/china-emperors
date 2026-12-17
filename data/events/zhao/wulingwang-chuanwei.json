@@ -34,6 +34,14 @@
           "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷四十三·赵世家",
+          "quote": "武灵王自号为主父。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
         }
       ]
     }
@@ -43,6 +51,14 @@
       "work": "史记",
       "chapter": "卷四十三·赵世家",
       "quote": "二十七年五月戊申，大朝於东宫，传国，立王子何以为王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷四十三·赵世家",
+      "quote": "武灵王自号为主父。",
       "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7043",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"

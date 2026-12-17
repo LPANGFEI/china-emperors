@@ -50,6 +50,14 @@
           "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "陈书",
+          "chapter": "卷一·高祖纪上",
+          "quote": "三年正月，高祖率甲士三万人、彊弩五千张、舟舰二千乘，发自豫章。",
+          "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
         }
       ]
     }
@@ -75,6 +83,14 @@
       "work": "陈书",
       "chapter": "卷一·高祖纪上",
       "quote": "景至阙下，不敢入台，遣腹心取其二子而遁。",
+      "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "陈书",
+      "chapter": "卷一·高祖纪上",
+      "quote": "三年正月，高祖率甲士三万人、彊弩五千张、舟舰二千乘，发自豫章。",
       "link": "https://zh.wikisource.org/zh-hans/%E9%99%B3%E6%9B%B8/%E5%8D%B71",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"

@@ -3,7 +3,11 @@
   "name": "明神宗",
   "name_en": "Emperor Shenzong of Ming",
   "sort_name": "明神宗",
-  "aliases": ["朱翊钧", "万历帝", "明神宗"],
+  "aliases": [
+    "朱翊钧",
+    "万历帝",
+    "明神宗"
+  ],
   "names": {
     "family": "朱",
     "given": "翊钧",
@@ -14,7 +18,9 @@
     "full": "范天合道哲肃敦简光文章武安仁止孝显皇帝",
     "short": "孝显"
   },
-  "regnal_names": ["万历"],
+  "regnal_names": [
+    "万历"
+  ],
   "honorific": null,
   "tomb_name": "定陵",
   "taboo": [],
@@ -29,7 +35,9 @@
       "end": 1620,
       "posthumous": false,
       "reigned": true,
-      "era_ids": ["wanli"],
+      "era_ids": [
+        "wanli"
+      ],
       "sources": [
         {
           "work": "明史",
@@ -198,7 +206,7 @@
     },
     {
       "type": "child",
-      "person_id": null,
+      "person_id": "zhu-changluo",
       "person_name": "朱常洛（明光宗）",
       "note": "万历二十九年立皇长子常洛为皇太子。",
       "sources": [
@@ -231,9 +239,12 @@
   ],
   "confidence": "high",
   "confidence_reason": "《明史·神宗纪》为直接记载，事件年月清楚",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
-  "notes": ["生年据“时方六岁”推算，本纪未载具体生年。", "崩于京师，本批未单列京师地点条目。"]
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
+  "notes": [
+    "生年据“时方六岁”推算，本纪未载具体生年。",
+    "崩于京师，本批未单列京师地点条目。"
+  ]
 }

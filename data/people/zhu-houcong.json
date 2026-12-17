@@ -568,10 +568,10 @@
   "further_reading": [],
   "confidence": "high",
   "confidence_reason": "《明史》世宗纪一、二直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "本纪不载生年，birth 年据正德十四年帝年十有三、崩年六十逆推，两处相合；本纪不载生地，以父兴献王藩国安陆、世宗以世子居兴邸系于安陆。",
     "崩于乾清宫（自西苑还宫），本批未单列宫殿地点，death.place_id 留空。"

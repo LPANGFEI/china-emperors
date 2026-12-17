@@ -34,6 +34,14 @@
           "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B79",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷九·宣宗纪",
+          "quote": "十一月乙酉，赦黎利，遣侍郎李琦、罗汝敬立陈暠为安南国王，悉召文武吏士还。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B79",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
         }
       ]
     }
@@ -43,6 +51,14 @@
       "work": "明史",
       "chapter": "卷九·宣宗纪",
       "quote": "冬十月戊寅，王通弃交阯，与黎利盟。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B79",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷九·宣宗纪",
+      "quote": "十一月乙酉，赦黎利，遣侍郎李琦、罗汝敬立陈暠为安南国王，悉召文武吏士还。",
       "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B79",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"

@@ -51,6 +51,14 @@
           "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "史记",
+          "chapter": "卷五·秦本纪",
+          "quote": "秦使公子少官率师会诸侯逢泽，朝天子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
         }
       ]
     }
@@ -68,6 +76,14 @@
       "work": "史记",
       "chapter": "卷五·秦本纪",
       "quote": "二十年，诸侯毕贺。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "史记",
+      "chapter": "卷五·秦本纪",
+      "quote": "秦使公子少官率师会诸侯逢泽，朝天子。",
       "link": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%AE%B0/%E5%8D%B7005",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"

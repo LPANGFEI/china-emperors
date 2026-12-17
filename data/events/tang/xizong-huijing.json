@@ -33,6 +33,14 @@
           "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "旧唐书",
+          "chapter": "卷十九下·僖宗本纪",
+          "quote": "己巳，御宣政殿，大赦，改元光启。",
+          "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
         }
       ]
     }
@@ -42,6 +50,14 @@
       "work": "旧唐书",
       "chapter": "卷十九下·僖宗本纪",
       "quote": "己卯，僖宗自蜀还京。",
+      "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "旧唐书",
+      "chapter": "卷十九下·僖宗本纪",
+      "quote": "己巳，御宣政殿，大赦，改元光启。",
       "link": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8B",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"

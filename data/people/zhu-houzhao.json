@@ -393,10 +393,10 @@
   "further_reading": [],
   "confidence": "high",
   "confidence_reason": "《明史·武宗纪》直接记载",
-  "review_status": "pending",
-  "verified_by": null,
-  "verified_date": null,
-  "self_verified": false,
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-17",
+  "self_verified": true,
   "notes": [
     "本纪不载生年，birth 年据崩时年三十有一逆推；《孝宗纪》弘治四年十月书皇长子生，相合。",
     "崩于豹房，本批未单列豹房地点，death.place_id 留空。"

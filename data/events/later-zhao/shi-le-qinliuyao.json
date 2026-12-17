@@ -34,6 +34,14 @@
           "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "晋书",
+          "chapter": "卷一百五·载记第五·石勒下",
+          "quote": "刘曜败季龙于高候，遂围洛阳。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
         }
       ]
     }
@@ -43,6 +51,14 @@
       "work": "晋书",
       "chapter": "卷一百五·载记第五·石勒下",
       "quote": "勒躬贯甲胄，出自阊阖，夹击之。曜军大溃，石堪执曜，送之以徇于军",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "晋书",
+      "chapter": "卷一百五·载记第五·石勒下",
+      "quote": "刘曜败季龙于高候，遂围洛阳。",
       "link": "https://zh.wikisource.org/zh-hans/%E6%99%89%E6%9B%B8/%E5%8D%B7105",
       "source_type": "official_history",
       "edition": "维基文库简体标点本"
