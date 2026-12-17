@@ -5,15 +5,15 @@
   "ruler_ids": ["tang-gaozong"],
   "start": {
     "year_ce": 666,
-    "month": 1,
+    "month": null,
     "day": null,
     "display": "乾封元年（公元 666 年）"
   },
   "end": {
     "year_ce": 668,
-    "month": 2,
+    "month": null,
     "day": null,
     "display": "乾封末年（公元 668 年）"
   },
-  "note": "《旧唐书·高宗纪下》：麟德三年正月壬申，改麟德三年为乾封元年；乾封三年二月丙寅，下诏大赦，改元为总章元年。"
+  "note": "唐高宗年号；封禅在麟德三年正月，礼成后改元乾封。"
 }

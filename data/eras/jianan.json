@@ -5,15 +5,15 @@
   "ruler_ids": ["han-xiandi"],
   "start": {
     "year_ce": 196,
-    "month": 1,
+    "month": null,
     "day": null,
     "display": "公元 196 年"
   },
   "end": {
     "year_ce": 220,
-    "month": 3,
+    "month": null,
     "day": null,
     "display": "公元 220 年"
   },
-  "note": "《后汉书·献帝纪》：建安元年春正月癸酉，郊祀上帝于安邑，大赦天下，改元建安；二十五年三月，改元延康。"
+  "note": "献帝年号；延康元年（220）禅魏。"
 }

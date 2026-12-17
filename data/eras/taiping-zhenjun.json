@@ -5,15 +5,15 @@
   "ruler_ids": ["taiwu-di"],
   "start": {
     "year_ce": 440,
-    "month": 6,
+    "month": null,
     "day": null,
     "display": "公元 440 年"
   },
   "end": {
     "year_ce": 451,
-    "month": 6,
+    "month": null,
     "day": null,
     "display": "公元 451 年"
   },
-  "note": "《魏书·世祖纪》：太平真君元年六月丁丑，皇孙濬生，大赦，改年；正平元年六月壬戌，改年。"
+  "note": "太武帝年号；末年南征刘宋，正平元年改元。"
 }

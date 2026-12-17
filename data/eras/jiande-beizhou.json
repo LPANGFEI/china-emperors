@@ -5,15 +5,15 @@
   "ruler_ids": ["yuwen-yong"],
   "start": {
     "year_ce": 572,
-    "month": 3,
+    "month": null,
     "day": null,
     "display": "公元 572 年"
   },
   "end": {
     "year_ce": 578,
-    "month": 3,
+    "month": null,
     "day": null,
     "display": "公元 578 年"
   },
-  "note": "《周书·武帝纪》：建德元年三月丙辰，诛大冢宰晋国公护等，大赦，改元；宣政元年三月壬辰，改元。"
+  "note": "北周武帝年号；建德六年灭北齐，宣政元年武帝崩。"
 }

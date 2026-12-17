@@ -5,7 +5,7 @@
   "ruler_ids": ["song-taizong"],
   "start": {
     "year_ce": 990,
-    "month": 1,
+    "month": null,
     "day": null,
     "display": "淳化元年（公元 990 年）"
   },
@@ -15,5 +15,5 @@
     "day": null,
     "display": "淳化末年（公元 994 年）"
   },
-  "note": "《宋史·太宗纪》：淳化元年春正月戊寅朔，改元，内外文武官并加勋阶爵邑。"
+  "note": "历五年，至道元年改元。"
 }

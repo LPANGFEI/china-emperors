@@ -3,7 +3,7 @@
   "name": "建武中元",
   "regime_id": "eastern-han",
   "ruler_ids": ["guangwu-di"],
-  "start": { "year_ce": 56, "month": 4, "day": null, "display": "公元 56 年" },
+  "start": { "year_ce": 56, "month": null, "day": null, "display": "公元 56 年" },
   "end": { "year_ce": 57, "month": null, "day": null, "display": "公元 57 年" },
-  "note": "《后汉书·光武帝纪下》：建武中元元年夏四月己卯，大赦天下，改年为中元。"
+  "note": "光武末年号，仅行二年；明帝即位后改元永平。"
 }

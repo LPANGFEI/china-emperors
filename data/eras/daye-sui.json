@@ -5,7 +5,7 @@
   "ruler_ids": ["yang-guang"],
   "start": {
     "year_ce": 605,
-    "month": 1,
+    "month": null,
     "day": null,
     "display": "公元 605 年"
   },
@@ -15,5 +15,5 @@
     "day": null,
     "display": "公元 618 年"
   },
-  "note": "《隋书·炀帝纪上》：大业元年春正月壬辰朔，大赦，改元。"
+  "note": "隋炀帝年号；大业十四年炀帝遇弑，隋亡。"
 }

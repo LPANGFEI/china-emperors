@@ -5,15 +5,15 @@
   "ruler_ids": ["tang-xizong"],
   "start": {
     "year_ce": 881,
-    "month": 7,
+    "month": null,
     "day": null,
     "display": "中和元年（公元 881 年）"
   },
   "end": {
     "year_ce": 885,
-    "month": 3,
+    "month": null,
     "day": null,
     "display": "中和五年（公元 885 年）"
   },
-  "note": "《旧唐书·僖宗纪》：广明二年七月丁巳，御成都府廨，改广明二年为中和元年，大赦天下；中和五年三月己巳，御宣政殿，大赦，改元光启。"
+  "note": "广明二年七月改元；中和五年三月改元光启。"
 }

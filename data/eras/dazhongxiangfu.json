@@ -5,7 +5,7 @@
   "ruler_ids": ["song-zhenzong"],
   "start": {
     "year_ce": 1008,
-    "month": 1,
+    "month": null,
     "day": null,
     "display": "大中祥符元年（公元 1008 年）"
   },
@@ -15,5 +15,5 @@
     "day": null,
     "display": "大中祥符末年（公元 1016 年）"
   },
-  "note": "《宋史·真宗纪》：大中祥符元年春正月乙丑，天书降于左承天门；戊辰，大赦，改元。"
+  "note": "历九年，天禧元年改元。"
 }

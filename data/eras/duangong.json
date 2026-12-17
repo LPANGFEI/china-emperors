@@ -5,7 +5,7 @@
   "ruler_ids": ["song-taizong"],
   "start": {
     "year_ce": 988,
-    "month": 1,
+    "month": null,
     "day": null,
     "display": "端拱元年（公元 988 年）"
   },
@@ -15,5 +15,5 @@
     "day": null,
     "display": "端拱末年（公元 989 年）"
   },
-  "note": "《宋史·太宗纪》：端拱元年春正月乙亥，亲耕籍田，还御丹凤楼，大赦，改元。"
+  "note": "历二年，淳化元年改元。"
 }

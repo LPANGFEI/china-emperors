@@ -5,7 +5,7 @@
   "ruler_ids": ["xiaoming-di"],
   "start": {
     "year_ce": 525,
-    "month": 6,
+    "month": null,
     "day": null,
     "display": "公元 525 年"
   },
@@ -15,5 +15,5 @@
     "day": null,
     "display": "公元 527 年"
   },
-  "note": "《魏书·肃宗纪》：孝昌元年六月癸未，大赦，改年（纪年标目自正月起）；武泰元年春正月丙寅，大赦，改元。"
+  "note": "孝明帝年号；杜洛周、葛荣等起兵。"
 }

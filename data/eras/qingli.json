@@ -5,15 +5,15 @@
   "ruler_ids": ["song-renzong"],
   "start": {
     "year_ce": 1041,
-    "month": 11,
+    "month": null,
     "day": null,
     "display": "庆历元年（公元 1041 年）"
   },
   "end": {
     "year_ce": 1048,
-    "month": 12,
+    "month": null,
     "day": null,
     "display": "庆历末年（公元 1048 年）"
   },
-  "note": "《宋史·仁宗纪》：庆历元年十一月丙寅，祀天地于圜丘，大赦，改元；八年十二月乙丑朔，颁德音，改明年元。"
+  "note": "历八年，皇祐元年改元。"
 }

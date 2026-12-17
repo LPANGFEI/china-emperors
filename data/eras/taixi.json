@@ -3,7 +3,7 @@
   "name": "太熙",
   "regime_id": "jin",
   "ruler_ids": ["jin-wudi"],
-  "start": { "year_ce": 290, "month": 1, "day": null, "display": "公元 290 年" },
+  "start": { "year_ce": 290, "month": null, "day": null, "display": "公元 290 年" },
   "end": { "year_ce": 290, "month": null, "day": null, "display": "公元 290 年" },
-  "note": "《晋书·武帝纪》：太熙元年春正月辛酉朔，改元；夏四月己酉，帝崩于含章殿。"
+  "note": "武帝末年号，行用不足一年。"
 }

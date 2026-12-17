@@ -4,6 +4,6 @@
   "regime_id": "northern-wei",
   "ruler_ids": ["xiaowen-di"],
   "start": { "year_ce": 471, "month": 8, "day": null, "display": "公元 471 年（延兴元年八月）" },
-  "end": { "year_ce": 476, "month": 6, "day": null, "display": "公元 476 年" },
-  "note": "《魏书·高祖纪》：延兴元年条作“五年秋八月丙午，即皇帝位于太华前殿，大赦，改元延兴元年”；承明元年六月壬申，大赦，改年。"
+  "end": { "year_ce": 476, "month": null, "day": null, "display": "公元 476 年" },
+  "note": "孝文帝即位改元；承明元年（476）再改元。"
 }
