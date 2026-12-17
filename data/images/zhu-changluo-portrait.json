@@ -1,0 +1,22 @@
+{
+  "id": "zhu-changluo-portrait",
+  "person_id": "zhu-changluo",
+  "title": "明光宗坐像",
+  "kind": "portrait",
+  "reliability": "near_contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Ming_Guangzong.png",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "明代佚名绘，国立故宫博物院藏（Wikimedia Commons 影印）",
+  "date": "明代",
+  "collection": "国立故宫博物院（台北）",
+  "note": "明光宗坐像轴，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "file": {
+    "path": "/images/zhu-changluo.webp",
+    "width": 1041,
+    "height": 1600,
+    "bytes": 206434,
+    "sha256": "7a8750a4a6d093d5b5375974a0b2618493ff87f3f0cc9a238639c6fb4ae58c2d",
+    "format": "webp"
+  }
+}

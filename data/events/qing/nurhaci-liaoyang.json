@@ -16,12 +16,12 @@
     "display": "天命六年三月（公元 1621 年）"
   },
   "end_date": null,
-  "location_ids": ["shengjing-qing"],
+  "location_ids": ["shengjing-qing", "liaoyang-ming", "beijing-ming"],
   "parties": {
     "primary_party": "nurhaci",
-    "participants": []
+    "participants": ["zhu-youxiao"]
   },
-  "summary": "天命六年三月，太祖大举攻明沈阳，乙卯入沈阳；乘胜趋辽阳，癸亥入辽阳，袁应泰自焚死。",
+  "summary": "天命六年（明天启元年）三月，太祖大举攻明沈阳，乙卯入沈阳，癸亥入辽阳；《明史》书三月乙卯大清兵取沈阳，总兵官尤世功、贺世贤战死，援辽诸将战于浑河皆败没，壬戌取辽阳，经略袁应泰死之、巡按御史张铨被执不屈死。明廷丁卯京师戒严，夏四月以薛国用经略辽东、王化贞巡抚广宁。",
   "claims": [
     {
       "claim_text": "天命六年三月壬子，上大举攻明沈阳；乙卯，入沈阳。庚申，乘胜趋辽阳。壬戌，我右翼军毁闸，左翼军毁桥……癸亥，入辽阳。",
@@ -37,6 +37,62 @@
           "edition": "维基文库简体标点本"
         }
       ]
+    },
+    {
+      "claim_text": "三月乙卯，大清兵取沈阳，总兵官尤世功、贺世贤战死。总兵官陈策、童仲揆、戚金、张名世帅诸将援辽，战于浑河，皆败没。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "三月乙卯，大清兵取沈阳，总兵官尤世功、贺世贤战死。总兵官陈策、童仲揆、戚金、张名世帅诸将援辽，战于浑河，皆败没。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "壬戌，大清兵取辽阳，经略袁应泰等死之。巡按御史张铨被执，不屈死。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "壬戌，大清兵取辽阳，经略袁应泰等死之。巡按御史张铨被执，不屈死。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "丁卯，京师戒严。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "丁卯，京师戒严。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "丙子，辽东巡抚佥都御史薛国用为兵部侍郎，经略辽东。参议王化贞为右佥都御史，巡抚广宁。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "丙子，辽东巡抚佥都御史薛国用为兵部侍郎，经略辽东。参议王化贞为右佥都御史，巡抚广宁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
     }
   ],
   "sources": [
@@ -48,6 +104,22 @@
       "source_type": "official_history",
       "note": "《清史稿》为未定稿。",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "三月乙卯，大清兵取沈阳，总兵官尤世功、贺世贤战死。总兵官陈策、童仲揆、戚金、张名世帅诸将援辽，战于浑河，皆败没。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "壬戌，大清兵取辽阳，经略袁应泰等死之。巡按御史张铨被执，不屈死。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "high",
@@ -56,5 +128,9 @@
   "verified_by": "Qoder（AI 逐条回查）",
   "verified_date": "2026-12-17",
   "self_verified": true,
-  "notes": ["引文以「……」省略中间攻城细节。"]
+  "notes": [
+    "引文以「……」省略中间攻城细节。",
+    "两侧纪年对照：天命六年三月＝明天启元年三月；明侧引文见《明史·熹宗纪》。",
+    "2026-12-18 批 17 并入《明史》本纪并列 claims（第 46 条一事一条，不复制），明侧原独立条目已撤；新增引文经 verify:quotes 逐字复验，原清侧引文回查记录不变。"
+  ]
 }

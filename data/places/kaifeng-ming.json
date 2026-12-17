@@ -1,0 +1,38 @@
+{
+  "id": "kaifeng-ming",
+  "name": "开封",
+  "aliases": ["开封府"],
+  "modern_name": "河南省开封市",
+  "modern_coords": {
+    "lat": 34.8,
+    "lng": 114.31
+  },
+  "coords": {
+    "lat": 34.8,
+    "lng": 114.31
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十四·庄烈帝纪二",
+      "quote": "戊午，李自成攻开封，周王恭枵、巡按御史高名衡拒却之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十四·庄烈帝纪二",
+      "quote": "九月壬午，贼决河灌开封。癸未，城圮，士民溺死者数十万人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "开封府，周王藩封；崇祯十四年、十五年李自成三攻开封，十五年九月决河灌城，城圮。同城异称，互见「bianjing-song」。"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "sizong-dalinghe",
+  "regime_id": "ming",
+  "title": "大清兵围祖大寿于大凌城，宋伟援大凌败于长山",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 4,
+    "ganzhi": null,
+    "year_ce": 1631,
+    "precision": "month",
+    "display": "崇祯四年八月丁未（公元 1631 年）"
+  },
+  "end_date": {
+    "month": 10,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 4,
+    "ganzhi": null,
+    "year_ce": 1631,
+    "precision": "month",
+    "display": "崇祯四年冬十月戊辰（公元 1631 年）"
+  },
+  "location_ids": ["jinzhou-ming"],
+  "parties": {
+    "primary_party": "zhu-youjian",
+    "participants": ["hongtaiji"]
+  },
+  "summary": "崇祯四年八月丁未，大清兵围祖大寿于大凌城；九月戊戌山海总兵官宋伟等援大凌，败于长山，监军太仆少卿张春被执。冬十月戊辰祖大寿杀副将何可纲，己巳自大凌脱归入锦州；十二月丁丑以大凌筑城招衅，夺孙承宗官。",
+  "claims": [
+    {
+      "claim_text": "丁未，大清兵围祖大寿于大凌城。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "丁未，大清兵围祖大寿于大凌城。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "戊戌，山海总兵官宋伟等援大凌，败于长山，监军太仆少卿张春被执。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "戊戌，山海总兵官宋伟等援大凌，败于长山，监军太仆少卿张春被执。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "冬十月辛丑朔，日有食之。戊辰，祖大寿杀副将何可纲。己巳，大寿自大凌脱归，入锦州。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "冬十月辛丑朔，日有食之。戊辰，祖大寿杀副将何可纲。己巳，大寿自大凌脱归，入锦州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "丁丑，以大凌筑城招衅，夺孙承宗官。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "丁丑，以大凌筑城招衅，夺孙承宗官。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "丁未，大清兵围祖大寿于大凌城。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·庄烈帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["大凌河城在锦州右屯卫，本纪不载其城址，点位取锦州。"]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "donglin",
+  "term": "东林党",
+  "aliases": ["东林"],
+  "category": "allusion",
+  "gloss": "天启五年八月壬午毁天下东林讲学书院、削尚书孙慎行等籍，十二月乙酉榜东林党人姓名颁示天下；崇祯元年六月削魏忠贤党冯铨、魏广微籍，二年正月定逆案，自崔呈秀以下凡六等。",
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "八月壬午，毁天下东林讲学书院。削尚书孙慎行等籍。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "十二月乙酉，榜东林党人姓名，颁示天下。戊子，戍前尚书赵南星。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "二年春正月丙子，释奠于先师孔子。丁丑，定逆案，自崔呈秀以下凡六等。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "六月，削魏忠贤党冯铨、魏广微籍。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "本纪但书毁书院、榜姓名、定逆案，不载东林源流。"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "fengyang-ming",
+  "name": "凤阳",
+  "aliases": ["凤阳府"],
+  "modern_name": "安徽省滁州市凤阳县",
+  "modern_coords": {
+    "lat": 32.87,
+    "lng": 117.56
+  },
+  "coords": {
+    "lat": 32.87,
+    "lng": 117.56
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "丙寅，陷凤阳，焚皇陵楼殿，留守朱国相等战死。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "凤阳府，明皇陵所在；崇祯八年正月张献忠陷凤阳，焚皇陵楼殿。"
+}

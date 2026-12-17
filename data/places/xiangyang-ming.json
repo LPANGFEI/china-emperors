@@ -1,0 +1,38 @@
+{
+  "id": "xiangyang-ming",
+  "name": "襄阳",
+  "aliases": ["襄阳府"],
+  "modern_name": "湖北省襄阳市襄城区",
+  "modern_coords": {
+    "lat": 32.01,
+    "lng": 112.12
+  },
+  "coords": {
+    "lat": 32.01,
+    "lng": 112.12
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十四·庄烈帝纪二",
+      "quote": "庚戌，张献忠陷襄阳，襄王翊铭、贵阳王常法并遇害，副使张克俭等死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十四·庄烈帝纪二",
+      "quote": "己巳，李自成陷襄阳，据之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "襄阳府，襄王藩封；崇祯十四年二月张献忠陷襄阳，十五年十二月李自成据之。同城异称，互见「xiangyang-song」。"
+}

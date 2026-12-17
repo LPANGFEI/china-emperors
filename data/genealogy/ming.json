@@ -1,8 +1,8 @@
 {
   "id": "ming",
   "regime_id": "ming",
-  "title": "明（太祖至神宗）",
-  "note": "节选太祖至神宗一线，含建文、景泰二帝及懿文太子朱标、兴献王朱祐杬；旁支与未收录帝系从略，非完整明帝系。",
+  "title": "明（太祖至思宗）",
+  "note": "节选太祖至思宗一线，含建文、景泰二帝及懿文太子朱标、兴献王朱祐杬；南明诸帝与旁支、未收录帝系从略，非完整明帝系。",
   "nodes": [
     {
       "id": "zhu-yuanzhang",
@@ -138,9 +138,140 @@
       "reign_start": 1572,
       "reign_end": 1620,
       "note": null
+    },
+    {
+      "id": "zhu-changluo",
+      "name": "朱常洛",
+      "title": "明光宗",
+      "person_id": "zhu-changluo",
+      "reign_start": 1620,
+      "reign_end": 1620,
+      "note": "神宗长子，万历二十九年立为皇太子；万历四十八年八月即位，九月崩，在位一月。"
+    },
+    {
+      "id": "zhu-youxiao",
+      "name": "朱由校",
+      "title": "明熹宗",
+      "person_id": "zhu-youxiao",
+      "reign_start": 1620,
+      "reign_end": 1627,
+      "note": "光宗长子，泰昌元年九月即位，以明年为天启元年。"
+    },
+    {
+      "id": "zhu-youjian",
+      "name": "朱由检",
+      "title": "明思宗（崇祯帝）",
+      "person_id": "zhu-youjian",
+      "reign_start": 1627,
+      "reign_end": 1644,
+      "note": "光宗第五子，熹宗遗诏嗣位；崇祯十七年三月京师陷，崩于万岁山。"
     }
   ],
   "edges": [
+    {
+      "from": "zhu-youxiao",
+      "to": "zhu-youjian",
+      "type": "succeeded",
+      "note": "熹宗崩，遗诏以皇第五弟信王由检嗣皇帝位。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "甲寅，大渐。乙卯，崩于乾清宫，年二十三。遗诏以皇第五弟信王由检嗣皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "明年八月，熹宗疾大渐，召王入，受遗命。丁巳，即皇帝位。大赦天下，以明年为崇祯元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-changluo",
+      "to": "zhu-youjian",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "庄烈愍皇帝，讳由检，光宗第五子也，万历三十八年十二月生。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-changluo",
+      "to": "zhu-youxiao",
+      "type": "succeeded",
+      "note": "光宗崩，皇长子嗣位。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "九月乙亥，光宗崩，遗诏皇长子嗣皇帝位。群臣哭临毕，请见皇长子于寝门，奉至文华殿行礼，还居慈庆宫。丙子，颁遗诏。时选侍李氏居乾清宫，吏部尚书周嘉谟等及御史左光斗疏请选侍移宫，御史王安舜疏论李可灼进药之误，“红丸”、“移宫”二案自是起。己卯，选侍移仁寿殿。庚辰，即皇帝位。诏赦天下，以明年为天启元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-changluo",
+      "to": "zhu-youxiao",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "熹宗达天阐道敦孝笃友章文襄武靖穆庄勤悊皇帝，讳由校，光宗长子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-yijun",
+      "to": "zhu-changluo",
+      "type": "succeeded",
+      "note": "神宗崩，皇太子嗣位。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "四十八年七月，神宗崩。丁酉，太子遵遗诏发帑金百万犒边，尽罢天下矿税，起建言得罪诸臣。己亥，再发帑金百万充边赏。八月丙午朔，即皇帝位。大赦天下，以明年为泰昌元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "from": "zhu-yijun",
+      "to": "zhu-changluo",
+      "type": "father",
+      "note": null,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "光宗崇天契道英睿恭纯宪文景武渊仁懿孝贞皇帝，讳常洛，神宗长子也。母恭妃王氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
     {
       "from": "zhu-youyuan",
       "to": "zhu-houcong",

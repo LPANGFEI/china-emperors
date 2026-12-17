@@ -1,0 +1,30 @@
+{
+  "id": "zhouzhi-ming",
+  "name": "盩厔",
+  "aliases": ["周至"],
+  "modern_name": "陕西省西安市周至县",
+  "modern_coords": {
+    "lat": 34.16,
+    "lng": 108.22
+  },
+  "coords": {
+    "lat": 34.16,
+    "lng": 108.22
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "壬戌，巡抚陕西都御史孙传庭击擒贼首高迎祥于盩厔，送京师伏诛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "盩厔县，今陕西周至；崇祯九年孙传庭擒高迎祥于此。"
+}

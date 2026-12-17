@@ -1,0 +1,96 @@
+{
+  "id": "xizong2-shechongming",
+  "regime_id": "ming",
+  "title": "永宁宣抚使奢崇明反，据重庆、围成都",
+  "type": "battle",
+  "world_event": false,
+  "date": {
+    "month": 9,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianqi",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1621,
+    "precision": "month",
+    "display": "天启元年九月乙卯（公元 1621 年）"
+  },
+  "end_date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianqi",
+    "era_year": 2,
+    "ganzhi": null,
+    "year_ce": 1622,
+    "precision": "month",
+    "display": "天启二年正月（公元 1622 年）"
+  },
+  "location_ids": ["chengdu-ming"],
+  "parties": {
+    "primary_party": "zhu-youxiao",
+    "participants": []
+  },
+  "summary": "天启元年九月乙卯，永宁宣抚使奢崇明反，杀巡抚徐可求，据重庆，分兵陷合江、纳溪、泸州；丁卯陷兴文，知县张振德死之。冬十月乙酉奢崇明围成都，布政使朱燮元固守，寻擢燮元佥都御史巡抚四川，石砫宣抚使女土官秦良玉起兵讨贼。二年正月永宁贼将罗乾象约降，与官军共击贼，成都围解。",
+  "claims": [
+    {
+      "claim_text": "乙卯，永宁宣抚使奢崇明反，杀巡抚徐可求，据重庆，分兵陷合江、纳溪、泸州。丁卯，陷兴文，知县张振德死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "乙卯，永宁宣抚使奢崇明反，杀巡抚徐可求，据重庆，分兵陷合江、纳溪、泸州。丁卯，陷兴文，知县张振德死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "乙酉，奢崇明围成都，布政使朱燮元固守。寻擢燮元佥都御史，巡抚四川。石砫宣抚使女土官秦良玉起兵讨贼。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "乙酉，奢崇明围成都，布政使朱燮元固守。寻擢燮元佥都御史，巡抚四川。石砫宣抚使女土官秦良玉起兵讨贼。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "永宁贼将罗乾象约降，与官军共击贼，成都围解。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "永宁贼将罗乾象约降，与官军共击贼，成都围解。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "乙卯，永宁宣抚使奢崇明反，杀巡抚徐可求，据重庆，分兵陷合江、纳溪、泸州。丁卯，陷兴文，知县张振德死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·熹宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

@@ -1,0 +1,124 @@
+{
+  "id": "sizong-yuanchonghuan",
+  "regime_id": "ming",
+  "title": "袁崇焕督师蓟辽、杀毛文龙，下锦衣卫狱见杀",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 4,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1628,
+    "precision": "month",
+    "display": "崇祯元年夏四月甲午（公元 1628 年）"
+  },
+  "end_date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 3,
+    "ganzhi": null,
+    "year_ce": 1630,
+    "precision": "month",
+    "display": "崇祯三年秋八月癸亥（公元 1630 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-youjian",
+    "participants": []
+  },
+  "summary": "崇祯元年四月，袁崇焕为兵部尚书、督师蓟辽；二年六月戊午崇焕杀毛文龙于双岛；十二月己巳之变中再召崇焕于平台，下锦衣卫狱；三年八月癸亥杀袁崇焕，九月逮钱龙锡下狱。",
+  "claims": [
+    {
+      "claim_text": "甲午，袁崇焕为兵部尚书，督师蓟、辽。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "甲午，袁崇焕为兵部尚书，督师蓟、辽。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "六月戊午，袁崇焕杀毛文龙于双岛。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "六月戊午，袁崇焕杀毛文龙于双岛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十二月辛亥朔，再召袁崇焕于平台，下锦衣卫狱。甲寅，总兵官祖大寿兵溃，东出关。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "十二月辛亥朔，再召袁崇焕于平台，下锦衣卫狱。甲寅，总兵官祖大寿兵溃，东出关。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "秋八月癸亥，杀袁崇焕。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "秋八月癸亥，杀袁崇焕。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "九月己卯，逮钱龙锡下狱。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "九月己卯，逮钱龙锡下狱。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "甲午，袁崇焕为兵部尚书，督师蓟、辽。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·庄烈帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["双岛在旅顺海道，本纪不载其地望，不建点位。"]
+}

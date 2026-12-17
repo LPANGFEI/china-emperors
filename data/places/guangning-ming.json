@@ -1,0 +1,30 @@
+{
+  "id": "guangning-ming",
+  "name": "广宁",
+  "aliases": ["北镇"],
+  "modern_name": "辽宁省锦州市北镇市",
+  "modern_coords": {
+    "lat": 41.6,
+    "lng": 121.8
+  },
+  "coords": {
+    "lat": 41.6,
+    "lng": 121.8
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "丙子，辽东巡抚佥都御史薛国用为兵部侍郎，经略辽东。参议王化贞为右佥都御史，巡抚广宁。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "辽东巡抚驻地；天启二年正月西平堡、平阳桥既败，巡抚王化贞走闾阳。"
+}

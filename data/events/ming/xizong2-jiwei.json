@@ -1,0 +1,141 @@
+{
+  "id": "xizong2-jiwei",
+  "regime_id": "ming",
+  "title": "即皇帝位，以明年为天启元年，改万历四十八年八月后为泰昌元年",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 9,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "taichang",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1620,
+    "precision": "month",
+    "display": "泰昌元年九月庚辰（公元 1620 年）",
+    "note": "光宗崩于泰昌元年九月乙亥朔，熹宗以九月庚辰即位；是年八月以后称泰昌元年，天启元年在明年。"
+  },
+  "end_date": {
+    "month": 10,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "taichang",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1620,
+    "precision": "month",
+    "display": "泰昌元年十月（公元 1620 年）"
+  },
+  "location_ids": ["dingling-ming"],
+  "parties": {
+    "primary_party": "zhu-youxiao",
+    "participants": []
+  },
+  "summary": "万历四十八年九月光宗崩，遗诏皇长子嗣皇帝位；选侍李氏居乾清宫，吏部尚书周嘉谟等及御史左光斗疏请移宫，御史王安舜疏论李可灼进药之误，红丸、移宫二案自是起。己卯选侍移仁寿殿，庚辰熹宗即皇帝位，诏赦天下，以明年为天启元年，己丑以是年八月以后称泰昌元年；冬十月葬显皇帝、孝端显皇后于定陵。",
+  "claims": [
+    {
+      "claim_text": "四十八年，神宗遗诏皇长孙及时册立，未及行。九月乙亥，光宗崩，遗诏皇长子嗣皇帝位。群臣哭临毕，请见皇长子于寝门，奉至文华殿行礼，还居慈庆宫。丙子，颁遗诏。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "四十八年，神宗遗诏皇长孙及时册立，未及行。九月乙亥，光宗崩，遗诏皇长子嗣皇帝位。群臣哭临毕，请见皇长子于寝门，奉至文华殿行礼，还居慈庆宫。丙子，颁遗诏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "时选侍李氏居乾清宫，吏部尚书周嘉谟等及御史左光斗疏请选侍移宫，御史王安舜疏论李可灼进药之误，“红丸”、“移宫”二案自是起。己卯，选侍移仁寿殿。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "时选侍李氏居乾清宫，吏部尚书周嘉谟等及御史左光斗疏请选侍移宫，御史王安舜疏论李可灼进药之误，“红丸”、“移宫”二案自是起。己卯，选侍移仁寿殿。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "庚辰，即皇帝位。诏赦天下，以明年为天启元年。己丑，以是年八月以后称泰昌元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "庚辰，即皇帝位。诏赦天下，以明年为天启元年。己丑，以是年八月以后称泰昌元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "辛卯，逮辽东总兵官李如柏。甲午，荫太监魏进忠兄锦衣卫千户。封乳保客氏为奉圣夫人，官其子。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "辛卯，逮辽东总兵官李如柏。甲午，荫太监魏进忠兄锦衣卫千户。封乳保客氏为奉圣夫人，官其子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "冬十月丙午，葬显皇帝、孝端显皇后于定陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "冬十月丙午，葬显皇帝、孝端显皇后于定陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "戊申，辽东巡抚都御史袁应泰为兵部侍郎，经略辽东，代熊廷弼。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "戊申，辽东巡抚都御史袁应泰为兵部侍郎，经略辽东，代熊廷弼。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "庚辰，即皇帝位。诏赦天下，以明年为天启元年。己丑，以是年八月以后称泰昌元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·熹宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "本纪万历四十八年至天启元年书「魏进忠」（天启元年二月尚有「魏进忠陵工叙录」），天启三年十二月以后书「魏忠贤」。"
+  ]
+}

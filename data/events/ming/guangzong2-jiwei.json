@@ -1,0 +1,87 @@
+{
+  "id": "guangzong2-jiwei",
+  "regime_id": "ming",
+  "title": "即皇帝位，大赦天下，以明年为泰昌元年",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "taichang",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1620,
+    "precision": "month",
+    "display": "泰昌元年八月丙午朔（公元 1620 年）",
+    "note": "光宗即位诏本以明年为泰昌元年；熹宗即位后从廷臣议改万历四十八年八月以后为泰昌元年，故本条系泰昌元年。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-changluo",
+    "participants": []
+  },
+  "summary": "万历四十八年八月丙午朔光宗即皇帝位，大赦天下，以明年为泰昌元年，蠲直省被灾租赋；己酉、甲子先后召史继偕、沈㴶、何宗彦、刘一燝、韩爌、朱国祚入阁预机务，又召叶向高，遣使恤刑。",
+  "claims": [
+    {
+      "claim_text": "八月丙午朔，即皇帝位。大赦天下，以明年为泰昌元年。蠲直省被灾租赋。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "八月丙午朔，即皇帝位。大赦天下，以明年为泰昌元年。蠲直省被灾租赋。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "己酉，吏部侍郎史继偕、南京礼部侍郎沈㴶为礼部尚书兼东阁大学士，预机务。辽东大旱。庚申，兰州黄河清，凡三日。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "己酉，吏部侍郎史继偕、南京礼部侍郎沈㴶为礼部尚书兼东阁大学士，预机务。辽东大旱。庚申，兰州黄河清，凡三日。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "甲子，礼部侍郎何宗彦、刘一燝、韩爌为礼部尚书兼东阁大学士，预机务。乙丑，南京礼部尚书朱国祚为礼部尚书兼东阁大学士，预机务。召叶向高。遣使恤刑。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "甲子，礼部侍郎何宗彦、刘一燝、韩爌为礼部尚书兼东阁大学士，预机务。乙丑，南京礼部尚书朱国祚为礼部尚书兼东阁大学士，预机务。召叶向高。遣使恤刑。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十一·光宗纪",
+      "quote": "八月丙午朔，即皇帝位。大赦天下，以明年为泰昌元年。蠲直省被灾租赋。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·光宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["纪年从熹宗后定之泰昌元年，故本条 year_ce 与万历四十八年同岁。"]
+}

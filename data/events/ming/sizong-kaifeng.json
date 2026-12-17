@@ -1,0 +1,110 @@
+{
+  "id": "sizong-kaifeng",
+  "regime_id": "ming",
+  "title": "李自成三攻开封，决河灌城，城圮溺死数十万人",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 2,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 14,
+    "ganzhi": null,
+    "year_ce": 1641,
+    "precision": "month",
+    "display": "崇祯十四年二月戊午（公元 1641 年）"
+  },
+  "end_date": {
+    "month": 9,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 15,
+    "ganzhi": null,
+    "year_ce": 1642,
+    "precision": "month",
+    "display": "崇祯十五年九月壬午（公元 1642 年）"
+  },
+  "location_ids": ["kaifeng-ming"],
+  "parties": {
+    "primary_party": "zhu-youjian",
+    "participants": []
+  },
+  "summary": "崇祯十四年正月，李自成陷河南，福王常洵遇害；二月戊午攻开封，周王恭枵、巡按御史高名衡拒却之。十五年正月孙传庭督京军救开封，贼解去；四月复围开封；九月壬午贼决河灌开封，癸未城圮，士民溺死者数十万人。",
+  "claims": [
+    {
+      "claim_text": "丙申，李自成陷河南，福王常洵遇害，前兵部尚书吕维祺等死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "丙申，李自成陷河南，福王常洵遇害，前兵部尚书吕维祺等死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "戊午，李自成攻开封，周王恭枵、巡按御史高名衡拒却之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "戊午，李自成攻开封，周王恭枵、巡按御史高名衡拒却之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十五年春正月癸未，孙传庭为兵部侍郎，督京军救开封。乙酉，杨文岳援开封，贼解去，南陷西华。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "十五年春正月癸未，孙传庭为兵部侍郎，督京军救开封。乙酉，杨文岳援开封，贼解去，南陷西华。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "夏四月癸亥，李自成复围开封。乙丑，削谢升籍。五月己巳，孙传庭入关，诛贺人龙。甲戌，张献忠陷庐州。丁亥，王朴弃市。六月戊申，贺逢圣致仕。癸丑，张四知致仕。甲寅，诏天下停刑三年。己未，詹事蒋德璟、黄景昉，戎政侍郎吴甡，俱礼部尚书兼东阁大学士，预机务。庚申，诏孙传庭出关。兵部侍郎侯恂督左良玉军援开封。壬戌，以会推阁臣下吏部尚书李日宣六人于狱，谪戍有差。甲子，祀地于北郊。是月，筑坛亲祭死事文武大臣。山西总兵官许定国援开封，溃于沁水，宁武兵溃于覃怀。秋七月己巳，左良玉、虎大威、杨德政、方国安四镇兵溃于朱仙镇。八月庚戌，安庆兵变，杀都指挥徐良宪，官军讨定之。乙丑，释黄道周于戍所，复其官。丁卯，兵部尚书陈新甲下狱，寻弃市。九月壬午，贼决河灌开封。癸未，城圮，士民溺死者数十万人。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "夏四月癸亥，李自成复围开封。乙丑，削谢升籍。五月己巳，孙传庭入关，诛贺人龙。甲戌，张献忠陷庐州。丁亥，王朴弃市。六月戊申，贺逢圣致仕。癸丑，张四知致仕。甲寅，诏天下停刑三年。己未，詹事蒋德璟、黄景昉，戎政侍郎吴甡，俱礼部尚书兼东阁大学士，预机务。庚申，诏孙传庭出关。兵部侍郎侯恂督左良玉军援开封。壬戌，以会推阁臣下吏部尚书李日宣六人于狱，谪戍有差。甲子，祀地于北郊。是月，筑坛亲祭死事文武大臣。山西总兵官许定国援开封，溃于沁水，宁武兵溃于覃怀。秋七月己巳，左良玉、虎大威、杨德政、方国安四镇兵溃于朱仙镇。八月庚戌，安庆兵变，杀都指挥徐良宪，官军讨定之。乙丑，释黄道周于戍所，复其官。丁卯，兵部尚书陈新甲下狱，寻弃市。九月壬午，贼决河灌开封。癸未，城圮，士民溺死者数十万人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十四·庄烈帝纪二",
+      "quote": "戊午，李自成攻开封，周王恭枵、巡按御史高名衡拒却之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·庄烈帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

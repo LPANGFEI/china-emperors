@@ -1,0 +1,30 @@
+{
+  "id": "wuchang-ming",
+  "name": "武昌",
+  "aliases": [],
+  "modern_name": "湖北省武汉市武昌区",
+  "modern_coords": {
+    "lat": 30.55,
+    "lng": 114.32
+  },
+  "coords": {
+    "lat": 30.55,
+    "lng": 114.32
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十四·庄烈帝纪二",
+      "quote": "壬戌，张献忠陷武昌，沈楚王华奎于江，在籍大学士贺逢圣等死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "湖广布政司治所；崇祯十六年五月张献忠陷武昌，沉楚王华奎于江。"
+}

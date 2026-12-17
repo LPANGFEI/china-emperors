@@ -1,0 +1,97 @@
+{
+  "id": "sizong-sanxiang",
+  "regime_id": "ming",
+  "title": "增田赋充饷，抽练精兵加征练饷",
+  "type": "reform",
+  "world_event": true,
+  "date": {
+    "month": 12,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 3,
+    "ganzhi": null,
+    "year_ce": 1630,
+    "precision": "month",
+    "display": "崇祯三年十二月乙巳朔（公元 1630 年）",
+    "note": "农历十二月已跨公历 1631 年初；year_ce 依年号纪年记 1630。"
+  },
+  "end_date": {
+    "month": 6,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 16,
+    "ganzhi": null,
+    "year_ce": 1643,
+    "precision": "month",
+    "display": "崇祯十六年六月癸亥（公元 1643 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-youjian",
+    "participants": []
+  },
+  "summary": "崇祯三年十二月乙巳朔增田赋充饷；十二年六月畿内、山东、河南、山西旱蝗，己酉抽练各镇精兵，复加征练饷；十六年六月癸亥诏免直省残破州县三饷及一切常赋二年。",
+  "claims": [
+    {
+      "claim_text": "十二月乙巳朔，增田赋充饷。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "十二月乙巳朔，增田赋充饷。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "六月，畿内、山东、河南、山西旱蝗。己酉，抽练各镇精兵，复加征练饷。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "六月，畿内、山东、河南、山西旱蝗。己酉，抽练各镇精兵，复加征练饷。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "六月癸亥，诏免直省残破州县三饷及一切常赋二年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "六月癸亥，诏免直省残破州县三饷及一切常赋二年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "十二月乙巳朔，增田赋充饷。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·庄烈帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["农历十二月跨公历 1631 年初；date year_ce 依旧例从年号换算记 1630。"]
+}

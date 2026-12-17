@@ -1,0 +1,72 @@
+{
+  "id": "xizong2-beng",
+  "regime_id": "ming",
+  "title": "崩于乾清宫，年二十三；遗诏信王由检嗣位；上尊谥，庙号熹宗，葬德陵",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianqi",
+    "era_year": 7,
+    "ganzhi": null,
+    "year_ce": 1627,
+    "precision": "month",
+    "display": "天启七年八月乙卯（公元 1627 年）"
+  },
+  "end_date": null,
+  "location_ids": ["deling-ming"],
+  "parties": {
+    "primary_party": "zhu-youxiao",
+    "participants": ["zhu-youjian"]
+  },
+  "summary": "天启七年八月甲寅大渐，乙卯崩于乾清宫，年二十三；遗诏以皇第五弟信王由检嗣皇帝位；冬十月庚子上尊谥，庙号熹宗，葬德陵。",
+  "claims": [
+    {
+      "claim_text": "甲寅，大渐。乙卯，崩于乾清宫，年二十三。遗诏以皇第五弟信王由检嗣皇帝位。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "甲寅，大渐。乙卯，崩于乾清宫，年二十三。遗诏以皇第五弟信王由检嗣皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "冬十月庚子，上尊谥，庙号熹宗，葬德陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "冬十月庚子，上尊谥，庙号熹宗，葬德陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "甲寅，大渐。乙卯，崩于乾清宫，年二十三。遗诏以皇第五弟信王由检嗣皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·熹宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["崩于乾清宫，本批不单列宫殿地点；location_ids 所取德陵系冬十月葬地；人物 death.place_id 留空。"]
+}

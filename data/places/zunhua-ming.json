@@ -1,0 +1,30 @@
+{
+  "id": "zunhua-ming",
+  "name": "遵化",
+  "aliases": [],
+  "modern_name": "河北省唐山市遵化市",
+  "modern_coords": {
+    "lat": 40.19,
+    "lng": 117.96
+  },
+  "coords": {
+    "lat": 40.19,
+    "lng": 117.96
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "乙酉，山海关总兵官赵率教战没于遵化。甲申，大清兵入遵化，巡抚都御史王元雅、推官何天球等死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "顺天府属县；崇祯二年十一月赵率教战没于此，大清兵入遵化。"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "yigong",
+  "term": "移宫案",
+  "aliases": ["移宫"],
+  "category": "allusion",
+  "gloss": "泰昌元年九月光宗崩，选侍李氏居乾清宫，吏部尚书周嘉谟等及御史左光斗疏请选侍移宫；己卯选侍移仁寿殿，庚辰熹宗即皇帝位，「移宫」之案自是起。",
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "九月乙亥，光宗崩，遗诏皇长子嗣皇帝位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "时选侍李氏居乾清宫，吏部尚书周嘉谟等及御史左光斗疏请选侍移宫，御史王安舜疏论李可灼进药之误，“红丸”、“移宫”二案自是起。己卯，选侍移仁寿殿。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "庚辰，即皇帝位。诏赦天下，以明年为天启元年。己丑，以是年八月以后称泰昌元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}

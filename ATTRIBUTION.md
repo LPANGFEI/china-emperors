@@ -30,6 +30,8 @@
 | 明武宗 | 明武宗坐像              | 明代佚名绘，国立故宫博物院藏（Wikimedia Commons 影印）                    | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ming_Wuzong.jpg)                                                                                                                               |
 | 明世宗 | 明世宗坐像              | 明代佚名绘，国立故宫博物院藏（Wikimedia Commons 影印）                    | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Jiajing.jpg)                                                                                                    |
 | 明穆宗 | 明穆宗坐像              | 明代佚名绘，国立故宫博物院藏（Wikimedia Commons 影印）                    | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Ming_Muzong.png)                                                                                                |
+| 明光宗 | 明光宗坐像              | 明代佚名绘，国立故宫博物院藏（Wikimedia Commons 影印）                    | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Ming_Guangzong.png)                                                                                             |
+| 明熹宗 | 明熹宗坐像              | 明代佚名绘，国立故宫博物院藏（Wikimedia Commons 影印）                    | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Tianqi.jpg)                                                                                                     |
 | 清太祖 | 清太祖天命皇帝朝服像    | 清宫佚名绘，故宫博物院藏（Wikimedia Commons 影印）                        | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%B8%85%E4%BA%BA%E7%94%BB%E5%8A%AA%E5%B0%94%E5%93%88%E8%B5%A4%E6%9C%9D%E6%9C%8D%E5%83%8F%E8%BD%B4.png)                                       |
 | 清太宗 | 清太宗皇太极朝服像      | 清宫佚名绘，故宫博物院藏（Wikimedia Commons 影印）                        | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%B8%85%E4%BA%BA%E7%94%BB%E7%9A%87%E5%A4%AA%E6%9E%81%E6%9C%9D%E6%9C%8D%E5%83%8F%E8%BD%B4.png)                                                |
 | 顺治帝 | 清世祖顺治皇帝朝服像    | 清宫佚名绘，故宫博物院藏（Wikimedia Commons 影印）                        | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%B8%85%E4%B8%96%E7%A5%96%E9%A1%BA%E6%B2%BB%E7%9A%87%E5%B8%9D%E6%9C%9D%E6%9C%8D%E5%83%8F.jpg)                                                |
@@ -45,7 +47,7 @@
 
 上述原图均为公有领域；本仓库中的 WebP 展示图不附加新的许可限制，但仍建议保留作者、收藏与来源信息。
 
-无可靠同时代画像的条目（130 位）不再在此手工列名，完整清单见站点「方法与许可」页与各人物条目 `data/people/{id}.json` 的 `image_status` / `image_note` 字段；主图位留空并写明理由，不用后世想象图或 AI 生成图填充。
+无可靠同时代画像的条目（131 位）不再在此手工列名，完整清单见站点「方法与许可」页与各人物条目 `data/people/{id}.json` 的 `image_status` / `image_note` 字段；主图位留空并写明理由，不用后世想象图或 AI 生成图填充。
 
 ## 许可全文
 

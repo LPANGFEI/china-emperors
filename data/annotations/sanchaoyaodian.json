@@ -1,0 +1,42 @@
+{
+  "id": "sanchaoyaodian",
+  "term": "三朝要典",
+  "aliases": [],
+  "category": "term",
+  "gloss": "明末官修之书。天启五年五月给事中杨所修请以梃击、红丸、移宫三案编次成书，从之；六年正月修三朝要典，六月辛卯书成、刊布中外；崇祯元年五月毁三朝要典。",
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "五月癸亥，给事中杨所修请以“梃击”、“红丸”、“移宫”三案编次成书，从之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "六年春正月戊午，修三朝要典。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "辛卯，三朝要典成，刊布中外。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "庚午，毁三朝要典。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}

@@ -1,0 +1,72 @@
+{
+  "id": "sizong-litaizi",
+  "regime_id": "ming",
+  "title": "立皇长子慈烺为皇太子，大赦",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 2,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 3,
+    "ganzhi": null,
+    "year_ce": 1630,
+    "precision": "month",
+    "display": "崇祯三年二月庚申（公元 1630 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-youjian",
+    "participants": []
+  },
+  "summary": "崇祯二年二月庚寅皇长子慈烺生，赦天下；三年二月庚申立为皇太子，大赦。",
+  "claims": [
+    {
+      "claim_text": "庚寅，皇长子慈烺生，赦天下。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "庚寅，皇长子慈烺生，赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "二月庚申，立皇长子慈烺为皇太子，大赦。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "二月庚申，立皇长子慈烺为皇太子，大赦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "二月庚申，立皇长子慈烺为皇太子，大赦。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·庄烈帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

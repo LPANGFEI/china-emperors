@@ -1,0 +1,100 @@
+{
+  "id": "sizong-luxiangsheng",
+  "regime_id": "ming",
+  "title": "大清兵入墙子岭；洪承畴大破李自成于潼关南原，卢象升败死于钜鹿",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 9,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 11,
+    "ganzhi": null,
+    "year_ce": 1638,
+    "precision": "month",
+    "display": "崇祯十一年九月辛巳（公元 1638 年）"
+  },
+  "end_date": {
+    "month": 12,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 11,
+    "ganzhi": null,
+    "year_ce": 1638,
+    "precision": "month",
+    "display": "崇祯十一年十二月庚子（公元 1638 年）",
+    "note": "农历十二月已跨公历 1639 年初；year_ce 依年号纪年记 1638。"
+  },
+  "location_ids": ["beijing-ming"],
+  "parties": {
+    "primary_party": "zhu-youjian",
+    "participants": ["hongtaiji"]
+  },
+  "summary": "崇祯十一年九月，陕西、山西旱饥；辛巳大清兵入墙子岭，总督蓟辽兵部侍郎吴阿衡死之，癸未京师戒严。冬十月卢象升入援，召对于武英殿；是月洪承畴、曹变蛟大破贼于潼关南原，李自成以数骑遁。十一月戊子罢卢象升，戴罪立功；十二月庚子方逢年罢，卢象升兵败于钜鹿，死之。",
+  "claims": [
+    {
+      "claim_text": "九月，陕西、山西旱饥。辛巳，大清兵入墙子岭，总督蓟辽兵部侍郎吴阿衡死之。癸未，京师戒严。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "九月，陕西、山西旱饥。辛巳，大清兵入墙子岭，总督蓟辽兵部侍郎吴阿衡死之。癸未，京师戒严。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "冬十月癸巳，卢象升入援，召对于武英殿。甲午，括马。卢象升、高起潜分督援军。是月，洪承畴、曹变蛟大破贼于潼关南原，李自成以数骑遁。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "冬十月癸巳，卢象升入援，召对于武英殿。甲午，括马。卢象升、高起潜分督援军。是月，洪承畴、曹变蛟大破贼于潼关南原，李自成以数骑遁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "是月，罗汝才降。十二月庚子，方逢年罢。卢象升兵败于钜鹿，死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "是月，罗汝才降。十二月庚子，方逢年罢。卢象升兵败于钜鹿，死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十四·庄烈帝纪二",
+      "quote": "九月，陕西、山西旱饥。辛巳，大清兵入墙子岭，总督蓟辽兵部侍郎吴阿衡死之。癸未，京师戒严。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·庄烈帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "农历十二月跨公历 1639 年初；end_date year_ce 依旧例从年号换算记 1638。",
+    "墙子岭、钜鹿本纪不载今地，本批不单列点位。"
+  ]
+}

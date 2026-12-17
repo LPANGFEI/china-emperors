@@ -1,0 +1,124 @@
+{
+  "id": "sizong-beng",
+  "regime_id": "ming",
+  "title": "甲申之变：京师陷，崩于万岁山；明亡，谥庄烈愍皇帝，陵曰思陵",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "month": 3,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 17,
+    "ganzhi": null,
+    "year_ce": 1644,
+    "precision": "month",
+    "display": "崇祯十七年三月丁未（公元 1644 年）"
+  },
+  "end_date": {
+    "month": 5,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 17,
+    "ganzhi": null,
+    "year_ce": 1644,
+    "precision": "month",
+    "display": "崇祯十七年五月（公元 1644 年）"
+  },
+  "location_ids": ["wansuishan-ming", "beijing-ming", "changping-ming", "siling-ming"],
+  "parties": {
+    "primary_party": "zhu-youjian",
+    "participants": []
+  },
+  "summary": "崇祯十七年二月，李自成陷太原；三月至大同，总兵官姜瓌降贼；至宣府，监视太监杜勋降；癸卯唐通、杜之秩降于自成，贼遂入关，甲辰陷昌平，乙巳犯京师、京营兵溃，丙午日晡外城陷，是夕皇后周氏崩；丁未昧爽内城陷，思宗崩于万岁山，王承恩从死，御书衣襟云「任贼分裂，无伤百姓一人」。丙辰贼迁帝、后梓宫于昌平，昌平人启田贵妃墓以葬，明亡。是年夏四月大清兵破贼于山海关；五月入京师，以帝礼改葬，谥曰庄烈愍皇帝，陵曰思陵。",
+  "claims": [
+    {
+      "claim_text": "十七年春正月庚寅朔，大风霾，凤阳地震。庚子，李建泰自请措饷治兵讨贼，许之。乙卯，幸正阳门楼，饯李建泰出师。南京地震。丙辰，工部尚书范景文、礼部侍郎丘瑜并兼东阁大学士，预机务。是月，张献忠入四川。二月辛酉，李自成陷汾州，别贼陷怀庆。丙寅，陷太原，执晋王求桂，巡抚都御史蔡懋德等死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "十七年春正月庚寅朔，大风霾，凤阳地震。庚子，李建泰自请措饷治兵讨贼，许之。乙卯，幸正阳门楼，饯李建泰出师。南京地震。丙辰，工部尚书范景文、礼部侍郎丘瑜并兼东阁大学士，预机务。是月，张献忠入四川。二月辛酉，李自成陷汾州，别贼陷怀庆。丙寅，陷太原，执晋王求桂，巡抚都御史蔡懋德等死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "三月庚寅，贼至大同，总兵官姜瓌降贼，代王传㸄遇害，巡抚都御史卫景瑗被执，自缢死。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "三月庚寅，贼至大同，总兵官姜瓌降贼，代王传㸄遇害，巡抚都御史卫景瑗被执，自缢死。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "己亥，李自成至宣府，监视太监杜勋降，巡抚都御史朱之冯等死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "己亥，李自成至宣府，监视太监杜勋降，巡抚都御史朱之冯等死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "癸卯，唐通、杜之秩降于自成，贼遂入关。甲辰，陷昌平。乙巳，贼犯京师，京营兵溃。丙午，日晡，外城陷。是夕，皇后周氏崩。丁未，昧爽，内城陷。帝崩于万岁山，王承恩从死。御书衣襟曰：“朕凉德藐躬，上干天咎，然皆诸臣误朕。朕死无面目见祖宗，自去冠冕，以发覆面。任贼分裂，无伤百姓一人。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "癸卯，唐通、杜之秩降于自成，贼遂入关。甲辰，陷昌平。乙巳，贼犯京师，京营兵溃。丙午，日晡，外城陷。是夕，皇后周氏崩。丁未，昧爽，内城陷。帝崩于万岁山，王承恩从死。御书衣襟曰：“朕凉德藐躬，上干天咎，然皆诸臣误朕。朕死无面目见祖宗，自去冠冕，以发覆面。任贼分裂，无伤百姓一人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "自大学士范景文而下死者数十人。丙辰，贼迁帝、后梓宫于昌平。昌平人启田贵妃墓以葬。明亡。是年夏四月，我大清兵破贼于山海关。五月，入京师，以帝礼改葬，令臣民为服丧三日，谥曰庄烈愍皇帝，陵曰思陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "自大学士范景文而下死者数十人。丙辰，贼迁帝、后梓宫于昌平。昌平人启田贵妃墓以葬。明亡。是年夏四月，我大清兵破贼于山海关。五月，入京师，以帝礼改葬，令臣民为服丧三日，谥曰庄烈愍皇帝，陵曰思陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十四·庄烈帝纪二",
+      "quote": "癸卯，唐通、杜之秩降于自成，贼遂入关。甲辰，陷昌平。乙巳，贼犯京师，京营兵溃。丙午，日晡，外城陷。是夕，皇后周氏崩。丁未，昧爽，内城陷。帝崩于万岁山，王承恩从死。御书衣襟曰：“朕凉德藐躬，上干天咎，然皆诸臣误朕。朕死无面目见祖宗，自去冠冕，以发覆面。任贼分裂，无伤百姓一人。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·庄烈帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["「是年夏四月，我大清兵破贼于山海关。五月，入京师，以帝礼改葬」为本纪追记清初之事，系于甲申之变之末。"]
+}

@@ -1,0 +1,166 @@
+{
+  "id": "sizong-jisi",
+  "regime_id": "ming",
+  "title": "己巳之变：大清兵入大安口，薄德胜门，克永平、滦州",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 10,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 2,
+    "ganzhi": null,
+    "year_ce": 1629,
+    "precision": "month",
+    "display": "崇祯二年冬十月戊寅（公元 1629 年）"
+  },
+  "end_date": {
+    "month": 5,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 3,
+    "ganzhi": null,
+    "year_ce": 1630,
+    "precision": "month",
+    "display": "崇祯三年五月壬辰（公元 1630 年）"
+  },
+  "location_ids": ["zunhua-ming", "yongping-ming", "luan-ming", "beijing-ming"],
+  "parties": {
+    "primary_party": "zhu-youjian",
+    "participants": ["hongtaiji"]
+  },
+  "summary": "崇祯二年冬十月，大清兵入大安口；十一月壬午京师戒严，山海关总兵官赵率教战没于遵化，大清兵入遵化，辛丑薄德胜门；召孙承宗视师通州，袁崇焕入援次蓟州。十二月辛亥朔再召袁崇焕于平台、下锦衣卫狱，遣中官趋满桂出战，桂及前总兵官孙祖寿俱战殁。三年正月大清兵克永平、滦州；五月马世龙、祖大寿诸军入滦州，大清兵东归，永平、迁安、遵化相继复。",
+  "claims": [
+    {
+      "claim_text": "冬十月戊寅，大清兵入大安口。十一月壬午朔，京师戒严。乙酉，山海关总兵官赵率教战没于遵化。甲申，大清兵入遵化，巡抚都御史王元雅、推官何天球等死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "冬十月戊寅，大清兵入大安口。十一月壬午朔，京师戒严。乙酉，山海关总兵官赵率教战没于遵化。甲申，大清兵入遵化，巡抚都御史王元雅、推官何天球等死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "丁亥，总兵官满桂入援。己丑，吏部侍郎成基命为礼部尚书兼东阁大学士，预机务。召前大学士孙承宗为兵部尚书中极殿大学士，视师通州。辛卯，袁崇焕入援，次蓟州。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "丁亥，总兵官满桂入援。己丑，吏部侍郎成基命为礼部尚书兼东阁大学士，预机务。召前大学士孙承宗为兵部尚书中极殿大学士，视师通州。辛卯，袁崇焕入援，次蓟州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "辛丑，大清兵薄德胜门。甲辰，召袁崇焕等于平台，崇焕请入城休兵，不许。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "辛丑，大清兵薄德胜门。甲辰，召袁崇焕等于平台，崇焕请入城休兵，不许。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十二月辛亥朔，再召袁崇焕于平台，下锦衣卫狱。甲寅，总兵官祖大寿兵溃，东出关。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "十二月辛亥朔，再召袁崇焕于平台，下锦衣卫狱。甲寅，总兵官祖大寿兵溃，东出关。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "丁卯，遣中官趋满桂出战，桂及前总兵官孙祖寿俱战殁。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "丁卯，遣中官趋满桂出战，桂及前总兵官孙祖寿俱战殁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "三年春正月甲申，大清兵克永平，副使郑国昌、知府张凤奇等死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "三年春正月甲申，大清兵克永平，副使郑国昌、知府张凤奇等死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "戊子，大清兵克滦州。庚寅，逮总督蓟辽都御史刘策下狱，论死。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "戊子，大清兵克滦州。庚寅，逮总督蓟辽都御史刘策下狱，论死。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "五月辛卯，马世龙、祖大寿诸军入滦州。壬辰，大清兵东归，永平、迁安、遵化相继复。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "五月辛卯，马世龙、祖大寿诸军入滦州。壬辰，大清兵东归，永平、迁安、遵化相继复。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "冬十月戊寅，大清兵入大安口。十一月壬午朔，京师戒严。乙酉，山海关总兵官赵率教战没于遵化。甲申，大清兵入遵化，巡抚都御史王元雅、推官何天球等死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·庄烈帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["本纪分书于二年、三年两岁，故 date 取入大安口之二年冬十月、end_date 取东归之三年五月。"]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "sizong-jiwei",
+  "regime_id": "ming",
+  "title": "即皇帝位，大赦天下，以明年为崇祯元年",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianqi",
+    "era_year": 7,
+    "ganzhi": null,
+    "year_ce": 1627,
+    "precision": "month",
+    "display": "天启七年八月丁巳（公元 1627 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-youjian",
+    "participants": ["zhu-youxiao"]
+  },
+  "summary": "天启七年八月，熹宗疾大渐，召信王入受遗命，丁巳思宗即皇帝位，大赦天下，以明年为崇祯元年；九月追谥生母贤妃曰孝纯皇后、册妃周氏为皇后，崇祯元年正月尊熹宗后为懿安皇后。",
+  "claims": [
+    {
+      "claim_text": "明年八月，熹宗疾大渐，召王入，受遗命。丁巳，即皇帝位。大赦天下，以明年为崇祯元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "明年八月，熹宗疾大渐，召王入，受遗命。丁巳，即皇帝位。大赦天下，以明年为崇祯元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "九月甲申，追谥生母贤妃曰孝纯皇后。丁亥，停刑。庚寅，册妃周氏为皇后。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "九月甲申，追谥生母贤妃曰孝纯皇后。丁亥，停刑。庚寅，册妃周氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "壬午，尊熹宗后为懿安皇后。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "壬午，尊熹宗后为懿安皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "明年八月，熹宗疾大渐，召王入，受遗命。丁巳，即皇帝位。大赦天下，以明年为崇祯元年。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·庄烈帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

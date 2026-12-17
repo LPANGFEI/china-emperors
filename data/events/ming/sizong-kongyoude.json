@@ -1,0 +1,142 @@
+{
+  "id": "sizong-kongyoude",
+  "regime_id": "ming",
+  "title": "孔有德吴桥兵变，陷登州、围莱州；东渡降大清，山东平",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 11,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 4,
+    "ganzhi": null,
+    "year_ce": 1631,
+    "precision": "month",
+    "display": "崇祯四年闰十一月丁卯（公元 1631 年）",
+    "note": "本纪书「闰月乙丑」在四年十一月下、十二月上，依朔闰序为闰十一月；month 记本数 11，闰月只书 display。农历闰十一月已入公历 1632 年初，year_ce 依年号纪年记 1631。"
+  },
+  "end_date": {
+    "month": 5,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 6,
+    "ganzhi": null,
+    "year_ce": 1633,
+    "precision": "month",
+    "display": "崇祯六年五月壬子（公元 1633 年）"
+  },
+  "location_ids": ["dengzhou-ming", "laizhou-ming"],
+  "parties": {
+    "primary_party": "zhu-youjian",
+    "participants": ["hongtaiji"]
+  },
+  "summary": "崇祯四年闰十一月，登州游击孔有德率师援辽，次吴桥反，陷陵县，连陷临邑、商河、齐东，屠新城；五年正月陷登州，总兵官张可大死之，二月围莱州，巡抚都御史徐从治固守；八月官军大败孔有德于黄县，进围登州；六年二月辛卯孔有德遁入海，山东平，五月壬子有德及其党耿仲明等航海降于我大清。",
+  "claims": [
+    {
+      "claim_text": "闰月乙丑，陕西降贼复叛，陷甘泉，杀参政张允登。丁卯，登州游击孔有德率师援辽，次吴桥反，陷陵县，连陷临邑、商河、齐东，屠新城。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "闰月乙丑，陕西降贼复叛，陷甘泉，杀参政张允登。丁卯，登州游击孔有德率师援辽，次吴桥反，陷陵县，连陷临邑、商河、齐东，屠新城。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "五年春正月辛丑，孔有德陷登州，游击陈良谟战死，总兵官张可大死之。巡抚都御史孙元化、副使宋光兰等被执，寻纵还。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "五年春正月辛丑，孔有德陷登州，游击陈良谟战死，总兵官张可大死之。巡抚都御史孙元化、副使宋光兰等被执，寻纵还。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "二月己巳朔，孔有德围莱州，巡抚都御史徐从治固守。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "二月己巳朔，孔有德围莱州，巡抚都御史徐从治固守。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "八月甲戌，洪承畴败贼于甘泉，贼首白广恩降。甲申，朱大典督军救莱州，前锋参将祖宽败贼于沙河。乙酉，莱州围解。癸巳，官军大败孔有德于黄县，进围登州。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "八月甲戌，洪承畴败贼于甘泉，贼首白广恩降。甲申，朱大典督军救莱州，前锋参将祖宽败贼于沙河。乙酉，莱州围解。癸巳，官军大败孔有德于黄县，进围登州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "辛卯，孔有德遁入海，山东平。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "辛卯，孔有德遁入海，山东平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "壬子，孔有德及其党耿仲明等航海降于我大清。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "壬子，孔有德及其党耿仲明等航海降于我大清。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "闰月乙丑，陕西降贼复叛，陷甘泉，杀参政张允登。丁卯，登州游击孔有德率师援辽，次吴桥反，陷陵县，连陷临邑、商河、齐东，屠新城。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·庄烈帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "本纪「闰月乙丑」在崇祯四年十一月下、十二月上，依朔闰序为闰十一月，闰月只书 display（补充规则 R4）。",
+    "闰十一月正当公历 1631 年末至 1632 年初之交；date year_ce 依旧例从年号换算记 1631（补充规则 R4）。"
+  ]
+}

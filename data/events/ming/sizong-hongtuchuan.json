@@ -1,0 +1,58 @@
+{
+  "id": "sizong-hongtuchuan",
+  "regime_id": "ming",
+  "title": "侯良柱、刘可训击斩奢崇明、安邦彦于红土川，水西贼平",
+  "type": "battle",
+  "world_event": false,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 2,
+    "ganzhi": null,
+    "year_ce": 1629,
+    "precision": "month",
+    "display": "崇祯二年秋八月甲子（公元 1629 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-youjian",
+    "participants": []
+  },
+  "summary": "崇祯二年八月甲子，总兵官侯良柱、兵备副使刘可训击斩奢崇明、安邦彦于红土川，水西贼平。",
+  "claims": [
+    {
+      "claim_text": "秋八月甲子，总兵官侯良柱、兵备副使刘可训击斩奢崇明、安邦彦于红土川，水西贼平。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "秋八月甲子，总兵官侯良柱、兵备副使刘可训击斩奢崇明、安邦彦于红土川，水西贼平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "秋八月甲子，总兵官侯良柱、兵备副使刘可训击斩奢崇明、安邦彦于红土川，水西贼平。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·庄烈帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["红土川地望本纪不载，不建点位。"]
+}

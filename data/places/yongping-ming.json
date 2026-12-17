@@ -1,0 +1,30 @@
+{
+  "id": "yongping-ming",
+  "name": "永平",
+  "aliases": ["永平府"],
+  "modern_name": "河北省秦皇岛市卢龙县",
+  "modern_coords": {
+    "lat": 39.89,
+    "lng": 118.88
+  },
+  "coords": {
+    "lat": 39.89,
+    "lng": 118.88
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "三年春正月甲申，大清兵克永平，副使郑国昌、知府张凤奇等死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "永平府治卢龙；崇祯三年正月为大清兵所克，同年五月大清兵东归后相继复。"
+}

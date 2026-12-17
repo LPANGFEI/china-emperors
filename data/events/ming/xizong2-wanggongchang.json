@@ -1,0 +1,72 @@
+{
+  "id": "xizong2-wanggongchang",
+  "regime_id": "ming",
+  "title": "王恭厂灾，死者甚众",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 5,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianqi",
+    "era_year": 6,
+    "ganzhi": null,
+    "year_ce": 1626,
+    "precision": "month",
+    "display": "天启六年五月戊申（公元 1626 年）"
+  },
+  "end_date": null,
+  "location_ids": ["beijing-ming"],
+  "parties": {
+    "primary_party": "zhu-youxiao",
+    "participants": []
+  },
+  "summary": "天启六年五月戊申，王恭厂灾，死者甚众；己酉以旱灾敕群臣修省。",
+  "claims": [
+    {
+      "claim_text": "五月戊申，王恭厂灾，死者甚众。己酉，以旱灾敕群臣修省。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "五月戊申，王恭厂灾，死者甚众。己酉，以旱灾敕群臣修省。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "六月丙子，京师地震，灵丘地震经月。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "六月丙子，京师地震，灵丘地震经月。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "五月戊申，王恭厂灾，死者甚众。己酉，以旱灾敕群臣修省。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·熹宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["王恭厂在北京城内，本纪不载其厂址，本批不单列点位，地点取京师。"]
+}

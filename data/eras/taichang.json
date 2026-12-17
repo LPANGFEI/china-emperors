@@ -1,0 +1,19 @@
+{
+  "id": "taichang",
+  "name": "泰昌",
+  "regime_id": "ming",
+  "ruler_ids": ["zhu-changluo", "zhu-youxiao"],
+  "start": {
+    "year_ce": 1620,
+    "month": 8,
+    "day": null,
+    "display": "泰昌元年（公元 1620 年）"
+  },
+  "end": {
+    "year_ce": 1620,
+    "month": null,
+    "day": null,
+    "display": "泰昌元年（公元 1620 年）"
+  },
+  "note": "万历四十八年七月神宗崩，八月丙午朔光宗即位，诏以明年为泰昌元年；九月光宗崩，熹宗即位，从廷臣议改万历四十八年八月后为泰昌元年，以明年为天启元年，故泰昌止于元年、与万历四十八年同岁。"
+}

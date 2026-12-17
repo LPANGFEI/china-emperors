@@ -1,0 +1,83 @@
+{
+  "id": "xizong2-anbangyan",
+  "regime_id": "ming",
+  "title": "水西土同知安邦彦反，围贵阳；王三善解贵阳",
+  "type": "battle",
+  "world_event": false,
+  "date": {
+    "month": 2,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianqi",
+    "era_year": 2,
+    "ganzhi": null,
+    "year_ce": 1622,
+    "precision": "month",
+    "display": "天启二年二月癸酉（公元 1622 年）"
+  },
+  "end_date": {
+    "month": 12,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianqi",
+    "era_year": 2,
+    "ganzhi": null,
+    "year_ce": 1622,
+    "precision": "month",
+    "display": "天启二年十二月己巳（公元 1622 年）",
+    "note": "农历十二月已跨公历 1623 年初；year_ce 依年号纪年记 1622。"
+  },
+  "location_ids": ["guiyang-ming"],
+  "parties": {
+    "primary_party": "zhu-youxiao",
+    "participants": []
+  },
+  "summary": "天启二年二月癸酉，水西土同知安邦彦反，陷毕节、安顺、平坝、沾益、龙里，遂围贵阳，巡抚都御史李橒、巡按御史史永安固守；十二月己巳王三善、副总兵刘超败贼于龙里，贵阳围解。",
+  "claims": [
+    {
+      "claim_text": "二月癸酉，水西土同知安邦彦反，陷毕节、安顺、平坝、沾益、龙里，遂围贵阳，巡抚都御史李橒、巡按御史史永安固守。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "二月癸酉，水西土同知安邦彦反，陷毕节、安顺、平坝、沾益、龙里，遂围贵阳，巡抚都御史李橒、巡按御史史永安固守。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十二月己巳，王三善、副总兵刘超败贼于龙里，贵阳围解。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "十二月己巳，王三善、副总兵刘超败贼于龙里，贵阳围解。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "二月癸酉，水西土同知安邦彦反，陷毕节、安顺、平坝、沾益、龙里，遂围贵阳，巡抚都御史李橒、巡按御史史永安固守。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·熹宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["农历十二月跨公历 1623 年初；year_ce 依旧例从年号换算记 1622。"]
+}

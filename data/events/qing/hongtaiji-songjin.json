@@ -15,13 +15,23 @@
     "precision": "month",
     "display": "崇德七年二月（公元 1642 年）"
   },
-  "end_date": null,
-  "location_ids": [],
+  "end_date": {
+    "month": 3,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongde",
+    "era_year": 7,
+    "ganzhi": null,
+    "year_ce": 1642,
+    "precision": "month",
+    "display": "崇德七年三月（公元 1642 年）"
+  },
+  "location_ids": ["jinzhou-ming"],
   "parties": {
     "primary_party": "hongtaiji",
-    "participants": []
+    "participants": ["zhu-youjian"]
   },
-  "summary": "崇德七年二月辛酉，豪格等奏拔松山，擒明总督洪承畴等；三月己卯，克锦州，祖大寿以所部七千馀人出降。",
+  "summary": "崇德七年（明崇祯十五年）：四月大清兵攻锦州，祖大寿拒守；七月洪承畴援锦州驻师松山，八月援兵战于松山，阳和总兵官杨国柱败没，吴三桂、王朴自松山遁、诸军夜溃；二月辛酉豪格等奏拔松山，擒明总督洪承畴、巡抚邱民仰、总兵曹变蛟、王廷臣等，《明史》书戊午大清兵克松山、洪承畴降；三月己卯克锦州，祖大寿以所部七千馀人出降。",
   "claims": [
     {
       "claim_text": "崇德七年二月辛酉，豪格、阿达礼、多铎、罗洛宏奏拔松山，擒明总督洪承畴，巡抚邱民仰，总兵王廷臣、曹变蛟、祖大乐，游击祖大名、大成等。",
@@ -52,6 +62,62 @@
           "edition": "维基文库简体标点本"
         }
       ]
+    },
+    {
+      "claim_text": "夏四月壬子，大清兵攻锦州，祖大寿拒守。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "夏四月壬子，大清兵攻锦州，祖大寿拒守。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "壬寅，洪承畴援锦州，驻师松山。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "壬寅，洪承畴援锦州，驻师松山。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "八月乙巳，援兵战于松山，阳和总兵官杨国柱败没。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "八月乙巳，援兵战于松山，阳和总兵官杨国柱败没。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "戊午，大清兵克松山，洪承畴降，巡抚都御史丘民仰，总兵官曹变蛟、王廷臣，副总兵江翥、饶勋等死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "戊午，大清兵克松山，洪承畴降，巡抚都御史丘民仰，总兵官曹变蛟、王廷臣，副总兵江翥、饶勋等死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
     }
   ],
   "sources": [
@@ -72,6 +138,14 @@
       "source_type": "official_history",
       "note": "《清史稿》为未定稿。",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十四·庄烈帝纪二",
+      "quote": "戊午，大清兵克松山，洪承畴降，巡抚都御史丘民仰，总兵官曹变蛟、王廷臣，副总兵江翥、饶勋等死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "high",
@@ -80,5 +154,8 @@
   "verified_by": "Qoder（AI 逐条回查）",
   "verified_date": "2026-12-17",
   "self_verified": true,
-  "notes": []
+  "notes": [
+    "两侧纪年对照：崇德七年二月、三月＝明崇祯十五年二月、三月；明侧另书十四年四月攻锦州、十四年七月洪承畴驻松山。",
+    "2026-12-18 批 17 并入《明史》本纪并列 claims（第 46 条一事一条，不复制），明侧原独立条目已撤；新增引文经 verify:quotes 逐字复验，原清侧引文回查记录不变。"
+  ]
 }

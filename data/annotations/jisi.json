@@ -1,0 +1,50 @@
+{
+  "id": "jisi",
+  "term": "己巳之变",
+  "aliases": [],
+  "category": "allusion",
+  "gloss": "崇祯二年（己巳，公元 1629 年）冬十月戊寅，大清兵入大安口；十一月京师戒严，山海关总兵官赵率教战没于遵化，辛丑大清兵薄德胜门。三年正月克永平、滦州，五月马世龙、祖大寿诸军入滦州，大清兵东归，永平、迁安、遵化相继复。",
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "冬十月戊寅，大清兵入大安口。十一月壬午朔，京师戒严。乙酉，山海关总兵官赵率教战没于遵化。甲申，大清兵入遵化，巡抚都御史王元雅、推官何天球等死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "三年春正月甲申，大清兵克永平，副使郑国昌、知府张凤奇等死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "戊子，大清兵克滦州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "辛丑，大清兵薄德胜门。甲辰，召袁崇焕等于平台，崇焕请入城休兵，不许。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "五月辛卯，马世龙、祖大寿诸军入滦州。壬辰，大清兵东归，永平、迁安、遵化相继复。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": null
+}

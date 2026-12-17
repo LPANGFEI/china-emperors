@@ -1,0 +1,30 @@
+{
+  "id": "luan-ming",
+  "name": "滦州",
+  "aliases": [],
+  "modern_name": "河北省唐山市滦州市",
+  "modern_coords": {
+    "lat": 39.74,
+    "lng": 118.7
+  },
+  "coords": {
+    "lat": 39.74,
+    "lng": 118.7
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "戊子，大清兵克滦州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "永平府属州；崇祯三年正月陷，五月马世龙、祖大寿诸军入滦州。"
+}

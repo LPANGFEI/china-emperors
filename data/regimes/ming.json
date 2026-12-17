@@ -22,7 +22,10 @@
     "zhu-houzhao",
     "zhu-houcong",
     "zhu-zaigou",
-    "ming-shenzong"
+    "ming-shenzong",
+    "zhu-changluo",
+    "zhu-youxiao",
+    "zhu-youjian"
   ],
   "description": "朱元璋建立的王朝，初都应天，永乐后迁都北京。",
   "sources": [

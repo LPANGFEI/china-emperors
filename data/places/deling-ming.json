@@ -1,0 +1,30 @@
+{
+  "id": "deling-ming",
+  "name": "德陵",
+  "aliases": ["明德陵"],
+  "modern_name": "北京市昌平区天寿山",
+  "modern_coords": {
+    "lat": 40.25,
+    "lng": 116.22
+  },
+  "coords": {
+    "lat": 40.25,
+    "lng": 116.22
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "冬十月庚子，上尊谥，庙号熹宗，葬德陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "熹宗陵，在天寿山陵区，庆陵之西。"
+}

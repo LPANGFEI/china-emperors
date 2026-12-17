@@ -1,0 +1,96 @@
+{
+  "id": "xizong2-xuhongru",
+  "regime_id": "ming",
+  "title": "山东白莲贼徐鸿儒反，陷邹县、滕县；官军复邹县",
+  "type": "battle",
+  "world_event": false,
+  "date": {
+    "month": 5,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianqi",
+    "era_year": 2,
+    "ganzhi": null,
+    "year_ce": 1622,
+    "precision": "month",
+    "display": "天启二年五月丙午（公元 1622 年）"
+  },
+  "end_date": {
+    "month": 10,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianqi",
+    "era_year": 2,
+    "ganzhi": null,
+    "year_ce": 1622,
+    "precision": "month",
+    "display": "天启二年十月辛巳（公元 1622 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-youxiao",
+    "participants": []
+  },
+  "summary": "天启二年五月丙午，山东白莲贼徐鸿儒反，陷郓城；六月戊辰陷邹县、滕县，滕县知县姬文胤死之；十月辛巳官军复邹县，擒徐鸿儒等，山东贼平。",
+  "claims": [
+    {
+      "claim_text": "丙午，山东白莲贼徐鸿儒反，陷郓城。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "丙午，山东白莲贼徐鸿儒反，陷郓城。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "六月戊辰，徐鸿儒陷邹县、滕县，滕县知县姬文胤死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "六月戊辰，徐鸿儒陷邹县、滕县，滕县知县姬文胤死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "辛巳，官军复邹县，擒徐鸿儒等，山东贼平。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "辛巳，官军复邹县，擒徐鸿儒等，山东贼平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "丙午，山东白莲贼徐鸿儒反，陷郓城。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·熹宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

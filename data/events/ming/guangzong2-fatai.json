@@ -1,0 +1,58 @@
+{
+  "id": "guangzong2-fatai",
+  "regime_id": "ming",
+  "title": "遵遗诏发帑金犒边，尽罢天下矿税",
+  "type": "reform",
+  "world_event": false,
+  "date": {
+    "month": 7,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "wanli",
+    "era_year": 48,
+    "ganzhi": null,
+    "year_ce": 1620,
+    "precision": "month",
+    "display": "万历四十八年七月丁酉（公元 1620 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-changluo",
+    "participants": []
+  },
+  "summary": "万历四十八年七月神宗崩，太子遵遗诏发帑金百万犒边，尽罢天下矿税，起建言得罪诸臣；己亥再发帑金百万充边赏。",
+  "claims": [
+    {
+      "claim_text": "四十八年七月，神宗崩。丁酉，太子遵遗诏发帑金百万犒边，尽罢天下矿税，起建言得罪诸臣。己亥，再发帑金百万充边赏。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "四十八年七月，神宗崩。丁酉，太子遵遗诏发帑金百万犒边，尽罢天下矿税，起建言得罪诸臣。己亥，再发帑金百万充边赏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十一·光宗纪",
+      "quote": "四十八年七月，神宗崩。丁酉，太子遵遗诏发帑金百万犒边，尽罢天下矿税，起建言得罪诸臣。己亥，再发帑金百万充边赏。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·光宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

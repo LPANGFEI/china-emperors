@@ -1,0 +1,491 @@
+{
+  "id": "zhu-youxiao",
+  "name": "明熹宗",
+  "name_en": "Emperor Xizong of Ming",
+  "sort_name": "明熹宗",
+  "aliases": ["朱由校", "天启帝", "明熹宗"],
+  "names": {
+    "family": "朱",
+    "given": "由校",
+    "style": null
+  },
+  "temple_name": "熹宗",
+  "posthumous_name": {
+    "full": "达天阐道敦孝笃友章文襄武靖穆庄勤悊皇帝",
+    "short": "勤悊"
+  },
+  "regnal_names": ["天启"],
+  "honorific": null,
+  "tomb_name": "德陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "ming",
+  "roles": [
+    {
+      "regime_id": "ming",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1620,
+      "end": 1627,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["tianqi"],
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "庚辰，即皇帝位。诏赦天下，以明年为天启元年。己丑，以是年八月以后称泰昌元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "month": 11,
+      "day": null,
+      "month_unknown": false,
+      "era_id": "wanli",
+      "era_year": 33,
+      "ganzhi": null,
+      "year_ce": 1605,
+      "precision": "month",
+      "display": "万历三十三年十一月（公元 1605 年）",
+      "note": "本纪系神宗以元孙生诏告天下于万历三十三年十一月；农历十一月正当公历 1605 年末至 1606 年初之交，year_ce 依年号纪年记 1605。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷二十二·熹宗纪",
+        "quote": "熹宗达天阐道敦孝笃友章文襄武靖穆庄勤悊皇帝，讳由校，光宗长子也。母选侍王氏。万历三十三年十一月，神宗以元孙生，诏告天下。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "month": 8,
+      "day": null,
+      "month_unknown": false,
+      "era_id": "tianqi",
+      "era_year": 7,
+      "ganzhi": null,
+      "year_ce": 1627,
+      "precision": "month",
+      "display": "天启七年八月（公元 1627 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷二十二·熹宗纪",
+        "quote": "甲寅，大渐。乙卯，崩于乾清宫，年二十三。遗诏以皇第五弟信王由检嗣皇帝位。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "deling-ming",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷二十二·熹宗纪",
+        "quote": "冬十月庚子，上尊谥，庙号熹宗，葬德陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "光宗长子，母选侍王氏；万历三十三年十一月神宗以元孙生诏告天下",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "熹宗达天阐道敦孝笃友章文襄武靖穆庄勤悊皇帝，讳由校，光宗长子也。母选侍王氏。万历三十三年十一月，神宗以元孙生，诏告天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "泰昌元年九月光宗崩，遗诏皇长子嗣皇帝位；庚辰即皇帝位，诏赦天下，以明年为天启元年，己丑以是年八月以后称泰昌元年",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "四十八年，神宗遗诏皇长孙及时册立，未及行。九月乙亥，光宗崩，遗诏皇长子嗣皇帝位。群臣哭临毕，请见皇长子于寝门，奉至文华殿行礼，还居慈庆宫。丙子，颁遗诏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "庚辰，即皇帝位。诏赦天下，以明年为天启元年。己丑，以是年八月以后称泰昌元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "红丸、移宫",
+      "value": "选侍李氏居乾清宫，周嘉谟等及左光斗疏请移宫，王安舜疏论李可灼进药之误，红丸、移宫二案自是起",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "时选侍李氏居乾清宫，吏部尚书周嘉谟等及御史左光斗疏请选侍移宫，御史王安舜疏论李可灼进药之误，“红丸”、“移宫”二案自是起。己卯，选侍移仁寿殿。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "沈辽之失",
+      "value": "天启元年三月大清兵取沈阳、辽阳，经略袁应泰死之；二年正月取西平堡，王化贞与熊廷弼俱入关",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "三月乙卯，大清兵取沈阳，总兵官尤世功、贺世贤战死。总兵官陈策、童仲揆、戚金、张名世帅诸将援辽，战于浑河，皆败没。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "壬戌，大清兵取辽阳，经略袁应泰等死之。巡按御史张铨被执，不屈死。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "丁巳，大清兵取西平堡，副将罗一贵死之。镇武营总兵官刘渠、祁秉忠逆战于平阳桥，败没。王化贞走闾阳，与熊廷弼等俱入关。参政高邦佐留松山，死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "永宁、水西之乱",
+      "value": "元年九月奢崇明反，据重庆、围成都；二年二月安邦彦反，围贵阳，十二月王三善败贼于龙里，贵阳围解",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "乙卯，永宁宣抚使奢崇明反，杀巡抚徐可求，据重庆，分兵陷合江、纳溪、泸州。丁卯，陷兴文，知县张振德死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "二月癸酉，水西土同知安邦彦反，陷毕节、安顺、平坝、沾益、龙里，遂围贵阳，巡抚都御史李橒、巡按御史史永安固守。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "十二月己巳，王三善、副总兵刘超败贼于龙里，贵阳围解。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "山东之乱",
+      "value": "二年五月白莲贼徐鸿儒反，陷郓城、邹县、滕县；十月官军复邹县，擒徐鸿儒，山东贼平",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "丙午，山东白莲贼徐鸿儒反，陷郓城。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "辛巳，官军复邹县，擒徐鸿儒等，山东贼平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "魏忠贤之祸",
+      "value": "三年十二月魏忠贤总督东厂；四年杨涟劾二十四大罪不纳；五年谳汪文言狱、逮杨涟左光斗等，毁东林讲学书院，榜东林党人姓名；六年闰六月潘汝桢请建生祠，嗣是建祠几遍天下，冬十月进忠贤爵上公",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "庚戌，魏忠贤总督东厂。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "六月癸未，左副都御史杨涟劾魏忠贤二十四大罪，南北诸臣论忠贤者相继，皆不纳。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "丁丑，谳汪文言狱，逮杨涟、左光斗、袁化中、魏大中、周朝瑞、顾大章，削尚书赵南星等籍。未几，涟等逮至，下镇抚司狱，相继死狱中。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "十二月乙酉，榜东林党人姓名，颁示天下。戊子，戍前尚书赵南星。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "闰月辛丑，巡抚浙江佥都御史潘汝桢请建魏忠贤生祠，许之。嗣是建祠几遍天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "冬十月戊申，进魏忠贤爵上公，魏良卿宁国公，予诰券，加赐庄田一千顷。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "宁远、锦州之战",
+      "value": "六年正月大清兵围宁远，满桂、袁崇焕固守，己巳围解；七年五月围锦州、攻宁远，六月锦州围解，七月罢袁崇焕",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "丁卯，大清兵围宁远，总兵官满桂、宁前道参政袁崇焕固守。己巳，围解。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "丙子，大清兵围锦州。癸巳，攻宁远。六月庚子，锦州围解。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "秋七月乙丑朔，帝不豫。丙寅，罢袁崇焕。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "灾异",
+      "value": "六年五月王恭厂灾，死者甚众；六月京师地震，灵丘地震经月",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "五月戊申，王恭厂灾，死者甚众。己酉，以旱灾敕群臣修省。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "七年八月甲寅大渐，乙卯崩于乾清宫，年二十三；遗诏以皇第五弟信王由检嗣皇帝位；冬十月上尊谥，庙号熹宗，葬德陵",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "甲寅，大渐。乙卯，崩于乾清宫，年二十三。遗诏以皇第五弟信王由检嗣皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "冬十月庚子，上尊谥，庙号熹宗，葬德陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "guangzong2-beng",
+    "xizong2-jiwei",
+    "nurhaci-liaoyang",
+    "xizong2-guangning",
+    "xizong2-shechongming",
+    "xizong2-anbangyan",
+    "xizong2-xuhongru",
+    "xizong2-xinwang",
+    "xizong2-donglin",
+    "xizong2-yaodian",
+    "nurhaci-ningyuan",
+    "xizong2-wanggongchang",
+    "xizong2-shengci",
+    "xizong2-jinzhou",
+    "xizong2-beng",
+    "sizong-jiwei"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "zhu-changluo",
+      "person_name": "朱常洛",
+      "note": "明光宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "熹宗达天阐道敦孝笃友章文襄武靖穆庄勤悊皇帝，讳由校，光宗长子也。母选侍王氏。万历三十三年十一月，神宗以元孙生，诏告天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "王氏",
+      "note": "光宗选侍；本纪万历四十八年十一月追谥皇妣孝元贞皇后、生母孝和皇太后。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "熹宗达天阐道敦孝笃友章文襄武靖穆庄勤悊皇帝，讳由校，光宗长子也。母选侍王氏。万历三十三年十一月，神宗以元孙生，诏告天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "十一月丙子，追谥皇妣孝元贞皇后，生母孝和皇太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "spouse",
+      "person_id": null,
+      "person_name": "张氏",
+      "note": "天启元年四月戊戌册为皇后。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "戊戌，册皇后张氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": "zhu-youjian",
+      "person_name": "朱由检",
+      "note": "光宗第五子，天启二年封信王；熹宗遗诏嗣位，即明思宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "乙卯，封皇弟由检为信王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "甲寅，大渐。乙卯，崩于乾清宫，年二十三。遗诏以皇第五弟信王由检嗣皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["zhu-youxiao-portrait"],
+  "image_status": "available",
+  "image_note": "明熹宗坐像，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "evaluations": [
+    {
+      "evaluator": "《明史》赞",
+      "type": "contemporary",
+      "quote": "明自世宗而后，纲纪日以陵夷，神宗末年，废坏极矣。虽有刚明英武之君，已难复振。而重以帝之庸懦，妇寺窃柄，滥赏淫刑，忠良惨祸，亿兆离心，虽欲不亡，何可得哉。",
+      "source": {
+        "work": "明史",
+        "chapter": "卷二十二·熹宗纪·赞",
+        "quote": "明自世宗而后，纲纪日以陵夷，神宗末年，废坏极矣。虽有刚明英武之君，已难复振。而重以帝之庸懦，妇寺窃柄，滥赏淫刑，忠良惨祸，亿兆离心，虽欲不亡，何可得哉。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《明史·熹宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "即位之年系泰昌元年（万历四十八年八月以后），天启元年在明年；roles 只记本人改元之天启。",
+    "崩于乾清宫，本批不单列宫殿地点，death.place_id 留空。",
+    "本纪万历四十八年至天启元年书「魏进忠」（天启元年二月尚有「魏进忠陵工叙录」），天启三年十二月以后书「魏忠贤」。"
+  ]
+}

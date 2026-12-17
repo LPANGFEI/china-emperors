@@ -1,0 +1,30 @@
+{
+  "id": "siling-ming",
+  "name": "思陵",
+  "aliases": ["明思陵"],
+  "modern_name": "北京市昌平区天寿山",
+  "modern_coords": {
+    "lat": 40.24,
+    "lng": 116.21
+  },
+  "coords": {
+    "lat": 40.24,
+    "lng": 116.21
+  },
+  "precision": "approx",
+  "kind": "tomb",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十四·庄烈帝纪二",
+      "quote": "丙辰，贼迁帝、后梓宫于昌平。昌平人启田贵妃墓以葬。明亡。是年夏四月，我大清兵破贼于山海关。五月，入京师，以帝礼改葬，令臣民为服丧三日，谥曰庄烈愍皇帝，陵曰思陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "思宗陵；李自成军退后昌平人启田贵妃墓以葬，清以帝礼改葬。"
+}

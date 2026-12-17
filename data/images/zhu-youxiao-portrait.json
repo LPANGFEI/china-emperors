@@ -1,0 +1,22 @@
+{
+  "id": "zhu-youxiao-portrait",
+  "person_id": "zhu-youxiao",
+  "title": "明熹宗坐像",
+  "kind": "portrait",
+  "reliability": "near_contemporary",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Tianqi.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "credit": "明代佚名绘，国立故宫博物院藏（Wikimedia Commons 影印）",
+  "date": "明代",
+  "collection": "国立故宫博物院（台北）",
+  "note": "明熹宗坐像轴，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "file": {
+    "path": "/images/zhu-youxiao.webp",
+    "width": 1240,
+    "height": 1600,
+    "bytes": 645468,
+    "sha256": "f653b62da4fb6625075e354bde4380082f4184ae16ba6b9ad005df284cf2fae7",
+    "format": "webp"
+  }
+}

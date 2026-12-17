@@ -1,0 +1,30 @@
+{
+  "id": "wansuishan-ming",
+  "name": "万岁山",
+  "aliases": ["煤山", "景山"],
+  "modern_name": "北京市西城区景山公园",
+  "modern_coords": {
+    "lat": 39.925,
+    "lng": 116.395
+  },
+  "coords": {
+    "lat": 39.925,
+    "lng": 116.395
+  },
+  "precision": "approx",
+  "kind": "death",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十四·庄烈帝纪二",
+      "quote": "丁未，昧爽，内城陷。帝崩于万岁山，王承恩从死。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "在京师宫城之后，即今景山；本纪只书「帝崩于万岁山，王承恩从死」，崇祯十七年三月丁未思宗崩于此。"
+}

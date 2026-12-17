@@ -1,0 +1,99 @@
+{
+  "id": "guangzong2-beng",
+  "regime_id": "ming",
+  "title": "崩于乾清宫，在位一月；上尊谥，庙号光宗，葬庆陵",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 9,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "taichang",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1620,
+    "precision": "month",
+    "display": "泰昌元年九月乙亥朔（公元 1620 年）"
+  },
+  "end_date": {
+    "month": 10,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "taichang",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1620,
+    "precision": "month",
+    "display": "泰昌元年十月（公元 1620 年）"
+  },
+  "location_ids": ["qingling-ming"],
+  "parties": {
+    "primary_party": "zhu-changluo",
+    "participants": ["zhu-youxiao"]
+  },
+  "summary": "泰昌元年九月乙亥朔光宗崩于乾清宫，在位一月，年三十有九；熹宗即位，从廷臣议改万历四十八年八月后为泰昌元年；冬十月上尊谥，庙号光宗，葬庆陵。",
+  "claims": [
+    {
+      "claim_text": "九月乙亥朔，崩于乾清宫，在位一月，年三十有九。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "九月乙亥朔，崩于乾清宫，在位一月，年三十有九。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "熹宗即位，从廷臣议，改万历四十八年八月后为泰昌元年。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "熹宗即位，从廷臣议，改万历四十八年八月后为泰昌元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "冬十月，上尊谥，庙号光宗，葬庆陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "冬十月，上尊谥，庙号光宗，葬庆陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十一·光宗纪",
+      "quote": "九月乙亥朔，崩于乾清宫，在位一月，年三十有九。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·光宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "崩于乾清宫，本批不单列宫殿地点；location_ids 所取庆陵系本月葬地（补充规则 R5 同类口径）。",
+    "人物 death.place_id 留空。"
+  ]
+}

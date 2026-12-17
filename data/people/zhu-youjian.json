@@ -1,0 +1,605 @@
+{
+  "id": "zhu-youjian",
+  "name": "明思宗",
+  "name_en": "Emperor Chongzhen of Ming",
+  "sort_name": "明思宗",
+  "aliases": ["朱由检", "崇祯帝", "庄烈帝", "明思宗"],
+  "names": {
+    "family": "朱",
+    "given": "由检",
+    "style": null
+  },
+  "temple_name": null,
+  "posthumous_name": {
+    "full": "庄烈愍皇帝",
+    "short": "烈愍"
+  },
+  "regnal_names": ["崇祯"],
+  "honorific": null,
+  "tomb_name": "思陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "ming",
+  "roles": [
+    {
+      "regime_id": "ming",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1627,
+      "end": 1644,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["chongzhen"],
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "明年八月，熹宗疾大渐，召王入，受遗命。丁巳，即皇帝位。大赦天下，以明年为崇祯元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "month": 12,
+      "day": null,
+      "month_unknown": false,
+      "era_id": "wanli",
+      "era_year": 38,
+      "ganzhi": null,
+      "year_ce": 1610,
+      "precision": "month",
+      "display": "万历三十八年十二月（公元 1610 年）",
+      "note": "本纪系思宗生于万历三十八年十二月；农历十二月已跨公历 1611 年初，year_ce 依年号纪年记 1610。"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷二十三·庄烈帝纪一",
+        "quote": "庄烈愍皇帝，讳由检，光宗第五子也，万历三十八年十二月生。母贤妃刘氏，早薨。天启二年，封信王。六年十一月，出居信邸。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "month": 3,
+      "day": null,
+      "month_unknown": false,
+      "era_id": "chongzhen",
+      "era_year": 17,
+      "ganzhi": null,
+      "year_ce": 1644,
+      "precision": "month",
+      "display": "崇祯十七年三月（公元 1644 年）"
+    },
+    "place_id": "wansuishan-ming",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷二十四·庄烈帝纪二",
+        "quote": "癸卯，唐通、杜之秩降于自成，贼遂入关。甲辰，陷昌平。乙巳，贼犯京师，京营兵溃。丙午，日晡，外城陷。是夕，皇后周氏崩。丁未，昧爽，内城陷。帝崩于万岁山，王承恩从死。御书衣襟曰：“朕凉德藐躬，上干天咎，然皆诸臣误朕。朕死无面目见祖宗，自去冠冕，以发覆面。任贼分裂，无伤百姓一人。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "siling-ming",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷二十四·庄烈帝纪二",
+        "quote": "自大学士范景文而下死者数十人。丙辰，贼迁帝、后梓宫于昌平。昌平人启田贵妃墓以葬。明亡。是年夏四月，我大清兵破贼于山海关。五月，入京师，以帝礼改葬，令臣民为服丧三日，谥曰庄烈愍皇帝，陵曰思陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "光宗第五子，万历三十八年十二月生；母贤妃刘氏，早薨；天启二年封信王，六年十一月出居信邸",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "庄烈愍皇帝，讳由检，光宗第五子也，万历三十八年十二月生。母贤妃刘氏，早薨。天启二年，封信王。六年十一月，出居信邸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "天启七年八月熹宗疾大渐，召王入受遗命，丁巳即皇帝位，大赦天下，以明年为崇祯元年",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "明年八月，熹宗疾大渐，召王入，受遗命。丁巳，即皇帝位。大赦天下，以明年为崇祯元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "追谥生母、册后",
+      "value": "九月追谥生母贤妃曰孝纯皇后，册妃周氏为皇后；崇祯元年尊熹宗后为懿安皇后",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "九月甲申，追谥生母贤妃曰孝纯皇后。丁亥，停刑。庚寅，册妃周氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "壬午，尊熹宗后为懿安皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "诛魏忠贤、定逆案",
+      "value": "天启七年十一月安置魏忠贤于凤阳，忠贤缢死；崇祯元年戮魏忠贤及崔呈秀尸、毁三朝要典；二年正月定逆案，自崔呈秀以下凡六等",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "十一月甲子，安置魏忠贤于凤阳。戊辰，撤各边镇守内臣。己巳，魏忠贤缢死。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "崇祯元年春正月辛巳，诏内臣非奉命不得出禁门。壬午，尊熹宗后为懿安皇后。丙戌，戮魏忠贤及其党崔呈秀尸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "庚午，毁三朝要典。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "二年春正月丙子，释奠于先师孔子。丁丑，定逆案，自崔呈秀以下凡六等。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "己巳之变",
+      "value": "崇祯二年冬十月大清兵入大安口，十一月京师戒严、薄德胜门；三年正月克永平、滦州，五月东归，永平、迁安、遵化相继复",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "冬十月戊寅，大清兵入大安口。十一月壬午朔，京师戒严。乙酉，山海关总兵官赵率教战没于遵化。甲申，大清兵入遵化，巡抚都御史王元雅、推官何天球等死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "辛丑，大清兵薄德胜门。甲辰，召袁崇焕等于平台，崇焕请入城休兵，不许。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "五月辛卯，马世龙、祖大寿诸军入滦州。壬辰，大清兵东归，永平、迁安、遵化相继复。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "袁崇焕之狱",
+      "value": "元年四月袁崇焕为兵部尚书督师蓟辽；二年六月杀毛文龙于双岛，十二月下锦衣卫狱；三年八月杀崇焕",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "甲午，袁崇焕为兵部尚书，督师蓟、辽。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "六月戊午，袁崇焕杀毛文龙于双岛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "秋八月癸亥，杀袁崇焕。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "孔有德之乱",
+      "value": "四年闰十一月孔有德吴桥兵变；五年陷登州、围莱州；六年二月遁入海，五月航海降于大清，山东平",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "闰月乙丑，陕西降贼复叛，陷甘泉，杀参政张允登。丁卯，登州游击孔有德率师援辽，次吴桥反，陷陵县，连陷临邑、商河、齐东，屠新城。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "五年春正月辛丑，孔有德陷登州，游击陈良谟战死，总兵官张可大死之。巡抚都御史孙元化、副使宋光兰等被执，寻纵还。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "辛卯，孔有德遁入海，山东平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "壬子，孔有德及其党耿仲明等航海降于我大清。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "流寇与加饷",
+      "value": "三年十二月增田赋充饷；八年正月张献忠陷凤阳焚皇陵楼殿，十月下诏罪己；十二年六月抽练各镇精兵、复加征练饷；十四年正月李自成陷河南、福王常洵遇害，十五年九月决河灌开封",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "十二月乙巳朔，增田赋充饷。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "八年春正月乙卯，贼陷上蔡，连陷汜水、荥阳、固始。己未，洪承畴出关讨贼。辛酉，张献忠陷颍州。丙寅，陷凤阳，焚皇陵楼殿，留守朱国相等战死。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "冬十月庚辰，下诏罪己，辟居武英殿，减膳撤乐，示与将士同甘苦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "丙申，李自成陷河南，福王常洵遇害，前兵部尚书吕维祺等死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "夏四月癸亥，李自成复围开封。乙丑，削谢升籍。五月己巳，孙传庭入关，诛贺人龙。甲戌，张献忠陷庐州。丁亥，王朴弃市。六月戊申，贺逢圣致仕。癸丑，张四知致仕。甲寅，诏天下停刑三年。己未，詹事蒋德璟、黄景昉，戎政侍郎吴甡，俱礼部尚书兼东阁大学士，预机务。庚申，诏孙传庭出关。兵部侍郎侯恂督左良玉军援开封。壬戌，以会推阁臣下吏部尚书李日宣六人于狱，谪戍有差。甲子，祀地于北郊。是月，筑坛亲祭死事文武大臣。山西总兵官许定国援开封，溃于沁水，宁武兵溃于覃怀。秋七月己巳，左良玉、虎大威、杨德政、方国安四镇兵溃于朱仙镇。八月庚戌，安庆兵变，杀都指挥徐良宪，官军讨定之。乙丑，释黄道周于戍所，复其官。丁卯，兵部尚书陈新甲下狱，寻弃市。九月壬午，贼决河灌开封。癸未，城圮，士民溺死者数十万人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "六月，畿内、山东、河南、山西旱蝗。己酉，抽练各镇精兵，复加征练饷。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "松锦与潼关",
+      "value": "十四年四月大清兵攻锦州，十五年二月克松山、洪承畴降，三月祖大寿以锦州降；十六年十月陷潼关、孙传庭死之，旋陷西安",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "夏四月壬子，大清兵攻锦州，祖大寿拒守。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "戊午，大清兵克松山，洪承畴降，巡抚都御史丘民仰，总兵官曹变蛟、王廷臣，副总兵江翥、饶勋等死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "冬十月辛酉朔，享太庙。丙寅，李自成陷潼关，督师尚书孙传庭死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "壬申，李自成陷西安，秦王存枢降，巡抚都御史冯师孔、按察使黄䌹等死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "十七年三月丁未内城陷，崩于万岁山，王承恩从死；昌平人启田贵妃墓以葬，明亡；大清入京师以帝礼改葬，谥庄烈愍皇帝，陵曰思陵",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "癸卯，唐通、杜之秩降于自成，贼遂入关。甲辰，陷昌平。乙巳，贼犯京师，京营兵溃。丙午，日晡，外城陷。是夕，皇后周氏崩。丁未，昧爽，内城陷。帝崩于万岁山，王承恩从死。御书衣襟曰：“朕凉德藐躬，上干天咎，然皆诸臣误朕。朕死无面目见祖宗，自去冠冕，以发覆面。任贼分裂，无伤百姓一人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "自大学士范景文而下死者数十人。丙辰，贼迁帝、后梓宫于昌平。昌平人启田贵妃墓以葬。明亡。是年夏四月，我大清兵破贼于山海关。五月，入京师，以帝礼改葬，令臣民为服丧三日，谥曰庄烈愍皇帝，陵曰思陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "xizong2-xinwang",
+    "xizong2-beng",
+    "sizong-jiwei",
+    "sizong-zhuweizhongxian",
+    "sizong-yuanchonghuan",
+    "sizong-jisi",
+    "sizong-hongtuchuan",
+    "sizong-litaizi",
+    "sizong-dalinghe",
+    "sizong-kongyoude",
+    "sizong-fengyang",
+    "sizong-gaoyingxiang",
+    "sizong-luxiangsheng",
+    "sizong-sanxiang",
+    "hongtaiji-songjin",
+    "sizong-kaifeng",
+    "sizong-liukou",
+    "sizong-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "zhu-changluo",
+      "person_name": "朱常洛",
+      "note": "明光宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "庄烈愍皇帝，讳由检，光宗第五子也，万历三十八年十二月生。母贤妃刘氏，早薨。天启二年，封信王。六年十一月，出居信邸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "刘氏",
+      "note": "光宗贤妃，早薨；天启七年九月追谥孝纯皇后。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "庄烈愍皇帝，讳由检，光宗第五子也，万历三十八年十二月生。母贤妃刘氏，早薨。天启二年，封信王。六年十一月，出居信邸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "九月甲申，追谥生母贤妃曰孝纯皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": "zhu-youxiao",
+      "person_name": "朱由校",
+      "note": "明熹宗；熹宗遗诏以皇第五弟信王由检嗣位。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "庄烈愍皇帝，讳由检，光宗第五子也，万历三十八年十二月生。母贤妃刘氏，早薨。天启二年，封信王。六年十一月，出居信邸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "甲寅，大渐。乙卯，崩于乾清宫，年二十三。遗诏以皇第五弟信王由检嗣皇帝位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "spouse",
+      "person_id": null,
+      "person_name": "周氏",
+      "note": "天启七年九月册为皇后；崇祯十七年三月京师陷，是夕崩。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "九月甲申，追谥生母贤妃曰孝纯皇后。丁亥，停刑。庚寅，册妃周氏为皇后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "癸卯，唐通、杜之秩降于自成，贼遂入关。甲辰，陷昌平。乙巳，贼犯京师，京营兵溃。丙午，日晡，外城陷。是夕，皇后周氏崩。丁未，昧爽，内城陷。帝崩于万岁山，王承恩从死。御书衣襟曰：“朕凉德藐躬，上干天咎，然皆诸臣误朕。朕死无面目见祖宗，自去冠冕，以发覆面。任贼分裂，无伤百姓一人。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "朱慈烺",
+      "note": "崇祯二年二月皇长子生；三年二月立为皇太子。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "庚寅，皇长子慈烺生，赦天下。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "二月庚申，立皇长子慈烺为皇太子，大赦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "朱慈炯",
+      "note": "崇祯十四年封定王。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "辛卯，封皇子慈炯为定王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": null,
+      "person_name": "朱慈炤",
+      "note": "崇祯十五年封永王。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "壬辰，封皇子慈炤为永王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "image_status": "no_reliable_portrait",
+  "image_note": "无可靠同时代画像；传世崇祯帝像多为后世刊本绣像与追绘，本站主图位留空。",
+  "evaluations": [
+    {
+      "evaluator": "《明史》赞",
+      "type": "contemporary",
+      "quote": "帝承神、熹之后，慨然有为。即位之初，沈机独断，刈除奸逆，天下想望治平。惜乎大势已倾，积习难挽。在廷则门户纠纷，疆埸则将骄卒惰。兵荒四告，流寇蔓延。遂至溃烂而莫可救，可谓不幸也已。然在位十有七年，不迩声色，忧勤惕励，殚心治理。临朝浩叹，慨然思得非常之材，而用匪其人，益以偾事。乃复信任宦官，布列要地，举措失当，制置乖方。祚讫运移，身罹祸变，岂非气数使然哉。迨至大命有归，妖氛尽扫，而帝得加谥建陵，典礼优厚。是则圣朝盛德度越千古，亦可以知帝之蒙难而不辱其身，为亡国之义烈矣。",
+      "source": {
+        "work": "明史",
+        "chapter": "卷二十四·庄烈帝纪二·赞",
+        "quote": "帝承神、熹之后，慨然有为。即位之初，沈机独断，刈除奸逆，天下想望治平。惜乎大势已倾，积习难挽。在廷则门户纠纷，疆埸则将骄卒惰。兵荒四告，流寇蔓延。遂至溃烂而莫可救，可谓不幸也已。然在位十有七年，不迩声色，忧勤惕励，殚心治理。临朝浩叹，慨然思得非常之材，而用匪其人，益以偾事。乃复信任宦官，布列要地，举措失当，制置乖方。祚讫运移，身罹祸变，岂非气数使然哉。迨至大命有归，妖氛尽扫，而帝得加谥建陵，典礼优厚。是则圣朝盛德度越千古，亦可以知帝之蒙难而不辱其身，为亡国之义烈矣。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《明史·庄烈帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "《明史》本纪题「庄烈愍皇帝」，为清初所上之谥，不书庙号；别名「明思宗」为南明所上庙号，本站取通行称谓立名。",
+    "崩于万岁山（今北京景山），本批建万岁山点位，death.place_id 引用。",
+    "初葬田贵妃墓，清以帝礼改葬，陵曰思陵。"
+  ]
+}

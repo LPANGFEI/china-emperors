@@ -1,0 +1,30 @@
+{
+  "id": "guiyang-ming",
+  "name": "贵阳",
+  "aliases": [],
+  "modern_name": "贵州省贵阳市",
+  "modern_coords": {
+    "lat": 26.65,
+    "lng": 106.63
+  },
+  "coords": {
+    "lat": 26.65,
+    "lng": 106.63
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "二月癸酉，水西土同知安邦彦反，陷毕节、安顺、平坝、沾益、龙里，遂围贵阳",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "贵州布政司治所；天启二年二月安邦彦陷毕节、安顺诸地后围贵阳。"
+}

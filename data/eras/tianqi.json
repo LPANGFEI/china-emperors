@@ -1,0 +1,19 @@
+{
+  "id": "tianqi",
+  "name": "天启",
+  "regime_id": "ming",
+  "ruler_ids": ["zhu-youxiao"],
+  "start": {
+    "year_ce": 1621,
+    "month": null,
+    "day": null,
+    "display": "天启元年（公元 1621 年）"
+  },
+  "end": {
+    "year_ce": 1627,
+    "month": null,
+    "day": null,
+    "display": "天启七年（公元 1627 年）"
+  },
+  "note": "泰昌元年九月熹宗即位，以明年为天启元年；天启七年八月熹宗崩。"
+}

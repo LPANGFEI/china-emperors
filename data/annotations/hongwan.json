@@ -1,0 +1,26 @@
+{
+  "id": "hongwan",
+  "term": "红丸案",
+  "aliases": ["红丸"],
+  "category": "allusion",
+  "gloss": "泰昌元年八月丙寅光宗不豫，戊辰召对方从哲等于乾清宫，甲戌大渐受顾命，是日鸿胪寺官李可灼进红丸，九月乙亥朔崩于乾清宫；熹宗即位后御史王安舜疏论李可灼进药之误，「红丸」之案自是起。",
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十一·光宗纪",
+      "quote": "丙寅，帝不豫。戊辰，召对英国公张惟贤、大学士方从哲等十有三人于乾清宫，命皇长子出见。甲戌，大渐，复召从哲等受顾命。是日，鸿胪寺官李可灼进红丸。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "时选侍李氏居乾清宫，吏部尚书周嘉谟等及御史左光斗疏请选侍移宫，御史王安舜疏论李可灼进药之误，“红丸”、“移宫”二案自是起。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "本纪只书进红丸与崩，不载进药所繇。"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "xian-ming",
+  "name": "西安",
+  "aliases": ["西安府"],
+  "modern_name": "陕西省西安市",
+  "modern_coords": {
+    "lat": 34.26,
+    "lng": 108.94
+  },
+  "coords": {
+    "lat": 34.26,
+    "lng": 108.94
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "明",
+  "regime_ids": ["ming"],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十四·庄烈帝纪二",
+      "quote": "壬申，李自成陷西安，秦王存枢降，巡抚都御史冯师孔、按察使黄䌹等死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "西安府，秦王藩封；崇祯十六年十月李自成陷西安，秦王存枢降。同城异称，互见「xian-qing」。"
+}

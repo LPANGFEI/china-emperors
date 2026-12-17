@@ -1,0 +1,181 @@
+{
+  "id": "xizong2-donglin",
+  "regime_id": "ming",
+  "title": "杨涟劾魏忠贤不纳，东林党狱：六君子死狱中、毁书院、榜党人姓名",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 6,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianqi",
+    "era_year": 4,
+    "ganzhi": null,
+    "year_ce": 1624,
+    "precision": "month",
+    "display": "天启四年六月癸未（公元 1624 年）"
+  },
+  "end_date": {
+    "month": 12,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianqi",
+    "era_year": 5,
+    "ganzhi": null,
+    "year_ce": 1625,
+    "precision": "month",
+    "display": "天启五年十二月乙酉（公元 1625 年）",
+    "note": "农历十二月已跨公历 1626 年初；year_ce 依年号纪年记 1625。"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-youxiao",
+    "participants": []
+  },
+  "summary": "天启三年十二月庚戌，魏忠贤总督东厂。四年六月癸未，左副都御史杨涟劾魏忠贤二十四大罪，南北诸臣论忠贤者相继，皆不纳；丙申杖杀工部郎中万燝、逮杖御史林汝翥；冬十月削陈于廷、杨涟、左光斗籍。五年三月谳汪文言狱，逮杨涟、左光斗、袁化中、魏大中、周朝瑞、顾大章，下镇抚司狱相继死狱中；七月毁首善书院，八月毁天下东林讲学书院；八月熊廷弼弃市、传首九边；十二月榜东林党人姓名颁示天下，戍前尚书赵南星。",
+  "claims": [
+    {
+      "claim_text": "庚戌，魏忠贤总督东厂。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "庚戌，魏忠贤总督东厂。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "六月癸未，左副都御史杨涟劾魏忠贤二十四大罪，南北诸臣论忠贤者相继，皆不纳。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "六月癸未，左副都御史杨涟劾魏忠贤二十四大罪，南北诸臣论忠贤者相继，皆不纳。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "丙申，大雨雹。杖杀工部郎中万燝，逮杖御史林汝翥。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "丙申，大雨雹。杖杀工部郎中万燝，逮杖御史林汝翥。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "冬十月，削吏部侍郎陈于廷、副都御史杨涟、佥都御史左光斗籍。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "冬十月，削吏部侍郎陈于廷、副都御史杨涟、佥都御史左光斗籍。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "丁丑，谳汪文言狱，逮杨涟、左光斗、袁化中、魏大中、周朝瑞、顾大章，削尚书赵南星等籍。未几，涟等逮至，下镇抚司狱，相继死狱中。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "丁丑，谳汪文言狱，逮杨涟、左光斗、袁化中、魏大中、周朝瑞、顾大章，削尚书赵南星等籍。未几，涟等逮至，下镇抚司狱，相继死狱中。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "壬戌，毁首善书院。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "壬戌，毁首善书院。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "八月壬午，毁天下东林讲学书院。削尚书孙慎行等籍。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "八月壬午，毁天下东林讲学书院。削尚书孙慎行等籍。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "壬寅，熊廷弼弃市，传首九边。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "壬寅，熊廷弼弃市，传首九边。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十二月乙酉，榜东林党人姓名，颁示天下。戊子，戍前尚书赵南星。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "十二月乙酉，榜东林党人姓名，颁示天下。戊子，戍前尚书赵南星。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "六月癸未，左副都御史杨涟劾魏忠贤二十四大罪，南北诸臣论忠贤者相继，皆不纳。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·熹宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["农历十二月跨公历 1626 年初；end_date year_ce 依旧例从年号换算记 1625。"]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "sizong-fengyang",
+  "regime_id": "ming",
+  "title": "张献忠陷凤阳，焚皇陵楼殿；下诏罪己",
+  "type": "battle",
+  "world_event": false,
+  "date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 8,
+    "ganzhi": null,
+    "year_ce": 1635,
+    "precision": "month",
+    "display": "崇祯八年正月丙寅（公元 1635 年）"
+  },
+  "end_date": null,
+  "location_ids": ["fengyang-ming"],
+  "parties": {
+    "primary_party": "zhu-youjian",
+    "participants": []
+  },
+  "summary": "崇祯八年正月，贼陷上蔡，连陷汜水、荥阳、固始；己未洪承畴出关讨贼；辛酉张献忠陷颍州；丙寅陷凤阳，焚皇陵楼殿，留守朱国相等战死。冬十月庚辰下诏罪己，辟居武英殿，减膳撤乐，示与将士同甘苦。",
+  "claims": [
+    {
+      "claim_text": "八年春正月乙卯，贼陷上蔡，连陷汜水、荥阳、固始。己未，洪承畴出关讨贼。辛酉，张献忠陷颍州。丙寅，陷凤阳，焚皇陵楼殿，留守朱国相等战死。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "八年春正月乙卯，贼陷上蔡，连陷汜水、荥阳、固始。己未，洪承畴出关讨贼。辛酉，张献忠陷颍州。丙寅，陷凤阳，焚皇陵楼殿，留守朱国相等战死。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "冬十月庚辰，下诏罪己，辟居武英殿，减膳撤乐，示与将士同甘苦。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "冬十月庚辰，下诏罪己，辟居武英殿，减膳撤乐，示与将士同甘苦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "八年春正月乙卯，贼陷上蔡，连陷汜水、荥阳、固始。己未，洪承畴出关讨贼。辛酉，张献忠陷颍州。丙寅，陷凤阳，焚皇陵楼殿，留守朱国相等战死。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·庄烈帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

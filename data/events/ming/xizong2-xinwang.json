@@ -1,0 +1,72 @@
+{
+  "id": "xizong2-xinwang",
+  "regime_id": "ming",
+  "title": "封皇弟由检为信王",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 9,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianqi",
+    "era_year": 2,
+    "ganzhi": null,
+    "year_ce": 1622,
+    "precision": "month",
+    "display": "天启二年九月乙卯（公元 1622 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-youxiao",
+    "participants": ["zhu-youjian"]
+  },
+  "summary": "天启二年九月乙卯，封皇弟由检为信王，停刑；六年十一月由检出居信邸。",
+  "claims": [
+    {
+      "claim_text": "乙卯，封皇弟由检为信王。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "乙卯，封皇弟由检为信王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "六年十一月，出居信邸。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "六年十一月，出居信邸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "乙卯，封皇弟由检为信王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·熹宗纪》、《庄烈帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

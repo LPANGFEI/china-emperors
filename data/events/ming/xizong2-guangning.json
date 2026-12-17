@@ -1,0 +1,86 @@
+{
+  "id": "xizong2-guangning",
+  "regime_id": "ming",
+  "title": "西平堡、平阳桥之败，王化贞、熊廷弼入关",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianqi",
+    "era_year": 2,
+    "ganzhi": null,
+    "year_ce": 1622,
+    "precision": "month",
+    "display": "天启二年正月丁巳（公元 1622 年）"
+  },
+  "end_date": null,
+  "location_ids": ["guangning-ming", "beijing-ming"],
+  "parties": {
+    "primary_party": "zhu-youxiao",
+    "participants": ["nurhaci"]
+  },
+  "summary": "天启二年正月丁巳，大清兵取西平堡，副将罗一贵死之；镇武营总兵官刘渠、祁秉忠逆战于平阳桥败没；王化贞走闾阳，与熊廷弼等俱入关，参政高邦佐留松山死之。癸亥兵部尚书张鹤鸣视师辽东，乙丑京师戒严，河套部犯延绥；八月以孙承宗督理山海关及蓟、辽、天津、登、莱军务。",
+  "claims": [
+    {
+      "claim_text": "丁巳，大清兵取西平堡，副将罗一贵死之。镇武营总兵官刘渠、祁秉忠逆战于平阳桥，败没。王化贞走闾阳，与熊廷弼等俱入关。参政高邦佐留松山，死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "丁巳，大清兵取西平堡，副将罗一贵死之。镇武营总兵官刘渠、祁秉忠逆战于平阳桥，败没。王化贞走闾阳，与熊廷弼等俱入关。参政高邦佐留松山，死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "癸亥，兵部尚书张鹤鸣视师辽东。乙丑，京师戒严。河套部犯延绥。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "癸亥，兵部尚书张鹤鸣视师辽东。乙丑，京师戒严。河套部犯延绥。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "八月庚辰，孙承宗以原官督理山海关及蓟、辽、天津、登、莱军务。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "八月庚辰，孙承宗以原官督理山海关及蓟、辽、天津、登、莱军务。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "丁巳，大清兵取西平堡，副将罗一贵死之。镇武营总兵官刘渠、祁秉忠逆战于平阳桥，败没。王化贞走闾阳，与熊廷弼等俱入关。参政高邦佐留松山，死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·熹宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

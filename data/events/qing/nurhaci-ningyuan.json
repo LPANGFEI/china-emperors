@@ -16,12 +16,12 @@
     "display": "天命十一年正月（公元 1626 年）"
   },
   "end_date": null,
-  "location_ids": [],
+  "location_ids": ["ningyuan-ming"],
   "parties": {
     "primary_party": "nurhaci",
-    "participants": []
+    "participants": ["zhu-youxiao"]
   },
-  "summary": "天命十一年正月，太祖起兵伐明宁远；袁崇焕偕满桂、祖大寿婴城固守，城上放西洋炮，太祖乃罢攻班师。",
+  "summary": "天命十一年（明天启六年）正月，太祖起兵伐明宁远，丁卯至宁远，袁崇焕偕满桂、祖大寿婴城固守，城上放西洋炮，乃罢攻班师；《明史》书丁卯大清兵围宁远、己巳围解，二月以袁崇焕为佥都御史专理军务、仍驻宁远，三月设各边镇监军内臣，论宁远解围功封魏忠贤从子良卿肃宁伯。",
   "claims": [
     {
       "claim_text": "天命十一年正月戊午，上起兵伐明宁远。宁前道袁崇焕偕总兵满桂、副将祖大寿婴城固守。天寒土冻，凿城不隳，城上放西洋炮，颇伤士卒，乃罢攻。……班师。",
@@ -37,6 +37,48 @@
           "edition": "维基文库简体标点本"
         }
       ]
+    },
+    {
+      "claim_text": "丁卯，大清兵围宁远，总兵官满桂、宁前道参政袁崇焕固守。己巳，围解。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "丁卯，大清兵围宁远，总兵官满桂、宁前道参政袁崇焕固守。己巳，围解。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "二月乙亥，袁崇焕为佥都御史，专理军务，仍驻宁远。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "二月乙亥，袁崇焕为佥都御史，专理军务，仍驻宁远。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "三月丁未，设各边镇监军内臣。太监刘应坤镇守山海关，大学士丁绍轼、兵部尚书王永光等屡谏不听。论宁远解围功，封魏忠贤从子良卿肃宁伯。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "三月丁未，设各边镇监军内臣。太监刘应坤镇守山海关，大学士丁绍轼、兵部尚书王永光等屡谏不听。论宁远解围功，封魏忠贤从子良卿肃宁伯。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
     }
   ],
   "sources": [
@@ -48,6 +90,14 @@
       "source_type": "official_history",
       "note": "《清史稿》为未定稿。",
       "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "明史",
+      "chapter": "卷二十二·熹宗纪",
+      "quote": "丁卯，大清兵围宁远，总兵官满桂、宁前道参政袁崇焕固守。己巳，围解。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
     }
   ],
   "confidence": "high",
@@ -56,5 +106,8 @@
   "verified_by": "Qoder（AI 逐条回查）",
   "verified_date": "2026-12-17",
   "self_verified": true,
-  "notes": []
+  "notes": [
+    "两侧纪年对照：天命十一年正月＝明天启六年正月。",
+    "2026-12-18 批 17 并入《明史》本纪并列 claims（第 46 条一事一条，不复制），明侧原独立条目已撤；新增引文经 verify:quotes 逐字复验，原清侧引文回查记录不变。"
+  ]
 }

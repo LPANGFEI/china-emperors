@@ -1,0 +1,72 @@
+{
+  "id": "sizong-gaoyingxiang",
+  "regime_id": "ming",
+  "title": "孙传庭击擒高迎祥于盩厔，送京师伏诛",
+  "type": "battle",
+  "world_event": false,
+  "date": {
+    "month": 7,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 9,
+    "ganzhi": null,
+    "year_ce": 1636,
+    "precision": "month",
+    "display": "崇祯九年七月壬戌（公元 1636 年）"
+  },
+  "end_date": null,
+  "location_ids": ["zhouzhi-ming"],
+  "parties": {
+    "primary_party": "zhu-youjian",
+    "participants": []
+  },
+  "summary": "崇祯九年正月，总理侍郎卢象升、祖宽援滁，大败贼于朱龙桥；秋七月壬戌，巡抚陕西都御史孙传庭击擒贼首高迎祥于盩厔，送京师伏诛。",
+  "claims": [
+    {
+      "claim_text": "九年春正月甲寅，总理侍郎卢象升、祖宽援滁，大败贼于朱龙桥。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "九年春正月甲寅，总理侍郎卢象升、祖宽援滁，大败贼于朱龙桥。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "壬戌，巡抚陕西都御史孙传庭击擒贼首高迎祥于盩厔，送京师伏诛。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "壬戌，巡抚陕西都御史孙传庭击擒贼首高迎祥于盩厔，送京师伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "壬戌，巡抚陕西都御史孙传庭击擒贼首高迎祥于盩厔，送京师伏诛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·庄烈帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}

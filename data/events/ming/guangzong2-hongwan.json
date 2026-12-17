@@ -1,0 +1,58 @@
+{
+  "id": "guangzong2-hongwan",
+  "regime_id": "ming",
+  "title": "帝不豫，大渐受顾命，鸿胪寺官李可灼进红丸",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "month": 8,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "taichang",
+    "era_year": 1,
+    "ganzhi": null,
+    "year_ce": 1620,
+    "precision": "month",
+    "display": "泰昌元年八月丙寅（公元 1620 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-changluo",
+    "participants": []
+  },
+  "summary": "泰昌元年八月丙寅帝不豫；戊辰召对英国公张惟贤、大学士方从哲等十三人于乾清宫，命皇长子出见；甲戌大渐，复召方从哲等受顾命，是日鸿胪寺官李可灼进红丸。",
+  "claims": [
+    {
+      "claim_text": "丙寅，帝不豫。戊辰，召对英国公张惟贤、大学士方从哲等十有三人于乾清宫，命皇长子出见。甲戌，大渐，复召从哲等受顾命。是日，鸿胪寺官李可灼进红丸。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "丙寅，帝不豫。戊辰，召对英国公张惟贤、大学士方从哲等十有三人于乾清宫，命皇长子出见。甲戌，大渐，复召从哲等受顾命。是日，鸿胪寺官李可灼进红丸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十一·光宗纪",
+      "quote": "丙寅，帝不豫。戊辰，召对英国公张惟贤、大学士方从哲等十有三人于乾清宫，命皇长子出见。甲戌，大渐，复召从哲等受顾命。是日，鸿胪寺官李可灼进红丸。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·光宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": ["本纪但书进红丸之事，不载进药所繇与方从哲之责。"]
+}

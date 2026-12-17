@@ -1,0 +1,143 @@
+{
+  "id": "sizong-liukou",
+  "regime_id": "ming",
+  "title": "李自成、张献忠分据湖广、陕西：陷襄阳、武昌、西安，孙传庭死于潼关",
+  "type": "battle",
+  "world_event": false,
+  "date": {
+    "month": 12,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 15,
+    "ganzhi": null,
+    "year_ce": 1642,
+    "precision": "month",
+    "display": "崇祯十五年十二月己巳（公元 1642 年）",
+    "note": "农历十二月已跨公历 1643 年初；year_ce 依年号纪年记 1642。"
+  },
+  "end_date": {
+    "month": 10,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 16,
+    "ganzhi": null,
+    "year_ce": 1643,
+    "precision": "month",
+    "display": "崇祯十六年冬十月壬申（公元 1643 年）"
+  },
+  "location_ids": ["xiangyang-ming", "anlu-ming", "wuchang-ming", "tongguan-ming", "xian-ming"],
+  "parties": {
+    "primary_party": "zhu-youjian",
+    "participants": []
+  },
+  "summary": "崇祯十五年十二月，李自成陷襄阳，据之，左良玉奔承天寻走武昌，贼分兵下德安、彝陵、荆门，遂陷荆州，焚献陵。十六年正月陷承天；五月张献忠陷武昌，沉楚王华奎于江；十月丙寅李自成陷潼关，督师尚书孙传庭死之，壬申陷西安，秦王存枢降。",
+  "claims": [
+    {
+      "claim_text": "十二月，大清兵趋曹、濮，山东州县相继下，鲁王以派自杀。己巳，李自成陷襄阳，据之。左良玉奔承天，寻走武昌。贼分兵下德安、彝陵，荆门，遂陷荆州。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "十二月，大清兵趋曹、濮，山东州县相继下，鲁王以派自杀。己巳，李自成陷襄阳，据之。左良玉奔承天，寻走武昌。贼分兵下德安、彝陵，荆门，遂陷荆州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十六年春正月丁酉，李自成陷承天，巡抚都御史宋一鹤、留守沈寿崇等死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "十六年春正月丁酉，李自成陷承天，巡抚都御史宋一鹤、留守沈寿崇等死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "壬戌，张献忠陷武昌，沈楚王华奎于江，在籍大学士贺逢圣等死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "壬戌，张献忠陷武昌，沈楚王华奎于江，在籍大学士贺逢圣等死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "冬十月辛酉朔，享太庙。丙寅，李自成陷潼关，督师尚书孙传庭死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "冬十月辛酉朔，享太庙。丙寅，李自成陷潼关，督师尚书孙传庭死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "壬申，李自成陷西安，秦王存枢降，巡抚都御史冯师孔、按察使黄䌹等死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "壬申，李自成陷西安，秦王存枢降，巡抚都御史冯师孔、按察使黄䌹等死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "癸巳，焚献陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十四·庄烈帝纪二",
+          "quote": "癸巳，焚献陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十四·庄烈帝纪二",
+      "quote": "十二月，大清兵趋曹、濮，山东州县相继下，鲁王以派自杀。己巳，李自成陷襄阳，据之。左良玉奔承天，寻走武昌。贼分兵下德安、彝陵，荆门，遂陷荆州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B724",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·庄烈帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "农历十二月跨公历 1643 年初；date year_ce 依旧例从年号换算记 1642。",
+    "本纪于述承天、荆州事下书「癸巳，焚献陵」；献陵为仁宗陵在京师昌平，承天所葬为世宗本生之陵、诸书多作显陵，本批照录本纪原文不判。",
+    "农历十二月跨公历 1643 年初；date year_ce 依旧例从年号换算记 1642。"
+  ]
+}

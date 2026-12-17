@@ -1,0 +1,19 @@
+{
+  "id": "chongzhen",
+  "name": "崇祯",
+  "regime_id": "ming",
+  "ruler_ids": ["zhu-youjian"],
+  "start": {
+    "year_ce": 1628,
+    "month": null,
+    "day": null,
+    "display": "崇祯元年（公元 1628 年）"
+  },
+  "end": {
+    "year_ce": 1644,
+    "month": 3,
+    "day": null,
+    "display": "崇祯十七年（公元 1644 年）"
+  },
+  "note": "天启七年八月熹宗崩，思宗即位，以明年为崇祯元年；崇祯十七年三月京师陷，思宗崩于万岁山，明亡——止月取亡国之月，依第 45 条 E2 口径。"
+}

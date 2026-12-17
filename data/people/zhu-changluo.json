@@ -1,0 +1,395 @@
+{
+  "id": "zhu-changluo",
+  "name": "明光宗",
+  "name_en": "Emperor Guangzong of Ming",
+  "sort_name": "明光宗",
+  "aliases": ["朱常洛", "泰昌帝", "明光宗"],
+  "names": {
+    "family": "朱",
+    "given": "常洛",
+    "style": null
+  },
+  "temple_name": "光宗",
+  "posthumous_name": {
+    "full": "崇天契道英睿恭纯宪文景武渊仁懿孝贞皇帝",
+    "short": "孝贞"
+  },
+  "regnal_names": ["泰昌"],
+  "honorific": null,
+  "tomb_name": "庆陵",
+  "taboo": [],
+  "title_type": "emperor",
+  "regime_id": "ming",
+  "roles": [
+    {
+      "regime_id": "ming",
+      "title_type": "emperor",
+      "title": "皇帝",
+      "start": 1620,
+      "end": 1620,
+      "posthumous": false,
+      "reigned": true,
+      "era_ids": ["taichang"],
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "八月丙午朔，即皇帝位。大赦天下，以明年为泰昌元年。蠲直省被灾租赋。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "熹宗即位，从廷臣议，改万历四十八年八月后为泰昌元年。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "birth": {
+    "date": {
+      "month": 8,
+      "day": null,
+      "month_unknown": false,
+      "era_id": "wanli",
+      "era_year": 10,
+      "ganzhi": null,
+      "year_ce": 1582,
+      "precision": "month",
+      "display": "万历十年八月（公元 1582 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷二十一·光宗纪",
+        "quote": "光宗崇天契道英睿恭纯宪文景武渊仁懿孝贞皇帝，讳常洛，神宗长子也。母恭妃王氏。万历十年八月生。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "death": {
+    "date": {
+      "month": 9,
+      "day": null,
+      "month_unknown": false,
+      "era_id": "taichang",
+      "era_year": 1,
+      "ganzhi": null,
+      "year_ce": 1620,
+      "precision": "month",
+      "display": "泰昌元年九月（公元 1620 年）"
+    },
+    "place_id": null,
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷二十一·光宗纪",
+        "quote": "九月乙亥朔，崩于乾清宫，在位一月，年三十有九。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "burial": {
+    "place_id": "qingling-ming",
+    "sources": [
+      {
+        "work": "明史",
+        "chapter": "卷二十一·光宗纪",
+        "quote": "冬十月，上尊谥，庙号光宗，葬庆陵。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    ]
+  },
+  "profile": [
+    {
+      "label": "世系",
+      "value": "神宗长子，母恭妃王氏；万历十年八月生",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "光宗崇天契道英睿恭纯宪文景武渊仁懿孝贞皇帝，讳常洛，神宗长子也。母恭妃王氏。万历十年八月生。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "立储",
+      "value": "储位久不定，廷臣交章固请皆不听；万历二十九年十月乃立为皇太子",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "储位久不定，廷臣交章固请，皆不听。二十九年十月，乃立为皇太子。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "妖书案",
+      "value": "万历三十一年获妖书，言神宗欲易太子、指斥郑贵妃，最后得皦生光磔之，狱乃解",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "三十一年，获妖书，言神宗欲易太子，指斥郑贵妃。神宗怒。捕逮株连者甚众，最后得皦生光者，磔之，狱乃解。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "巫蛊之变",
+      "value": "四十一年六月奸人王曰干上变，告孔学等为巫蛊，将谋不利于东宫，语连郑贵妃、福王",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "四十一年六月，奸人王曰干上变，告孔学等为巫蛊，将谋不利于东宫，语连郑贵妃、福王，事具叶向高传。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "梃击案",
+      "value": "四十三年五月己酉蓟州男子张差持梃入慈庆宫，事复连贵妃内珰；戮差于市，毙内珰二人于禁中，自是遂有梃击之案",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "四十三年夏五月己酉，蓟州男子张差持梃入慈庆宫，事复连贵妃内珰。太子请以属吏。狱具，戮差于市，毙内珰二人于禁中。自是遂有“梃击”之案。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "即位",
+      "value": "万历四十八年七月神宗崩，太子遵遗诏发帑金百万犒边、尽罢天下矿税、起建言得罪诸臣；八月丙午朔即皇帝位，大赦天下",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "四十八年七月，神宗崩。丁酉，太子遵遗诏发帑金百万犒边，尽罢天下矿税，起建言得罪诸臣。己亥，再发帑金百万充边赏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "八月丙午朔，即皇帝位。大赦天下，以明年为泰昌元年。蠲直省被灾租赋。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "组阁恤刑",
+      "value": "八月己酉、甲子先后以史继偕、沈㴶、何宗彦、刘一燝、韩爌、朱国祚入阁预机务，召叶向高，遣使恤刑",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "己酉，吏部侍郎史继偕、南京礼部侍郎沈㴶为礼部尚书兼东阁大学士，预机务。辽东大旱。庚申，兰州黄河清，凡三日。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "甲子，礼部侍郎何宗彦、刘一燝、韩爌为礼部尚书兼东阁大学士，预机务。乙丑，南京礼部尚书朱国祚为礼部尚书兼东阁大学士，预机务。召叶向高。遣使恤刑。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "红丸",
+      "value": "八月丙寅帝不豫，戊辰召对方从哲等十三人命皇长子出见，甲戌大渐受顾命，是日鸿胪寺官李可灼进红丸",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "丙寅，帝不豫。戊辰，召对英国公张惟贤、大学士方从哲等十有三人于乾清宫，命皇长子出见。甲戌，大渐，复召从哲等受顾命。是日，鸿胪寺官李可灼进红丸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "label": "崩葬",
+      "value": "九月乙亥朔崩于乾清宫，在位一月，年三十有九；冬十月上尊谥，庙号光宗，葬庆陵",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "九月乙亥朔，崩于乾清宫，在位一月，年三十有九。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "冬十月，上尊谥，庙号光宗，葬庆陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "shenzong-litaizi",
+    "guangzong2-yaoshu",
+    "guangzong2-tingji",
+    "guangzong2-fatai",
+    "guangzong2-jiwei",
+    "guangzong2-hongwan",
+    "guangzong2-beng"
+  ],
+  "relations": [
+    {
+      "type": "father",
+      "person_id": "ming-shenzong",
+      "person_name": "朱翊钧",
+      "note": "明神宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "光宗崇天契道英睿恭纯宪文景武渊仁懿孝贞皇帝，讳常洛，神宗长子也。母恭妃王氏。万历十年八月生。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "mother",
+      "person_id": null,
+      "person_name": "王氏",
+      "note": "神宗恭妃；《光宗纪》称母恭妃王氏。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "光宗崇天契道英睿恭纯宪文景武渊仁懿孝贞皇帝，讳常洛，神宗长子也。母恭妃王氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": null,
+      "person_name": "朱常洵",
+      "note": "郑贵妃所生，万历二十九年封福王；梃击案中语连之。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "光宗崇天契道英睿恭纯宪文景武渊仁懿孝贞皇帝，讳常洛，神宗长子也。母恭妃王氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "明史",
+          "chapter": "卷二十一·光宗纪",
+          "quote": "四十一年六月，奸人王曰干上变，告孔学等为巫蛊，将谋不利于东宫，语连郑贵妃、福王，事具叶向高传。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "zhu-youxiao",
+      "person_name": "朱由校",
+      "note": "光宗长子，即明熹宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十二·熹宗纪",
+          "quote": "熹宗达天阐道敦孝笃友章文襄武靖穆庄勤悊皇帝，讳由校，光宗长子也。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "child",
+      "person_id": "zhu-youjian",
+      "person_name": "朱由检",
+      "note": "光宗第五子，即明思宗。",
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "庄烈愍皇帝，讳由检，光宗第五子也，万历三十八年十二月生。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "images": ["zhu-changluo-portrait"],
+  "image_status": "available",
+  "image_note": "明光宗坐像，明代宫廷绘画，国立故宫博物院藏；具体绘制年代与是否写生有讨论。",
+  "evaluations": [
+    {
+      "evaluator": "《明史》赞",
+      "type": "contemporary",
+      "quote": "光宗潜德久彰，海内属望，而嗣服一月，天不假年，措施未展，三案构争，党祸益炽，可哀也夫。",
+      "source": {
+        "work": "明史",
+        "chapter": "卷二十一·光宗纪·赞",
+        "quote": "光宗潜德久彰，海内属望，而嗣服一月，天不假年，措施未展，三案构争，党祸益炽，可哀也夫。",
+        "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B721",
+        "source_type": "official_history",
+        "edition": "维基文库简体标点本"
+      }
+    }
+  ],
+  "further_reading": [],
+  "confidence": "high",
+  "confidence_reason": "《明史·光宗纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "在位一月；熹宗即位后从廷臣议改万历四十八年八月后为泰昌元年，故本条纪年与万历四十八年同岁。",
+    "崩于乾清宫，本批不单列宫殿地点，death.place_id 留空。",
+    "本纪不书生年之日的干支，birth 只到万历十年八月。"
+  ]
+}

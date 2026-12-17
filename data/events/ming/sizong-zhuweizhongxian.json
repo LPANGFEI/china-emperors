@@ -1,0 +1,125 @@
+{
+  "id": "sizong-zhuweizhongxian",
+  "regime_id": "ming",
+  "title": "安置魏忠贤于凤阳，忠贤缢死；定逆案",
+  "type": "coup",
+  "world_event": false,
+  "date": {
+    "month": 11,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "tianqi",
+    "era_year": 7,
+    "ganzhi": null,
+    "year_ce": 1627,
+    "precision": "month",
+    "display": "天启七年十一月甲子（公元 1627 年）",
+    "note": "农历十一月正当公历 1627 年末至 1628 年初之交；year_ce 依年号纪年记 1627。"
+  },
+  "end_date": {
+    "month": 1,
+    "day": null,
+    "month_unknown": false,
+    "era_id": "chongzhen",
+    "era_year": 2,
+    "ganzhi": null,
+    "year_ce": 1629,
+    "precision": "month",
+    "display": "崇祯二年正月丁丑（公元 1629 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "zhu-youjian",
+    "participants": []
+  },
+  "summary": "天启七年十一月甲子安置魏忠贤于凤阳，戊辰撤各边镇守内臣，己巳魏忠贤缢死，癸酉免天启时逮死诸臣赃、释其家属；十二月魏良卿、客氏子侯国兴俱伏诛。崇祯元年正月丙戌戮魏忠贤及其党崔呈秀尸，五月毁三朝要典；二年正月丁丑定逆案，自崔呈秀以下凡六等。",
+  "claims": [
+    {
+      "claim_text": "十一月甲子，安置魏忠贤于凤阳。戊辰，撤各边镇守内臣。己巳，魏忠贤缢死。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "十一月甲子，安置魏忠贤于凤阳。戊辰，撤各边镇守内臣。己巳，魏忠贤缢死。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "癸酉，免天启时逮死诸臣赃，释其家属。癸巳，黄立极致仕。十二月，前南京吏部侍郎钱龙锡、礼部侍郎李标、礼部尚书来宗道、吏部侍郎杨景辰、礼部侍郎周道登、少詹事刘鸿训俱礼部尚书兼东阁大学士，预机务。魏良卿、客氏子侯国兴俱伏诛。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "癸酉，免天启时逮死诸臣赃，释其家属。癸巳，黄立极致仕。十二月，前南京吏部侍郎钱龙锡、礼部侍郎李标、礼部尚书来宗道、吏部侍郎杨景辰、礼部侍郎周道登、少詹事刘鸿训俱礼部尚书兼东阁大学士，预机务。魏良卿、客氏子侯国兴俱伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "崇祯元年春正月辛巳，诏内臣非奉命不得出禁门。壬午，尊熹宗后为懿安皇后。丙戌，戮魏忠贤及其党崔呈秀尸。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "崇祯元年春正月辛巳，诏内臣非奉命不得出禁门。壬午，尊熹宗后为懿安皇后。丙戌，戮魏忠贤及其党崔呈秀尸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "庚午，毁三朝要典。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "庚午，毁三朝要典。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "二年春正月丙子，释奠于先师孔子。丁丑，定逆案，自崔呈秀以下凡六等。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "明史",
+          "chapter": "卷二十三·庄烈帝纪一",
+          "quote": "二年春正月丙子，释奠于先师孔子。丁丑，定逆案，自崔呈秀以下凡六等。",
+          "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "明史",
+      "chapter": "卷二十三·庄烈帝纪一",
+      "quote": "十一月甲子，安置魏忠贤于凤阳。戊辰，撤各边镇守内臣。己巳，魏忠贤缢死。",
+      "link": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《明史·庄烈帝纪》直接记载",
+  "review_status": "pending",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": []
+}
