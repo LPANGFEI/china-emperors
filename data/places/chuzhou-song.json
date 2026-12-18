@@ -1,0 +1,30 @@
+{
+  "id": "chuzhou-song",
+  "name": "楚州",
+  "aliases": ["山阳"],
+  "modern_name": "江苏省淮安市淮安区",
+  "modern_coords": {
+    "lat": 33.5,
+    "lng": 119.15
+  },
+  "coords": {
+    "lat": 33.5,
+    "lng": 119.15
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "戊辰，赵延寿焚郢州。金人陷楚州，镇抚使李彦先求救，兵败死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "建炎四年正月金人攻楚州，守臣赵立拒之；九月城陷，赵立、李彦先死之。建炎四年十月秦桧自楚州金军归。今江苏淮安。"
+}

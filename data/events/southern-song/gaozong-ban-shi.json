@@ -1,0 +1,102 @@
+{
+  "id": "gaozong-ban-shi",
+  "regime_id": "southern-song",
+  "title": "岳飞班师：颍昌、蔡、郑诸州复为金有",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1140,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 10,
+    "ganzhi": null,
+    "display": "绍兴十年七月（公元 1140 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yancheng-song", "yingchang-song", "caizhou-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴十年六月，遣司农少卿李若虚诣岳飞军谕指班师，飞不听；七月壬戌，飞以累奉诏班师，遂自郾城还，军皆溃，金人追之不及，颍昌、蔡、郑诸州皆复为金有。",
+  "claims": [
+    {
+      "claim_text": "绍兴十年六月，遣司农少卿李若虚诣岳飞军谕指班师，飞不听。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "遣司农少卿李若虚诣岳飞军谕指班师，飞不听。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "七月壬戌，飞以累奉诏班师，遂自郾城还，军皆溃，金人追之不及；颍昌、蔡、郑诸州皆复为金有。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "壬戌，飞以累奉诏班师，遂自郾城还，军皆溃，金人追之不及。颍昌、蔡、郑诸州皆复为金有。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "《宋史·岳飞传》载秦桧乞令班师，一日奉十二金字牌，飞愤惋泣下，东向再拜曰：“十年之力，废于一旦。”",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三百六十五·岳飞传",
+          "quote": "桧知飞志锐不可回，乃先请张俊、杨沂中等归，而后言飞孤军不可久留，乞令班师。一日奉十二金字牌，飞愤惋泣下，东向再拜曰：“十年之力，废于一旦。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7365",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "遣司农少卿李若虚诣岳飞军谕指班师，飞不听。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "壬戌，飞以累奉诏班师，遂自郾城还，军皆溃，金人追之不及。颍昌、蔡、郑诸州皆复为金有。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三百六十五·岳飞传",
+      "quote": "桧知飞志锐不可回，乃先请张俊、杨沂中等归，而后言飞孤军不可久留，乞令班师。一日奉十二金字牌，飞愤惋泣下，东向再拜曰：“十年之力，废于一旦。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7365",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": []
+}

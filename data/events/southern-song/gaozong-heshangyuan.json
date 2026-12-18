@@ -1,0 +1,90 @@
+{
+  "id": "gaozong-heshangyuan",
+  "regime_id": "southern-song",
+  "title": "和尚原之战：吴玠败兀术",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1131,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "绍兴元年五月（公元 1131 年）"
+  },
+  "end_date": {
+    "year_ce": 1131,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "绍兴元年十月（公元 1131 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴元年五月癸卯，金人犯和尚原，吴玠击败之；十月癸酉，兀术攻和尚原，吴玠及弟璘力战，大败之，兀术仅以身免。",
+  "claims": [
+    {
+      "claim_text": "绍兴元年五月癸卯，金人犯和尚原，吴玠击败之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "金人犯和尚原，吴玠击败之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "绍兴元年十月癸酉，兀术攻和尚原，吴玠及弟璘力战，大败之，兀术仅以身免。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "癸酉，兀术攻和尚原，吴玠及弟璘力战，大败之，兀术仅以身免。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "金人犯和尚原，吴玠击败之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "癸酉，兀术攻和尚原，吴玠及弟璘力战，大败之，兀术仅以身免。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["绍兴三年冬，金人犯和尚原，将士乏食自溃，吴璘拔砦弃去（《宋史·高宗纪四》）；绍兴四年仙人关之战另立事件。"]
+}

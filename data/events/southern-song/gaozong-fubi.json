@@ -1,0 +1,118 @@
+{
+  "id": "gaozong-fubi",
+  "regime_id": "southern-song",
+  "title": "复辟：太后还政，复纪年建炎",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1129,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "建炎三年四月（公元 1129 年）"
+  },
+  "end_date": null,
+  "location_ids": ["linan-song", "pingjiang-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "建炎三年三月，张浚在平江决策起兵问罪，与吕颐浩传檄中外讨苗傅、刘正彦；四月戊申朔，太后下诏还政，皇帝复大位；庚戌，复纪年建炎。",
+  "claims": [
+    {
+      "claim_text": "建炎三年三月，张浚在平江谕以决策起兵问罪，约吕颐浩、刘光世招韩世忠来会；吕颐浩、张浚传檄中外讨傅、正彦。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十五·高宗纪二",
+          "quote": "张俊部众八千至平江，张浚谕以决策起兵问罪，约吕颐浩、刘光世招韩世忠来会。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷二十五·高宗纪二",
+          "quote": "吕颐浩、张浚传檄中外讨傅、正彦，执黄大本下狱。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "四月戊申朔，太后下诏还政，皇帝复大位。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十五·高宗纪二",
+          "quote": "夏四月戊申朔，太后下诏还政，皇帝复大位。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "庚戌，复纪年建炎。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十五·高宗纪二",
+          "quote": "庚戌，复纪年建炎。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "张俊部众八千至平江，张浚谕以决策起兵问罪，约吕颐浩、刘光世招韩世忠来会。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "吕颐浩、张浚传檄中外讨傅、正彦，执黄大本下狱。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "夏四月戊申朔，太后下诏还政，皇帝复大位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "庚戌，复纪年建炎。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["戊申同日，帝还宫，与太后御前殿垂帘，诏尊太后为隆祐皇太后；辛亥，皇太后撤帘，吕颐浩等入见。"]
+}

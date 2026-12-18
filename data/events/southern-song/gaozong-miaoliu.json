@@ -1,0 +1,115 @@
+{
+  "id": "gaozong-miaoliu",
+  "regime_id": "southern-song",
+  "title": "苗傅、刘正彦之变：迫帝逊位，隆祐太后垂帘",
+  "type": "coup",
+  "world_event": true,
+  "date": {
+    "year_ce": 1129,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "建炎三年三月（公元 1129 年）"
+  },
+  "end_date": {
+    "year_ce": 1129,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "建炎三年七月（公元 1129 年）"
+  },
+  "location_ids": ["linan-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "建炎三年三月癸未，苗傅、刘正彦等叛，勒兵向阙，杀王渊及内侍康履以下百馀人，迫帝逊位于皇子魏国公，请隆祐太后垂帘同听政；己丑，改元明受。七月辛巳，苗傅、刘正彦伏诛。",
+  "claims": [
+    {
+      "claim_text": "建炎三年三月癸未，傅、正彦等叛，勒兵向阙，杀王渊及内侍康履以下百馀人，迫帝逊位于皇子魏国公，请隆祐太后垂帘同听政。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十五·高宗纪二",
+          "quote": "癸未，傅、正彦等叛，勒兵向阙，杀王渊及内侍康履以下百馀人。帝登楼，以傅为庆远军承宣使、御营使司增统制，正彦渭州观察使、副都统制。傅等迫帝逊位于皇子魏国公，请隆祐太后垂帘同听政。是夕，帝移御显宁寺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "三月己丑，改元明受。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十五·高宗纪二",
+          "quote": "己丑，改元明受。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "七月辛巳，苗傅、刘正彦伏诛。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十五·高宗纪二",
+          "quote": "辛巳，苗傅、刘正彦伏诛。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "癸未，傅、正彦等叛，勒兵向阙，杀王渊及内侍康履以下百馀人。帝登楼，以傅为庆远军承宣使、御营使司增统制，正彦渭州观察使、副都统制。傅等迫帝逊位于皇子魏国公，请隆祐太后垂帘同听政。是夕，帝移御显宁寺。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "己丑，改元明受。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "辛巳，苗傅、刘正彦伏诛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": [
+    "时帝在杭州，同年七月辛卯升杭州为临安府。",
+    "甲申，尊帝为睿圣仁孝皇帝，以显宁寺为睿圣宫，大赦；三月癸卯，太后诏睿圣皇帝宜称皇太弟、天下兵马大元帅、康王。"
+  ]
+}

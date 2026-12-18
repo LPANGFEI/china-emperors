@@ -1,0 +1,60 @@
+{
+  "id": "gaozong-zhuxian",
+  "regime_id": "southern-song",
+  "title": "岳飞进军朱仙镇",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1140,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 10,
+    "ganzhi": null,
+    "display": "绍兴十年七月（公元 1140 年）"
+  },
+  "end_date": null,
+  "location_ids": ["zhuxianzhen-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴十年七月，岳飞进军朱仙镇，距汴京四十五里，与兀术对垒而阵，遣骁将以背嵬骑五百奋击，大破之，兀术遁还汴京。",
+  "claims": [
+    {
+      "claim_text": "绍兴十年七月，岳飞进军朱仙镇，距汴京四十五里，与兀术对垒而阵，遣骁将以背嵬骑五百奋击，大破之，兀术遁还汴京。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三百六十五·岳飞传",
+          "quote": "飞进军朱仙镇，距汴京四十五里，与兀术对垒而阵，遣骁将以背嵬骑五百奋击，大破之，兀术遁还汴京。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7365",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三百六十五·岳飞传",
+      "quote": "飞进军朱仙镇，距汴京四十五里，与兀术对垒而阵，遣骁将以背嵬骑五百奋击，大破之，兀术遁还汴京。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7365",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "仅《宋史·岳飞传》载朱仙镇事，《高宗纪》未书；月份据传文上下文推定",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": [
+    "《宋史·高宗纪》不载朱仙镇之战；本条据《宋史·岳飞传》，传文叙于郾城、颍昌之后、班师之前，月份据上下文系于绍兴十年七月，为编者推定。"
+  ]
+}

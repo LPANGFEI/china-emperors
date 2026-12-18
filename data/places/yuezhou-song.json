@@ -1,0 +1,30 @@
+{
+  "id": "yuezhou-song",
+  "name": "岳州",
+  "aliases": ["巴陵", "岳阳"],
+  "modern_name": "湖南省岳阳市",
+  "modern_coords": {
+    "lat": 29.37,
+    "lng": 113.13
+  },
+  "coords": {
+    "lat": 29.37,
+    "lng": 113.13
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十七·高宗纪四",
+      "quote": "庚辰，韩世忠讨刘忠，驻兵于岳州之长乐渡，大破之，忠走淮西。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "绍兴二年七月韩世忠破刘忠于岳州长乐渡。绍兴二十五年六月改岳州为纯州，三十一年十二月复旧名。今湖南岳阳。与会稽越州异地同名，互见「shanyin-song」。"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "gaozong-dayi",
+  "regime_id": "southern-song",
+  "title": "绍兴四年亲征：韩世忠大仪镇之捷，金人退师",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1134,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "绍兴四年十月（公元 1134 年）"
+  },
+  "end_date": {
+    "year_ce": 1135,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "绍兴四年十二月（公元 1135 年）",
+    "note": "绍兴四年农历十二月已入公元 1135 年，year_ce 依公元纪年取 1135，与「元年＋序数−1」相差一年（R4）。"
+  },
+  "location_ids": ["haozhou-ming"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴四年十月丙子朔，与赵鼎定策亲征；戊子，韩世忠邀击金人于大仪镇，败之，又遣将董旼败之于天长县鸦口桥；己丑，金人攻承州，韩世忠遣将成闵、解元合兵击于北门，败之；十二月庚子，金人退师。",
+  "claims": [
+    {
+      "claim_text": "绍兴四年十月丙子朔，与赵鼎定策亲征，命张俊以军援淮东，刘光世移军建康，车驾择日进发。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十七·高宗纪四",
+          "quote": "冬十月丙子朔，与赵鼎定策亲征，命张俊以军援淮东，刘光世移军建康，车驾择日进发。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十月戊子，韩世忠邀击金人于大仪镇，败之，又遣将董旼败之于天长县鸦口桥；己丑，金人攻承州，韩世忠遣将成闵、解元合兵击于北门，败之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十七·高宗纪四",
+          "quote": "戊子，韩世忠邀击金人于大仪镇，败之，又遣将董旼败之于天长县鸦口桥。己丑，金人攻承州，韩世忠遣将成闵、解元合兵击于北门，败之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十二月庚子，金人退师。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十七·高宗纪四",
+          "quote": "庚子，金人退师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十七·高宗纪四",
+      "quote": "冬十月丙子朔，与赵鼎定策亲征，命张俊以军援淮东，刘光世移军建康，车驾择日进发。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十七·高宗纪四",
+      "quote": "戊子，韩世忠邀击金人于大仪镇，败之，又遣将董旼败之于天长县鸦口桥。己丑，金人攻承州，韩世忠遣将成闵、解元合兵击于北门，败之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十七·高宗纪四",
+      "quote": "庚子，金人退师。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": [
+    "十一月壬子，始下诏声刘豫逆罪，论亲讨之旨，以厉六师；十月金人陷濠州。十二月乙亥朔，魏良臣、王绘还自泗州军前入见。"
+  ]
+}

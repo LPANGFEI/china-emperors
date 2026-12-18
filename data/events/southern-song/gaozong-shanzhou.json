@@ -1,0 +1,112 @@
+{
+  "id": "gaozong-shanzhou",
+  "regime_id": "southern-song",
+  "title": "陕州之守：李彦仙复城拒战，城陷死之",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1128,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 2,
+    "ganzhi": null,
+    "display": "建炎二年三月（公元 1128 年）"
+  },
+  "end_date": {
+    "year_ce": 1130,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "建炎四年正月（公元 1130 年）"
+  },
+  "location_ids": ["shanzhou-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "建炎二年三月，石壕尉李彦仙举兵复陕州；十一月，金人围陕州，李彦仙拒战却之；建炎四年正月丁巳，娄宿陷陕州，守臣李彦仙死之。",
+  "claims": [
+    {
+      "claim_text": "建炎二年三月，石壕尉李彦仙举兵复陕州。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十五·高宗纪二",
+          "quote": "石壕尉李彦仙举兵复陕州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "建炎二年十一月，金人围陕州，守臣李彦仙拒战，却之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十五·高宗纪二",
+          "quote": "金人围陕州，守臣李彦仙拒战，却之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "建炎四年正月丁巳，娄宿陷陕州，守臣李彦仙死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "丁巳，娄宿陷陕州，守臣李彦仙死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "石壕尉李彦仙举兵复陕州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "金人围陕州，守臣李彦仙拒战，却之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "丁巳，娄宿陷陕州，守臣李彦仙死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["《宋史·高宗纪》记李彦仙事均在陕州（卷二五、二六），本条据本纪系于陕州。"]
+}

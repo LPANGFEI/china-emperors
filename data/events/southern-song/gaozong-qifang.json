@@ -1,0 +1,145 @@
+{
+  "id": "gaozong-qifang",
+  "regime_id": "southern-song",
+  "title": "戚方之乱：叛犯镇江，岳飞破降于广德",
+  "type": "battle",
+  "world_event": false,
+  "date": {
+    "year_ce": 1130,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "建炎三年十二月（公元 1130 年）",
+    "note": "建炎三年农历十二月已入公元 1130 年，year_ce 依公元纪年取 1130，与「元年＋序数−1」相差一年（R4）。"
+  },
+  "end_date": {
+    "year_ce": 1130,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "建炎四年六月（公元 1130 年）"
+  },
+  "location_ids": ["jingkou-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "建炎三年十二月丁丑，江、淮西抚司准备将戚方拥众叛，犯镇江府，杀守臣胡唐老；建炎四年三月，戚方陷广德军，杀权通判王俦；四月，围宣州；六月甲申，岳飞破戚方于广德军，戚方诣张俊降。",
+  "claims": [
+    {
+      "claim_text": "建炎三年十二月丁丑，江、淮西抚司准备将戚方拥众叛，犯镇江府，杀守臣胡唐老。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十五·高宗纪二",
+          "quote": "丁丑，江、淮西抚司准备将戚方拥众叛，犯镇江府，杀守臣胡唐老。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "建炎四年三月己巳，戚方陷广德军，杀权通判王俦；四月，戚方围宣州。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "己巳，戚方陷广德军，杀权通判王俦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "戚方围宣州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "建炎四年六月甲申，岳飞破戚方于广德军；戚方诣张俊降。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "甲申，岳飞破戚方于广德军。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "戚方诣张俊降。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "丁丑，江、淮西抚司准备将戚方拥众叛，犯镇江府，杀守臣胡唐老。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "己巳，戚方陷广德军，杀权通判王俦。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "戚方围宣州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "甲申，岳飞破戚方于广德军。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "戚方诣张俊降。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["建炎三年三月，水贼邵青入泗州，本纪仅此一见；绍兴元年邵青复叛，另见后卷。"]
+}

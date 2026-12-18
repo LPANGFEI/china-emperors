@@ -9,8 +9,8 @@
     "day": null,
     "precision": "month",
     "month_unknown": false,
-    "era_id": null,
-    "era_year": null,
+    "era_id": "chunxi",
+    "era_year": 14,
     "ganzhi": null,
     "display": "淳熙十四年十月乙亥（公元 1187 年）"
   },
@@ -53,5 +53,8 @@
   "verified_by": "Qoder（AI 逐条回查）",
   "verified_date": "2026-12-17",
   "self_verified": true,
-  "notes": ["维基文库该页个别字未转简体（如“德壽”“諡”），引文照录。"]
+  "notes": [
+    "内禅后帝为太上皇，居德寿宫至崩；本纪但书崩于德寿殿，德寿宫之名见于《宋史·孝宗本纪》，本批不单立条目。",
+    "维基文库该页个别字未转简体（如“德壽”“諡”），引文照录。"
+  ]
 }

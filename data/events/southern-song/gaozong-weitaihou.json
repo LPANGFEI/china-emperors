@@ -1,0 +1,112 @@
+{
+  "id": "gaozong-weitaihou",
+  "regime_id": "southern-song",
+  "title": "皇太后韦氏还朝，徽宗梓宫南还",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1142,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 12,
+    "ganzhi": null,
+    "display": "绍兴十二年四月（公元 1142 年）"
+  },
+  "end_date": {
+    "year_ce": 1142,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 12,
+    "ganzhi": null,
+    "display": "绍兴十二年十月（公元 1142 年）"
+  },
+  "location_ids": ["linan-song", "yongyouling-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴十二年四月丁卯，皇太后偕梓宫发五国城；八月壬午，皇太后至，入居慈宁宫；己丑，奉迎徽宗及显肃、懿节二后梓宫至，奉安于龙德别宫；十月丙寅，权攒徽宗皇帝及显肃皇后于会稽永固陵。",
+  "claims": [
+    {
+      "claim_text": "绍兴十二年四月丁卯，皇太后偕梓宫发五国城，金遣完颜宗贤、刘祹护送梓宫，高居安护送皇太后。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十·高宗纪七",
+          "quote": "丁卯，皇太后偕梓宫发五国城，金遣完颜宗贤、刘祹护送梓宫，高居安护送皇太后。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7030",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "八月壬午，皇太后至，入居慈宁宫；己丑，奉迎徽宗及显肃、懿节二后梓宫至，奉安于龙德别宫。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十·高宗纪七",
+          "quote": "壬午，皇太后至，入居慈甯宫。己丑，帝易缌服，奉迎徽宗及显肃、懿节二后梓宫至，奉安于龙德别宫。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7030",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十月丙寅，权攒徽宗皇帝及显肃皇后于会稽永固陵，懿节皇后祔。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十·高宗纪七",
+          "quote": "丙寅，权欑徽宗皇帝及显肃皇后于会稽永固陵，懿节皇后祔。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7030",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十·高宗纪七",
+      "quote": "丁卯，皇太后偕梓宫发五国城，金遣完颜宗贤、刘祹护送梓宫，高居安护送皇太后。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7030",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十·高宗纪七",
+      "quote": "壬午，皇太后至，入居慈甯宫。己丑，帝易缌服，奉迎徽宗及显肃、懿节二后梓宫至，奉安于龙德别宫。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7030",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十·高宗纪七",
+      "quote": "丙寅，权欑徽宗皇帝及显肃皇后于会稽永固陵，懿节皇后祔。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7030",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["绍兴十三年二月乙丑，更永固陵曰永祐。绍兴十二年七月丁酉，上皇后邢氏谥曰懿节，祔神主于别庙。"]
+}

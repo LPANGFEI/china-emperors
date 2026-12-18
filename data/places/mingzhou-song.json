@@ -1,0 +1,30 @@
+{
+  "id": "mingzhou-song",
+  "name": "明州",
+  "aliases": ["庆元府"],
+  "modern_name": "浙江省宁波市",
+  "modern_coords": {
+    "lat": 29.87,
+    "lng": 121.55
+  },
+  "coords": {
+    "lat": 29.87,
+    "lng": 121.55
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "乙巳，金人犯明州，张俊及守臣刘洪道击却之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "建炎三年十二月帝至明州，定议航海避兵；四年正月金人犯明州、陷明州。今浙江宁波。"
+}

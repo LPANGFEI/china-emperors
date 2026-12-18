@@ -1,0 +1,81 @@
+{
+  "id": "gaozong-yuanshuai",
+  "regime_id": "northern-song",
+  "title": "开河北兵马大元帅府",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1127,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jingkang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "靖康元年十二月（公元 1127 年）",
+    "note": "靖康元年农历十二月已入公元 1127 年，year_ce 依公元纪年取 1127，与「元年＋序数−1」相差一年（R4）。"
+  },
+  "end_date": null,
+  "location_ids": ["xiangzhou-tang"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": ["song-qinzong"]
+  },
+  "summary": "靖康元年闰十一月，钦宗遣阁门祗候秦仔持蜡诏至相州，拜帝为河北兵马大元帅，汪伯彦、宗泽为副元帅。十二月壬戌朔，帝开大元帅府，有兵万人，分为五军，命武显大夫陈淬都统制军马。",
+  "claims": [
+    {
+      "claim_text": "靖康元年闰十一月，钦宗遣阁门祗候秦仔持蜡诏至相州，拜帝为河北兵马大元帅，汪伯彦、宗泽为副元帅。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十四·高宗纪一",
+          "quote": "钦宗遣阁门祗候秦仔持蜡诏至相，拜帝为河北兵马大元帅，知中山府陈亨伯为元帅，汪伯彦、宗泽为副元帅。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十二月壬戌朔，帝开大元帅府，有兵万人，分为五军，命武显大夫陈淬都统制军马。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十四·高宗纪一",
+          "quote": "十二月壬戌朔，帝开大元帅府，有兵万人，分为五军，命武显大夫陈淬都统制军马。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十四·高宗纪一",
+      "quote": "钦宗遣阁门祗候秦仔持蜡诏至相，拜帝为河北兵马大元帅，知中山府陈亨伯为元帅，汪伯彦、宗泽为副元帅。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十四·高宗纪一",
+      "quote": "十二月壬戌朔，帝开大元帅府，有兵万人，分为五军，命武显大夫陈淬都统制军马。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["闰十一月拜大元帅、十二月壬戌朔开府，date 取开府之月；闰月依 R4 只书 claim 纪事。"]
+}

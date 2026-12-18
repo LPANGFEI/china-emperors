@@ -50,7 +50,7 @@
 | 43 | 建仓库方式 | 已确认 | 用户手动创建空仓库并授权推送；元信息：描述"中国古代历代帝王的生平、事迹、画像、时间轴与地图，每条事实均标注史料出处"；Topics：chinese-history、emperors、timeline、maps、open-data、astro。**后续推送改用本地凭据，不再通过对话传递 token** |
 | 44 | 人物称号体系 | 已确认 | 一人多称，字段分开：`names`（名、字）、`temple_name` 庙号、`posthumous_name` 谥号（全称 + 简称；简称取全称去“皇帝”后的末二字，单字谥取末字，批 10 起统一口径；不以“皇帝”结尾的王/公/天王等沿用旧称）、`regnal_names[]` 年号、`honorific` 尊号、`tomb_name` 陵号、`aliases[]`（俗称、史书异称如"祖龙"）、`taboo` 避讳字。页面标题用"通行称谓（庙号/谥号）+ 名"，不混用 |
 | 45 | 年号实体 | 已确认 | `data/eras/{id}.json`：`name`、`regime_id`、`ruler_ids[]`（可多人共用，如"建元"汉武帝/晋康帝/苻坚）、`start` / `end`（含改元月日）、`note`。人物与日期只引用年号 id + 第几年，不存裸字符串。**批 8–9 补注**：改元月日只在本纪明文时写入 `start.month` / `end.month`，否则只到年；`end.year_ce` 按「元年 + 末年序数 − 1」口径与 display 互证（如咸通元年 860、十四年终 873）；沿用前朝年号者自该年号初改元年起算，另设本政权条目并在 `note` 写明沿用范围（后晋天福与后汉天福两条并存）。**2026-12-17 复核补注**：沿用该号的后续君主只进 `eras[].ruler_ids` 供按君检索，不入其 `roles[].era_ids` 与 `regnal_names`（后二者只记本人改元的年号）；事件与人物日期按「行用该号的条目」取 `era_id`——如 947 年「天福十二年」取后汉条目 `tianfu-houhan`（span 含 12 年）而非后晋条目 `tianfu-houjin`（止天福九年），晋王用唐天祐、后周用后汉乾祐、清初用后金天命天聪同理，`note` 须写明累积起算 |
-| 46 | 跨政权事件与天下大事轨 | 已确认 | 事件仍按 `primary_party` 存放在其政权目录，**不复制**；参与方写入 `parties.participants[]`，其人物 `events` 列表须列入该事件。前端在参与方个人页以「外部事件」区块区分并链接主方，总览时间轴在参与方帝王行画空心菱形标记。`world_event: true`（事件可选字段，缺省 false；置真判据为有跨政权参与，或属禅代、统一、灭国、和议会盟、迁都、封禅、北伐南征、河决、更制等转折性事件，批 17 起共 298 条）的事件进入全局「天下大事」轨（总览页显示/隐藏开关）；个人页「时代背景」轨只显示生卒年区间内的 `world_event` 事件，不再按年份窗口硬凑。参与方须为已收录人物才能写入 `participants`；未收录者在正文与出处中具名叙述 |
+| 46 | 跨政权事件与天下大事轨 | 已确认 | 事件仍按 `primary_party` 存放在其政权目录，**不复制**；参与方写入 `parties.participants[]`，其人物 `events` 列表须列入该事件。前端在参与方个人页以「外部事件」区块区分并链接主方，总览时间轴在参与方帝王行画空心菱形标记。`world_event: true`（事件可选字段，缺省 false；置真判据为有跨政权参与，或属禅代、统一、灭国、和议会盟、迁都、封禅、北伐南征、河决、更制等转折性事件，批 19 起共 330 条）的事件进入全局「天下大事」轨（总览页显示/隐藏开关）；个人页「时代背景」轨只显示生卒年区间内的 `world_event` 事件，不再按年份窗口硬凑。参与方须为已收录人物才能写入 `participants`；未收录者在正文与出处中具名叙述 |
 
 ## 补充规则
 
@@ -61,8 +61,27 @@
 - R5 生卒缺项的三种写法：本纪明文者直录；仅记崩年岁数者用 `precision: "year"`、`display` 作"约公元 X 年（据崩时年 N 推算）"并在 `date.note` 注明逆推；全无可据者用 `precision: "unknown"`、`display` 作"生年无考 / 卒年无考"，仍须挂本纪引文，不许留空对象。
 - R6 关系方向：`usurped` 一律由篡位者指向被篡者（后梁太祖 ← 郢王友珪、唐哀帝 ← 朱温），被篡一方不反向写；禅位用 `abdicated_to`（唐哀帝 → 后梁太祖、后周恭帝 → 宋太祖）。
 - R7 尊号与别称：帝王生前行用之尊号填 `honorific`（如"嗣圣皇帝""天授皇帝""天可汗"），不得只丢进 `aliases[]`；俗称、史书异称、封爵旧称才入 `aliases`。
+- R8 事件字段顺序：JSON 内键序不作统一要求（`world_event` 贴 `type` 之后、贴 `end_date` 之前、按 schema 原序三种写法并存），校验与站点均按字段名取值；批量重排属无谓 churn，不做。
+- R9 岁末跨年记法：R4 情形有两种合法写法——`year_ce` 取次年并在 `date.note` 或 `notes` 说明，或 `year_ce` 从年号换算（与「元年＋序数−1」相等）并在 `date.note` 加注 R4；判据是「相差一年必有一式说明」，两式并存不返工统一。
 
 ## 修订记录
+
+**2026-12-18 · 批 19 南宋高宗朝扩充（建炎—绍兴）**
+
+| 代号 | 问题 | 落点 |
+| ---- | ---- | ---- |
+| AF1 | 高宗朝事件仅 6 条，密度为南宋九帝最低，须按《宋史·高宗纪》卷 24—32 扩充 | 新入库 56 条：建炎段 21（含依第 33 条归 `northern-song` 的靖康末 2 条）、绍兴段 35（含复审后补立的 `gaozong-gaiyuan-shaoxing`）；`review_status` verified 55／disputed 1，`confidence` high 54／medium 2；`end_date` 按 LM21 ① 补 29 条；高宗 `events` 6→62 |
+| AF2 | 本批涉及的今地多无条目 | 新建地点 14 处（全带 `-song` 后缀，第 24 条），含施工图外新增 `shanzhou-song`（李彦仙条改系所必需）；全库地点 388→402 |
+| AF3 | 六处既有叙事与本纪明文冲突，须改系而非照录 | 李彦仙由卫州改系陕州；姚端本纪无其人，改系绍兴元年六月「关陇六路尽陷」；「搜山检海」系后世习称，正文取宋侧措辞并注；「岳飞收复建康」改作「金人焚建康，岳飞邀击于静安镇」；张浚退蜀拆为建炎四年退军兴州、绍兴元年退保阆州两条；邵青并入戚方条注；追尊哲宗后并入隆祐皇太后崩条；和议细则岁币并入既有 `gaozong-heyi` |
+| AF4 | 朱仙镇之捷《高宗纪》无明文 | 批内补抓《宋史》卷 365 岳飞传（`../ce-src-cache/ss365.txt`）为源，月份系推定、`confidence: medium` 并在 `notes` 写明推定依据 |
+| AF5 | 高宗攒陵年月两卷互歧 | 《孝宗本纪三》作淳熙十五年三月丙寅权攒，《高宗纪九》末段作十六年 → `gaozong-shihao` 置 `disputed`（并列两说、各引一书），`yongsiling-song` 注同步并补第二源；全库 disputed 7→8 |
+| AF6 | 高宗条目的纪年回链与关系项缺项 | `era_id` 补 daguan／chunxi 回链；`gaozong-death` 事件侧补 `era_id: chunxi`／`era_year: 14` 与人物侧自洽；`sibling: song-qinzong` 在钦宗侧补对称条目（同一双引文，全库 26 条 sibling 至此无单向）；「内禅后居德寿宫」不单立事件，改在 `gaozong-death` 的 `notes` 侧注——本纪只书崩于德寿殿，宫名系后世通称，立条会与崩条重复 |
+| AF7 | `world_event` 出现「秦桧薨真、秦桧南归假」的互斥定档 | 按第 46 条判据定一档：置真 5 条（秦桧自金军归、至临安、金人立张邦昌、康王被命使金、复辟与苗刘之变齐）；置假 2 条（秦桧薨系纯内政、禁伊川程氏之学依 LM10「毁书院不置真」先例）。界线补注：`gaozong-shi-jin` 置真取「亲身赴金」，配对的 `gaozong-yuanshuai` 置假——元帅府系宋廷内部军职建置，钦宗诏命属宋室内事，不构成跨政权行事；攒陵条 `gaozong-shihao` 系内廷丧礼亦置假，其 `verified_date` 为 null，按日期判据清批内缺键时会漏出，清点须以本批文件清单为准而非仅凭 `verified_date`。本批 56 条一律写显式 `world_event`，既有库缺省条目仍按 false 理解、不批量回填；全库 true 327→330（327 − 置假 2 ＋ 置真 5） |
+| AF8 | 参与方回链与地点漏挂 | `gaozong-shi-jin`、`gaozong-yuanshuai` 补 `participants: ["song-qinzong"]` 并在钦宗 `events` 回链（5→7，validate 第 338 行硬要求）；补挂 location 7 组、12 条事件 15 处（ban-shi→yancheng／yingchang／caizhou，zhangbangchang 与 shi-jin→bianjing，yuanshuai→xiangzhou，qifang／yangzhou-kui／huangtiandang→jingkou，yuefei-yu→ezhou，zhegao／dayi→haozhou，yingchang／caishi→caizhou，caishi 另挂 yangzhou——正文书「陷扬州」「弑其主亮于扬州龟山寺」）；`gaozong-shi-jin` 正文不涉相州、`gaozong-yangzhou` 正文不涉京口，二处不挂，余按 LM9 留空 |
+| AF9 | 复审抓出的纪年与文案硬错 | `gaozong-zhongxiang` summary 删「甲午」（本纪甲午为知蔡州程昌寓弃城南归，钟相句无独立干支）；`gaozong-heyi-jiunian` 改名 `gaozong-heyi-banian` 并改题为「绍兴八年十二月和议之诏」（date 锚八年十二月，九年三月受地写在 summary）；`gaozong-liguang` 题「李光贬死」改中性（本纪无此语，且绍兴二十八年复官、二十九年卒），终题作「李光再贬藤州、琼州，绍兴二十九年卒」；`gaozong-shi-jin` `date.note` 删假 R4 注（靖康元年十一月未跨公元年，依 H4 同类处置）；`gaozong-yingchang` notes 蔡州事由闰六月拆回六月；绍兴十四年十月 `year_ce` 1143→1144（第 45 条「起年＋序数−1」） |
+| AF10 | 年号实体与互见体例 | `shaoxing` 补 `start.month: 1`（本纪「绍兴元年春正月己亥朔……下诏改元」明文）并改写 note（在位主用年号、元年十月升越州为绍兴府、二十五年改岳州为纯州）；`xiangyang-song`、`jiankang-song`、`shanyin-song` 补本批用途注；`huangtiandang-song` 删无据的「长江南岸」岸向；`yuezhou-song` 与 `shanyin-song` 补异地同名互见；`pingjiang-song`、`yangzhou-song`、`yingchang-song` 互见措辞统一到 LM21 的「同城异称，互见「id」」式 |
+| AF11 | 两项通用体例本批不返工 | 键序三写法并存 → 新增 R8「键序不作要求」；R4 记法两式并存 → 新增 R9「两式均合法、不返工统一」，详见补充规则 |
+| AF12 | 文档与站点数字同步 | README 事件 957→1013、地点 388→402、人物页引用 1015→1074、disputed 7→8 并补攒陵年月、宋表钦宗 5→7／高宗 6→62／孝宗 10→11；`about.astro` disputed 7→8；第 46 条计数 298→330；施工图素材段更正为卷 24—32 全在仓、`ss365` 批内补抓 |
 
 **2026-12-18 · 海岛候选复核（明澎湖、元骨嵬、北宋澎湖、明库页岛）**
 

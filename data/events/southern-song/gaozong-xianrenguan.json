@@ -1,0 +1,90 @@
+{
+  "id": "gaozong-xianrenguan",
+  "regime_id": "southern-song",
+  "title": "仙人关之战：吴玠大败兀术",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1134,
+    "month": 2,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "绍兴四年二月（公元 1134 年）"
+  },
+  "end_date": {
+    "year_ce": 1134,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "绍兴四年三月（公元 1134 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴四年二月辛丑，金人犯仙人关；三月辛亥朔，吴玠率杨政、吴璘、田晟、王喜诸将与兀术战于仙人关，大败之，兀术遁去。",
+  "claims": [
+    {
+      "claim_text": "绍兴四年二月辛丑，金人犯仙人关。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十七·高宗纪四",
+          "quote": "辛丑，金人犯仙人关。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "三月辛亥朔，吴玠率杨政、吴璘、田晟、王喜诸将与兀术战于仙人关，大败之，兀术遁去。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十七·高宗纪四",
+          "quote": "三月辛亥朔，吴玠率杨政、吴璘、田晟、王喜诸将与兀术战于仙人关，大败之。兀术遁去。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十七·高宗纪四",
+      "quote": "辛丑，金人犯仙人关。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十七·高宗纪四",
+      "quote": "三月辛亥朔，吴玠率杨政、吴璘、田晟、王喜诸将与兀术战于仙人关，大败之。兀术遁去。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["三月，张浚以资政殿大学士罢，寻落职奉祠、福州居住；五月，岳飞兼黄复二州、汉阳军、德安府制置使。"]
+}

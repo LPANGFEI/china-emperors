@@ -1,0 +1,137 @@
+{
+  "id": "gaozong-mengshi",
+  "regime_id": "southern-song",
+  "title": "绍兴和议盟誓与誓书",
+  "type": "treaty",
+  "world_event": false,
+  "date": {
+    "year_ce": 1141,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 11,
+    "ganzhi": null,
+    "display": "绍兴十一年十一月（公元 1141 年）",
+    "note": "绍兴十一年农历十一月当公元 1141 年末至 1142 年初；year_ce 从年号换算记 1141（R4）。"
+  },
+  "end_date": {
+    "year_ce": 1142,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 12,
+    "ganzhi": null,
+    "display": "绍兴十二年九月（公元 1142 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴十一年十一月壬子，萧毅等入见，始定议和盟誓；乙卯，以何铸签书枢密院事，充金国报谢进誓表使；庚申，命宰执及议誓撰文官告祭天地、宗庙、社稷。绍兴十二年八月，郑刚中分画陕西地界，割商、秦之半畀金国，弃和尚、方山二原，以大散关为界；九月戊申，藏金国誓书于内侍省。",
+  "claims": [
+    {
+      "claim_text": "绍兴十一年十一月壬子，萧毅等入见，始定议和盟誓。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "壬子，萧毅等入见，始定议和盟誓。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十一月乙卯，以何铸签书枢密院事，充金国报谢进誓表使；庚申，命宰执及议誓撰文官告祭天地、宗庙、社稷。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "乙卯，以何铸签书枢密院事，充金国报谢进誓表使。庚申，命宰执及议誓撰文官告祭天地、宗庙、社稷。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "绍兴十二年八月，郑刚中分画陕西地界，割商、秦之半畀金国，存上津、丰阳、天水三县及陇西成纪馀地，弃和尚、方山二原，以大散关为界。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十·高宗纪七",
+          "quote": "是月，郑刚中分画陕西地界，割商、秦之半畀金国，存上津、丰阳、天水三县及陇西成纪馀地，弃和尚、方山二原，以大散关为界。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7030",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "绍兴十二年九月戊申，藏金国誓书于内侍省。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十·高宗纪七",
+          "quote": "藏金国誓书于内侍省。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7030",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "壬子，萧毅等入见，始定议和盟誓。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "乙卯，以何铸签书枢密院事，充金国报谢进誓表使。庚申，命宰执及议誓撰文官告祭天地、宗庙、社稷。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十·高宗纪七",
+      "quote": "是月，郑刚中分画陕西地界，割商、秦之半畀金国，存上津、丰阳、天水三县及陇西成纪馀地，弃和尚、方山二原，以大散关为界。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7030",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十·高宗纪七",
+      "quote": "藏金国誓书于内侍省。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7030",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": [
+    "和议成、淮水中流画疆、岁奉银二十五万两、绢二十五万匹见 gaozong-heyi 条；本条专记盟誓、进誓表、画界与藏誓书。"
+  ]
+}

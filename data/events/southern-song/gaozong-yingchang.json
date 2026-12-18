@@ -1,0 +1,94 @@
+{
+  "id": "gaozong-yingchang",
+  "regime_id": "southern-song",
+  "title": "颍昌之捷：张宪复颍昌，王贵姚政败金兵",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1140,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 10,
+    "ganzhi": null,
+    "display": "绍兴十年闰六月（公元 1140 年）",
+    "note": "闰六月依 R4：month 记本数 6，闰月写入 display。"
+  },
+  "end_date": {
+    "year_ce": 1140,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 10,
+    "ganzhi": null,
+    "display": "绍兴十年七月（公元 1140 年）"
+  },
+  "location_ids": ["yingchang-song", "caizhou-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴十年闰六月壬辰，岳飞遣统制张宪击金将韩常于颍昌府，败之，复颍昌；七月乙卯，金人攻颍昌，岳飞遣将王贵、姚政合兵力战，败之。",
+  "claims": [
+    {
+      "claim_text": "绍兴十年闰六月壬辰，岳飞遣统制张宪击金将韩常于颍昌府，败之，复颍昌。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "壬辰，岳飞遣统制张宪击金将韩常于颍昌府，败之，复颍昌。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "七月乙卯，金人攻颍昌，岳飞遣将王贵、姚政合兵力战，败之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "乙卯，金人攻颍昌，岳飞遣将王贵、姚政合兵力战，败之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "壬辰，岳飞遣统制张宪击金将韩常于颍昌府，败之，复颍昌。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "乙卯，金人攻颍昌，岳飞遣将王贵、姚政合兵力战，败之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": [
+    "岳飞领兵援刘锜，战于蔡州，复蔡州系绍兴十年六月，早于闰六月壬辰颍昌之捷（《宋史·高宗纪六》）。",
+    "闰六月，张宪复淮宁府，郝晸等复郑州。"
+  ]
+}

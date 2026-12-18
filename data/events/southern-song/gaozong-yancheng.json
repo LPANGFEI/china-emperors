@@ -1,0 +1,82 @@
+{
+  "id": "gaozong-yancheng",
+  "regime_id": "southern-song",
+  "title": "郾城之捷：岳飞败兀术于郾城",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1140,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 10,
+    "ganzhi": null,
+    "display": "绍兴十年七月（公元 1140 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yancheng-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴十年七月己酉，岳飞及兀术战于郾城县，败之；甲寅，岳飞遣统制杨再兴、王兰等击金人于小商桥，皆战死。",
+  "claims": [
+    {
+      "claim_text": "绍兴十年七月己酉，岳飞及兀术战于郾城县，败之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "己酉，岳飞及兀术战于郾城县，败之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "七月甲寅，岳飞遣统制杨再兴、王兰等击金人于小商桥，皆战死。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "甲寅，岳飞遣统制杨再兴、王兰等击金人于小商桥，皆战死。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "己酉，岳飞及兀术战于郾城县，败之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "甲寅，岳飞遣统制杨再兴、王兰等击金人于小商桥，皆战死。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": [
+    "《宋史·岳飞传》亦载郾城之战：兀术合龙虎大王、盖天大王与韩常之兵逼郾城，飞遣子云领骑兵直贯其阵，鏖战数十合，大败之。"
+  ]
+}

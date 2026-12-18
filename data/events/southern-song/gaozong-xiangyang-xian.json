@@ -1,0 +1,80 @@
+{
+  "id": "gaozong-xiangyang-xian",
+  "regime_id": "southern-song",
+  "title": "伪齐兵逼襄阳，李横弃城奔荆南",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1133,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 3,
+    "ganzhi": null,
+    "display": "绍兴三年十月（公元 1133 年）"
+  },
+  "end_date": null,
+  "location_ids": ["xiangyang-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴三年十月壬寅，伪齐兵逼襄阳，李横以粮尽，弃城奔荆南，知随州李道亦弃城去；甲辰，伪齐陷郢州。",
+  "claims": [
+    {
+      "claim_text": "绍兴三年十月壬寅，伪齐兵逼襄阳，李横以粮尽，弃城奔荆南，知随州李道亦弃城去。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十七·高宗纪四",
+          "quote": "壬寅，伪齐兵逼襄阳，李横以粮尽，弃城奔荆南，知随州李道亦弃城去。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十月甲辰，伪齐陷郢州，守臣李简弃城去。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十七·高宗纪四",
+          "quote": "伪齐陷郢州，守臣李简弃城去。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十七·高宗纪四",
+      "quote": "壬寅，伪齐兵逼襄阳，李横以粮尽，弃城奔荆南，知随州李道亦弃城去。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十七·高宗纪四",
+      "quote": "伪齐陷郢州，守臣李简弃城去。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["绍兴三年正月，李横复颍昌府，三月复陷；至是襄阳、郢州亦失。绍兴四年五月岳飞复襄阳，另立事件。"]
+}

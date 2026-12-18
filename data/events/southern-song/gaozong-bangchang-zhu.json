@@ -1,0 +1,58 @@
+{
+  "id": "gaozong-bangchang-zhu",
+  "regime_id": "southern-song",
+  "title": "赐张邦昌死于潭州",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1127,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "建炎元年九月（公元 1127 年）"
+  },
+  "end_date": null,
+  "location_ids": ["tanzhou-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "建炎元年九月壬子，命湖南抚谕官马伸持诏赐张邦昌死于潭州，并诛王时雍。",
+  "claims": [
+    {
+      "claim_text": "建炎元年九月壬子，命湖南抚谕官马伸持诏赐张邦昌死于潭州，并诛王时雍。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十四·高宗纪一",
+          "quote": "壬子，命湖南抚谕官马伸持诏赐张邦昌死于潭州，并诛王时雍。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十四·高宗纪一",
+      "quote": "壬子，命湖南抚谕官马伸持诏赐张邦昌死于潭州，并诛王时雍。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["六月癸亥，张邦昌坐僭逆，责降昭化军节度副使、潭州安置。"]
+}

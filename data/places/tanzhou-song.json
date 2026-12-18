@@ -1,0 +1,30 @@
+{
+  "id": "tanzhou-song",
+  "name": "潭州",
+  "aliases": ["长沙"],
+  "modern_name": "湖南省长沙市",
+  "modern_coords": {
+    "lat": 28.23,
+    "lng": 112.94
+  },
+  "coords": {
+    "lat": 28.23,
+    "lng": 112.94
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十四·高宗纪一",
+      "quote": "壬子，命湖南抚谕官马伸持诏赐张邦昌死于潭州，并诛王时雍。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "建炎元年九月赐张邦昌死于此；四年二月金人陷潭州，屠其城。今湖南长沙。"
+}

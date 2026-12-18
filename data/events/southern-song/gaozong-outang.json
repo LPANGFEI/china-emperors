@@ -1,0 +1,80 @@
+{
+  "id": "gaozong-outang",
+  "regime_id": "southern-song",
+  "title": "藕塘之捷：杨沂中大败刘猊",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1136,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 6,
+    "ganzhi": null,
+    "display": "绍兴六年十月（公元 1136 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴六年九月，刘豫起兵三十万，命子麟趣合肥、侄猊出涡口，分道入寇；十月甲辰，刘猊犯定远县，杨沂中进战，大败之于藕塘，猊挺身遁，刘麟拔砦去，孔彦舟亦解光州围而去。",
+  "claims": [
+    {
+      "claim_text": "绍兴六年九月，刘豫闻亲征，告急于金主亶求援，亶不许，豫自起兵三十万，命子麟趣合肥，侄猊出涡口，引兵分道入寇。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十八·高宗纪五",
+          "quote": "是月，刘豫闻亲征，告急于金主亶求援，亶不许，豫自起兵三十万，命子麟趣合肥，侄猊出涡口，引兵分道入寇。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7028",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十月甲辰，刘猊犯定远县，沂中进战，大败之于藕塘，猊挺身遁，麟在顺昌闻之，拔砦去；刘光世遣王德及沂中追麟至南寿春而还，孔彦舟亦解光州围而去。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十八·高宗纪五",
+          "quote": "刘猊犯定远县，沂中进战，大败之于藕塘，猊挺身遁，麟在顺昌闻之，拔砦去。刘光世遣王德及沂中追麟，至南寿春而还。孔彦舟亦解光州围而去。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7028",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十八·高宗纪五",
+      "quote": "是月，刘豫闻亲征，告急于金主亶求援，亶不许，豫自起兵三十万，命子麟趣合肥，侄猊出涡口，引兵分道入寇。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7028",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十八·高宗纪五",
+      "quote": "刘猊犯定远县，沂中进战，大败之于藕塘，猊挺身遁，麟在顺昌闻之，拔砦去。刘光世遣王德及沂中追麟，至南寿春而还。孔彦舟亦解光州围而去。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7028",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": []
+}

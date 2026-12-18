@@ -1,0 +1,58 @@
+{
+  "id": "gaozong-guanlong",
+  "regime_id": "southern-song",
+  "title": "关陇六路尽陷，陕西地悉与伪齐",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1131,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "绍兴元年六月（公元 1131 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴元年六月，关陇六路尽陷，止余阶、成、岷、凤、洮五郡、凤翔之和尚原、陇州之方山原；粘罕既得陕西地，悉与伪齐。",
+  "claims": [
+    {
+      "claim_text": "绍兴元年六月，关陇六路尽陷，止余阶、成、岷、凤、洮五郡、凤翔之和尚原、陇州之方山原；粘罕既得陕西地，悉与伪齐。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "时关陇六路尽陷，止余阶、成、岷、凤、洮五郡、凤翔之和尚原、陇州之方山原。粘罕既得陕西地，悉与伪齐。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "时关陇六路尽陷，止余阶、成、岷、凤、洮五郡、凤翔之和尚原、陇州之方山原。粘罕既得陕西地，悉与伪齐。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["《宋史·高宗纪》无「姚端」其人；关陇诸州陷没本纪系于绍兴元年六月，即「关陇六路尽陷」条。"]
+}

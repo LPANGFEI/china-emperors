@@ -1,0 +1,93 @@
+{
+  "id": "gaozong-liuyu",
+  "regime_id": "southern-song",
+  "title": "金人立刘豫为帝，国号齐",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1130,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "建炎四年七月（公元 1130 年）"
+  },
+  "end_date": {
+    "year_ce": 1130,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "建炎四年九月（公元 1130 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "建炎四年七月丁卯，金人立刘豫为帝，国号齐；九月戊申，刘豫僭位于北京。",
+  "claims": [
+    {
+      "claim_text": "建炎四年七月丁卯，金人立刘豫为帝，国号齐。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "丁卯，金人立刘豫为帝，国号齐。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "九月戊申，刘豫僭位于北京。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "戊申，命秦凤将关师古领兵赴行在。刘豫僭位于北京。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "丁卯，金人立刘豫为帝，国号齐。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "戊申，命秦凤将关师古领兵赴行在。刘豫僭位于北京。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": [
+    "建炎二年十二月，金人犯济南府，守臣刘豫以城降；三年，挞懒以刘豫知东平府、节制河南州郡。",
+    "北京为宋四京之一，即大名府。"
+  ]
+}

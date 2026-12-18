@@ -1,0 +1,156 @@
+{
+  "id": "gaozong-yuefei-xianghan",
+  "regime_id": "southern-song",
+  "title": "岳飞复襄阳六郡，襄汉悉平",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1134,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "绍兴四年五月（公元 1134 年）"
+  },
+  "end_date": {
+    "year_ce": 1134,
+    "month": 7,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "绍兴四年七月（公元 1134 年）"
+  },
+  "location_ids": ["xiangyang-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴四年五月甲寅，岳飞复郢州；丙寅，李成弃襄阳去，岳飞复取之；六月，岳飞将牛皋复随州；七月壬戌，王贵、张宪复邓州；庚午，复唐州及信阳军，襄汉悉平。",
+  "claims": [
+    {
+      "claim_text": "绍兴四年五月甲寅，岳飞复郢州，斩伪齐守荆超。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十七·高宗纪四",
+          "quote": "岳飞复郢州，斩伪齐守荆超。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "五月丙寅，李成弃襄阳去，岳飞复取之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十七·高宗纪四",
+          "quote": "丙寅，李成弃襄阳去，岳飞复取之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "六月，岳飞将牛皋复随州，执伪齐守王嵩，磔之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十七·高宗纪四",
+          "quote": "岳飞将牛皋复随州，执伪齐守王嵩，磔之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "七月壬戌，岳飞遣统制王贵、张宪击败李成及金兵于邓州之西，复邓州，禽其将高仲。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十七·高宗纪四",
+          "quote": "壬戌，岳飞遣统制王贵、张宪击败李成及金兵于邓州之西，复邓州，禽其将高仲。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "七月庚午，王贵、张宪破金、齐兵，复唐州及信阳军，襄汉悉平。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十七·高宗纪四",
+          "quote": "庚午，王贵、张宪破金、齐兵，复唐州及信阳军，襄汉悉平。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十七·高宗纪四",
+      "quote": "岳飞复郢州，斩伪齐守荆超。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十七·高宗纪四",
+      "quote": "丙寅，李成弃襄阳去，岳飞复取之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十七·高宗纪四",
+      "quote": "岳飞将牛皋复随州，执伪齐守王嵩，磔之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十七·高宗纪四",
+      "quote": "壬戌，岳飞遣统制王贵、张宪击败李成及金兵于邓州之西，复邓州，禽其将高仲。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十七·高宗纪四",
+      "quote": "庚午，王贵、张宪破金、齐兵，复唐州及信阳军，襄汉悉平。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["绍兴三年十月，伪齐兵逼襄阳，李横弃城走；至是岳飞连复郢、襄、随、邓、唐、信阳六郡。"]
+}

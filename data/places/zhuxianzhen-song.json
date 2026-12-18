@@ -1,0 +1,30 @@
+{
+  "id": "zhuxianzhen-song",
+  "name": "朱仙镇",
+  "aliases": [],
+  "modern_name": "河南省开封市祥符区朱仙镇",
+  "modern_coords": {
+    "lat": 34.62,
+    "lng": 114.24
+  },
+  "coords": {
+    "lat": 34.62,
+    "lng": 114.24
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三百六十五·岳飞传",
+      "quote": "飞进军朱仙镇，距汴京四十五里，与兀术对垒而阵，遣骁将以背嵬骑五百奋击，大破之，兀术遁还汴京。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7365",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "绍兴十年七月岳飞进军朱仙镇，距汴京四十五里；《宋史·高宗纪》未载此事。今河南开封祥符区朱仙镇。"
+}

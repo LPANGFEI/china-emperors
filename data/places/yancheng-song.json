@@ -1,0 +1,30 @@
+{
+  "id": "yancheng-song",
+  "name": "郾城",
+  "aliases": ["郾城县"],
+  "modern_name": "河南省漯河市郾城区",
+  "modern_coords": {
+    "lat": 33.59,
+    "lng": 114.01
+  },
+  "coords": {
+    "lat": 33.59,
+    "lng": 114.01
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "己酉，岳飞及兀术战于郾城县，败之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "绍兴十年七月岳飞败兀术于此，即郾城之捷。今河南漯河郾城区。"
+}

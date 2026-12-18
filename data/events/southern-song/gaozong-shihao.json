@@ -1,0 +1,135 @@
+{
+  "id": "gaozong-shihao",
+  "regime_id": "southern-song",
+  "title": "上谥号庙号，攒于永思陵",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1188,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "chunxi",
+    "era_year": 15,
+    "ganzhi": null,
+    "display": "淳熙十五年三月（公元 1188 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yongsiling-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": ["song-xiaozong"]
+  },
+  "summary": "淳熙十五年三月庚子，王淮等上大行太上皇谥曰圣神武文宪孝皇帝，庙号高宗；丙寅，权攒高宗于永思陵。《宋史·高宗纪九》末段将谥号、庙号系于崩年十月之下，并书攒陵于淳熙十六年三月丙寅，与《孝宗本纪三》相差一年。",
+  "claims": [
+    {
+      "claim_text": "淳熙十五年三月庚子，王淮等上大行太上皇谥曰圣神武文宪孝皇帝，庙号高宗。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "三月庚子，王淮等上大行太上皇谥曰圣神武文宪孝皇帝，庙号高宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "《宋史·高宗纪九》末段并书淳熙十四年十月乙亥崩于德寿殿、谥曰圣神武文宪孝皇帝、庙号高宗。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十二·高宗纪九",
+          "quote": "淳熙十四年十月乙亥，崩于德壽殿，年八十一。諡曰聖神武文憲孝皇帝，廟號高宗。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "三月丙寅，权攒高宗于永思陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "丙寅，权欑高宗于永思陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "攒陵年月两卷互异：《孝宗本纪三》系于淳熙十五年三月丙寅，《高宗纪九》末段作淳熙十六年三月丙寅，相差一年，并列不判。",
+      "disputed": true,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十五·孝宗本纪三",
+          "quote": "丙寅，权欑高宗于永思陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十二·高宗纪九",
+          "quote": "十六年三月丙寅，欑於會稽之永思陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十五·孝宗本纪三",
+      "quote": "三月庚子，王淮等上大行太上皇谥曰圣神武文宪孝皇帝，庙号高宗。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十五·孝宗本纪三",
+      "quote": "丙寅，权欑高宗于永思陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十二·高宗纪九",
+      "quote": "淳熙十四年十月乙亥，崩于德壽殿，年八十一。諡曰聖神武文憲孝皇帝，廟號高宗。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十二·高宗纪九",
+      "quote": "十六年三月丙寅，欑於會稽之永思陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "medium",
+  "confidence_reason": "《孝宗本纪三》与《高宗纪九》末段所系攒陵年月相差一年，两说并存",
+  "review_status": "disputed",
+  "verified_by": null,
+  "verified_date": null,
+  "self_verified": false,
+  "notes": [
+    "引文已逐字回查维基文库点校本逐条比对；两说并存，争议未决。",
+    "绍熙二年，光宗加谥曰受命中兴全功至德圣神武文昭仁宪孝皇帝（《宋史·高宗纪九》）。"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "gaozong-qinhui-fuxiang",
+  "regime_id": "southern-song",
+  "title": "秦桧复相",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1138,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 8,
+    "ganzhi": null,
+    "display": "绍兴八年三月（公元 1138 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴八年三月壬辰，复以秦桧为尚书右仆射、同中书门下平章事兼枢密使。",
+  "claims": [
+    {
+      "claim_text": "绍兴八年三月壬辰，复以秦桧为尚书右仆射、同中书门下平章事兼枢密使。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "壬辰，复以秦桧为尚书右仆射、同中书门下平章事兼枢密使。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "壬辰，复以秦桧为尚书右仆射、同中书门下平章事兼枢密使。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["绍兴七年正月丁亥，以秦桧为枢密使。"]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "gaozong-yuefei-yu",
+  "regime_id": "southern-song",
+  "title": "岳飞下大理寺狱",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1141,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 11,
+    "ganzhi": null,
+    "display": "绍兴十一年十月（公元 1141 年）"
+  },
+  "end_date": null,
+  "location_ids": ["ezhou-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴十一年九月，鄂州前军副统制王俊告副都统制张宪谋据襄阳为变，张俊收宪属吏以闻；十月戊寅，下岳飞、张宪大理狱，命御史中丞何铸、大理卿周三畏鞫之。",
+  "claims": [
+    {
+      "claim_text": "绍兴十一年九月，鄂州前军副统制王俊告副都统制张宪谋据襄阳为变，张俊收宪属吏以闻。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "鄂州前军副统制王俊告副都统制张宪谋据襄阳为变，张俊收宪属吏以闻。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十月戊寅，下岳飞、张宪大理狱，命御史中丞何铸、大理卿周三畏鞫之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "戊寅，诏修玉牒。下岳飞、张宪大理狱，命御史中丞何铸、大理卿周三畏鞫之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "鄂州前军副统制王俊告副都统制张宪谋据襄阳为变，张俊收宪属吏以闻。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "戊寅，诏修玉牒。下岳飞、张宪大理狱，命御史中丞何铸、大理卿周三畏鞫之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": [
+    "十二月癸巳，赐岳飞死于大理寺，斩其子云及张宪于市，见 gaozong-yuefei 条。十一月，责降李光为建宁军节度副使、藤州安置。"
+  ]
+}

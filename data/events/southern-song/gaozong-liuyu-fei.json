@@ -1,0 +1,59 @@
+{
+  "id": "gaozong-liuyu-fei",
+  "regime_id": "southern-song",
+  "title": "金废伪齐刘豫",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1137,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 7,
+    "ganzhi": null,
+    "display": "绍兴七年十一月（公元 1137 年）",
+    "note": "绍兴七年农历十一月当公元 1137 年末至 1138 年初；year_ce 从年号换算记 1137（R4）。"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴七年十一月丁未，金帅挞懒、兀术入汴京，执伪齐刘豫，废为蜀王。",
+  "claims": [
+    {
+      "claim_text": "绍兴七年十一月丁未，金帅挞懒、兀术入汴京，执伪齐刘豫，废为蜀王。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十八·高宗纪五",
+          "quote": "丁未，金帅挞懒、兀术入汴京，执伪齐刘豫，废为蜀王。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7028",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十八·高宗纪五",
+      "quote": "丁未，金帅挞懒、兀术入汴京，执伪齐刘豫，废为蜀王。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7028",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["建炎四年七月，金人立刘豫为帝，国号齐；至是废之。"]
+}

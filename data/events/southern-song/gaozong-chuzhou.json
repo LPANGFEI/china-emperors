@@ -1,0 +1,106 @@
+{
+  "id": "gaozong-chuzhou",
+  "regime_id": "southern-song",
+  "title": "楚州之守：赵立拒战死之，楚州陷",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1130,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "建炎四年正月（公元 1130 年）"
+  },
+  "end_date": {
+    "year_ce": 1130,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "建炎四年九月（公元 1130 年）"
+  },
+  "location_ids": ["chuzhou-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "建炎四年正月，金人攻楚州，守臣赵立拒之；九月丙辰，金人攻楚州，赵立死之；戊辰，金人陷楚州，镇抚使李彦先求救，兵败死之。",
+  "claims": [
+    {
+      "claim_text": "建炎四年正月，金人攻楚州，守臣赵立拒之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "是月，金人攻楚州，守臣赵立拒之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "九月丙辰，金人攻楚州，赵立死之；戊辰，金人陷楚州，镇抚使李彦先求救，兵败死之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "金人攻楚州，赵立死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "戊辰，赵延寿焚郢州。金人陷楚州，镇抚使李彦先求救，兵败死之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "是月，金人攻楚州，守臣赵立拒之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "金人攻楚州，赵立死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "戊辰，赵延寿焚郢州。金人陷楚州，镇抚使李彦先求救，兵败死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["八月己丑，诏岳飞救楚州，仍命刘光世遣兵往援；十月甲申，趣刘光世救楚州。"]
+}

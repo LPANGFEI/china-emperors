@@ -1,0 +1,30 @@
+{
+  "id": "yingchang-song",
+  "name": "颍昌",
+  "aliases": ["颍昌府", "许州", "许昌"],
+  "modern_name": "河南省许昌市",
+  "modern_coords": {
+    "lat": 34.04,
+    "lng": 113.85
+  },
+  "coords": {
+    "lat": 34.04,
+    "lng": 113.85
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "壬辰，岳飞遣统制张宪击金将韩常于颍昌府，败之，复颍昌。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "绍兴十年闰六月张宪复颍昌，七月王贵、姚政败金兵于此。今河南许昌。与汉魏许都同城异称，互见「xu-wei」。"
+}

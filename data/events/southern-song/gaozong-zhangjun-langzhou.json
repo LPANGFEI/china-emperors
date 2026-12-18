@@ -1,0 +1,58 @@
+{
+  "id": "gaozong-zhangjun-langzhou",
+  "regime_id": "southern-song",
+  "title": "张浚退保阆州",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1131,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "绍兴元年三月（公元 1131 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴元年三月，金人迫兴州，张浚退保阆州，以端明殿学士张深为四川制置使，及参议军事刘子羽趋益昌。",
+  "claims": [
+    {
+      "claim_text": "绍兴元年三月，金人迫兴州，张浚退保阆州，以张深为四川制置使，及参议军事刘子羽趋益昌。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "金人迫兴州，张浚退保阆州，以端明殿学士张深为四川制置使，及参议军事刘子羽趋益昌。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "金人迫兴州，张浚退保阆州，以端明殿学士张深为四川制置使，及参议军事刘子羽趋益昌。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["建炎四年十一月，张浚退军兴州，吴玠保和尚原；至是退保阆州。"]
+}

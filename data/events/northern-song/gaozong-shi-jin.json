@@ -1,0 +1,75 @@
+{
+  "id": "gaozong-shi-jin",
+  "regime_id": "northern-song",
+  "title": "被命使金，至磁州被留",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1126,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jingkang",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "靖康元年十一月（公元 1126 年）",
+    "note": "靖康元年农历十一月当公历 1126 年 11 月下旬至 12 月中旬，未跨公元年；year_ce 依「元年＋序数−1」得 1126，不涉 R4 跨年。"
+  },
+  "end_date": null,
+  "location_ids": ["bianjing-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": ["song-qinzong"]
+  },
+  "summary": "靖康元年十一月，钦宗诏帝使河北，奉衮冕、玉辂，尊金主为伯，上尊号十八字。帝被命即发京师，由滑、浚至磁州；守臣宗泽请留，磁人以王云将挟帝入金而杀之。",
+  "claims": [
+    {
+      "claim_text": "靖康元年十一月，诏帝使河北，尊金主为伯；帝被命即发京师，至磁州，守臣宗泽请留，磁人杀王云。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十四·高宗纪一",
+          "quote": "十一月，诏帝使河北，奉衮冕、玉辂，尊金主为伯，上尊号十八字。被命，即发京师。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷二十四·高宗纪一",
+          "quote": "帝由滑、浚至磁州，守臣宗泽请曰：“肃王去不返，金兵已迫，复去何益？请留磁。”磁人以云将挟帝入金，遂杀云。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十四·高宗纪一",
+      "quote": "十一月，诏帝使河北，奉衮冕、玉辂，尊金主为伯，上尊号十八字。被命，即发京师。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十四·高宗纪一",
+      "quote": "帝由滑、浚至磁州，守臣宗泽请曰：“肃王去不返，金兵已迫，复去何益？请留磁。”磁人以云将挟帝入金，遂杀云。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["闰月，帝还相州募兵；同月钦宗遣使持蜡诏至相州，拜帝为河北兵马大元帅（另条）。"]
+}

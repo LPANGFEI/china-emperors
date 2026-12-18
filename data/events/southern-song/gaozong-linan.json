@@ -3,6 +3,7 @@
   "regime_id": "southern-song",
   "title": "至临安",
   "type": "other",
+  "world_event": true,
   "date": {
     "year_ce": 1138,
     "month": 2,

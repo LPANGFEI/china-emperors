@@ -1,0 +1,58 @@
+{
+  "id": "gaozong-zhaoding",
+  "regime_id": "southern-song",
+  "title": "赵鼎薨于吉阳军",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1147,
+    "month": 8,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 17,
+    "ganzhi": null,
+    "display": "绍兴十七年八月（公元 1147 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴十七年八月癸卯，赵鼎薨于吉阳军。",
+  "claims": [
+    {
+      "claim_text": "绍兴十七年八月癸卯，赵鼎薨于吉阳军。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十·高宗纪七",
+          "quote": "癸卯，赵鼎薨于吉阳军。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7030",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十·高宗纪七",
+      "quote": "癸卯，赵鼎薨于吉阳军。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7030",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["绍兴十四年九月壬申，赵鼎移吉阳军安置；绍兴十七年四月己未，诏赵鼎遇赦永不检举。"]
+}

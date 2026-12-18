@@ -1,0 +1,135 @@
+{
+  "id": "gaozong-heyi-banian",
+  "regime_id": "southern-song",
+  "title": "绍兴八年十二月和议之诏：金归河南、陕西故地",
+  "type": "treaty",
+  "world_event": true,
+  "date": {
+    "year_ce": 1139,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 8,
+    "ganzhi": null,
+    "display": "绍兴八年十二月（公元 1139 年）",
+    "note": "绍兴八年农历十二月已入公元 1139 年，year_ce 依公元纪年取 1139，与「元年＋序数−1」相差一年（R4）。"
+  },
+  "end_date": {
+    "year_ce": 1139,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 9,
+    "ganzhi": null,
+    "display": "绍兴九年三月（公元 1139 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴八年十二月丁丑，诏金国使来，尽割河南、陕西故地，通好于我，许还梓宫及母兄亲族；庚辰，命秦桧摄冢宰，受书以进。绍兴九年正月丙戌，以金国通和，大赦；三月丙申，王伦受地于金，得东西南三京、寿春、宿、亳、曹、单州及陕西、京西之地。",
+  "claims": [
+    {
+      "claim_text": "绍兴八年十二月丁丑，诏：“金国使来，尽割河南、陕西故地，通好于我，许还梓宫及母兄亲族，余无需索。”",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "丁丑，诏：“金国使来，尽割河南、陕西故地，通好于我，许还梓宫及母兄亲族，余无需索。令尚书省榜谕。”",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十二月庚辰，帝不御殿，命秦桧摄冢宰，受书以进。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "庚辰，帝不御殿。以方居谅阴，难行吉礼，命秦桧摄冢宰，受书以进。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "绍兴九年正月丙戌，以金国通和，大赦。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "丙戌，以金国通和，大赦。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "三月丙申，王伦受地于金，得东西南三京、寿春、宿、亳、曹、单州及陕西、京西之地。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "丙申，王伦受地于金，得东西南三京、寿春、宿、亳、曹、单州及陕西、京西之地。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "丁丑，诏：“金国使来，尽割河南、陕西故地，通好于我，许还梓宫及母兄亲族，余无需索。令尚书省榜谕。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "庚辰，帝不御殿。以方居谅阴，难行吉礼，命秦桧摄冢宰，受书以进。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "丙戌，以金国通和，大赦。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "丙申，王伦受地于金，得东西南三京、寿春、宿、亳、曹、单州及陕西、京西之地。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["绍兴十年五月，金人叛盟，兀术等分四道来攻，另立事件。", "是岁（绍兴八年），始定都于杭。"]
+}

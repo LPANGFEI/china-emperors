@@ -1,0 +1,30 @@
+{
+  "id": "caishi-song",
+  "name": "采石",
+  "aliases": ["采石矶", "牛渚"],
+  "modern_name": "安徽省马鞍山市雨山区采石街道",
+  "modern_coords": {
+    "lat": 31.65,
+    "lng": 118.46
+  },
+  "coords": {
+    "lat": 31.65,
+    "lng": 118.46
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十二·高宗纪九",
+      "quote": "丙子，虞允文督建康诸军统制官张振、王琪、时俊、戴皋等以舟师拒金主亮于东采石，战胜，却之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "绍兴三十一年十一月虞允文督舟师拒金主亮于东采石，即采石之战。今安徽马鞍山采石矶。"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gaozong-zhangbangchang",
+  "regime_id": "southern-song",
+  "title": "金人立张邦昌为帝，称大楚",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1127,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "建炎元年三月（公元 1127 年）"
+  },
+  "end_date": null,
+  "location_ids": ["bianjing-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "建炎元年三月丁酉，金人立张邦昌为帝，称大楚。",
+  "claims": [
+    {
+      "claim_text": "建炎元年三月丁酉，金人立张邦昌为帝，称大楚。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十四·高宗纪一",
+          "quote": "三月丁酉，金人立张邦昌为帝，称大楚。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十四·高宗纪一",
+      "quote": "三月丁酉，金人立张邦昌为帝，称大楚。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": [
+    "六月癸亥，张邦昌坐僭逆责降；九月壬子赐死潭州，另立事件。",
+    "本纪建炎元年三月书金人立邦昌，系追书；建炎年号实始五月，见 jianyan 实体起月。"
+  ]
+}

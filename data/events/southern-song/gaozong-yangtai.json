@@ -1,0 +1,80 @@
+{
+  "id": "gaozong-yangtai",
+  "regime_id": "southern-song",
+  "title": "岳飞平湖贼杨太，湖湘悉平",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1135,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 5,
+    "ganzhi": null,
+    "display": "绍兴五年六月（公元 1135 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴五年六月癸丑，岳飞急攻湖贼水砦，杨太赴水死；丁巳，黄诚斩杨太首，挟钟子仪、周伦诣都督府降，湖湘悉平。",
+  "claims": [
+    {
+      "claim_text": "绍兴五年六月癸丑，岳飞急攻湖贼水砦，贼将陈瑫降，杨太赴水死，馀党刘衡等皆降；飞急击夏诚，斩之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十八·高宗纪五",
+          "quote": "岳飞急攻湖贼水砦，贼将陈瑫降，杨太赴水死，馀党刘衡等皆降。飞急击夏诚，斩之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7028",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "六月丁巳，湖贼黄诚斩杨太首，挟钟子仪、周伦诣都督府降，湖湘悉平，得户二万七千，悉遣归业。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十八·高宗纪五",
+          "quote": "丁巳，湖贼黄诚斩杨太首，挟钟子仪、周伦诣都督府降，湖湘悉平，得户二万七千，悉遣归业。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7028",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十八·高宗纪五",
+      "quote": "岳飞急攻湖贼水砦，贼将陈瑫降，杨太赴水死，馀党刘衡等皆降。飞急击夏诚，斩之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7028",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十八·高宗纪五",
+      "quote": "丁巳，湖贼黄诚斩杨太首，挟钟子仪、周伦诣都督府降，湖湘悉平，得户二万七千，悉遣归业。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7028",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["杨太即杨幺，钟相馀部。绍兴三年四月，杨太自号大圣天王，立钟相少子子义为太子（《宋史·高宗纪四》）。"]
+}

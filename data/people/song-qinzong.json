@@ -186,6 +186,8 @@
     "song-qinzong-jinbing",
     "song-qinzong-gang",
     "song-qinzong-taiyuan",
+    "gaozong-shi-jin",
+    "gaozong-yuanshuai",
     "song-qinzong-beng"
   ],
   "relations": [
@@ -216,6 +218,30 @@
           "chapter": "卷二十三·钦宗本纪",
           "quote": "母曰恭显皇后王氏。",
           "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7023",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "type": "sibling",
+      "person_id": "song-gaozong",
+      "person_name": "宋高宗",
+      "note": "钦宗为徽宗皇帝长子，高宗为徽宗第九子，二人兄弟。",
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十三·钦宗本纪",
+          "quote": "钦宗恭文顺德仁孝皇帝，讳桓，徽宗皇帝长子，母曰恭显皇后王氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7023",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷二十四·高宗纪一",
+          "quote": "徽宗第九子，母曰显仁皇后韦氏。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
           "source_type": "official_history",
           "edition": "维基文库简体标点本"
         }

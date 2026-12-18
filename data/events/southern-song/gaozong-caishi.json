@@ -1,0 +1,214 @@
+{
+  "id": "gaozong-caishi",
+  "regime_id": "southern-song",
+  "title": "金主亮南侵与采石之战",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1161,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 31,
+    "ganzhi": null,
+    "display": "绍兴三十一年十月（公元 1161 年）"
+  },
+  "end_date": {
+    "year_ce": 1162,
+    "month": 12,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 31,
+    "ganzhi": null,
+    "display": "绍兴三十一年十二月（公元 1162 年）",
+    "note": "绍兴三十一年农历十二月已入公元 1162 年，year_ce 依公元纪年取 1162，与「元年＋序数−1」相差一年（R4）。"
+  },
+  "location_ids": ["caishi-song", "caizhou-song", "yangzhou-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴三十一年十月庚子朔，诏将亲征；辛丑，金人自涡口渡淮。金主亮入庐州、陷扬州，临江筑坛，期以翌日南渡；十一月丙子，虞允文督建康诸军统制官张振、王琪、时俊、戴皋等以舟师拒金主亮于东采石，战胜，却之；丁丑，又败金人于杨林河口，金主亮焚其舟而去；乙未，金人弑其主亮于扬州龟山寺；十二月庚戌，金人渡淮北去。",
+  "claims": [
+    {
+      "claim_text": "绍兴三十一年十月庚子朔，诏将亲征；辛丑，金人自涡口渡淮。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十二·高宗纪九",
+          "quote": "冬十月庚子朔，诏将亲征。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十二·高宗纪九",
+          "quote": "辛丑，金人自涡口渡淮。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十月丙辰，金主亮入庐州，王权自昭关遁，金人追至尉子桥，破敌军统制姚兴战死，权退保和州。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十二·高宗纪九",
+          "quote": "丙辰，金主亮入庐州，王权自昭关遁，金人追至尉子桥，破敌军统制姚兴战死，权退保和州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十月壬戌，刘锜退军瓜州镇，金人陷扬州，淮东安抚使刘泽弃城奔泰州。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十二·高宗纪九",
+          "quote": "刘锜退军瓜州镇，金人陷扬州，淮东安抚使刘泽弃城奔泰州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十一月乙亥，金主亮临江筑坛，刑马祭天，期以翌日南渡；丙子，虞允文督建康诸军统制官张振、王琪、时俊、戴皋等以舟师拒金主亮于东采石，战胜，却之；丁丑，虞允文遣水军统制盛新以舟师击金人于杨林河口，又败之，金主亮焚其舟而去。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十二·高宗纪九",
+          "quote": "乙亥，金主亮临江筑坛，刑马祭天，期以翌日南渡。丙子，虞允文督建康诸军统制官张振、王琪、时俊、戴皋等以舟师拒金主亮于东采石，战胜，却之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷三十二·高宗纪九",
+          "quote": "丁丑，虞允文遣水军统制盛新以舟师击金人于杨林河口，又败之。金主亮焚其舟而去。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十一月乙未，金人弑其主亮于扬州龟山寺。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十二·高宗纪九",
+          "quote": "是日，金人弑其主亮于扬州龟山寺。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十二月庚戌，金人渡淮北去。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十二·高宗纪九",
+          "quote": "庚戌，金人渡淮北去。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十二·高宗纪九",
+      "quote": "冬十月庚子朔，诏将亲征。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十二·高宗纪九",
+      "quote": "辛丑，金人自涡口渡淮。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十二·高宗纪九",
+      "quote": "丙辰，金主亮入庐州，王权自昭关遁，金人追至尉子桥，破敌军统制姚兴战死，权退保和州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十二·高宗纪九",
+      "quote": "刘锜退军瓜州镇，金人陷扬州，淮东安抚使刘泽弃城奔泰州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十二·高宗纪九",
+      "quote": "乙亥，金主亮临江筑坛，刑马祭天，期以翌日南渡。丙子，虞允文督建康诸军统制官张振、王琪、时俊、戴皋等以舟师拒金主亮于东采石，战胜，却之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十二·高宗纪九",
+      "quote": "丁丑，虞允文遣水军统制盛新以舟师击金人于杨林河口，又败之。金主亮焚其舟而去。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十二·高宗纪九",
+      "quote": "是日，金人弑其主亮于扬州龟山寺。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十二·高宗纪九",
+      "quote": "庚戌，金人渡淮北去。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": [
+    "金主亮于绍兴三十一年七月徙都汴京；九月造浮梁于淮水之上，自将来攻，兵号百万。",
+    "绍兴三十二年二月，金人犯顺昌府、蔡州，官军拒却。"
+  ]
+}

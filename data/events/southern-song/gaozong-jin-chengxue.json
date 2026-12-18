@@ -1,0 +1,60 @@
+{
+  "id": "gaozong-jin-chengxue",
+  "regime_id": "southern-song",
+  "title": "禁伊川程氏之学",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1144,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 14,
+    "ganzhi": null,
+    "display": "绍兴十四年十月（公元 1144 年）"
+  },
+  "end_date": null,
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴十四年十月甲午，从右正言何若言，请戒内外师儒之官，黜伊川程氏之学。",
+  "claims": [
+    {
+      "claim_text": "绍兴十四年十月甲午，从右正言何若言，戒内外师儒之官，黜伊川程氏之学。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十·高宗纪七",
+          "quote": "冬十月甲午，从右正言何若言，请戒内外师儒之官，黜伊川程氏之学。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7030",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十·高宗纪七",
+      "quote": "冬十月甲午，从右正言何若言，请戒内外师儒之官，黜伊川程氏之学。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7030",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": [
+    "绍兴六年十二月，右司谏陈公辅乞禁程氏学，诏士大夫之学宜以孔、孟为师。绍兴二十六年六月乙酉，诏取士毋拘程颐、王安石一家之说（《宋史·高宗纪八》）。"
+  ]
+}

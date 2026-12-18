@@ -1,0 +1,95 @@
+{
+  "id": "gaozong-qinhui-beng",
+  "regime_id": "southern-song",
+  "title": "秦桧薨，追封申王，谥忠献",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1155,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 25,
+    "ganzhi": null,
+    "display": "绍兴二十五年十月（公元 1155 年）"
+  },
+  "end_date": {
+    "year_ce": 1155,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 25,
+    "ganzhi": null,
+    "display": "绍兴二十五年十一月（公元 1155 年）",
+    "note": "绍兴二十五年农历十一月当公元 1155 年末至 1156 年初；year_ce 从年号换算记 1155（R4）。"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴二十五年十月丙申，进封桧建康郡王，熺为少师，并致仕；是夕，桧薨。十一月乙巳朔，追封桧申王，谥忠献，赐神道碑。",
+  "claims": [
+    {
+      "claim_text": "绍兴二十五年十月丙申，进封桧建康郡王，熺为少师，并致仕；是夕，桧薨。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十一·高宗纪八",
+          "quote": "丙申，进封桧建康郡王，熺为少师，并致仕。命汤思退兼权参知政事。是夕，桧薨。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7031",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十一月乙巳朔，追封桧申王，谥忠献，赐神道碑，额为“决策元功，精忠全德”。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十一·高宗纪八",
+          "quote": "十一月乙巳朔，追封桧申王，谥忠献，赐神道碑，额为“决策元功，精忠全德”。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7031",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十一·高宗纪八",
+      "quote": "丙申，进封桧建康郡王，熺为少师，并致仕。命汤思退兼权参知政事。是夕，桧薨。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7031",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十一·高宗纪八",
+      "quote": "十一月乙巳朔，追封桧申王，谥忠献，赐神道碑，额为“决策元功，精忠全德”。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7031",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": [
+    "绍兴二十年正月丁亥，秦桧入朝，殿前司军士施全道刺之，不中；壬辰，磔全于市。",
+    "绍兴二十六年三月丙寅，诏：“讲和之策，断自朕志，秦桧但能赞朕而已，岂以其存亡而渝定议耶？”",
+    "绍兴二十六年十月己巳朔，诏许秦桧在位之日无辜被罪者自陈厘正。"
+  ]
+}

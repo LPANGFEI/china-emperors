@@ -1,0 +1,128 @@
+{
+  "id": "gaozong-shunchang",
+  "regime_id": "southern-song",
+  "title": "顺昌之战：刘锜大败兀术",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1140,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 10,
+    "ganzhi": null,
+    "display": "绍兴十年五月（公元 1140 年）"
+  },
+  "end_date": {
+    "year_ce": 1140,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 10,
+    "ganzhi": null,
+    "display": "绍兴十年六月（公元 1140 年）"
+  },
+  "location_ids": ["shunchang-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴十年五月己卯，金人叛盟，兀术等分四道来攻；丁亥，刘锜引兵至顺昌府；壬寅，金人围顺昌府，刘锜力战败之；六月壬子，兀术及孔彦舟、郦琼、赵荣等帅众十余万攻顺昌府，刘锜率将士殊死战，大败之；乙卯，顺昌围解，兀术还。",
+  "claims": [
+    {
+      "claim_text": "绍兴十年五月己卯，金人叛盟，兀术等分四道来攻。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "五月己卯，金人叛盟，兀术等分四道来攻。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "五月丁亥，刘锜引兵至顺昌府；壬寅，金人围顺昌府，三路都统葛王褒以大军继至，刘锜力战，败之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "丁亥，金人陷南京，留守路允迪降。刘锜引兵至顺昌府。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "壬寅，金人围顺昌府，三路都统葛王褒以大军继至，刘锜力战，败之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "六月壬子，兀术及宋叛将孔彦舟、郦琼、赵荣等帅众十余万攻顺昌府，刘锜率将士殊死战，大败之；乙卯，顺昌围解，兀术还。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "壬子，兀术及宋叛将孔彦舟、郦琼、赵荣等帅众十余万攻顺昌府，刘锜率将士殊死战，大败之。初，秦桧奏命锜择利班师，锜不奉诏，战益力，遂能以寡胜众。乙卯，顺昌围解，兀术还。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "五月己卯，金人叛盟，兀术等分四道来攻。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "丁亥，金人陷南京，留守路允迪降。刘锜引兵至顺昌府。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "壬寅，金人围顺昌府，三路都统葛王褒以大军继至，刘锜力战，败之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "壬子，兀术及宋叛将孔彦舟、郦琼、赵荣等帅众十余万攻顺昌府，刘锜率将士殊死战，大败之。初，秦桧奏命锜择利班师，锜不奉诏，战益力，遂能以寡胜众。乙卯，顺昌围解，兀术还。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["六月乙巳，刘锜遣将阎充战败金人于顺昌之李村；庚午，以刘锜为武泰军节度使、侍卫马军都虞候。"]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "gaozong-wei-beng",
+  "regime_id": "southern-song",
+  "title": "皇太后韦氏崩，谥显仁",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1159,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 29,
+    "ganzhi": null,
+    "display": "绍兴二十九年九月（公元 1159 年）"
+  },
+  "end_date": {
+    "year_ce": 1159,
+    "month": 11,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 29,
+    "ganzhi": null,
+    "display": "绍兴二十九年十一月（公元 1159 年）",
+    "note": "绍兴二十九年农历十一月当公元 1159 年末至 1160 年初；year_ce 从年号换算记 1159（R4）。"
+  },
+  "location_ids": ["linan-song", "yongyouling-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴二十九年九月庚子，皇太后韦氏崩；十月戊寅，册谥皇太后曰显仁；十一月丙午，权攒显仁皇后于永祐陵。",
+  "claims": [
+    {
+      "claim_text": "绍兴二十九年九月庚子，皇太后韦氏崩。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十一·高宗纪八",
+          "quote": "庚子，皇太后韦氏崩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7031",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十月戊寅，册谥皇太后曰显仁。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十一·高宗纪八",
+          "quote": "戊寅，册谥皇太后曰显仁。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7031",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "十一月丙午，权攒显仁皇后于永祐陵。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷三十一·高宗纪八",
+          "quote": "丙午，权欑显仁皇后于永祐陵。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7031",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷三十一·高宗纪八",
+      "quote": "庚子，皇太后韦氏崩。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7031",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十一·高宗纪八",
+      "quote": "戊寅，册谥皇太后曰显仁。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7031",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十一·高宗纪八",
+      "quote": "丙午，权欑显仁皇后于永祐陵。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7031",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["绍兴二十九年正月丙辰朔，以皇太后年八十，诣慈宁殿行庆寿礼。"]
+}

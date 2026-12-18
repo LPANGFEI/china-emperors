@@ -1,0 +1,128 @@
+{
+  "id": "gaozong-ligang",
+  "regime_id": "southern-song",
+  "title": "李纲入相与罢政",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1127,
+    "month": 5,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "建炎元年五月（公元 1127 年）"
+  },
+  "end_date": {
+    "year_ce": 1127,
+    "month": 8,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "建炎元年八月（公元 1127 年）"
+  },
+  "location_ids": ["yingtianfu-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "建炎元年五月甲午，以李纲为尚书右仆射兼中书侍郎，趣赴行在；六月己未朔，李纲入见，上十议；八月壬戌，以李纲为尚书左仆射兼门下侍郎；乙亥，用张浚言，罢李纲左仆射。",
+  "claims": [
+    {
+      "claim_text": "建炎元年五月甲午，以李纲为尚书右仆射兼中书侍郎，趣赴行在。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十四·高宗纪一",
+          "quote": "甲午，以李纲为尚书右仆射兼中书侍郎，趣赴行在，杨惟忠为建武军节度使，主管殿前司公事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "六月己未朔，李纲入见，上十议。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十四·高宗纪一",
+          "quote": "六月己未朔，李纲入见，上十议，曰国是、巡幸、赦令、僭逆、伪命、战、守、本政、责成、修德。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "八月壬戌，以李纲为尚书左仆射兼门下侍郎；乙亥，用张浚言，罢李纲左仆射。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十四·高宗纪一",
+          "quote": "壬戌，以李纲为尚书左仆射兼门下侍郎，黄潜善为右仆射兼中书侍郎，张悫兼御营副使。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷二十四·高宗纪一",
+          "quote": "乙亥，用张浚言，罢李纲左仆射。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十四·高宗纪一",
+      "quote": "甲午，以李纲为尚书右仆射兼中书侍郎，趣赴行在，杨惟忠为建武军节度使，主管殿前司公事。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十四·高宗纪一",
+      "quote": "六月己未朔，李纲入见，上十议，曰国是、巡幸、赦令、僭逆、伪命、战、守、本政、责成、修德。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十四·高宗纪一",
+      "quote": "壬戌，以李纲为尚书左仆射兼门下侍郎，黄潜善为右仆射兼中书侍郎，张悫兼御营副使。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十四·高宗纪一",
+      "quote": "乙亥，用张浚言，罢李纲左仆射。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["十月甲子，以张浚论李纲不已，落纲观文殿大学士，止奉宫祠；十一月戊子，李纲鄂州居住。"]
+}

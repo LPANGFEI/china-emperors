@@ -1,0 +1,115 @@
+{
+  "id": "gaozong-huangtiandang",
+  "regime_id": "southern-song",
+  "title": "黄天荡之役：韩世忠邀击兀术于江中",
+  "type": "battle",
+  "world_event": true,
+  "date": {
+    "year_ce": 1130,
+    "month": 3,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "建炎四年三月（公元 1130 年）"
+  },
+  "end_date": {
+    "year_ce": 1130,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 4,
+    "ganzhi": null,
+    "display": "建炎四年四月（公元 1130 年）"
+  },
+  "location_ids": ["huangtiandang-song", "jingkou-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "建炎四年三月丁巳，金人至镇江府，韩世忠屯焦山寺邀击之；四月，韩世忠驻军扬子江，要金人归路，屡败之，兀术引军走建康；韩世忠及兀术再战江中，金人乘风纵火，世忠败绩，兀术渡江，屯六合县。",
+  "claims": [
+    {
+      "claim_text": "建炎四年三月丁巳，金人至镇江府，韩世忠屯焦山寺邀击之。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "丁巳，金人至镇江府，韩世忠屯焦山寺邀击之。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "四月，韩世忠驻军扬子江，要金人归路，屡败之，兀术引军走建康。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "韩世忠驻军扬子江，要金人归路，屡败之，兀术引军走建康。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "韩世忠及兀术再战江中，金人乘风纵火，世忠败绩；兀术渡江，屯六合县。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "韩世忠及兀术再战江中，金人乘风纵火，世忠败绩。兀术渡江，屯六合县。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "丁巳，金人至镇江府，韩世忠屯焦山寺邀击之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "韩世忠驻军扬子江，要金人归路，屡败之，兀术引军走建康。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "韩世忠及兀术再战江中，金人乘风纵火，世忠败绩。兀术渡江，屯六合县。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": [
+    "《宋史·高宗纪》不书黄天荡地名，此举即后世所称黄天荡之役，地点条目据后世通称定位。",
+    "五月壬子，金人焚建康府，岳飞邀击于静安镇，另立事件。"
+  ]
+}

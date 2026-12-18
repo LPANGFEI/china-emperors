@@ -1,0 +1,106 @@
+{
+  "id": "gaozong-longyou-beng",
+  "regime_id": "southern-song",
+  "title": "隆祐皇太后崩，谥昭慈献烈",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1131,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "绍兴元年四月（公元 1131 年）"
+  },
+  "end_date": {
+    "year_ce": 1131,
+    "month": 6,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "绍兴元年六月（公元 1131 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴元年四月庚辰，隆祐皇太后崩；六月壬申，册谥皇太后曰昭慈献烈；壬午，权攒昭慈献烈皇后于越州。",
+  "claims": [
+    {
+      "claim_text": "绍兴元年四月庚辰，隆祐皇太后崩。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "庚辰，隆祐皇太后崩。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "六月壬申，册谥皇太后曰昭慈献烈；壬午，权攒昭慈献烈皇后于越州。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "壬申，册谥皇太后曰昭慈献烈。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        },
+        {
+          "work": "宋史",
+          "chapter": "卷二十六·高宗纪三",
+          "quote": "壬午，权欑昭慈献烈皇后于越州。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "庚辰，隆祐皇太后崩。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "壬申，册谥皇太后曰昭慈献烈。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "壬午，权欑昭慈献烈皇后于越州。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["隆祐皇太后即哲宗废后孟氏。绍兴三年四月己亥，改谥昭慈献烈皇后为昭慈圣献（《宋史·高宗纪四》）。"]
+}

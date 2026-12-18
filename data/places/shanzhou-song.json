@@ -1,0 +1,30 @@
+{
+  "id": "shanzhou-song",
+  "name": "陕州",
+  "aliases": ["陕县"],
+  "modern_name": "河南省三门峡市陕州区",
+  "modern_coords": {
+    "lat": 34.72,
+    "lng": 111.1
+  },
+  "coords": {
+    "lat": 34.72,
+    "lng": 111.1
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "丁巳，娄宿陷陕州，守臣李彦仙死之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "建炎二年三月李彦仙举兵复陕州，四年正月城陷死之。今河南三门峡。"
+}

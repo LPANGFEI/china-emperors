@@ -1,0 +1,30 @@
+{
+  "id": "yangzhou-song",
+  "name": "扬州",
+  "aliases": ["广陵", "江都"],
+  "modern_name": "江苏省扬州市",
+  "modern_coords": {
+    "lat": 32.39,
+    "lng": 119.42
+  },
+  "coords": {
+    "lat": 32.39,
+    "lng": 119.42
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十四·高宗纪一",
+      "quote": "癸未，至扬州，禁内侍统兵官相见。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "建炎元年十月高宗至扬州；三年二月金兵至，帝驰幸镇江，金人焚扬州。今江苏扬州。与隋江都同城异称，互见「jiangdu-sui」。"
+}

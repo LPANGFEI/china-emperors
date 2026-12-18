@@ -1,0 +1,112 @@
+{
+  "id": "gaozong-jie-bingquan",
+  "regime_id": "southern-song",
+  "title": "诸将解兵权：韩世忠、张俊、岳飞改授枢密",
+  "type": "other",
+  "world_event": true,
+  "date": {
+    "year_ce": 1141,
+    "month": 4,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 11,
+    "ganzhi": null,
+    "display": "绍兴十一年四月（公元 1141 年）"
+  },
+  "end_date": {
+    "year_ce": 1141,
+    "month": 8,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 11,
+    "ganzhi": null,
+    "display": "绍兴十一年八月（公元 1141 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴十一年四月壬辰，以韩世忠、张俊并为枢密使，岳飞为枢密副使；乙未，罢三宣抚司，改统制官为御前统制官，各屯驻旧所；八月甲戌，罢岳飞。",
+  "claims": [
+    {
+      "claim_text": "绍兴十一年四月壬辰，以世忠、俊并为枢密使，飞枢密副使，命三省、枢密院官复分班奏事。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "壬辰，以世忠、俊并为枢密使，飞枢密副使，命三省、枢密院官复分班奏事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "四月乙未，张俊请以所部兵隶御前；罢三宣抚司，改统制官为御前统制官，各屯驻旧所。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "乙未，张俊请以所部兵隶御前。罢三宣抚司，改统制官为御前统制官，各屯驻旧所。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "八月甲戌，罢岳飞。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "甲戌，罢岳飞。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "壬辰，以世忠、俊并为枢密使，飞枢密副使，命三省、枢密院官复分班奏事。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "乙未，张俊请以所部兵隶御前。罢三宣抚司，改统制官为御前统制官，各屯驻旧所。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "甲戌，罢岳飞。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["七月甲寅，罢刘锜兵，命知荆南府；四月己卯，孙近罢。"]
+}

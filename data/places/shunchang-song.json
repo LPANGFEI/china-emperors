@@ -1,0 +1,30 @@
+{
+  "id": "shunchang-song",
+  "name": "顺昌",
+  "aliases": ["顺昌府", "汝阴", "阜阳"],
+  "modern_name": "安徽省阜阳市",
+  "modern_coords": {
+    "lat": 32.89,
+    "lng": 115.81
+  },
+  "coords": {
+    "lat": 32.89,
+    "lng": 115.81
+  },
+  "precision": "approx",
+  "kind": "event",
+  "period": "南宋",
+  "regime_ids": ["southern-song"],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "壬寅，金人围顺昌府，三路都统葛王褒以大军继至，刘锜力战，败之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "alternate_sites": [],
+  "note": "绍兴十年刘锜守顺昌，败兀术，顺昌围解。今安徽阜阳。"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "gaozong-yangzhou",
+  "regime_id": "southern-song",
+  "title": "幸扬州",
+  "type": "tour",
+  "world_event": false,
+  "date": {
+    "year_ce": 1127,
+    "month": 10,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "jianyan",
+    "era_year": 1,
+    "ganzhi": null,
+    "display": "建炎元年十月（公元 1127 年）"
+  },
+  "end_date": null,
+  "location_ids": ["yangzhou-song"],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "建炎元年冬十月丁巳朔，帝登舟幸淮甸；癸未，至扬州。",
+  "claims": [
+    {
+      "claim_text": "建炎元年冬十月丁巳朔，帝登舟幸淮甸。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十四·高宗纪一",
+          "quote": "冬十月丁巳朔，帝登舟幸淮甸。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "癸未，至扬州。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十四·高宗纪一",
+          "quote": "癸未，至扬州，禁内侍统兵官相见。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十四·高宗纪一",
+      "quote": "冬十月丁巳朔，帝登舟幸淮甸。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十四·高宗纪一",
+      "quote": "癸未，至扬州，禁内侍统兵官相见。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7024",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》直接记载",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-18",
+  "self_verified": true,
+  "notes": ["建炎二年正月丙戌朔，帝在扬州；三年二月金兵至，帝驰幸镇江，金人焚扬州，另立事件。"]
+}
