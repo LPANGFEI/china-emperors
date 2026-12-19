@@ -1,0 +1,58 @@
+{
+  "id": "shaoxing-heyi",
+  "term": "绍兴和议",
+  "aliases": ["与金国和议成"],
+  "category": "allusion",
+  "gloss": "绍兴八年十二月，金国使来，诏许尽割河南、陕西故地，并还梓宫及母兄亲族，宋命秦桧摄冢宰受书以进；九年三月，王伦受地于金，得东西南三京、寿春、宿、亳、曹、单州及陕西、京西之地。十一年十一月盟书成，约以淮水中流画疆、割唐邓二州界之、岁奉银二十五万两绢二十五万匹，休兵息民，各守境土。三十一年，金人自涡口渡淮，十月乙卯宋以金人渝盟告于天地、宗庙、社稷，盟遂绝。本纪于十一年十一月书「是月，与金国和议成」，「绍兴和议」系后世通称。",
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "丁丑，诏：“金国使来，尽割河南、陕西故地，通好于我，许还梓宫及母兄亲族，余无需索。令尚书省榜谕。”",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "庚辰，帝不御殿。以方居谅阴，难行吉礼，命秦桧摄冢宰，受书以进。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "丙申，王伦受地于金，得东西南三京、寿春、宿、亳、曹、单州及陕西、京西之地。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "是月，与金国和议成，立盟书，约以淮水中流画疆，割唐、邓二州界之，岁奉银二十五万两、绢二十五万匹，休兵息民，各守境土。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十二·高宗纪九",
+      "quote": "辛丑，金人自涡口渡淮。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十二·高宗纪九",
+      "quote": "乙卯，以金人渝盟告于天地、宗庙、社稷。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7032",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "称臣之礼本纪不书，故注文只据盟书与受书之文；宋侧受书命秦桧摄冢宰以进，系八年事，见 gaozong-heyi-banian 条。"
+}

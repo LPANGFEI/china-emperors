@@ -1,0 +1,82 @@
+{
+  "id": "qinhui-zhuanzheng",
+  "term": "秦桧专政",
+  "aliases": ["秦桧"],
+  "category": "allusion",
+  "gloss": "建炎四年秦桧自楚州金将挞懒军中归，绍兴元年八月丁亥拜尚书右仆射、同中书门下平章事兼知枢密院事，二年八月甲寅罢、九月戊午落职；十一年六月复以左仆射兼枢密使当国，十二年九月乙巳加太师、封魏国公，十七年三月乙酉改封益国公，二十五年十月丙申进封建康郡王、是夕薨，十一月乙巳朔追封申王、谥忠献。自十一年进左仆射至薨凡十四年。",
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "辛未，秦桧自楚州金将挞懒军中归于涟水军丁禩水砦。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十六·高宗纪三",
+      "quote": "丁亥，以秦桧为尚书右仆射、同中书门下平章事兼知枢密院事。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7026",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十七·高宗纪四",
+      "quote": "甲寅，秦桧罢。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十七·高宗纪四",
+      "quote": "九月戊午朔，落秦桧职。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7027",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "加秦桧特进，进尚书左仆射、同中书门下平章事兼枢密使。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十·高宗纪七",
+      "quote": "乙巳，加秦桧太师，封魏国公。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7030",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十·高宗纪七",
+      "quote": "乙酉，改封秦桧为益国公。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7030",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十一·高宗纪八",
+      "quote": "丙申，进封桧建康郡王，熺为少师，并致仕。命汤思退兼权参知政事。是夕，桧薨。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7031",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷三十一·高宗纪八",
+      "quote": "十一月乙巳朔，追封桧申王，谥忠献，赐神道碑，额为“决策元功，精忠全德”。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7031",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "「专政」「当国」二字本纪所无，系后世之目，本注只按本纪所载拜罢、加封、薨卒之序立说；和议与岳飞之狱各见 gaozong-heyi、gaozong-yuefei 二条，开禧年间追夺王爵、改谥之说缓存无卷，一概不取。别名「秦桧」在各条正文与引文中凡出现处皆可点开本注。"
+}

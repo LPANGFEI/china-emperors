@@ -1,0 +1,42 @@
+{
+  "id": "yancheng",
+  "term": "郾城",
+  "aliases": [],
+  "category": "place",
+  "gloss": "京西北路郾城县，今河南漯河郾城区。绍兴十年（公元 1140 年）七月己酉，岳飞及兀术战于郾城县，败之；甲寅，飞遣统制杨再兴、王兰等击金人于小商桥，皆战死。先是岳飞领兵援刘锜，闰六月遣统制张宪复颍昌；及七月飞以累奉诏班师，颍昌、蔡、郑诸州皆复为金有。",
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "己酉，岳飞及兀术战于郾城县，败之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "甲寅，岳飞遣统制杨再兴、王兰等击金人于小商桥，皆战死。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "壬辰，岳飞遣统制张宪击金将韩常于颍昌府，败之，复颍昌。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "壬戌，飞以累奉诏班师，遂自郾城还，军皆溃，金人追之不及。颍昌、蔡、郑诸州皆复为金有。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "「拐子马」「麻扎刀」诸说出《宋史·岳飞传》，本纪不书，故注文不取。"
+}

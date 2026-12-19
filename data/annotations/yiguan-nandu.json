@@ -1,0 +1,34 @@
+{
+  "id": "yiguan-nandu",
+  "term": "衣冠南渡",
+  "aliases": ["航海避兵", "定议航海避兵"],
+  "category": "allusion",
+  "gloss": "「衣冠南渡」本指西晋永嘉之乱后中州士庶随晋室南渡，宋人与后世移用其目以称建炎以来之播迁：金人两浙之役，帝自明州—定海—温州浮海避兵，淮、浙、江、湖之民随之南徙，是南宋立国于江南之始。本纪无「衣冠南渡」四字，惟书「定议航海避兵」。",
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "壬午，定议航海避兵，禁卒张宝等惮行，谋乱，命吕颐浩等伏兵，执宝等十七人斩之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "己丑，帝乘楼船次定海县，给行在诸军雪寒钱。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "庚子，移幸温、台。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "弹注锚点取本纪原文「航海避兵」。本纪另有「南渡」一词，唯指绍兴三十一年金主亮南侵（见 gaozong-caishi），义与此殊，故不取为别名。"
+}

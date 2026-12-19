@@ -1,0 +1,93 @@
+{
+  "id": "gaozong-jingzhi-si",
+  "regime_id": "southern-song",
+  "title": "改发运经制司为经制司，寻罢",
+  "type": "other",
+  "world_event": false,
+  "date": {
+    "year_ce": 1139,
+    "month": 1,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 9,
+    "ganzhi": null,
+    "display": "绍兴九年正月丙申（公元 1139 年）"
+  },
+  "end_date": {
+    "year_ce": 1139,
+    "month": 9,
+    "day": null,
+    "precision": "month",
+    "month_unknown": false,
+    "era_id": "shaoxing",
+    "era_year": 9,
+    "ganzhi": null,
+    "display": "绍兴九年九月庚寅（公元 1139 年）"
+  },
+  "location_ids": [],
+  "parties": {
+    "primary_party": "song-gaozong",
+    "participants": []
+  },
+  "summary": "绍兴九年正月丙申，改发运经制司为经制司，命户部长贰一人领使，仍置副或判官；九月庚寅，罢经制司，令提刑兼领常平事。",
+  "claims": [
+    {
+      "claim_text": "绍兴九年正月丙申，改发运经制司为经制司，命户部长贰一人领使，仍置副或判官。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "改发运经制司为经制司，命户部长贰一人领使，仍置副或判官。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    },
+    {
+      "claim_text": "九月庚寅，罢经制司，令提刑兼领常平事。",
+      "disputed": false,
+      "sources": [
+        {
+          "work": "宋史",
+          "chapter": "卷二十九·高宗纪六",
+          "quote": "庚寅，罢经制司，令提刑兼领常平事。",
+          "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+          "source_type": "official_history",
+          "edition": "维基文库简体标点本"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "改发运经制司为经制司，命户部长贰一人领使，仍置副或判官。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "庚寅，罢经制司，令提刑兼领常平事。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "confidence": "high",
+  "confidence_reason": "《宋史·高宗纪》明书置司与罢司之月日",
+  "review_status": "verified",
+  "verified_by": "Qoder（AI 逐条回查）",
+  "verified_date": "2026-12-19",
+  "self_verified": true,
+  "notes": [
+    "经制钱之起（宣和间陈亨伯以发运使经制七路财赋）见《宋史·职官七》与弹注 jingzhiqian；本纪但书司之置罢，不著钱目。",
+    "系内政更制而非跨政权行事，依 LM10「内政更制不置真」不列「天下大事」轨。"
+  ]
+}

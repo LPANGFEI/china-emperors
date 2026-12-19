@@ -1,0 +1,42 @@
+{
+  "id": "shunchang",
+  "term": "顺昌",
+  "aliases": ["顺昌府"],
+  "category": "place",
+  "gloss": "本北宋顺昌府，治汝阴，今安徽阜阳。绍兴十年（公元 1140 年）五月，金人叛盟，兀术分四道来攻，刘锜引兵至顺昌府；壬寅金人围城，三路都统葛王褒以大军继至，锜力战败之。六月壬子，兀术及孔彦舟、郦琼、赵荣等帅众十馀万再攻，锜率将士殊死战，大败之，乙卯围解，兀术还。",
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "五月己卯，金人叛盟，兀术等分四道来攻。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "丁亥，金人陷南京，留守路允迪降。刘锜引兵至顺昌府。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "壬寅，金人围顺昌府，三路都统葛王褒以大军继至，刘锜力战，败之。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十九·高宗纪六",
+      "quote": "壬子，兀术及宋叛将孔彦舟、郦琼、赵荣等帅众十余万攻顺昌府，刘锜率将士殊死战，大败之。初，秦桧奏命锜择利班师，锜不奉诏，战益力，遂能以寡胜众。乙卯，顺昌围解，兀术还。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7029",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "本纪于壬子条下并书「初，秦桧奏命锜择利班师，锜不奉诏，战益力，遂能以寡胜众」，是宋廷战和之分最直白的一条本纪文。"
+}

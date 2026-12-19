@@ -1,0 +1,66 @@
+{
+  "id": "miaoliu-zhibian",
+  "term": "苗刘之变",
+  "aliases": ["苗傅", "刘正彦", "明受"],
+  "category": "allusion",
+  "gloss": "建炎三年（公元 1129 年）三月，扈从统制苗傅忿王渊骤得君，刘正彦怨招降剧盗而赏薄，勒兵向阙，杀王渊及内侍康履以下百馀人，迫高宗逊位于皇子魏国公，请隆祐太后垂帘同听政，旋改元明受；张浚谕张俊决策起兵问罪，并约吕颐浩、刘光世招韩世忠来会。四月戊申朔太后下诏还政、皇帝复大位，庚戌复纪年建炎，七月辛巳傅、正彦伏诛。史又称「建炎之变」「明受之变」。",
+  "sources": [
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "扈从统制苗傅忿王渊骤得君，刘正彦怨招降剧盗而赏薄。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "癸未，傅、正彦等叛，勒兵向阙，杀王渊及内侍康履以下百馀人。帝登楼，以傅为庆远军承宣使、御营使司增统制，正彦渭州观察使、副都统制。傅等迫帝逊位于皇子魏国公，请隆祐太后垂帘同听政。是夕，帝移御显宁寺。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "己丑，改元明受。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "张俊部众八千至平江，张浚谕以决策起兵问罪，约吕颐浩、刘光世招韩世忠来会。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "夏四月戊申朔，太后下诏还政，皇帝复大位。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "庚戌，复纪年建炎。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    },
+    {
+      "work": "宋史",
+      "chapter": "卷二十五·高宗纪二",
+      "quote": "辛巳，苗傅、刘正彦伏诛。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7025",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本"
+    }
+  ],
+  "note": "明受之号随复辟而废，本纪于四月书「复纪年建炎」，故本库不另立明受年号实体，建炎四年与绍兴元年之起讫见 jianyan、shaoxing 二实体。"
+}
