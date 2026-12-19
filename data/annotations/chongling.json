@@ -1,7 +1,7 @@
 {
   "id": "chongling",
   "term": "舂陵",
-  "aliases": ["舂陵乡"],
+  "aliases": [],
   "category": "place",
   "gloss": "舂陵本为零陵郡泠道县之乡名，西汉元帝时随侯国北迁南阳郡，仍号舂陵；光武起兵于此，故城约在今湖北枣阳一带。",
   "sources": [
@@ -13,7 +13,16 @@
       "source_type": "official_history",
       "edition": "维基文库简体标点本",
       "note": "李贤注"
+    },
+    {
+      "work": "后汉书",
+      "chapter": "卷一上·光武帝纪上",
+      "quote": "光武旧宅在今随州枣阳县东南。宅南二里有白水焉，即张衡所谓“龙飞白水”也。",
+      "link": "https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A",
+      "source_type": "official_history",
+      "edition": "维基文库简体标点本",
+      "note": "李贤注"
     }
   ],
-  "note": "引文为《后汉书》注文，照录原字（“郷”）。"
+  "note": "引文为《后汉书》注文，照录原字（“郷”）。 光武旧宅南二里有白水，张衡所谓「龙飞白水」即指光武起兵称帝，后世用为典故，故光武起兵又称「龙飞白水」。"
 }

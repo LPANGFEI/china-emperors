@@ -1,7 +1,7 @@
 {
   "id": "zhichuan",
   "term": "滍川",
-  "aliases": ["滍水"],
+  "aliases": [],
   "category": "place",
   "gloss": "即滍水，出今河南鲁山西尧山，东南经昆阳城北入汝水；昆阳之战时盛溢，王莽军溺死者甚众。",
   "sources": [
@@ -15,5 +15,5 @@
       "note": "李贤注"
     }
   ],
-  "note": null
+  "note": "滍川即滍水，本库锚点取《后汉书·光武帝纪》昆阳之战注文「会大雷风，屋瓦皆飞，雨下如注，滍川盛溢」，见 guangwu-kunyang 条。"
 }
